@@ -24,6 +24,25 @@ estos mismos cuadernillos, en los que la alternativa correcta de cada pregunta
 aparece RESALTADA EN AMARILLO. Es decir, cada PDF es a la vez el cuadernillo de
 preguntas y la clave oficial de respuestas.
 
-La misma seccion de la pagina tambien publica claves por subespecialidad
-(Anatomia Patologica, Anestesiologia, Cirugia General, Pediatria, etc.) que no
-se incluyeron aqui por corresponder a pruebas distintas de la Prueba A/B.
+CLAVES POR SUBESPECIALIDAD (carpeta subespecialidades/)
+--------------------------------------------------------
+Descargadas el 2026-12-05 de la misma seccion "Claves de Examen". Igual que la
+Prueba A/B, cada PDF es el cuadernillo de la prueba de subespecialidad con la
+alternativa correcta RESALTADA EN AMARILLO. URL base:
+https://www.conareme.org.pe/web/Documentos/Admision2026/<NOMBRE>.pdf
+(espacios como %20; la I con tilde de ORTOPEDIA Y TRAUMATOLOGIA como %C3%8D)
+
+Archivo local                                    | Nombre original en CONAREME           | Paginas | Bytes
+clave-anatomia-patologica.pdf                    | ANATOMIA PATOLOGICA.pdf               | 11      | 298731
+clave-anestesiologia.pdf                         | ANESTESIOLOGIA.pdf                    | 11      | 294791
+clave-cirugia-cardiovascular.pdf                 | CIRUGIA CARDIOVASCULAR.pdf            | 10      | 268734
+clave-cirugia-de-torax-y-cardiovascular.pdf      | CIRUGIA DE TORAX Y CARDIOVASCULAR.pdf | 10      | 269781
+clave-cirugia-general.pdf                        | CIRUGIA GENERAL.pdf                   | 12      | 291146
+clave-ginecologia-y-obstetricia.pdf              | GINECOLOGIA Y OBSTETRICIA.pdf         | 12      | 147702
+clave-neurocirugia.pdf                           | NEUROCIRUGIA.pdf                      | 11      | 125468
+clave-oftalmologia.pdf                           | OFTALMOLOGIA.pdf                      | 10      | 106867
+clave-ortopedia-y-traumatologia.pdf              | ORTOPEDIA Y TRAUMATOLOGIA.pdf (con I tildada) | 12 | 139342
+clave-pediatria.pdf                              | PEDIATRIA.pdf                         | 11      | 147668
+clave-psiquiatria.pdf                            | PSIQUIATRIA.pdf                       | 12      | 141503
+clave-radiologia.pdf                             | RADIOLOGIA.pdf                        | 10      | 118974
+clave-urologia.pdf                               | UROLOGIA.pdf                          | 10      | 120028
