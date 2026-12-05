@@ -1,0 +1,48 @@
+ORIGEN DE LOS DOCUMENTOS - EXAMEN DE RESIDENTADO MEDICO 2026 (CONAREME)
+=========================================================================
+
+Fecha de descarga: 2026-12-05
+Pagina fuente: https://www.conareme.org.pe/web/proceso-de-admision-2026.php
+(seccion "Claves de Examen")
+
+Archivos:
+
+1. cuadernillo-prueba-A.pdf
+   URL exacta: https://www.conareme.org.pe/web/Documentos/Admision2026/ESPECIALIADAD%20A.pdf
+   Contenido: Cuadernillo oficial de la Prueba A (Especialidad), 100 preguntas,
+   12 paginas, 342.802 bytes. Fecha del examen segun el documento: 06 de setiembre de 2026.
+
+2. cuadernillo-prueba-B.pdf
+   URL exacta: https://www.conareme.org.pe/web/Documentos/Admision2026/ESPECIALIADAD%20B.pdf
+   Contenido: Cuadernillo oficial de la Prueba B (Especialidad), 100 preguntas,
+   12 paginas, 274.879 bytes. Fecha del examen segun el documento: 06 de setiembre de 2026.
+
+Nota sobre las claves de respuestas:
+CONAREME no publica una tabla de claves separada para la Prueba A y la Prueba B.
+Los enlaces "PRUEBA A" y "PRUEBA B" de la seccion "Claves de Examen" apuntan a
+estos mismos cuadernillos, en los que la alternativa correcta de cada pregunta
+aparece RESALTADA EN AMARILLO. Es decir, cada PDF es a la vez el cuadernillo de
+preguntas y la clave oficial de respuestas.
+
+CLAVES POR SUBESPECIALIDAD (carpeta subespecialidades/)
+--------------------------------------------------------
+Descargadas el 2026-12-05 de la misma seccion "Claves de Examen". Igual que la
+Prueba A/B, cada PDF es el cuadernillo de la prueba de subespecialidad con la
+alternativa correcta RESALTADA EN AMARILLO. URL base:
+https://www.conareme.org.pe/web/Documentos/Admision2026/<NOMBRE>.pdf
+(espacios como %20; la I con tilde de ORTOPEDIA Y TRAUMATOLOGIA como %C3%8D)
+
+Archivo local                                    | Nombre original en CONAREME           | Paginas | Bytes
+clave-anatomia-patologica.pdf                    | ANATOMIA PATOLOGICA.pdf               | 11      | 298731
+clave-anestesiologia.pdf                         | ANESTESIOLOGIA.pdf                    | 11      | 294791
+clave-cirugia-cardiovascular.pdf                 | CIRUGIA CARDIOVASCULAR.pdf            | 10      | 268734
+clave-cirugia-de-torax-y-cardiovascular.pdf      | CIRUGIA DE TORAX Y CARDIOVASCULAR.pdf | 10      | 269781
+clave-cirugia-general.pdf                        | CIRUGIA GENERAL.pdf                   | 12      | 291146
+clave-ginecologia-y-obstetricia.pdf              | GINECOLOGIA Y OBSTETRICIA.pdf         | 12      | 147702
+clave-neurocirugia.pdf                           | NEUROCIRUGIA.pdf                      | 11      | 125468
+clave-oftalmologia.pdf                           | OFTALMOLOGIA.pdf                      | 10      | 106867
+clave-ortopedia-y-traumatologia.pdf              | ORTOPEDIA Y TRAUMATOLOGIA.pdf (con I tildada) | 12 | 139342
+clave-pediatria.pdf                              | PEDIATRIA.pdf                         | 11      | 147668
+clave-psiquiatria.pdf                            | PSIQUIATRIA.pdf                       | 12      | 141503
+clave-radiologia.pdf                             | RADIOLOGIA.pdf                        | 10      | 118974
+clave-urologia.pdf                               | UROLOGIA.pdf                          | 10      | 120028
