@@ -568,6 +568,8 @@ body.sinred #toast{bottom:calc(26px + 40px)}
 .aiacts button{flex:1;min-width:130px;padding:12px;border-radius:10px;font-size:13.5px;font-weight:600;border:1px solid var(--line2);color:var(--ink-dim)}
 .aiacts button:hover{border-color:var(--gold-deep);color:var(--ink)}
 .aiacts button.go{background:linear-gradient(180deg,var(--gold-soft),var(--gold));color:#1a1305;border-color:var(--gold)}
+.aiacts button.peligro{color:var(--bad);border-color:var(--bad-line)}
+.aiacts button.peligro:hover{background:var(--bad-bg);border-color:var(--bad);color:var(--bad)}
 details.howto{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
 details.howto summary{font-size:12.5px;color:var(--gold-soft);cursor:pointer;font-weight:600;list-style:none}
 details.howto summary::-webkit-details-marker{display:none}
@@ -897,6 +899,7 @@ details.howto a{color:var(--gold-soft)}
       <div class="aiacts">
         <button class="go" id="bkExport">&#11015; Descargar respaldo</button>
         <button id="bkImport">&#11014; Restaurar desde archivo</button>
+        <button class="peligro" id="bkBorrar">&#128465;&#65039; Borrar historial</button>
       </div>
       <input type="file" id="bkFile" accept="application/json,.json" style="display:none">
       <div class="aistat" id="bkStat" style="display:none"><span class="dot2"></span><span id="bkStatTxt"></span></div>
@@ -2921,6 +2924,51 @@ addEventListener('visibilitychange',()=>{
    esta seccion entera y nada mas. */
 const guardaLocal=saveStats;
 saveStats=function(){guardaLocal();nubeProgramaEmpuje();};
+
+/* ===================== BORRAR HISTORIAL =====================
+   Para empezar de cero: borra el progreso local y el simulacro guardado a
+   medias y, si hay sesion en la nube, pisa tambien la copia remota con el
+   estado vacio. Sin ese paso la siguiente sincronizacion fusionaria el
+   historial viejo de vuelta (la fusion toma el maximo de cada contador). */
+document.getElementById('bkBorrar').onclick=async()=>{
+  const vistas=Object.keys(STATS.srs||{}).length;
+  const u=nubeUsuario();
+  let msj='Vas a borrar TODO tu historial para empezar de cero:\n\n'+
+    '• '+nf(STATS.lifeSeen||0)+' respuestas y '+nf(vistas)+' preguntas con memoria\n'+
+    '• '+nf(STATS.xp||0)+' XP, '+(STATS.badges||[]).length+' logros, tus rachas y días registrados\n\n';
+  if(u){
+    msj+='También se borrará la copia guardada en tu cuenta ('+(u.email||'nube')+').\n\n';
+  }else if(NUBE.correo){
+    msj+='OJO: no tienes la sesión iniciada. La copia en la nube de '+NUBE.correo+
+      ' NO se borrará, y si vuelves a entrar ese historial reaparecerá. '+
+      'Si también quieres borrarla, entra primero a tu cuenta.\n\n';
+  }
+  msj+='Esto no se puede deshacer. Si tienes dudas, descarga antes un respaldo.\n\n¿Borrar historial?';
+  if(!confirm(msj))return bkStat('','Borrado cancelado. Tu progreso sigue intacto.');
+  if(!confirm('Última confirmación: tu historial se borra por completo. ¿Continuar?'))
+    return bkStat('','Borrado cancelado. Tu progreso sigue intacto.');
+
+  STATS=blankStats();
+  saveStats();
+  sesionBorra();                /* el simulacro a medias tambien es historial */
+  renderLifetime();renderAreaGrid();resumePinta();bkResumen();
+
+  if(u){
+    bkStat('','Borrando la copia de tu cuenta...');
+    try{
+      await fbApi.fs.setDoc(nubeRef(),{version:BK_VERSION,guardado:Date.now(),stats:STATS});
+      nubeListo=true;
+      NUBE.ultima=Date.now();nubePrefs();nubePinta();
+      bkStat('ok','Historial borrado en este navegador y en tu cuenta. Empiezas de cero.');
+    }catch(e){
+      bkStat('err','Lo local quedó en cero, pero la nube no respondió: '+nubeMsg(e)+
+        ' Usa "Sincronizar ahora" cuando vuelva la conexión.');
+    }
+  }else{
+    bkStat('ok','Historial borrado. Empiezas de cero.');
+  }
+  toast('\u{1F9F9}','Historial borrado');
+};
 
 function nubeVigila(api){
   if(nubeVigilando)return;
