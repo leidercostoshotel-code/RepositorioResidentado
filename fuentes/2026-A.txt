@@ -1,8 +1,7 @@
-// Concurso Nacional de Admision al Residentado Medico 2026, Prueba A.
-// Extraido del cuadernillo oficial con claves resaltadas (fuentes/examen-2026/).
-
 # año: 2026
 # prueba: A
+
+
 
 @ Cirugía / Urología
 
@@ -13,6 +12,7 @@ C. Rx de abdomen simple
 D. TC abdominal con contraste
 Rpta: D
 
+
 @ Clínicas / Infectología
 
 2. Mujer de 35 años, hace 3 meses lesión ulcerada única en vulva, no dolorosa, de bordes redondeados, elevados y con base no infectada, que cicatrizó de manera espontánea. Acude por presentar erupción máculo papulosa en todo el cuerpo que incluye palmas y plantas; nódulos blandos, planos y húmedos de color marrón en el periné. ¿Cuál es el agente etiológico más probable?
@@ -21,6 +21,7 @@ B. Klebsiella granulimatis
 C. Virus de papiloma humano
 D. Virus de herpes simple
 Rpta: A
+
 
 @ Clínicas / Neurología
 
@@ -31,6 +32,7 @@ C. Ácido valproico
 D. Fenitoína
 Rpta: B
 
+
 @ Clínicas / Infectología
 
 4. Jardinero de 46 años que, hace 3 semanas tras un pinchazo con una espina en el pulgar izquierdo presenta pápula eritematosa que evolucionó a nódulo ulcerado con lesiones cutáneas progresivas y dolorosas en el brazo izquierdo. Examen: nódulos subcutáneos a lo largo del trayecto linfático del miembro superior izquierdo, con linfangitis visible como bandas eritematosas entre las lesiones, además de adenopatías regionales. ¿Cuál es el diagnóstico más probable?
@@ -39,6 +41,7 @@ B. Esporotricosis linfocutánea
 C. Dermatofitosis por Microsporum gypseum
 D. Infección cutánea por Mycobacterum marinum
 Rpta: B
+
 
 @ Pediatría / Pediatría
 
@@ -49,6 +52,7 @@ C. Nebulización con salbutamol
 D. Manejar la obesidad
 Rpta: D
 
+
 @ Pediatría / Neonatología
 
 6. Neonato de 34 semanas de edad gestacional, 30 horas de vida. Laboratorio: Hto 69%, glucosa 45 mg/dl, plaquetas 100000/µl; recibe oxígeno por cánula binasal. ¿Cuál es el manejo indicado?
@@ -57,6 +61,7 @@ B. Transfusión de plaquetas
 C. Exanguinotransfusión parcial
 D. Control de hematocrito en 6 horas
 Rpta: C
+
 
 @ Ciencias Básicas / Inmunología
 
@@ -67,7 +72,8 @@ C. Reconocimiento por células centinela
 D. Eliminación del estímulo
 Rpta: C
 
-@ Cirugía / Cirugía de Trauma
+
+@ Cirugía / Cirugía General
 
 8. Varón de 20 años que es atendido por quemadura con agua. Examen: zonas con eritema y ampollas en la cara anterior del muslo y pierna derecha. ¿Cuál es el porcentaje estimado de superficie afectada según la regla de los nueves?
 A. 9
@@ -76,7 +82,8 @@ C. 18
 D. 27
 Rpta: A
 
-@ Clínicas / Hematología
+
+@ Clínicas / Neumología
 
 9. Mujer de 35 años que consulta por rubicundez facial, hinchazón de la cabeza, cuello y extremidad superior derecha. Examen: aumento de volumen de la región cervical, ingurgitación yugular bilateral. Rx: mediastino anterior ensanchado. ¿Cuál es el diagnóstico más probable?
 A. Teratoma
@@ -84,6 +91,7 @@ B. Linfoma
 C. TB ganglionar
 D. Bocio sumergido
 Rpta: B
+
 
 @ Salud Pública / Epidemiología
 
@@ -94,6 +102,7 @@ C. Experimental
 D. Cohorte
 Rpta: B
 
+
 @ Clínicas / Endocrinología
 
 11. Mujer de 33 años, cursa con sequedad de la piel, letargo, caída de cabello, astenia, en los últimos meses refiere aumento de peso. Examen: PA 110/60mmHg, FC 60X', Tº 36.8ºC, reflejos osteotendinosos alargados. ¿Qué células del eje hipotálamo hipófisiario se encuentran alteradas?
@@ -103,7 +112,8 @@ C. Somatotrofos
 D. Gonadotrofos
 Rpta: A
 
-@ Clínicas / Gastroenterología
+
+@ Clínicas / Infectología
 
 12. Varón de 50 años con antecedente de un episodio de ictericia no estudiado hace 20 años. En el control actual se solicitan marcadores serológicos de hepatitis B: HBsAg negativo, anti-HBs positivo y anti-HBc total positivo. ¿Cuál es la interpretación más adecuada de este patrón serológico?
 A. Inmunidad frente a hepatitis B debida a vacunación
@@ -111,6 +121,7 @@ B. Infección crónica inactiva por virus de hepatitis B
 C. Patrón de anti-HBc aislado que requiere estudio con HBV-DNA
 D. Infección resuelta por virus de hepatitis B con inmunidad natural
 Rpta: D
+
 
 @ Clínicas / Cardiología
 
@@ -121,6 +132,7 @@ C. Diuréticos ahorradores de potasio
 D. Bloqueadores de los receptores α1
 Rpta: A
 
+
 @ Cirugía / Anestesiología
 
 14. Según la clasificación del estado físico de la American Society of Anesthesiologist (EF-ASA). Paciente con enfermedad renal crónica e HTA que va a ser sometido a una cirugía laparoscópica. ¿Cuál es el riesgo que le corresponde?
@@ -129,6 +141,7 @@ B. II
 C. IV
 D. III
 Rpta: D
+
 
 @ Clínicas / Neurología
 
@@ -139,6 +152,7 @@ C. Ergotamina
 D. Sumatriptán
 Rpta: A
 
+
 @ Gineco-Obstetricia / Ginecología
 
 16. Mujer de 48 años, que luego de cinco meses de amenorrea presenta sangrado escaso de tres días. Examen ginecológico normal. Eco transvaginal: útero de 6 cm, endometrio 3 mm, anexos normales. ¿Cuál es la indicación adecuada?
@@ -147,6 +161,7 @@ B. Solicitar FSH y LH
 C. Histeroscopía quirúrgica
 D. Biopsia de endometrio
 Rpta: A
+
 
 @ Cirugía / Otorrinolaringología
 
@@ -157,6 +172,7 @@ C. Epiglotitis tóxica
 D. Linfoma de Burkitt
 Rpta: A
 
+
 @ Pediatría / Pediatría
 
 18. Preescolar de 3 años que ingiere de manera accidental un sorbo de una botella que contiene una sustancia cáustica. ¿Cuál es la conducta a seguir?
@@ -165,6 +181,7 @@ B. Endoscopía digestiva inmediata
 C. Realizar lavado gástrico
 D. Tratamiento expectante y nada por vía oral
 Rpta: D
+
 
 @ Salud Pública / Ética
 
@@ -175,7 +192,8 @@ C. Permitir la firma inmediata del consentimiento, siempre que la pareja exprese
 D. Delegar la entrega de información y la obtención de la firma del consentimiento al personal administrativo
 Rpta: A
 
-@ Pediatría / Pediatría
+
+@ Cirugía / Neurocirugía
 
 20. Niño de 2 años operado de craneotomía descompresiva por hematoma cerebral, evolución quirúrgica favorable, a los 7 días del evento presenta diuresis 20 ml/h. Examen: T° 36.6 °C, FC 168X', FR 42X', hipoactivo. AGA: acidosis metabólica. ¿Qué tipo de shock presenta?
 A. Neurogénico
@@ -183,6 +201,7 @@ B. Cardiogénico
 C. Hipovolémico
 D. Séptico
 Rpta: C
+
 
 @ Salud Pública / Epidemiología
 
@@ -193,6 +212,7 @@ C. Administración de probióticos a los recién nacidos hospitalizados
 D. Cumplimiento de práctica de higiene de manos según OMS
 Rpta: D
 
+
 @ Gineco-Obstetricia / Obstetricia
 
 22. Nulípara de 35 años con amenorrea de 5 semanas, acude por sangrado vaginal y dolor pélvico. Antecedente: salpinguectomía derecha por embarazo ectópico complicado hace 3 años. Examen: útero 7cm, no se logra identificar masas anexiales. Eco transvaginal: saco gestacional de 25 mm en trompa uterina izquierda con embrión sin actividad cardiaca, no líquido libre. Laboratorio: β-hCG 2500 mUI/dl. ¿Cuál es la conducta más adecuada?
@@ -202,6 +222,7 @@ C. Manejo expectante
 D. Misoprostol sublingual
 Rpta: A
 
+
 @ Clínicas / Reumatología
 
 23. Mujer de 50 años con artritis reumatoide en tratamiento crónico con prednisona, presenta dolor vertebral y parestesias en miembros inferiores. Densitometría ósea: T-3. Se decide iniciar tratamiento antirresortivo. ¿Cuál es el medicamento indicado?
@@ -210,6 +231,7 @@ B. Teriparatide
 C. Denosumab
 D. Alendronato
 Rpta: A
+
 
 @ Clínicas / Endocrinología
 
@@ -227,7 +249,8 @@ C. Aumento de la utilización de glucosa no dependiente de insulina
 D. Disminución de la producción endógena de glucosa
 Rpta: D
 
-@ Clínicas / Infectología
+
+@ Clínicas / Neumología
 
 26. Varón de 38 años, en tratamiento por ataque agudo de gota, acude por tos exigente y hemoptisis. Examen: afebril, crepitantes difusos en tercio superior del hemitorax derecho. Rx: Infiltrado difuso en región apical derecho. BK en esputo ++. Se decide iniciar tratamiento. ¿Qué fármaco antituberculoso está contraindicado?
 A. Rifampicina
@@ -235,6 +258,7 @@ B. Isoniazida
 C. Etambutol
 D. Pirazinamida
 Rpta: D
+
 
 @ Cirugía / Cirugía Pediátrica
 
@@ -245,6 +269,7 @@ C. Cirugía correctiva
 D. Ecografía escrotal
 Rpta: B
 
+
 @ Salud Pública / Salud Comunitaria
 
 28. ¿Cuál es la metodología más apropiada para la priorización de problemas en una comunidad que será objeto de una intervención para abordar la situación de salud local?
@@ -253,6 +278,7 @@ B. Elegir el problema que tenga mayor número absoluto de casos
 C. Priorizar el problema que disponga de mayor evidencia científica
 D. Utilizar magnitud, gravedad, vulnerabilidad y la percepción de la comunidad
 Rpta: D
+
 
 @ Clínicas / Psiquiatría
 
@@ -263,6 +289,7 @@ C. Encefalopatía por pelagra
 D. Psicosis alcohólica
 Rpta: A
 
+
 @ Gineco-Obstetricia / Ginecología
 
 30. Mujer de 28 años asintomática, en un examen ginecológico de rutina se encuentra una tumoración de 6 cm en anexo derecho. Eco transvaginal: útero de 7 cm, anexo izquierdo normal, anexo derecho quiste simple de 6 cm. ¿Cuál es la conducta a seguir?
@@ -271,6 +298,7 @@ B. Punción con guía ecográfica
 C. Dosaje de CA125
 D. Laparoscopía quirúrgica
 Rpta: A
+
 
 @ Clínicas / Dermatología
 
@@ -281,7 +309,8 @@ C. Terbinafina
 D. Griseofulvina
 Rpta: B
 
-@ Salud Pública / Salud Comunitaria
+
+@ Salud Pública / Epidemiología
 
 32. Con el objetivo de disminuir la incidencia de dengue en un distrito declarado con casos autóctonos. ¿Cuál es la acción que se debe priorizar?
 A. Implementar oferta de atención móvil
@@ -289,6 +318,7 @@ B. Activar comités de vigilancia comunitaria
 C. Elaboración de plan multisectorial nacional
 D. Implementar sala situacional municipal
 Rpta: B
+
 
 @ Pediatría / Neonatología
 
@@ -299,6 +329,7 @@ C. Transfusión sanguínea
 D. Hierro endovenoso
 Rpta: C
 
+
 @ Gineco-Obstetricia / Obstetricia
 
 34. ¿De acuerdo a la norma técnica MINSA qué vacuna se recomienda en el embarazo?
@@ -307,6 +338,7 @@ B. VPH
 C. Tdap
 D. Varicela
 Rpta: C
+
 
 @ Clínicas / Cardiología
 
@@ -317,7 +349,8 @@ C. Amlodipino
 D. Losartán
 Rpta: B
 
-@ Salud Pública / Salud Comunitaria
+
+@ Salud Pública / Gestión en Salud
 
 36. El personal de enfermería de un establecimiento de salud urbano no logra las metas de vacunación infantil programadas; informando que en los últimos años se han incrementado, de manera sostenida, los hogares constituidos únicamente por adultos mayores. ¿Cómo clasifica el ciclo vital de estas familias?
 A. Expansión
@@ -326,7 +359,8 @@ C. Formación
 D. Contracción
 Rpta: D
 
-@ Pediatría / Pediatría
+
+@ Cirugía / Oftalmología
 
 37. Mujer de 13 años con dificultad para realizar sus tareas con la computadora en las noches. Examen: peso 42 Kg, talla 150 cm; piel con placas descamativas secas e hiperqueratósicas en brazos, piernas, hombros y nalgas; congestión ocular, prurito, fotofobia y nictalopía. ¿Qué déficit de micronutriente presenta?
 A. Zinc
@@ -334,6 +368,7 @@ B. Retinol
 C. Tiamina
 D. Piridoxina
 Rpta: B
+
 
 @ Cirugía / Urología
 
@@ -344,6 +379,7 @@ C. Radioterapia inguinal
 D. Quimioterapia convencional
 Rpta: B
 
+
 @ Cirugía / Oftalmología
 
 39. Mujer de 60 años con antecedente de uveítis anterior recurrente, desarrolla aumento progresivo de la presión intraocular. La cámara anterior permanece relativamente profunda. Gonioscopía: sinequias anteriores periféricas en 90°. No existen datos que sugieran un bloqueo pupilar como alternativa principal. ¿Cuál es la causa que puede llevarla a ceguera irreversible?
@@ -352,6 +388,7 @@ B. Glaucoma secundario
 C. Agujero macular
 D. Dislocación del cristalino
 Rpta: B
+
 
 @ Gineco-Obstetricia / Ginecología
 
@@ -362,6 +399,7 @@ C. Iniciar anticonceptivos orales combinados
 D. Descartar anillo vaginal
 Rpta: A
 
+
 @ Clínicas / Reumatología
 
 41. Mujer de 32 años, hace 2 meses presenta baja de peso, anorexia y fiebre, luego se agrega dolor articular en manos. Hace 15 días nota orina espumosa y cefalea. Su madre refiere que por momentos habla incoherencias y el día del ingreso presenta cuadro convulsivo. Laboratorio: leucocitos 3000/µl, Hb 9g/dl, plaquetas 80000/µl. ANA y Anti DNA positivos, hipocomplementemia, proteinuria de 24 horas 2 g. ¿Cuál es el tratamiento de elección?
@@ -370,6 +408,7 @@ B. Metotrexate
 C. Mofetil micofenolato
 D. Metilprednisolona
 Rpta: D
+
 
 @ Gineco-Obstetricia / Obstetricia
 
@@ -380,6 +419,7 @@ C. Hiperglicemia reactiva
 D. Test de tolerancia normal
 Rpta: A
 
+
 @ Pediatría / Pediatría
 
 43. Lactante de 11 meses, alimentado con leche entera diluida al 5%, frutas, papillas de verduras en escasa cantidad. Examen: FC 100X', FR 40X', T 36°C, irritable, peso 6 Kg, piel adelgazada y descamativa en zona perineal, signo de la bandera, mucosa oral seca, leve edema de extremidades. ¿Cuál es la conducta a seguir?
@@ -388,6 +428,7 @@ B. Optimizar el aporte nutricional
 C. Hidratación y manejo de complicaciones
 D. Evitar hipotermia e iniciar nutrición parenteral
 Rpta: C
+
 
 @ Cirugía / Cirugía General
 
@@ -405,7 +446,8 @@ C. Fistulectomía
 D. Drenaje
 Rpta: D
 
-@ Clínicas / Hematología
+
+@ Clínicas / Endocrinología
 
 46. Mujer de 48 años, refiere dolor óseo de 4 meses acompañado de debilidad y letargia y con el tiempo parestesias en miembros inferiores. Examen: palidez moderada. Laboratorio: Hb 8.5 g/dl, creatinina 2.8 mg/dl, calcio 11 mg/dl. Rx columna: lesiones líticas y colapsos vertebrales. Mielograma: células plasmáticas >10%. Ante el reciente diagnóstico se necesita usar un inhibidor del proteasoma. ¿Cuál es el medicamento indicado?
 A. Bortezomid
@@ -413,6 +455,7 @@ B. Talidomida
 C. Melfalan
 D. Daratumumab
 Rpta: A
+
 
 @ Clínicas / Gastroenterología
 
@@ -422,6 +465,7 @@ B. Lipasa
 C. Triglicéridos
 D. Amilasa
 Rpta: A
+
 
 @ Pediatría / Pediatría
 
@@ -439,6 +483,7 @@ C. Inmunoglobulina intravenosa y ácido acetilsalicílico
 D. Ibuprofeno y corticoides sistémicos
 Rpta: C
 
+
 @ Clínicas / UCI
 
 50. Varón de 59 años ingresa a UCI por insuficiencia respiratoria aguda secundaria a NAC que requiere intubación orotraqueal y ventilación mecánica invasiva. Examen: PA 80/50 mmHg, FR 34X', T° 39°C. Rx tórax: consolidaciones multilobares. Se inicia terapia antibiótica parenteral empírica para NAC grave e infusión de noradrenalina buscando una PAM ≥ 65 mmHg sin obtener respuesta. ¿Cuál es la indicación más apropiada?
@@ -447,6 +492,7 @@ B. Vasopresina en lugar de noradrenalina
 C. Rotación de antibióticos en dos días
 D. AGA cada 4 horas
 Rpta: A
+
 
 @ Pediatría / Neonatología
 
@@ -457,6 +503,7 @@ C. Suplementación con hierro
 D. Administración de vitamina E
 Rpta: A
 
+
 @ Ciencias Básicas / Farmacología
 
 52. Adolescente de 12 años con leucemia linfoblástica aguda en quimioterapia, recibe anfotericina B desoxicolato por sospecha de infección fúngica invasiva. Para disminuir el riesgo de nefrotoxicidad asociada a este fármaco. ¿Cuál de las siguientes medidas es la más adecuada?
@@ -466,7 +513,8 @@ C. Dopamina para aumentar el flujo plasmático renal
 D. Solución salina isotónica antes de la infusión de anfotericina B
 Rpta: D
 
-@ Gineco-Obstetricia / Ginecología Oncológica
+
+@ Gineco-Obstetricia / Ginecología
 
 53. Mujer de 42 años, G3 P3003, acude por sangrado uterino anormal. Examen: útero de 7 cm sin hallazgo de masas, anexos sin alteraciones. Eco transvaginal: engrosamiento endometrial. Biopsia endometrial: hiperplasia endometrial con atipia. ¿Cuál es la conducta a seguir?
 A. Citorreducción quirúrgica
@@ -474,6 +522,7 @@ B. Progestágenos orales
 C. Anticonceptivos orales combinados
 D. Histerectomía más salpinguectomía
 Rpta: D
+
 
 @ Clínicas / Infectología
 
@@ -484,7 +533,8 @@ C. Praziquantel
 D. Albendazol
 Rpta: A
 
-@ Cirugía / Neurocirugía
+
+@ Cirugía / Otorrinolaringología
 
 55. Adolescente de 15 años con otitis recurrente de oído derecho y mastoiditis, asociado a osteomielitis craneal temporal. Examen: inflamación local, eritema y fluctuación en región temporal. TC cerebral con contraste: imagen que capta contraste en región parietal derecha en forma biconvexa. ¿Cuál es el diagnóstico más probable?
 A. Empiema subdural
@@ -492,6 +542,7 @@ B. Ventriculitis
 C. Absceso cerebral
 D. Absceso epidural
 Rpta: D
+
 
 @ Pediatría / Pediatría
 
@@ -502,12 +553,16 @@ C. Púrpura trombocitopénica inmune
 D. Anemia aplásica
 Rpta: C
 
+
+@ Clínicas / Infectología
+
 57. Niño de zona rural, refiere que fue picado por un "insecto", presenta luego agitación, espasmos musculares, rigidez tóraco abdominal y falla renal aguda. ¿Cuál es el agente etiológico?
 A. Escorpión negro
 B. Tarántula
 C. Latrodectus mactans
 D. Loxoceles laeta
 Rpta: C
+
 
 @ Gineco-Obstetricia / Obstetricia
 
@@ -518,6 +573,7 @@ C. Oxitocina goteo regulable
 D. Decúbito lateral izquierdo
 Rpta: B
 
+
 @ Salud Pública / Epidemiología
 
 59. En una casa de reposo que alberga 25 adultos mayores se notifica un caso de TB pulmonar. El equipo del centro de salud inicia el estudio de contactos. ¿A qué nivel de prevención corresponde?
@@ -526,6 +582,7 @@ B. Terciario
 C. Secundario
 D. Cuaternario
 Rpta: C
+
 
 @ Ciencias Básicas / Bioquímica
 
@@ -536,6 +593,7 @@ C. Mineralocorticoides
 D. Progesterona
 Rpta: C
 
+
 @ Ciencias Básicas / Histología
 
 61. Dentro del proceso de carcinogénesis, se tienen 2 etapas: iniciación y promoción. ¿Cuál se encuentra en etapa de promoción?
@@ -544,6 +602,7 @@ B. Unión al ADN
 C. Proliferación celular
 D. Lesión permanente del ADN
 Rpta: C
+
 
 @ Salud Pública / Gestión en Salud
 
@@ -554,6 +613,7 @@ C. Amarillo
 D. Verde
 Rpta: C
 
+
 @ Cirugía / Cirugía General
 
 63. Mujer de 68 años, con antecedentes de cólicos biliares, consulta por fiebre, ictericia y dolor en hipocondrio derecho. Examen: PA 82/50 mmHg, FC 120X', FR 25X' pese a reanimación inicial. Bilirrubina total 8 mg/dl. Ecografía: colédoco de 13 mm. ¿Cuál es el tratamiento de urgencia?
@@ -563,7 +623,8 @@ C. Colecistostomía
 D. Antibióticos
 Rpta: A
 
-@ Clínicas / Infectología
+
+@ Clínicas / Reumatología
 
 64. Varón de 45 años acude por dolor en rodilla con calor, fiebre y limitación funcional. Examen: rodilla derecha con aumento de volumen, rubor y calor, signo de la tecla positivo. Artrocentesis: leucocitos >50000/µL, tinción gram sin hallazgo. ¿Cuál es el antibiótico empírico indicado?
 A. Meropenem
@@ -571,6 +632,7 @@ B. Amikacina
 C. Ceftriaxona
 D. Vancomicina
 Rpta: D
+
 
 @ Salud Pública / Gestión en Salud
 
@@ -581,6 +643,7 @@ C. Intervenciones para cambios de estilos de vida y suspender terapia farmacoló
 D. Manejo basado en riesgo cardiovascular, evaluación de diabetes y enfermedad renal
 Rpta: D
 
+
 @ Clínicas / Neumología
 
 66. Mujer de 24 años, asmática, acude a urgencias por disnea intensa de inicio progresivo en las últimas 12 horas que le impide pronunciar frases completas. Examen: FC 128X', FR 34X', SatO₂ 88% al aire ambiente, Flujo Espiratorio Pico (PEF) 38% del predicho. A la auscultación presenta sibilancias difusas bilaterales y disminución del murmullo vesicular. ¿Cuál es el esquema farmacológico inicial de elección en este contexto?
@@ -589,6 +652,7 @@ B. Formoterol a demanda + sulfato de magnesio oral
 C. Beta agonista acción corta + bromuro de ipratropio + corticoide sistémico
 D. Salbutamol inhalado cada 4 horas y amoxicilina/ácido clavulánico oral
 Rpta: C
+
 
 @ Gineco-Obstetricia / Obstetricia
 
@@ -599,6 +663,7 @@ C. Cloramfenicol + meropenem
 D. Azitromicina + cefalotina
 Rpta: B
 
+
 @ Cirugía / Cirugía de Tórax y Cardiovascular
 
 68. Varón de 70 años diabético e hipertenso en tratamiento irregular, presenta dolor en pantorrillas al caminar que cede al reposo. Examen: palidez al elevar la pierna y rubor al declive, atrofia muscular y úlcera en planta de pie. ¿Cuál es el diagnóstico?
@@ -607,6 +672,7 @@ B. Pseudoaneurisma femoral
 C. Insuficiencia venosa crónica
 D. Tromboflebitis venosa profunda
 Rpta: A
+
 
 @ Clínicas / Infectología
 
@@ -617,6 +683,7 @@ C. Prodrómica
 D. Crítica
 Rpta: D
 
+
 @ Cirugía / Cirugía de Tórax y Cardiovascular
 
 70. Varón de 28 años que sufre un accidente de tránsito como peatón, ingresa a emergencia por dolor en hemitórax derecho. Examen: PA 90/60 mmHg, FC 90X', FR 25X', lúcido, disneico, dolor intenso en hemitórax derecho. Rx: fractura de costillas 5, 6 y 7 con velamiento de hemitórax derecho. ¿Cuál es el tratamiento inicial?
@@ -625,6 +692,7 @@ B. Manejo expectante
 C. Toracostomía con sonda
 D. Toracocentesis diagnóstica
 Rpta: C
+
 
 @ Clínicas / Dermatología
 
@@ -635,6 +703,7 @@ C. Glucocorticoide tópico
 D. Nistatina tópica
 Rpta: C
 
+
 @ Salud Pública / Gestión en Salud
 
 72. El director dispone que el comité de auditoría médica del hospital realice la auditoría de una complicación postoperatoria que generó queja de la familia. ¿Cuál es la clasificación de esta auditoría?
@@ -643,6 +712,7 @@ B. Interna
 C. Programada
 D. Dirimente
 Rpta: B
+
 
 @ Pediatría / Pediatría
 
@@ -653,6 +723,7 @@ C. Leucemia linfocítica aguda
 D. Síndrome urémico hemolítico
 Rpta: B
 
+
 @ Clínicas / Infectología
 
 74. Agricultor de 32 años con fiebre de 3 días de evolución, mialgias intensas y cefalea, sin ictericia ni datos de falla orgánica. Antecedente: exposición reciente a aguas de riego estancadas. ¿Cuál es el antimicrobiano de primera línea recomendado para el tratamiento precoz?
@@ -661,6 +732,7 @@ B. Vancomicina
 C. Rifampicina
 D. Metronidazol
 Rpta: A
+
 
 @ Gineco-Obstetricia / Obstetricia
 
@@ -671,6 +743,7 @@ C. Disfunción uterina hipotónica
 D. Desproporción cefalopélvica
 Rpta: D
 
+
 @ Clínicas / Reumatología
 
 76. Mujer de 44 años, hace 5 semanas presenta debilidad muscular para subir escaleras y levantarse de la silla, luego se agrega dificultad para peinarse y abotonarse la camisa, los síntomas persisten, se agrega disnea y disfagia a sólidos y líquidos. Laboratorio: CK, VSG y PCR aumentados. EMG: aumento de actividad espontánea, disminución amplitud, potenciales polifásicos con contracción. ¿Cuál es el tratamiento de elección?
@@ -680,7 +753,8 @@ C. Inmunoglobulina
 D. Prednisona
 Rpta: C
 
-@ Clínicas / Hematología
+
+@ Clínicas / Gastroenterología
 
 77. Varón de 38 años refiere coloración amarilla de piel y mucosas, así como orina oscura y cansancio. Examen: ictericia de piel y mucosas, esplenomegalia. Laboratorio: Hb: 9 g/dl. VCM: 105/fl. Reticulocitos aumentados e hiperbilirrubinemia a predominio indirecto. Lámina periférica: eritrocitos falciformes y cuerpos de Howell-Jolly. ¿Cuál es el tratamiento indicado?
 A. Prednisona
@@ -688,6 +762,7 @@ B. Rituximab
 C. Hidroxicarbamida
 D. Cianocobalamina
 Rpta: C
+
 
 @ Gineco-Obstetricia / Obstetricia
 
@@ -698,6 +773,7 @@ C. Cesárea
 D. Conducta expectante
 Rpta: C
 
+
 @ Pediatría / Neonatología
 
 79. Recién nacido por cesárea de emergencia con peso de 1940 g, hijo de madre sin control prenatal. Se solicita exámenes de laboratorio a la madre y se obtiene HBsAg positivo. Después de que el RN recibe su primera dosis de vacuna de hepatitis B. ¿Cuál es la conducta a seguir?
@@ -706,6 +782,7 @@ B. No continuar con el esquema habitual de hepatitis B
 C. Segunda dosis de vacuna de hepatitis B a los 7 días de vida
 D. IGHB dentro de la 1ra semana
 Rpta: A
+
 
 @ Pediatría / Pediatría
 
@@ -716,6 +793,7 @@ C. Corregir la taquicardia con medicación antiarritmica
 D. Exanguinotransfusión y monitorización
 Rpta: A
 
+
 @ Gineco-Obstetricia / Ginecología
 
 81. Mujer de 32 años, que cursa con amenorrea de seis meses, test de embarazo negativo. Eco transvaginal: útero de 7 cm, endometrio 3 mm, anexos con presencia de quistes foliculares. Se le indica anticonceptivos orales combinados y a pesar de ello, no presenta menstruación. ¿Cuál es el diagnóstico más probable?
@@ -724,6 +802,7 @@ B. Síndrome de Asherman
 C. Síndrome metabólico poliendocrino
 D. Síndrome de Kallman
 Rpta: B
+
 
 @ Clínicas / Psiquiatría
 
@@ -734,6 +813,7 @@ C. Trastorno por déficit de atención
 D. Agresión sexual
 Rpta: A
 
+
 @ Clínicas / Gastroenterología
 
 83. Varón de 61 años con antecedente de úlcera péptica, presenta hematemesis abundante. Examen: PA 82/50 mmHg, FC 124X', confuso y con piel fría. ¿Cuál es la conducta inicial?
@@ -743,7 +823,8 @@ C. Administrar inhibidor de bomba de protones
 D. Estabilizar hemodinamia y valorar protección de la vía aérea pre endoscopía
 Rpta: D
 
-@ Clínicas / UCI
+
+@ Clínicas / Infectología
 
 84. Mujer de 42 años, viajó a la selva hace 4 días donde fue mordida por una serpiente. Ingresa por necrosis de la extremidad afectada, vómitos y disminución de diuresis. Examen: PA 100/65mmHg, FC 43X', FR 15X', mal estado general y soporosa. EKG: QRS ensanchado con ausencia de onda P. Laboratorio: pH 7.2, HCO3 12 mEq/L, K 8.9 mEq/L; ante el riesgo de una parada cardiaca. ¿Cuál es el medicamento de elección?
 A. Gluconato de calcio
@@ -751,6 +832,7 @@ B. Salbutamol
 C. Insulina
 D. Furosemida
 Rpta: A
+
 
 @ Pediatría / Pediatría
 
@@ -761,6 +843,7 @@ C. Maltrato institucional
 D. Maltrato infantil
 Rpta: D
 
+
 @ Clínicas / Psiquiatría
 
 86. Adolescente de 13 años, presenta sensación de falta de control sobre los alimentos, que ingiere exageradamente, realiza siempre ejercicios extenuantes, toma laxantes, presenta peso normal para talla. ¿Cuál es el diagnóstico?
@@ -769,6 +852,7 @@ B. Anorexia nerviosa
 C. Trastorno de los atracones
 D. Bulimia nerviosa
 Rpta: D
+
 
 @ Salud Pública / Epidemiología
 
@@ -779,6 +863,7 @@ C. III
 D. IV
 Rpta: A
 
+
 @ Pediatría / Neonatología
 
 88. Recién nacido a término, sin antecedente obstétrico de importancia. Examen: SatO2 85 %, cianosis intensa desde el nacimiento que no responde a oxígeno inspirado al 100%. ¿Cuál es la indicación inicial en cuanto se define la alteración anatómica?
@@ -787,6 +872,7 @@ B. Inotrópicos y ecocardiografía
 C. Intubar y ventilar con presión positiva
 D. Antibióticos EV y surfactante endotraqueal
 Rpta: A
+
 
 @ Pediatría / Pediatría
 
@@ -797,6 +883,7 @@ C. Probiótico
 D. Parasitológico seriado
 Rpta: D
 
+
 @ Gineco-Obstetricia / Obstetricia
 
 90. Primigesta de 32 semanas por FUR y ecografía de primer trimestre. Altura uterina: 28 cm. Eco obstétrica: peso fetal estimado en el percentil 8 para la edad gestacional, circunferencia abdominal en el percentil 12, líquido amniótico y doppler de arteria umbilical normales. Pruebas de bienestar fetal sin alteraciones. ¿Cuál es la recomendación más adecuada?
@@ -805,6 +892,7 @@ B. Terminar gestación
 C. Perfil biofísico
 D. Seguimiento del crecimiento fetal
 Rpta: D
+
 
 @ Clínicas / Gastroenterología
 
@@ -815,6 +903,7 @@ C. Staphylococcus aureus
 D. Streptococcus pneumoniae
 Rpta: B
 
+
 @ Pediatría / Neonatología
 
 92. Se realiza la atención inmediata a un recién nacido a término que nace en apnea e hipotónico. 30 segundos después persiste en apnea con FC 90X'. ¿Cuál es la acción apropiada a seguir?
@@ -823,6 +912,7 @@ B. Monitorear la saturación arterial de oxígeno e iniciar CPAP
 C. Proporcionar 30 segundos más de estimulación con oxígeno suplementario al 100%
 D. Iniciar ventilación con bolsa autoinflable conectada a fuente de oxígeno
 Rpta: D
+
 
 @ Ciencias Básicas / Bioquímica
 
@@ -833,7 +923,8 @@ C. citrulina
 D. fumarato
 Rpta: D
 
-@ Ciencias Básicas / Histología
+
+@ Clínicas / Cardiología
 
 94. Varón de 79 años hipertenso no controlado, en tratamiento con telmisartan 40 mg/día, nifedipino 30 mg/día y en último control ERC estadío 3. Actualmente, asintomático, normopeso. Acude por realización de prueba de esfuerzo, la cual resulta positiva. ¿En qué nivel anatómico se encuentra el daño que explica el resultado de dicha prueba?
 A. Túnica media
@@ -841,6 +932,7 @@ B. Túnica adventicia
 C. Endotelio vascular
 D. Túnica íntima
 Rpta: A
+
 
 @ Salud Pública / Ética
 
@@ -851,6 +943,7 @@ C. Los abuelos
 D. Uno de los padres y un tutor adulto
 Rpta: D
 
+
 @ Pediatría / Neonatología
 
 96. Neonato a término, nació en apnea, por lo que recibe reanimación con ventilación a presión positiva con bolsa autoinflable, presenta dificultad respiratoria con alto requerimiento de oxígeno. Examen: FR 68X', aleteo nasal, quejido espiratorio. Tórax: tirajes intercostaI y supraclavicular, disbalance tóraco abdominal y disminución de murmullo vesicular en HTI. Ruidos cardiacos más audibles al lado derecho. Abdomen excavado sin peristaltismo. ¿Cuál es el diagnóstico clínico más probable?
@@ -860,7 +953,8 @@ C. Atresia esofágica
 D. Neumotórax a tensión
 Rpta: A
 
-@ Ciencias Básicas / Farmacología
+
+@ Cirugía / Cirugía General
 
 97. Mujer de 43 años, acude por dolor abdominal bajo desde hace un mes, nota tumoración que en ocasiones es reductible, sin pérdida significativa de peso y con antecedente de estreñimiento. Examen: PA 110/80 mmHg, FC 72X', T° 37ºC. Eco transvaginal: tumoración bilateral en ovarios. CA125: 250. Médico tratante recomienda quimioterapia neoadyuvante con Placitaxel. ¿Cuál es la complicación neurológica que se espera con el uso de este fármaco?
 A. Neuropatía motora o predominantemente motora sin enlentecimiento en la VCN
@@ -868,6 +962,7 @@ B. Mononeuritis múltiple
 C. Neuropatía sensitivomotora de predominio sensitivo sin enlentecimiento en la VCN
 D. Neuropatía sensitivomotora de predominio sensitivo con enlentecimiento en la VCN
 Rpta: C
+
 
 @ Cirugía / Neurocirugía
 
@@ -878,6 +973,7 @@ C. Angioma venoso
 D. Fístula arteriovenosa
 Rpta: D
 
+
 @ Cirugía / Cirugía Pediátrica
 
 99. Niño de 3 años, desde hace 3 días cursa con diarreas, hoy acude por dolor abdominal intenso, vómitos, heces muco sanguinolentas. Examen: abdomen blando, masa abdominal en CID. Eco abdominal: en intestinos se observa el “signo del pseudorriñon”. ¿Cuál es el tratamiento indicado?
@@ -887,7 +983,8 @@ C. Ileostomía terminal
 D. Reducción hidrostática por enema
 Rpta: D
 
-@ Clínicas / Infectología
+
+@ Clínicas / UCI
 
 100. Varón de 33 años, hospitalizado 2 semanas en UCI por shock séptico de origen pulmonar, recibe tratamiento antibiótico de amplio espectro y monitoreo hemodinámico invasivo. En la última evolución marcadores inflamatorios y leucocitosis en franco ascenso. Examen: PA 100/70 mmHg, FC 110X', Tº 38.5ºC, lesiones cutáneas macronodulares. En espera de resultado de cultivos. ¿Cuál es el patógeno más probable?
 A. Candida spp
