@@ -8,6 +8,7 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='%230e1d31' stroke='%23d4af37' stroke-width='3'/%3E%3Cpath d='M26 15h12v11h11v12H38v11H26V38H15V26h11z' fill='%23d4af37'/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
+<link rel="manifest" href="manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Residentado">
@@ -963,7 +964,33 @@ details.howto a{color:var(--gold-soft)}
     </div>
     <div class="badges" id="badgeGrid"></div>
 
-    <div class="shead"><span class="en">08</span><h2 class="serif">Respaldo de tu progreso</h2><span class="rule"></span></div>
+    <div class="shead"><span class="en">08</span><h2 class="serif">Lleva la app en tu celular</h2><span class="rule"></span></div>
+    <div class="panel"><div class="aicfg">
+      <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
+        Instálala como una app de verdad: abre a pantalla completa, funciona <b>sin conexión</b> y
+        te manda un <b>recordatorio diario</b> para que no se te corte la racha.
+      </div>
+      <div class="bkinfo" id="pwaInfo">&mdash;</div>
+      <div class="aiacts">
+        <button class="go" id="pwaInstalar" style="display:none">&#128241; Instalar la app</button>
+        <button class="go" id="notiActiva">&#128276; Activar recordatorio diario</button>
+        <button id="notiPrueba" style="display:none">Probar notificación</button>
+      </div>
+      <div class="field" id="notiHoraBox" style="display:none;margin-top:14px;margin-bottom:0">
+        <label class="flabel" for="notiHora">Hora del recordatorio</label>
+        <select id="notiHora">
+          <option value="7">7:00 a. m.</option>
+          <option value="12">12:00 m.</option>
+          <option value="17">5:00 p. m.</option>
+          <option value="19" selected>7:00 p. m.</option>
+          <option value="20">8:00 p. m.</option>
+          <option value="21">9:00 p. m.</option>
+        </select>
+      </div>
+      <div class="aistat" id="pwaStat" style="display:none"><span class="dot2"></span><span id="pwaStatTxt"></span></div>
+    </div></div>
+
+    <div class="shead"><span class="en">09</span><h2 class="serif">Respaldo de tu progreso</h2><span class="rule"></span></div>
     <div class="panel"><div class="aicfg">
       <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
         Tu avance vive en este navegador. Si cambias de equipo, borras datos o usas modo incógnito, se pierde.
@@ -979,7 +1006,7 @@ details.howto a{color:var(--gold-soft)}
       <div class="aistat" id="bkStat" style="display:none"><span class="dot2"></span><span id="bkStatTxt"></span></div>
     </div></div>
 
-    <div class="shead"><span class="en">09</span><h2 class="serif">Tu cuenta en la nube</h2><span class="rule"></span></div>
+    <div class="shead"><span class="en">10</span><h2 class="serif">Tu cuenta en la nube</h2><span class="rule"></span></div>
     <div class="panel"><div class="aicfg">
       <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
         Opcional. Si entras con tu cuenta, tu progreso se guarda en Firebase y te sigue
@@ -1031,7 +1058,7 @@ details.howto a{color:var(--gold-soft)}
       </details>
     </div></div>
 
-    <div class="shead"><span class="en">10</span><h2 class="serif">Tutor con IA</h2><span class="rule"></span></div>
+    <div class="shead"><span class="en">11</span><h2 class="serif">Tutor con IA</h2><span class="rule"></span></div>
     <div class="panel"><div class="aicfg">
       <div class="field">
         <label class="flabel">Modo de conexión</label>
@@ -1272,6 +1299,8 @@ function rachaViva(){
 }
 /* Registra la respuesta en el dia de hoy y cierra la meta si se alcanza. */
 function marcarDia(correcto){
+  /* Toque háptico en el celular: corto si acierta, doble si falla. */
+  if(navigator.vibrate)try{navigator.vibrate(correcto?12:[45,40,45]);}catch(e){}
   const h=isoLocal();
   const d=STATS.dias[h]||(STATS.dias[h]={n:0,ok:0});
   d.n++;if(correcto)d.ok++;
@@ -2364,6 +2393,166 @@ document.getElementById('startBtn').onclick=()=>{
 
 function show(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('on'));document.getElementById(id).classList.add('on');}
 
+/* ===================== APP INSTALABLE Y RECORDATORIOS =====================
+   La pagina se registra como PWA: service worker para abrir sin conexion,
+   manifiesto para instalarse, insignia con los repasos vencidos y un
+   recordatorio diario de la meta. El estado que el service worker necesita
+   para avisar con la app cerrada se copia a IndexedDB, porque el worker no
+   puede leer localStorage. */
+const NOTILS='rm_noti_v1';
+let NOTI={activo:false,hora:19,notificado:''};
+try{Object.assign(NOTI,JSON.parse(localStorage.getItem(NOTILS))||{});}catch(e){}
+function notiGuarda(){try{localStorage.setItem(NOTILS,JSON.stringify(NOTI));}catch(e){}}
+
+let swReg=null,pwaEvt=null;
+if('serviceWorker'in navigator&&(location.protocol==='https:'||/^(localhost|127\.0\.0\.1)$/.test(location.hostname))){
+  navigator.serviceWorker.register('sw.js').then(r=>{swReg=r;pwaPinta();}).catch(()=>{});
+}
+
+/* IndexedDB clave→valor, el mismo almacen que abre el service worker. */
+function idbPon(clave,valor){
+  return new Promise((ok,mal)=>{
+    let pet;try{pet=indexedDB.open('rm_push',1);}catch(e){return mal(e);}
+    pet.onupgradeneeded=()=>pet.result.createObjectStore('kv');
+    pet.onerror=()=>mal(pet.error);
+    pet.onsuccess=()=>{
+      const db=pet.result,tx=db.transaction('kv','readwrite');
+      tx.objectStore('kv').put(valor,clave);
+      tx.oncomplete=()=>{ok();db.close();};
+      tx.onerror=()=>{mal(tx.error);db.close();};
+    };
+  });
+}
+function notiPermiso(){return('Notification'in window)&&Notification.permission==='granted';}
+function notiEstadoSync(){
+  const hoy=isoLocal(),d=STATS.dias[hoy]||{n:0};
+  idbPon('estado',{activo:!!NOTI.activo&&notiPermiso(),hora:NOTI.hora,notificado:NOTI.notificado,
+    dia:hoy,hechas:d.n,meta:metaDiaria(),racha:rachaViva()}).catch(()=>{});
+}
+function badgePinta(){
+  if(!('setAppBadge'in navigator))return;
+  try{const r=srsEstado().repasar;r>0?navigator.setAppBadge(Math.min(r,99)):navigator.clearAppBadge();}catch(e){}
+}
+/* Cada guardado de progreso refresca el espejo del worker y la insignia.
+   La nube añade su propio envoltorio mas abajo; los dos conviven. */
+const guardaBase=saveStats;
+saveStats=function(){guardaBase();notiEstadoSync();badgePinta();};
+
+function esPWA(){return matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;}
+function esIOS(){return/iPhone|iPad|iPod/i.test(navigator.userAgent);}
+const HORA_TXT={7:'7:00 a. m.',12:'12:00 m.',17:'5:00 p. m.',19:'7:00 p. m.',20:'8:00 p. m.',21:'9:00 p. m.'};
+function horaTxt(h){return HORA_TXT[h]||h+':00';}
+
+function pwaStat(cls,txt){
+  const el=document.getElementById('pwaStat');
+  el.style.display='';el.className='aistat'+(cls?' '+cls:'');
+  document.getElementById('pwaStatTxt').textContent=txt;
+}
+function pwaPinta(){
+  const el=document.getElementById('pwaInfo');if(!el)return;
+  const inst=esPWA()?'App instalada ✓'
+    :esIOS()?'En iPhone/iPad: toca <b>Compartir</b> y luego <b>«Añadir a pantalla de inicio»</b>.'
+    :pwaEvt?'Lista para instalarse con el botón.'
+    :'Instalable desde el menú del navegador (⋮ &rarr; Instalar app).';
+  const noti=!('Notification'in window)?'Recordatorios: este navegador no los soporta.'
+    :(NOTI.activo&&notiPermiso())?'Recordatorio activo a las <b>'+horaTxt(NOTI.hora)+'</b>.'
+    :'Recordatorio diario: desactivado.';
+  el.innerHTML=inst+' · '+noti+' · Sin conexión: '+(swReg?'lista ✓':'se activa al abrir la app desde su dirección web.');
+  const b=document.getElementById('notiActiva');
+  b.innerHTML=(NOTI.activo&&notiPermiso())?'\u{1F515} Desactivar recordatorio':'\u{1F514} Activar recordatorio diario';
+  const encendido=NOTI.activo&&notiPermiso();
+  document.getElementById('notiHoraBox').style.display=encendido?'':'none';
+  document.getElementById('notiPrueba').style.display=encendido?'':'none';
+}
+
+document.getElementById('pwaInstalar').onclick=async()=>{
+  if(!pwaEvt)return;
+  pwaEvt.prompt();
+  const r=await pwaEvt.userChoice.catch(()=>null);
+  if(r&&r.outcome==='accepted'){pwaEvt=null;document.getElementById('pwaInstalar').style.display='none';}
+  pwaPinta();
+};
+addEventListener('beforeinstallprompt',e=>{
+  e.preventDefault();pwaEvt=e;
+  const b=document.getElementById('pwaInstalar');if(b)b.style.display='';
+  pwaPinta();
+});
+addEventListener('appinstalled',()=>{
+  pwaEvt=null;
+  const b=document.getElementById('pwaInstalar');if(b)b.style.display='none';
+  pwaStat('ok','App instalada. Búscala en tu pantalla de inicio.');
+  toast('\u{1F4F2}','App instalada');pwaPinta();
+});
+
+function notiMuestra(titulo,cuerpo){
+  const op={body:cuerpo,icon:'assets/icon-192.png',badge:'assets/icon-192.png',tag:'meta-diaria'};
+  if(swReg&&swReg.showNotification)return swReg.showNotification(titulo,op).catch(()=>{});
+  try{new Notification(titulo,op);}catch(e){}
+}
+/* El temporizador en pagina cubre donde no hay periodic sync (iPhone,
+   escritorio): avisa a la hora elegida mientras la app este abierta,
+   aunque sea en otra pestaña. */
+let notiT=null;
+function notiRevisa(){
+  if(!NOTI.activo||!notiPermiso())return;
+  const hoy=isoLocal();
+  if(NOTI.notificado===hoy)return;
+  if(new Date().getHours()<NOTI.hora)return;
+  const d=STATS.dias[hoy]||{n:0};
+  if(d.n>=metaDiaria())return;
+  const racha=rachaViva();
+  notiMuestra('\u{1F525} No pierdas tu racha',
+    (racha>0?'Tu racha va en '+racha+(racha===1?' día':' días')+' y hoy aún no está asegurada. ':'')+
+    'Te faltan '+(metaDiaria()-d.n)+' preguntas para la meta de hoy.');
+  NOTI.notificado=hoy;notiGuarda();notiEstadoSync();
+}
+function notiPrograma(){
+  clearTimeout(notiT);
+  if(!NOTI.activo||!notiPermiso())return;
+  const ahora=new Date(),obj=new Date();
+  obj.setHours(NOTI.hora,0,0,0);
+  if(obj<=ahora)return notiRevisa();
+  notiT=setTimeout(notiRevisa,Math.min(obj-ahora,2147000000));
+}
+async function notiPeriodic(){
+  try{
+    const reg=await navigator.serviceWorker.ready;
+    if('periodicSync'in reg)await reg.periodicSync.register('recordatorio',{minInterval:4*3600*1000});
+  }catch(e){/* sin soporte o sin permiso: el temporizador en pagina cubre */}
+}
+document.getElementById('notiActiva').onclick=async()=>{
+  if(!('Notification'in window))return pwaStat('err','Este navegador no soporta notificaciones.');
+  if(NOTI.activo&&notiPermiso()){
+    NOTI.activo=false;notiGuarda();notiEstadoSync();clearTimeout(notiT);pwaPinta();
+    return pwaStat('','Recordatorio desactivado.');
+  }
+  const p=await Notification.requestPermission();
+  if(p!=='granted')return pwaStat('err','El navegador bloqueó las notificaciones. Actívalas en los ajustes del sitio (candado junto a la dirección) y vuelve a intentar.');
+  NOTI.activo=true;notiGuarda();notiEstadoSync();notiPeriodic();notiPrograma();pwaPinta();
+  pwaStat('ok',esPWA()||!esIOS()
+    ?'Listo: te aviso a las '+horaTxt(NOTI.hora)+' si aún no cumples tu meta. En Android con la app instalada, incluso cerrada.'
+    :'Listo. En iPhone instala primero la app (Compartir → Añadir a pantalla de inicio) para que lleguen mejor.');
+};
+document.getElementById('notiHora').onchange=function(){
+  NOTI.hora=+this.value;NOTI.notificado='';notiGuarda();notiEstadoSync();notiPrograma();pwaPinta();
+  pwaStat('ok','Recordatorio movido a las '+horaTxt(NOTI.hora)+'.');
+};
+document.getElementById('notiPrueba').onclick=()=>{
+  if(!notiPermiso())return pwaStat('err','Primero activa las notificaciones.');
+  notiMuestra('\u{1F514} Así se verá tu recordatorio','Te avisaré a las '+horaTxt(NOTI.hora)+' si aún no cumples la meta del día.');
+  pwaStat('ok','Notificación de prueba enviada.');
+};
+addEventListener('visibilitychange',()=>{
+  if(document.visibilityState==='visible'){notiPrograma();badgePinta();}
+});
+function pwaInicia(){
+  const sel=document.getElementById('notiHora');
+  if(![...sel.options].some(o=>o.value===String(NOTI.hora)))NOTI.hora=19;
+  sel.value=String(NOTI.hora);
+  pwaPinta();notiEstadoSync();notiPrograma();badgePinta();
+  if(NOTI.activo&&notiPermiso())notiPeriodic();
+}
+
 /* ===================== PLAN DE ESTUDIOS =====================
    Un plan semanal hasta la fecha del examen. No inventa contenido: ordena
    las areas por su peso real en el banco y por la precision del estudiante,
@@ -2963,7 +3152,7 @@ function arrancaApp(){
   document.getElementById('totalCount').textContent=nf(TOTAL)+' preguntas verificadas';
   podarDias();renderAreaChips();renderSpSelect();pintaAnios();pintaOficiales();
   renderAreaGrid();renderLifetime();aiPaintCfg();setKind(cfg.kind);resumePinta();
-  planInicia();
+  planInicia();pwaInicia();
   show('home');
 }
 
