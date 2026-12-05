@@ -1,0 +1,896 @@
+// Concurso Nacional de Admision al Residentado Medico 2026, Prueba B.
+// Extraido del cuadernillo oficial con claves resaltadas (fuentes/examen-2026/).
+
+# año: 2026
+# prueba: B
+
+@ Cirugía / Cirugía General
+
+1. Varón de 80 años postrado en cama por varios meses debido a secuela de enfermedad crónica. Examen: úlcera de 10 cm en región sacra, profunda con secreción purulenta abundante. ¿Cuál es el tratamiento indicado?
+A. Antibioticoterapia
+B. Colocación sistema VAC
+C. Curaciones con suero fisiológico
+D. Cambios de posición cada 2 horas
+Rpta: B
+
+@ Pediatría / Pediatría
+
+2. Niño de 2 años ingresa a la emergencia tras hallazgo de una lesión por artrópodo en miembro inferior. Examen: taquicardia, hipertensión, taquipnea, sialorrea, sudoración, vómitos, hipertermia y somnolencia. Ante la sospecha de envenenamiento. ¿Cuál es el agente causal más probable?
+A. Alacrán venenoso
+B. Latrodectus mactans
+C. Loxoceles laeta
+D. Garrapata de perro
+Rpta: A
+
+@ Salud Pública / Salud Comunitaria
+
+3. Paciente quechua hablante, acude a establecimiento de salud de un distrito urbano de Lima. Al salir del consultorio se muestra triste y comunica al vigilante (bilingüe) que no volverá, porque no entendió lo que le dijo la doctora. ¿Cuál es el enfoque de promoción de la salud que se debe fortalecer?
+A. Equidad
+B. Derecho
+C. Territorialidad
+D. Interculturalidad
+Rpta: D
+
+@ Clínicas / Infectología
+
+4. Varón de 40 años acude por cefalea intensa, fiebre y vómitos, luego se agrega déficit focal. Examen: somnoliento, rigidez de nuca, Kernig y Brudzinski positivo. Punción lumbar: leucocitos 3500/µl a predominio de polimorfonucleares, glucosa 20 mg/dl, proteínas 250 mg/dl. ¿Cuál es tratamiento indicado?
+A. Ampicilina + vancomicina
+B. Ceftazidima + vancomicina
+C. Meropenem + vancomicina
+D. Ceftriaxona + vancomicina
+Rpta: D
+
+@ Pediatría / Pediatría
+
+5. Lactante de 20 meses, previamente sano, hace 18 horas presenta cuadro catarral, fiebre 38°C y luego pérdida de consciencia, movimientos tónico clónicos generalizados de un minuto de duración, por lo que acude a emergencia. Examen: FC 110X', FR 32X', T° 38.2°C, SatO2 98%, neurológico normal. ¿Cuál es la conducta a seguir?
+A. Punción lumbar
+B. Paracetamol oral
+C. Midazolam IV
+D. Tomografía cerebral
+Rpta: B
+
+@ Clínicas / Infectología
+
+6. Varón de 26 años, veterinario, presenta pequeña pápula en antebrazo derecho indolora que progresa a pústula, luego de 3 semanas se agrega adenopatías dolorosas en región axilar, epitroclear y en región inguinal que empiezan a supurar. ¿Cuál es el germen implicado?
+A. Staphyloccocus aureus
+B. Nocardia asteroides
+C. Bartonella henselae
+D. Bacillus anthracis
+Rpta: C
+
+@ Salud Pública / Ética
+
+7. Niño de 5 años con cáncer terminal. El oncólogo pediatra insiste a los padres iniciar un tratamiento experimental que tiene como requisito que no se le administre medicación analgésica. Los padres se niegan al tratamiento experimenta, el médico especilista vuelve a insistir. ¿Cómo se denomina la actitud del oncólogo pediatra en este conflicto ético?
+A. Obstinación
+B. Derecho
+C. Justicia
+D. Beneficencia
+Rpta: A
+
+@ Gineco-Obstetricia / Obstetricia
+
+8. Primigesta de 34 semanas, presentó parto vaginal. Durante alumbramiento, se realizó la tracción prematura del cordón umbilical, ocasionando su ruptura y evidenciando sangrado activo. ¿Cuál es el procedimiento inicial a seguir?
+A. Laparotomía exploratoria
+B. Extracción manual de placenta
+C. Histerotomía de emergencia
+D. Legrado puerperal
+Rpta: B
+
+@ Pediatría / Neonatología
+
+9. RN a término de parto cesárea, asintomático, hijo de madre VIH que recibe TAR. Se indica profilaxis neonatal. Serología negativa. Según el programa de vacunación del MINSA. ¿Qué vacuna(s) le corresponde para su edad?
+A. Hepatitis B
+B. BCG
+C. Todas
+D. Ninguna
+Rpta: C
+
+@ Ciencias Básicas / Bioquímica
+
+10. En el proceso de catabolismo, el cuerpo es capaz de almacenar energía mediante la oxidación celular, convirtiendo los componentes de los alimentos en energía química que puede almacenarse o disiparse, este componente intermediario es llamado "la moneda energética de la célula". ¿Cuál es el componente mencionado?
+A. AMP
+B. GTP
+C. ATP
+D. ADP
+Rpta: C
+
+@ Cirugía / Neurocirugía
+
+11. Varón de 40 años, desde hace 4 meses presenta dolor lumbar intenso irradiado a región posterolateral del muslo y pierna derecha. Antecedente: TB pulmonar en tratamiento. Examen: pérdida de la sensibilidad del dorso del pie, ROT normales. RM: disco extruido entre L4-L5. ¿Cuál es el diagnóstico más probable?
+A. Espondiloartrosis lumbar
+B. Hernia discal
+C. Epondilodiscitis infecciosa
+D. Espondilosis lumbar
+Rpta: B
+
+@ Pediatría / Neonatología
+
+12. RN a término. Examen: microftalmía, polidactilia, labio leporino y paladar hendido. ¿Qué trisomía se espera encontrar?
+A. 18
+B. 21
+C. 13
+D. 8
+Rpta: C
+
+@ Gineco-Obstetricia / Obstetricia
+
+13. ¿Cuál de los embarazos gemelares presenta la mayor incidencia de mortalidad perinatal, anastomosis vascular placentaria y parto pretérmino?
+A. Monoamniótico-monocoriónico
+B. Monocigotos
+C. Dicigotos
+D. Diamniótico-dicoriónico
+Rpta: A
+
+@ Gineco-Obstetricia / Ginecología
+
+14. Mujer de 34 años, sin antecedente familiares de importancia. Acude a médico solicitando iniciar su despistaje de cáncer de mama. ¿A los cuantos años se debe realizar su primera mamografía?
+A. 35
+B. 45
+C. 50
+D. 40
+Rpta: D
+
+@ Cirugía / Cirugía General
+
+15. Mujer de 40 años con colecistitis crónica calculosa, acude por dolor urente en faja, náusea y vómitos. Examen: No ictericia, abdomen globuloso y depresible; RHA (-),Murphy (-). Leucocitos: 10000/µL, lipasa: 600 UI/dl, amilasa: 1000 UI/ dl. TC de abdomen: edema pancreático. ¿Cuándo se debe realizar la colelap?
+A. Solo en caso de incremento de la leucocitosis
+B. Durante la hospitalización
+C. A las 10 semanas después del alta hospitalaria
+D. Después de la colangiografía retrógrada endoscópica
+Rpta: B
+
+@ Cirugía / Neurocirugía
+
+16. Varón de 35 años, presenta cefalea intensa y repentina, refiriendo que “es el peor dolor de cabeza de mi vida”. Examen: Glasgow 13, rigidez de nuca, no parálisis. TC cerebral: imagen sacular de 5 mm de diámetro en arteria comunicante anterior. ¿Cuál es la conducta a seguir?
+A. Craneotomía descompresiva
+B. Tratamiento endovascular
+C. Derivación ventrículo atrial
+D. Solicitar panangiografía
+Rpta: B
+
+17. RN a término por cesárea, antecedente por eco obstétrica de mielomeningocele (MMC) lumbosacra. Al nacer se evidencia MMC roto. Se inicia antibioticoterapia. ¿Cuál es la conducta a seguir?
+A. Drenaje ventricular
+B. Cierre diferido por 48 horas
+C. Cierre inmediato
+D. Eco transfontanelar
+Rpta: C
+
+@ Clínicas / Psiquiatría
+
+18. Mujer de 40 años refiere que hace 6 meses tiene una gran sensación de preocupación por su trabajo y su familia, le cuesta controlarlo, se agrega cansancio excesivo, insomnio, tensión muscular y siente que se encuentra constantemente irritada. ¿Qué tipo de ansiedad tiene la paciente?
+A. Social
+B. Agarofobia
+C. Trastorno de pánico
+D. Generalizada
+Rpta: D
+
+@ Clínicas / Neurología
+
+19. Mujer de 65 años, evaluada por súbita presentación de cefalea, náusea, vómito y declive progresivo del estado mental. Examen: PA 180/100 mmHg, FC 60X'. Examen: signos de hemiparesia izquierda. ¿Qué examen auxiliar es el indicado?
+A. Punción lumbar
+B. Rx de cráneo
+C. Resonancia magnética
+D. Tomografía cerebral
+Rpta: D
+
+20. Varón de 41 años hipertenso, hace 2 horas presenta cefalea, déficit focal en hemicuerpo derecho y disartria. Examen: PA 168/95 mmHg, FC 88X', despierto. Neurológico: hemiparesia derecha, Babinsky positivo. TC cerebral: no lesiones focales. NIHSS en 10. ¿Cuál es el medicamento indicado?
+A. Clopidogrel
+B. Ticagrelor
+C. Enoxaparina
+D. Alteplasa
+Rpta: D
+
+@ Clínicas / Gastroenterología
+
+21. Mujer de 65 años desde hace 6 meses disfagia progresiva, dolor epigastrio, distensión abdominal, melena y baja de peso. Examen: pálida, adelgazada y sarcopenia; se palpa ganglio axilar izquierdo, abdomen excavado sin reacción peritoneal. ¿Cuál es el estudio inicial a solicitar?
+A. Colonoscopía
+B. Rx abdomen simple
+C. Endoscopia digestiva alta
+D. Ecografía abdominal
+Rpta: C
+
+@ Gineco-Obstetricia / Ginecología
+
+22. Mujer de 32 años, consulta por infertilidad, refiere dispareunia, dolor pélvico crónico no cíclico. Examen: se palpa masa anexial derecha poco móvil. Eco transvaginal: útero de 7 cm, anexo derecho quiste de 3 cm con patrón en vidrio esmerilado ¿Cuál es el diagnóstico?
+A. Cistoadenoma seroso
+B. Endometriosis
+C. Absceso tubo ovárico
+D. Síndrome adherencial
+Rpta: B
+
+23. Mujer de 25 años, acude a emergencia traída por la policía, hace 2 horas sufrió abuso sexual. Se activa inmediatamente el protocolo para violencia sexual, previo descarte de gestación actual, se indica profilaxis para la prevención del embarazo. ¿Qué medicamento se debe prescribir?
+A. Misoprostol
+B. Levonorgestrel
+C. Letrozol
+D. Medroxiprogesterona
+Rpta: B
+
+@ Pediatría / Pediatría
+
+24. Niño de 6 años, hace 4 días presenta rinorrea, fotofobia, congestión nasal, odinofagia; fiebre de 39°C los 2 primeros días. Hoy presenta artralgias y mialgias que le limitan la deambulación. Antecedente: vacunación completa hasta los 4 años. ¿Cuál es el diagnóstico etiológico más probable?
+A. Virus influenza
+B. Bordetella pertussis
+C. Virus sincitial respiratorio
+D. Estreptococcus ß hemolitico
+Rpta: A
+
+@ Cirugía / Urología
+
+25. Varón de 70 años, desde hace 8 meses presenta polaquiuria, nicturia, disminución del chorro urinario y últimamente dolor de cadera. Examen: próstata aumentada de volumen, consistencia dura. Biopsia de próstata: adenocarcinoma. Se indica prostatectomía radical. ¿Cuál se considera probable complicación post operatoria?
+A. Orquitis bilateral
+B. Constipación crónica
+C. Incontinencia urinaria
+D. Priapismo
+Rpta: C
+
+@ Cirugía / Cirugía General
+
+26. Varón de 60 años, con antecedente de cáncer de colon, recibió tratamiento quirúrgico y quimioterapia por 6 meses, acude a control y su médico desea saber si existe alguna recidiva tumoral. ¿Qué examen es el recomendado para seguimiento?
+A. Ecografía abdominal
+B. Colonoscopía
+C. Sangre oculta en heces
+D. Antígeno carcinoembrionario
+Rpta: D
+
+@ Clínicas / Hematología
+
+27. Varón de 35 años, consulta por cefalea, mareo, acúfenos y hematomas con traumas mínimos, en algunas ocasiones sensación de quemazón intensa en cuerpo. Examen: rubicundo, eritema en extremidades y hematomas en cuerpo. Laboratorio: Hb 19 g/dl, leucocitos 15000/µl, eritropoyetina disminuida y presencia de gen JAK2. ¿Qué medicamento está indicado si el riesgo de trombosis es alto?
+A. Clopidogrel
+B. Alopurinol
+C. Febuxostat
+D. Hidroxiurea
+Rpta: D
+
+@ Gineco-Obstetricia / Ginecología
+
+28. Mujer de 28 años, diabética mal controlada. Desde hace 5 días dolor pélvico y fiebre. Examen: PA 100/60 mmHg, FC 95X', T° 39°C; abdomen blando depresible. Especuloscopía: secreción purulenta por cérvix: Tacto vaginal: útero de 7 cm con dolor intenso a la lateralización, se palpa además masa anexial izquierda dolorosa de 3 cm. ¿Cuál es la conducta a seguir?
+A. Hospitalización y antibiótico parenteral
+B. Laparoscopía diagnóstica
+C. Laparotomía exploratoria
+D. Antibioticoterapia ambulatoria
+Rpta: A
+
+@ Clínicas / Nefrología
+
+29. Paciente de 35 años es sometido a una TC pulmonar con contraste yodado, en el riesgo preoperatorio figuran creatinina de 0.8 mg/dl y urea de 24 mg/dl. Un día después se evidencia que la creatinina sube a 1.4 mg/dl y la urea a 44 mg/dl, en ese lapso no hay manifestaciones clínicas significativas ni alteración de sus funciones vitales. ¿Cuál es la conducta a seguir?
+A. Diálisis si al quinto día no disminuyen los nitrogenados
+B. RM dentro de las 48 horas siguientes
+C. Solicitar gammagrafía renal
+D. Esperar 7 días la normalización de urea y creatinina
+Rpta: D
+
+@ Pediatría / Neonatología
+
+30. RN de 48 horas, febril, irritable, letárgico, pobre succión y convulsiones tónico clónicas. Madre presentó corioamnionitis durante el parto. Examen: taquipnea, fontanela anterior abombada y alteración del estado de alerta. ¿Cuál es el estudio a solicitar?
+A. Hemograma y procalcitonina
+B. Citobioquímico y cultivo del LCR
+C. Electroencefalograma
+D. Ecografía transfontanelar
+Rpta: B
+
+@ Clínicas / Dermatología
+
+31. Niño de 4 años, presenta desde hace un año intermitentemente, eczemas en zonas extensoras de miembros superiores e inferiores, prurito a predominio nocturno. Antecedente: asma de ambos padres. Examen: pápulas eritematosas, excoriativas y descamativas en pliegues de ambos miembros, presencia de pliegues de "Dennie-Morgan". ¿Cuál es el diagnóstico?
+A. Dermatitis seborreica
+B. Liquen simple
+C. Escabiosis
+D. Dermatitis atópica
+Rpta: D
+
+@ Clínicas / Neurología
+
+32. Mujer de 45 años, acude por presentar voz débil y nasal que se asocia a debilidad para la deglución. Examen: paladar y úvula del lado derecho se ven más bajos y no se elevan, asimismo se observa la úvula retraída hacia el lado izquierdo. ¿Qué par craneal está afectado?
+A. X
+B. IX
+C. XII
+D. XI
+Rpta: A
+
+@ Salud Pública / Salud Comunitaria
+
+33. En una comunidad indígena rural con barreras de acceso geográfico, la cobertura de vacunación con SPR en menores de 2 años es inferior al 50%. El médico jefe argumenta que solo cuenta con personal para vacunación en los poblados más cercanos al establecimiento de salud. ¿Qué valor de la Atención Primaria de Salud NO se cumple?
+A. Participación
+B. Equidad
+C. Intersectorialidad
+D. Sostenibilidad
+Rpta: B
+
+@ Cirugía / Cirugía de Tórax y Cardiovascular
+
+34. Varón de 25 años, sufre herida por PAF en tórax. Examen: pálido, diaforético, distrés respiratorio. Glasgow 15. Tórax: orificio de entrada a nivel 2° EIC izquierdo; MV disminuido en HTI, RC: taquicardia de baja intensidad; pulso radial izquierdo ausente. ¿Cuál es la indicación prioritaria?
+A. Toracotomía de urgencia
+B. Ventana pericárdica
+C. Drenaje pleural izquierdo
+D. Monitoreo en trauma shock
+Rpta: A
+
+@ Clínicas / Endocrinología
+
+35. Varón de 34 años, hipertenso, diabético, con episodios de apnea de sueño. Examen: PA: 140/88 mmHg, FC 80 X', acantosis nigricans en cuello. Se sometió a dieta y actividad física por 3 meses sin mejoría evidente. ¿Cuál es el valor del IMC para iniciar tratamiento farmacológico complementario?
+A. 27
+B. 35
+C. 40
+D. 30
+Rpta: A
+
+@ Pediatría / Neonatología
+
+36. RN a término de 3500 g, con 30 horas de vida, presenta fiebre 39°C y dificultad para alimentarlo. Sin alteraciones previas. Examen: peso 3360 g, letárgico, irritable, hepatomegalia. Leucocitos 4000/µl. Tamizaje neonatal metabólico del MINSA: galactosemía. ¿Cuál es el agente infeccioso más probable?
+A. Listeria monocytogenes
+B. Escherichia coli
+C. Klebsiella pneumoniae
+D. Pseudomona aeruginosa
+Rpta: B
+
+@ Pediatría / Pediatría
+
+37. Según ENDES 2025, el 43.4% de los niños de 6 a 35 meses presentaron anemia. ¿A qué edad en meses se debe iniciar la suplementación con hierro en los nacidos a término y con adecuado peso?
+A. 1
+B. 12
+C. 6
+D. 4
+Rpta: D
+
+38. Niño de 11 años, desde hace un mes presenta tos seca e hiporexia. Examen: FC 100X', FR 21X', T 37.9°C, SatO2 93%; ausencia de murmullo vesicular y matidez en hemitórax derecho. Resultados normales de hemograma, creatinina, perfil hepático y perfil de coagulación. Rx tórax: velamiento de hemitórax derecho. ¿Cuál es la conducta a seguir?
+A. Tubo de drenaje pleural
+B. Panel respiratorio para neumonía
+C. TC pulmonar con contraste
+D. Toracocentesis diagnóstica
+Rpta: D
+
+@ Salud Pública / Ética
+
+39. Varón de 45 años se realiza prueba diagnóstica de VIH cuyo resultado es positivo. El día de la entrega del resultado acude la esposa con dos hijos mayores de edad manifestando que de manera verbal, el esposo le indicó que recoja el resultado debido a un viaje no programado. ¿A quién se debe entregar este resultado?
+A. Al paciente
+B. La esposa
+C. Director de IPRESS
+D. Los hijos
+Rpta: A
+
+@ Clínicas / Infectología
+
+40. Adulto mayor diabético, hospitalizado hace 2 semanas con diagnóstico presuntivo de infección urinaria, recibe antibióticos con evolución favorable. Hace dos días reinicia cuadro febril. Examen: PA 130/80 mmHg, FR 25X', FC 110X', Tº 39º C. Laboratorio: leucocitosis con neutrofilia. Rx tórax: imágenes algodonosas en ambos campos pulmonares, en pulmón izquierdo lesión abscedada y signos de derrame pleural. Para iniciar terapia empírica. ¿Cuál es el agente microbiológico más probable?
+A. Staphylococcus aureus
+B. Corynebacterium
+C. Legionella
+D. Lactobacilus
+Rpta: A
+
+@ Pediatría / Pediatría
+
+41. Niña de 4 años, acude con su madre a emergencia por dolor abdominal intenso tipo cólico, vómitos, afebril, dolor de tobillos. Examen: FC 95X', FR 22X', SatO2 98%, se palpan lesiones purpúricas, indoloras, en miembros inferiores, abdomen blando. ¿Cuál es el diagnóstico más probable?
+A. Púrpura de Henoch Schöenlein
+B. Porfiria intermitente aguda
+C. Eritema nodoso
+D. Edema agudo hemorrágico
+Rpta: A
+
+@ Ciencias Básicas / Farmacología
+
+42. La farmacocinética clínica relaciona los efectos farmacológicos de un fármaco con la ....... del fármaco en un compartimiento corporal accesible y mide como cambian en el tiempo.
+A. demanda
+B. concentración
+C. degradación
+D. disponibilidad
+Rpta: B
+
+@ Clínicas / Psiquiatría
+
+43. Varón de 19 años acude a evaluación psiquiátrica por presentar una actitud de suspicacia y desconfianza persistente hacia los demás, rechaza la responsabilidad de sus propios sentimientos y los asigna a otros, constantemente es hostil, irritable y colérico. ¿A qué trastorno de personalidad corresponde?
+A. Paranoide
+B. Esquizotípico
+C. Evitativo
+D. Antisocial
+Rpta: A
+
+@ Cirugía / Oftalmología
+
+44. Varón de 28 años, acude a consulta por presenta desde hace 3 días dolor, edema palpebral, hiperemia y quemosis del ojo derecho con abundante secreción purulenta. Niega fiebre. Antecedentes de promiscuidad sexual. La tinción muestra monococos y diplococos gram negativos. ¿Cuál es el tratamiento de primera elección?
+A. Ceftriaxona
+B. Cefixima
+C. Gentamicina
+D. Azitromicina
+Rpta: A
+
+@ Cirugía / Otorrinolaringología
+
+45. Niño de 8 años que desde hace 2 días presenta dolor al masticar, prurito y sensación de cuerpo extraño en oído derecho. Examen: signo del trago positivo. CAE: edema y secreción purulenta escasa. ¿Cuál es el tratamiento indicado?
+A. Amoxicilina/ácido clavulánico VO
+B. Cloxacilina EV
+C. Ciprofloxacino tópico
+D. Dicloxacilina VO
+Rpta: C
+
+@ Cirugía / Traumatología
+
+46. Neonato a término de un día, nacido de parto vaginal, con pie equinovaro bilateral. Durante el examen físico. ¿Qué asociación debe descartarse?
+A. Retracción del tendón de Aquiles
+B. Torsión tibial externa
+C. Disrafismo oculto
+D. Acortamiento del miembro contralateral
+Rpta: C
+
+@ Clínicas / Neumología
+
+47. Mujer de 40 años con esclerodermia de hace 5 años y esofagitis por reflujo. Acude por tos crónica por aspiración de alimentos, disnea y dificultad para dormir, con episodios de hemoptisis. Niega fiebre. Examen: PA 140/80 mmHg, FC 92X', FR 22X', piel engrosada en manos, sibilantes difusos y crepitantes en ambas bases. Rx de pulmones: lesiones tipo "rieles de tranvía". ¿Cuál es la complicación pulmonar?
+A. Enfisema
+B. Bronquitis crónica
+C. Fibrosis
+D. Bronquiectasia
+Rpta: D
+
+@ Cirugía / Cirugía Pediátrica
+
+48. Niño de un año, consulta por una tumoración en el escroto que aumenta de volumen en el transcurso del día. Examen: hemiescroto derecho con tumoración blanda, no dolorosa que desaparece a la compresión; transiluminación (+) ¿Cuál es el diagnóstico?
+A. Hernia inguino escrotal
+B. Hidrocele comunicante
+C. Quiste del cordón
+D. Varicocele derecho
+Rpta: B
+
+@ Gineco-Obstetricia / Obstetricia
+
+49. Gestante de 20 semanas refiere pérdida de líquido por la vagina por 5 horas, sin mal olor. Examen: T° 37°C, FC 80X', AU 18 cm, LF 140X'. Especuloscopía: presencia de líquido claro sin mal olor. ¿Cuál es el manejo?
+A. Maduración pulmonar
+B. Manejo conservador con antibiótico
+C. Terminar gestación vía vaginal
+D. Parto cesárea
+Rpta: C
+
+@ Clínicas / Infectología
+
+50. Varón de 64 años, consulta preocupado por fiebre de presentación diaria no continua desde hace 15 días, refiere pérdida de peso de 3 Kg en ese lapso. Examen: funciones vitales estables, T° 38°C, soplo III/VI en foco aórtico, no otros signos extracardiacos. Ecocardiografía: no localiza daño valvular. Se decide iniciar antiobióticoterapia, previo hemocultivo. ¿Cuál es la fórmula a prescribir?
+A. Vancomicina más gentamicina
+B. Oxacilina más amikacina
+C. Penicilina en altas dosis
+D. Ceftazidima en dosis máxima
+Rpta: A
+
+@ Cirugía / Traumatología
+
+51. ¿Cuánto es el valor del ángulo de Cobb que confirma el diagnóstico de escoliosis infantil?
+A. 6°
+B. 8°
+C. >10°
+D. >5°
+Rpta: C
+
+@ Salud Pública / Epidemiología
+
+52. ¿Cuál es el plazo en horas para notificar un caso sospechoso de sarampión?
+A. 48
+B. 24
+C. 72
+D. 36
+Rpta: B
+
+@ Cirugía / Cirugía General
+
+53. Varón de 75 años con dolor y distensión abdominal de aparición brusca, no elimina flatos desde hace 48 horas. Estreñimiento crónico desde hace 10 años. Examen: PA 90/50 mmHg, FC 100X', FR 25X'. Se palpa tumoración de 15 x 15 cm en abdomen izquierdo. Rx de abdomen de pie: signo de "grano de café". ¿Cuál es el diagnóstico más probable?
+A. Vólvulo de colon
+B. Dolicomegacolon
+C. Adherencias
+D. Diverticulitis
+Rpta: A
+
+@ Clínicas / Infectología
+
+54. Varón de 40 años, procedente de la selva, acude en mal estado general, con cefalea global de moderada intensidad y crisis febriles paroxísticas precedidos por escalofríos. Examen: PA 90/60 mmHg, FC 94X', FR 22X', palidez e ictericia de piel y mucosas, hepatoesplenomegalia. Laboratorio: leucocitos 12000µl, Hb 8 g/dl, BT 3.8 mg/dl, BI 2.6 mg/dl, creatinina 2.6 mg/dl, glucosa 60 mg/dl. Frotis de sangre periférica: presencia de trofozoítos. ¿Cuál es el diagnóstico más probable?
+A. Dengue
+B. Chikunguya
+C. Leishmaniasis
+D. Paludismo
+Rpta: D
+
+@ Clínicas / Gastroenterología
+
+55. Varón de 29 años, desde hace 9 meses cuadros constantes de dolor abdominal, peristaltismo aumentado, deposiciones seguidas que calman el dolor, diarreas generalmente profusas de heces blandas o semilíquidas. Niega antecedentes de importancia. No hallazgos significativos en examen físico y pruebas auxiliares. ¿Cuál es el diagnóstico más probable?
+A. Enfermedad inflamatoria intestinal
+B. Diverticulitis
+C. Sindrome intestino irritable con diarrea
+D. Cáncer colo rectal
+Rpta: C
+
+@ Gineco-Obstetricia / Obstetricia
+
+56. Primigesta de 12 semanas, con lupus eritematoso sistémico en tratamiento. Doppler de la arteria uterina muestra resistencia aumentada. ¿Cuál es el nivel de riesgo de desarrollar preeclampsia?
+A. Moderado
+B. Nulo
+C. Bajo
+D. Alto
+Rpta: D
+
+@ Cirugía / Cirugía de Trauma
+
+57. Mujer de 30 años, sufre accidente de tránsito hace una hora, ingresa por intenso dolor pélvico. Examen: pálida, PA 90/50mmHg, FC 120X', se observa aumento de volumen en abdomen inferior; tacto rectal: dedo de guante con sangre. Rx de pelvis: fractura estable. POCUS positivo. Se inicia reanimación hidrica. ¿Cuál es la indicación siguiente?
+A. Laparotomía exploratoria
+B. Conducta expectante
+C. Angiografía más embolización
+D. Fijación externa
+Rpta: A
+
+@ Ciencias Básicas / Histología
+
+58. Varón de 52 años, con sobrepeso y tabaquismo, acude por sensación de quemazón retroesternal que se irradia al cuello que se agrava tras el ejercicio físico, con el decúbito supino y con ciertos alimentos, como café, chocolate, cítricos y alcohol, mientras que mejora con la ingesta de alcalinos y antiácidos. La endoscopía alta no evidencia masas. ¿Qué adaptación morfológica es la más probable de encontrar?
+A. Carcinoma in situ
+B. Metaplasia
+C. Displasia
+D. Hipertrofia
+Rpta: C
+
+@ Cirugía / Cirugía de Tórax y Cardiovascular
+
+59. Mujer de 33 años, acude por dolor, adormecimiento y sensación de frío en miembro inferior derecho. Examen: várices superficiales en ambos miembros inferiores y edema a predominio del lado derecho. Eco doppler: ausencia de flujo venoso y presencia de material ecogénico en vena safena. ¿Cuál es el mecanismo patológico que produce el edema?
+A. Retención de sodio y agua
+B. Reducción de la presión osmótica del plasma
+C. Aumento de la presión hidrostática
+D. Obstrucción linfática
+Rpta: C
+
+@ Clínicas / Cardiología
+
+60. Varón de 58 años con diagnóstico de insuficiencia cardiaca e HTA moderada, en tratamiento con digoxina 0.25 mg/dia, hidroclorotiazida 50 mg/día y dieta baja en sal. Desde hace 2 días presenta, palpitaciones con sensación de desvanecimiento. Examen: PA 160/85 mmHg, FC 40X'. pulso bigeminado, ruidos cardiacos arrítmicos. Laboratorio: K 3.5 mEq/L, Na 132 mEq/L. EKG: bloqueo de segundo grado Mobitz 2. ¿Cuál es la causa más probable de la arritmia cardiaca?
+A. Hiponatremia dilucional
+B. Hipertensión arterial
+C. Intoxicación digitálica
+D. Cardiopatía reumática
+Rpta: C
+
+@ Ciencias Básicas / Histología
+
+61. En la filtración glomerular, la membrana capilar glomerular es similar a la de otros capilares, excepto en que tiene tres capas principales. ¿Cuál es el primer responsable que no permite la pérdida de las proteínas plasmáticas?
+A. Epitelio
+B. Fenestraciones
+C. Poros en hendidura
+D. Membrana basal
+Rpta: B
+
+@ Ciencias Básicas / Farmacología
+
+62. Varón de 65 años, traído por presentar fiebre, cefalea, disminución del nivel de conciencia y síntomas focales neurológicos. LCR: pleocitosis mononuclear, hiperproteinorraquia y normoglucorraquia, detección (+) PCR de herpes viridae. EEG muestra alteraciones focales. Se inicia tratamiento ¿Cuál es el principal efecto colateral del medicamento?
+A. Insuficiencia hepática
+B. Erupción cutánea
+C. Insuficiencia renal
+D. Inmunosupresión
+Rpta: C
+
+@ Clínicas / Cardiología
+
+63. Varón de 36 años presenta dolor retroesternal intenso que se irradia a cuello, brazo y hombro izquierdo y que disminuye al sentarse hacia adelante. Examen: PA 110/65 mmHg, FC 80X'. ¿Qué espera encontrar en el EKG?
+A. Ondas T picudas
+B. QRS angosto
+C. Descenso del PR
+D. Ondas P planas
+Rpta: C
+
+@ Pediatría / Pediatría
+
+64. Niño de 2 años, hace 3 días presenta fiebre de 39°C que cede parcialmente con paracetamol, por persistir febril acude a la emergencia. Examen: FC 95X', FR 28X', T° 38.5°C, irritable solo durante evento febril, resto normal. ¿Cuál es la conducta a seguir para definir el diagnóstico?
+A. Examen de orina y Rx de tórax
+B. Hemocultivo y urocultivo
+C. Hemograma y PCR
+D. Hemograma y punción lumbar
+Rpta: B
+
+@ Clínicas / Endocrinología
+
+65. Varón de 40 años, obeso e hipertenso desde hace 2 años. Acude a control con resultado de perfil lipídico: CT 220 mg/dl, LDL 180 mg/dl, Triglicéridos 160 mg/dl, HDL 30 mg/dl. ¿Cuál es el diagnóstico metabólico?
+A. Hiperlipidemia mixta
+B. Hipertrigliceridemia grave
+C. Hipercolesterolemia grave
+D. Hipercolesterolemia leve
+Rpta: A
+
+@ Pediatría / Pediatría
+
+66. Niña de 2 años, estando hospitalizada súbitamente pierde el conocimiento, diagnosticándose parada cardiorespiratoria, el médico llama por ayuda y procede a la reanimación cardiopulmonar. ¿Qué medida NO corresponde a una RCP de alta calidad?
+A. Minimizar interrupciones
+B. Favorecer la expansión torácica completa
+C. Profundidad de compresiones de 3 cm
+D. Frecuencia de compresiones de 100 a 120X'
+Rpta: C
+
+@ Cirugía / Cirugía de Tórax y Cardiovascular
+
+67. Varón de 35 años con herida de bala en hemitórax izquierdo Examen: PA 90/60 mmHg, FC 90X', ruidos cardiacos amortiguados, no ingurgitación yugular, murmullo vesicular conservado, Glasgow 15. Ecografía de tórax: hemopericardio. ¿Cuál es la conducta a seguir?
+A. Pericardiocentesis
+B. Toracotomía
+C. Inotrópicos
+D. Observación
+Rpta: A
+
+@ Clínicas / Cardiología
+
+68. Varón de 60 años, presenta disnea en reposo, tos, cefalea y malestar general. Examen: PA 150/90 mmHg, FC 110X’, FR 35X’, venas yugulares ingurgitadas, soplos en S3 y S4, crepitantes bilaterales. Rx: aumento de la trama vascular pulmonar y derrame pleural bilateral. Ecocardiografía transtorácica: disminución de la fracción de eyección del ventrículo izquierdo. Laboratorio: pro BNP >500 pg/ml. ¿Cuál es el fármaco de elección?
+A. Adrenalina
+B. Nifedipino
+C. Furosemida
+D. Irbersartan
+Rpta: C
+
+@ Clínicas / Dermatología
+
+69. Mujer de 62 años acude por baja de peso, lesiones en manos y pies de 2 meses de evolución. Examen: pálida, adelgazada, placas de color azul-negro en palmas, plantas y mucosas. ¿Qué tipo de melanoma corresponde la lesión?
+A. Léntigo maligno
+B. Desmoplástico
+C. Nodular
+D. Acral lentiginoso
+Rpta: D
+
+@ Gineco-Obstetricia / Obstetricia
+
+70. Gestante de 14 semanas con antecedente de dos partos pretérminos, el primero a las 26 semanas y el segundo a las 24 semanas. Eco transvaginal: cérvix de 20 mm. ¿Cuál es la conducta más apropiada?
+A. Progesterona transvaginal
+B. Maduración pulmonar
+C. Reposo absoluto
+D. Cerclaje cervical profiláctico
+Rpta: D
+
+@ Salud Pública / Salud Comunitaria
+
+71. Las diferentes regiones del país se encuentran expuestas a desastres naturales, incremento de cáncer y trastornos neurológicos, mentales y del comportamiento. En este contexto. ¿Qué intervención para la prevención de enfermedades se debe priorizar?
+A. Fortalecer el sistema de adquisición de medicamentos
+B. Crear comunidades viables económica y socialmente
+C. Dotar de servicios locales accesibles y posibilidades de movilidad
+D. Reducción del riesgo de exposición a la contaminación ambiental
+Rpta: D
+
+@ Salud Pública / Epidemiología
+
+72. Una profesora lleva al centro de salud a 15 escolares de 9 a 10 años de edad por presentar episodios de heces líquidas desde hace cuatro horas, dos horas después que consumieran causa rellena con pollo y mayonesa e informa que los que no consumieron la causa se encuentran sanos. ¿Cómo clasifica la fuente de este brote?
+A. Mixta
+B. Propagada
+C. Continua
+D. Común
+Rpta: D
+
+@ Clínicas / Infectología
+
+73. Acude a consulta una pareja serodiscordante. Ella es primigesta de 14 semanas, el esposo es VIH positivo. Una vez descartada la infección en la gestante. ¿Cuál es el paso a seguir?
+A. Iniciar la profilaxis pre exposición
+B. Contraindicar lactancia materna
+C. Iniciar TAR
+D. Observación y control en 3 semanas
+Rpta: A
+
+74. Mujer de 42 años, consulta por aparición de pequeña mácula eritematosa en antebrazo derecho que evoluciona lentamente hacia pápula eritémato violácea, luego a nódulo duro, infiltrado, no adherido a planos profundos, no doloroso, pruriginoso, recubierto de piel violácea que se descama con facilidad, coronado por una costra espesa muy adherida. Reciente viaje al oriente peruano. Frotís sanguíneo: parásito en el interior de los macrófagos. ¿Cuál es el agente que ocasiona el cuadro?
+A. Sarcoptes scabiei
+B. Histoplasma capsulatum
+C. Demodex spp.
+D. Leishmania spp.
+Rpta: D
+
+@ Salud Pública / Ética
+
+75. Mujer de 19 años, denuncia abuso sexual. En el hospital se inicia protocolo de violencia sexual. Médico informa detalladamente a la paciente todo el procedimiento que se realizará y se obtiene consentimiento informado para toma de muestras. Durante examen paciente decide no continuar con la evaluación. ¿En qué principio bioético se sustenta la paciente?
+A. Autonomía
+B. Beneficencia
+C. Justicia
+D. No Maleficencia
+Rpta: A
+
+@ Clínicas / Nefrología
+
+76. Mujer de 50 años diabética de larga data con enfermedad renal crónica en hemodiálisis, ingresa a emergencia por frialdad distal y somnolencia la cual se recupera luego de terapia de soporte, familiar refiere que en varias oportunidades ingresó a emergencia por el mismo cuadro que se relaciona con la terapia dialítica. ¿Cuál es el diagnóstico más probable?
+A. Peritonitis
+B. Hipotensión
+C. Derrame pleural derecho
+D. Bacteremia
+Rpta: B
+
+@ Pediatría / Pediatría
+
+77. Niña de 2 años, con tiempo de enfermedad de 24 horas caracterizado por diarrea abundante en 12 oportunidades, vómitos, oliguria y letargia. Laboratorio: Na 129 mEq/L, K 3.5 mEq/L. Se decide hidratación. ¿Qué solución es la indicada?
+A. Poligelina
+B. Dextrosa con electrolitos
+C. Suero fisiológico
+D. Suero de rehidratación oral
+Rpta: C
+
+@ Pediatría / Neonatología
+
+78. Prematuro de 18 horas de vida. Examen: taquipnea, pulso "saltón", soplo sistólico a predominio izquierdo en borde esternal y foco infraclavicular. Rx: cardiomegalia. Glucosa 50 mg/dl. ¿Cuál es el tratamiento indicado?
+A. Leche materna
+B. Dextrosa 10%
+C. Prostaglandina E
+D. Indometacina
+Rpta: D
+
+@ Gineco-Obstetricia / Ginecología Oncológica
+
+79. Mujer de 55 años, desde hace un año dolor pélvico. Examen: masa anexial de 10 cm: Eco transvaginal: Tumoración anexial izquierda de 9 cm con contenido anecoico y una vegetación de 6 mm. Laboratorio: CA125 26 U/ml. Se realiza anexectomia izquierda sin evidencia de implantes peritoneales, ni en la pelvis. Bx por congelación: tumor de bajo potencial maligno. ¿Cuál es la conducta quirúrgica intraoperatoria a seguir?
+A. Salpinguectomía bilateral
+B. Linfadenectomía retroperitoneal
+C. Citorreducción quirúrgica
+D. Histerectomía más salpingooferectomia bilateral
+Rpta: D
+
+@ Pediatría / Pediatría
+
+80. Adolescente de 12 años, 30 minutos después de discutir con sus padres toma 20 tabletas de cetirizina, presentando luego somnolencia, por lo que es llevada a emergencia inmediatamente, donde le canalizan una vía. ¿Cuál es la medida terapéutica a seguir?
+A. Alcalinizar la orina
+B. Omeprazol IV
+C. Lavado gástrico
+D. Diurético IV
+Rpta: C
+
+@ Salud Pública / Gestión en Salud
+
+81. En una institución prestadora de servicios de salud. ¿Qué medida debe formar parte del plan anual del control de infecciones en TB?
+A. Capacitación periódica al personal sobre uso correcto de protección respiratoria
+B. Ventilación mecánica en consultorios: entre 2 y 4 intercambios de aire por hora
+C. Censo y visita domiciliaria a todos los familiares del personal, menores de 15 años
+D. Implementación de terapia preventiva anual al personal administrativo y asistencial
+Rpta: A
+
+@ Gineco-Obstetricia / Ginecología
+
+82. Mujer de 50 años posmenopáusica, presenta sangrado escaso por dos días luego de dos años de amenorrea. Eco transvaginal: útero de 6 cm, endometrio 3 mm, anexos normales ¿Cuál es el manejo más adecuado?
+A. Biopsia de endometrio
+B. Histeroscopía quirúrguica
+C. Histerectomía laparoscópica
+D. Seguimiento ecográfico
+Rpta: D
+
+@ Clínicas / Hematología
+
+83. Varón de 30 años, presenta desde hace 6 meses baja de peso, fiebre, diaforesis y prurito. Examen: PA 100/60 mmHg, T° 38°C, consuntivo, pálido, linfadenopatías superficiales no dolorosas en región supraclavicular y cervical. Biopsia ganglionar: células de Reed-Sternberg (ojos de búho). ¿A qué tipo de linfoma corresponde?
+A. De Hodgkin
+B. No Hodgkin
+C. De linfocitos T
+D. De Burkitt
+Rpta: A
+
+@ Gineco-Obstetricia / Ginecología
+
+84. Mujer de 60 años, consulta por sensación de bulto en genitales externos, además niega pérdida de orina al esfuerzo. Examen: POP-Q: Aa +3; Ba +6; C-2; LTV 6; Ap -3; Bp-2; D -2. ¿Cuál es el grado de prolapso?
+A. IV
+B. I
+C. III
+D. II
+Rpta: A
+
+@ Pediatría / Pediatría
+
+85. Niño de 2 años, con vacunación hasta los 6 meses, desde hace 4 días rinorrea, conjuntivitis y fiebre alta. Examen: exantema generalizado morbiliforme, rinorrea mucopurulenta. ¿Cuál es el diagnóstico probable?
+A. Sarampión
+B. Varicela
+C. Exantema súbito
+D. PIMS por coronavirus
+Rpta: A
+
+@ Clínicas / Neurología
+
+86. Varón de 60 años que consulta por fiebre, cefalea, dolor frontal y visión doble. Examen: confuso, ptosis, proptosis, quemosis y alteraciones de los movimientos oculares, disminución del reflejo corneal. El diagnóstico más probable es trombosis séptica del seno ......
+A. cavernoso.
+B. longitudinal.
+C. transverso.
+D. sigmoide.
+Rpta: A
+
+@ Pediatría / Neonatología
+
+87. RN a término de 15 días, persiste con ictericia, acolia y coluria. Afebril. Laboratorio: BI 8 mg/dl, BD 4 mg/dl. ¿Cuál es el diagnóstico más probable?
+A. Anemia hemolítica
+B. Incompatibilidad de grupo
+C. Atresia biliar
+D. Hepatitis neonatal
+Rpta: C
+
+@ Gineco-Obstetricia / Ginecología Oncológica
+
+88. Mujer de 58 años acude al primer nivel de atención con el resultado de su mamografía de tamizaje como BI-RADS 5. Según las recomendaciones actuales sobre manejo de hallazgo mamográfico. ¿Cuál es la conducta prioritaria?
+A. Indicar auto examen mamario mensual y control clínico trimestral
+B. Derivar a instituto especializado para mastectomía sin confirmación histológica
+C. Programar control con nueva mamografía dentro de doce meses
+D. Atención en establecimiento con capacidad para biopsia y diagnóstico de patología
+Rpta: D
+
+@ Clínicas / Nefrología
+
+89. Mujer de 48 años diabética e hipertensa, acude por edema de miembros inferiores e hiporexia. Examen: PA 145/88 mmHg, FC 78X', palidez moderada. Laboratorio: Hb 11 g/dl, creatinina 1.1 mg/dl, depuración de creatinina 60 ml/min/1.73m2 y microalbuminuria presente. Para enlentecer la disminución de la tasa de filtración glomerular. ¿Qué medicamento es el indicado?
+A. Metformina
+B. Glimepirida
+C. Hidroclorotiazida
+D. Empaglifozina
+Rpta: D
+
+@ Clínicas / Endocrinología
+
+90. Mujer de 24 años hipertiroidea, sin respuesta al tratamiento con metimazol que requirió terapia con yodo radioactivo, produciendo mejoría tanto clínica como en los controles periódicos de......
+A. T3.
+B. TSH.
+C. T3 y TSH.
+D. T4 libre.
+Rpta: D
+
+@ Gineco-Obstetricia / Ginecología
+
+91. Mujer de 47 años acude a emergencia por sangrado ginecológico abundante de 10 días, sangrados irregulares desde hace 6 meses. Niega dolor pélvico. Examen con espéculo, se aprecia sangrado en regular cantidad a través de cérvix. Eco transvaginal: útero de 7.5 cm endometrio de 10 mm anexos normales. Hb 9.5 g/dl. ¿Cuál es el tratamiento inicial más adecuado para parar el sangrado?
+A. Medroxiprogesterona de deposito
+B. Anticonceptivos orales combinados
+C. Ácido tranexámico
+D. Antiinflamatorios no esteroideos
+Rpta: C
+
+@ Cirugía / Urología
+
+92. Varón de 30 años asintomático, en una ecografía abdominal incidentalmente se detecta imagen complatible con litiasis renal izquierda, se realiza UROTEM evidenciándose cálculo de 5 mm en cálice inferior del riñón izquierdo. ¿Cuál es la conducta a seguir?
+A. Régimen hídrico-dietético
+B. Endoprótesis
+C. Nefrostomía percutánea
+D. Litotripsia
+Rpta: A
+
+@ Clínicas / Psiquiatría
+
+93. Adolescente de 12 años, con padres separados, en los últimos meses presenta bajo rendimiento escolar, no habla con amigas, baja de peso, refiere no tener ganas de seguir con vida, la madre preocupada por su comportamiento la lleva a consulta. ¿Cuál es la pregunta mas importante que debemos realizar para descarte de ideación suicida?
+A. ¿Has tenido la sensación de que tú o tu familia estaría mejor si estuvieras enferma?
+B. ¿Has pensado alguna vez en mudarte?
+C. ¿Tienes pensamientos acerca de suicidarte ahora mismo?
+D. ¿Alguna vez has dejado de comer?
+Rpta: C
+
+@ Clínicas / Reumatología
+
+94. Mujer de 31 años acude por malestar general, artralgia, fiebre, anorexia y pérdida de peso. Examen: palidez moderada, pulsos periféricos disminuidos, desigualdad de la presión arterial en ambos brazos. Laboratorio: elevación de VSG y PCR. ¿Qué examen confirma el diagnóstico?
+A. Ecocardiograma
+B. Mielograma
+C. Arteriografía
+D. Hemocultivo
+Rpta: C
+
+@ Ciencias Básicas / Inmunología
+
+95. ¿Qué tipo de inmunidad confiere la aplicación de la vacuna contra el sarampión?
+A. Activa natural
+B. Pasiva artificial
+C. Natural pasiva
+D. Activa artificial
+Rpta: D
+
+@ Pediatría / Neonatología
+
+96. Recién nacido a término, de 4 horas de vida, hijo de madre diabética grande para la edad gestacional. Examen: hiporreactivo e hipotónico, temblores, reflejo de Moro exagerado. ¿Cuál es la primera medida a tomar?
+A. Administrar suero fisiológico
+B. Hemoglucotest
+C. Eco transfontanelar
+D. Solicitar calcio
+Rpta: B
+
+@ Clínicas / Dermatología
+
+97. Niña de 3 años, hace un día nota lesiones en piel. Antecedente: tiene un perro como mascota. Examen: FC 90X', FR 24X', T 36.6°C; habones de 0.5 a 1 cm en miembro superior derecho, pruriginoso y no doloroso. ¿Cuál es el tratamiento tópico indicado?
+A. Permetrina
+B. Corticoide
+C. Mupirocina
+D. Antihistamínico
+Rpta: B
+
+@ Ciencias Básicas / Bioquímica
+
+98. En cuanto a la ruta de utilización de la glucosa, ¿En cuál de ellas se obtiene piruvato?
+A. Oxidación ruta de las pentosas fostato
+B. Oxidación vía glucólisis
+C. Síntesis de polímeros estructurales
+D. Almacenamiento
+Rpta: B
+
+@ Clínicas / Reumatología
+
+99. Varón de 28 años, presenta hace 4 meses dolor lumbar de tipo inflamatorio que cede con la actividad física, rigidez matutina y dolor glúteo que es más frecuente en la noche. Examen: dolor en la pared torácica y en los espacios intercostales, oligoartritis en extremidades inferiores, test de Schober positivo, dolor a la presión en tendón de Aquiles. Rx de columna vertebral: sindesmofitos de orientación vertical. ¿Cuál es el diagnóstico más probable?
+A. Lumbalgia mecánica
+B. Fibromialgia
+C. Espondilitis anquilosante
+D. Osteoartritis de columna vertebral
+Rpta: C
+
+@ Pediatría / Pediatría
+
+100. Niña de 2 años con desnutrición grave, inicia nutrición parenteral total. A los pocos días presenta ataxia, parestesias, debilidad muscular, hipotensión y deterioro de la función miocárdica. ¿Cuál es la alteración electrolítica que explica mejor este cuadro?
+A. Hipermagnesemia
+B. Hipocloremia
+C. Hiperkalemia
+D. Hipofosfatemia
+Rpta: D
+
