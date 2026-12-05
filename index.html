@@ -327,6 +327,13 @@ input[type=date]:focus{outline:none;border-color:var(--gold-deep)}
 .plbtns button:hover{border-color:var(--gold-deep);background:rgba(212,175,55,.08)}
 .plnota{font-size:12.5px;color:var(--ink-mut);line-height:1.55;margin-top:14px}
 
+/* ---- Lecturas con IA ---- */
+textarea{width:100%;background:var(--panel2);border:1px solid var(--line2);color:var(--ink);
+  padding:12px 14px;border-radius:9px;font-size:14.5px;font-family:inherit;line-height:1.5;
+  resize:vertical;min-height:120px}
+textarea:focus{outline:none;border-color:var(--gold-deep)}
+textarea::placeholder{color:var(--ink-mut)}
+
 /* ---- Fuentes confiables ---- */
 .fnt{border:1px solid var(--line);border-radius:11px;margin-bottom:10px;background:rgba(255,255,255,.02);overflow:hidden}
 .fnt summary{list-style:none;cursor:pointer;padding:13px 16px;display:flex;align-items:center;gap:10px;font-weight:600;font-size:14px}
@@ -959,12 +966,46 @@ details.howto a{color:var(--gold-soft)}
       <div id="fuentesBox"></div>
     </div></div>
 
-    <div class="shead"><span class="en">07</span><h2 class="serif">Logros</h2><span class="rule"></span>
+    <div class="shead"><span class="en">07</span><h2 class="serif">Estudia tus lecturas con IA</h2><span class="rule"></span></div>
+    <div class="panel"><div class="aicfg">
+      <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
+        Pega el texto que estés estudiando (una guía, un capítulo, tus apuntes de clase) y la IA
+        lo convierte en <b>preguntas tipo residentado</b> que resuelves aquí mismo, con su
+        explicación fundamentada en tu propio texto. Cuentan para tu meta diaria y tu XP, pero
+        no tocan tus estadísticas del banco oficial. Usa la conexión del <b>Tutor con IA</b> (sección 12).
+      </div>
+      <div class="field">
+        <label class="flabel" for="lecTexto">Tu lectura</label>
+        <textarea id="lecTexto" rows="7" placeholder="Pega aquí el texto (mínimo unas 10 líneas para preguntas de calidad)..." spellcheck="false"></textarea>
+        <div class="fhint"><span id="lecLargo">0</span> caracteres</div>
+      </div>
+      <div class="row2">
+        <div class="field">
+          <label class="flabel" for="lecN">N.o de preguntas</label>
+          <select id="lecN">
+            <option value="3">3 preguntas</option>
+            <option value="5" selected>5 preguntas</option>
+            <option value="8">8 preguntas</option>
+          </select>
+        </div>
+        <div class="field">
+          <label class="flabel" for="lecDif">Estilo</label>
+          <select id="lecDif">
+            <option value="directa" selected>Conceptos clave</option>
+            <option value="clinica">Casos clínicos aplicados</option>
+          </select>
+        </div>
+      </div>
+      <button class="start" id="lecGen">Generar preguntas de mi lectura &rarr;</button>
+      <div class="aistat" id="lecStat" style="display:none"><span class="dot2"></span><span id="lecStatTxt"></span></div>
+    </div></div>
+
+    <div class="shead"><span class="en">08</span><h2 class="serif">Logros</h2><span class="rule"></span>
       <span class="mono" style="font-size:12px;color:var(--gold-soft)" id="badgeCount">0/12</span>
     </div>
     <div class="badges" id="badgeGrid"></div>
 
-    <div class="shead"><span class="en">08</span><h2 class="serif">Lleva la app en tu celular</h2><span class="rule"></span></div>
+    <div class="shead"><span class="en">09</span><h2 class="serif">Lleva la app en tu celular</h2><span class="rule"></span></div>
     <div class="panel"><div class="aicfg">
       <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
         Instálala como una app de verdad: abre a pantalla completa, funciona <b>sin conexión</b> y
@@ -990,7 +1031,7 @@ details.howto a{color:var(--gold-soft)}
       <div class="aistat" id="pwaStat" style="display:none"><span class="dot2"></span><span id="pwaStatTxt"></span></div>
     </div></div>
 
-    <div class="shead"><span class="en">09</span><h2 class="serif">Respaldo de tu progreso</h2><span class="rule"></span></div>
+    <div class="shead"><span class="en">10</span><h2 class="serif">Respaldo de tu progreso</h2><span class="rule"></span></div>
     <div class="panel"><div class="aicfg">
       <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
         Tu avance vive en este navegador. Si cambias de equipo, borras datos o usas modo incógnito, se pierde.
@@ -1006,7 +1047,7 @@ details.howto a{color:var(--gold-soft)}
       <div class="aistat" id="bkStat" style="display:none"><span class="dot2"></span><span id="bkStatTxt"></span></div>
     </div></div>
 
-    <div class="shead"><span class="en">10</span><h2 class="serif">Tu cuenta en la nube</h2><span class="rule"></span></div>
+    <div class="shead"><span class="en">11</span><h2 class="serif">Tu cuenta en la nube</h2><span class="rule"></span></div>
     <div class="panel"><div class="aicfg">
       <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
         Opcional. Si entras con tu cuenta, tu progreso se guarda en Firebase y te sigue
@@ -1058,7 +1099,7 @@ details.howto a{color:var(--gold-soft)}
       </details>
     </div></div>
 
-    <div class="shead"><span class="en">11</span><h2 class="serif">Tutor con IA</h2><span class="rule"></span></div>
+    <div class="shead"><span class="en">12</span><h2 class="serif">Tutor con IA</h2><span class="rule"></span></div>
     <div class="panel"><div class="aicfg">
       <div class="field">
         <label class="flabel">Modo de conexión</label>
@@ -1925,7 +1966,11 @@ function buildFeedback(q,marcada,correcto,streak,errStreak,xpGanado){
   }
 
   h+='<div class="fbk-block"><h4>\u{1F4A1} Por que</h4><p>';
-  if(correcto){
+  if(q.e){
+    /* Pregunta generada de una lectura: trae su propia explicacion,
+       fundamentada en el texto que el estudiante pego. */
+    h+=esc(q.e);
+  }else if(correcto){
     h+='Elegiste <b>'+q.c+'</b>, que es la clave oficial de esta pregunta del examen de '+esc(String(q.y||'año no registrado'))+
        ' en <b>'+esc(q.sp)+'</b>. El enunciado apuntaba a este concepto; conservalo como patron de reconocimiento.';
   }else{
@@ -2001,7 +2046,7 @@ function porId(id){
   return PORID.get(id);
 }
 function sesionGuarda(){
-  if(!S)return;
+  if(!S||S.lectura)return;   /* las preguntas de lectura no estan en el banco: no se puede retomar */
   /* El tiempo se recalcula aqui y no se toma de S.elapsed: ese solo se
      refresca cada medio segundo, y con reloj en cuenta regresiva guardar un
      valor viejo regala tiempo al retomar. */
@@ -2143,9 +2188,11 @@ document.getElementById('resumeDrop').onclick=()=>{
 /* yaOrdenado: la sesion inteligente entrega el pool ya seleccionado y barajado,
    no debe reordenarse ni recortarse otra vez. */
 function startQuiz(pool,yaOrdenado,oficial){
+  const esLectura=!!(oficial&&oficial.lectura);
   /* Empezar uno nuevo descarta el que estuviera a medias: se avisa antes,
-     porque perderlo sin querer es justo lo que este guardado viene a evitar. */
-  const pend=sesionLee();
+     porque perderlo sin querer es justo lo que este guardado viene a evitar.
+     Las sesiones de lectura no se guardan ni descartan nada. */
+  const pend=esLectura?null:sesionLee();
   if(pend){
     const resp=pend.ans.filter(a=>a!==null).length;
     if(!confirm('Tienes un simulacro sin terminar ('+resp+' de '+pend.ids.length+' respondidas).\n\n'+
@@ -2162,8 +2209,8 @@ function startQuiz(pool,yaOrdenado,oficial){
   qs.forEach((q,i)=>{const s=STATS.srs[q.id];prev[i]=s?{n:s.n,k:s.k}:null;});
   S={qs,i:0,ans:new Array(qs.length).fill(null),flag:new Array(qs.length).fill(false),
      ok:0,bad:0,streak:0,maxStreak:0,errStreak:0,xp:0,
-     t0:Date.now(),elapsed:0,mode:oficial?'exam':cfg.mode,prev,smart:!!yaOrdenado,
-     limite:oficial?oficial.limite:0,oficial:oficial?oficial.oficial:0};
+     t0:Date.now(),elapsed:0,mode:esLectura?'practice':(oficial?'exam':cfg.mode),prev,smart:!!yaOrdenado,
+     limite:(oficial&&oficial.limite)||0,oficial:(oficial&&oficial.oficial)||0,lectura:esLectura};
   arrancaPantalla();
 }
 
@@ -2173,9 +2220,9 @@ function renderQ(){
   document.getElementById('pFill').style.width=((S.i)/(S.qs.length)*100)+'%';
   document.getElementById('tSp').textContent=q.sp;
   document.getElementById('tAr').textContent=q.area;
-  document.getElementById('tYr').textContent=q.y?('Examen '+q.y):'Año no registrado';
+  document.getElementById('tYr').textContent=q.y?('Examen '+q.y):(S.lectura?'Generada por IA':'Año no registrado');
   const pv=S.prev&&S.prev[S.i],tag=document.getElementById('tSrs');
-  if(!S.smart){tag.style.display='none';}
+  if(!S.smart||S.lectura){tag.style.display='none';}
   else{
     tag.style.display='';
     if(!pv){tag.className='tag nuevo';tag.textContent='✦ Nueva';}
@@ -2234,9 +2281,14 @@ function answer(lt){
   S.xp+=xp;S.lastXp=xp;
   (S.meta||(S.meta={}))[S.i]={streak:S.streak,errStreak:S.errStreak,xp};
 
-  const st=STATS.bySp[q.sp]||(STATS.bySp[q.sp]={seen:0,ok:0});
-  st.seen++;if(correct)st.ok++;STATS.lifeSeen++;if(correct)STATS.lifeOk++;
-  S.srs=S.srs||{};S.srs[S.i]=srsUpdate(q.id,correct);
+  /* Las preguntas generadas de una lectura no existen en el banco: cuentan
+     para la meta del dia y el XP, pero no tocan la memoria de repasos ni
+     las estadisticas por especialidad, que son del examen real. */
+  if(!S.lectura){
+    const st=STATS.bySp[q.sp]||(STATS.bySp[q.sp]={seen:0,ok:0});
+    st.seen++;if(correct)st.ok++;STATS.lifeSeen++;if(correct)STATS.lifeOk++;
+    S.srs=S.srs||{};S.srs[S.i]=srsUpdate(q.id,correct);
+  }
   if(marcarDia(correct)){
     burst(40);
     toast('\u{1F525}','Meta diaria cumplida · racha de '+STATS.rachaDias);
@@ -2290,7 +2342,7 @@ function finish(porTiempo){
       return;
     }
   }
-  gridCierra();sesionBorra();
+  gridCierra();if(!S.lectura)sesionBorra();
   if(timer)clearInterval(timer);
   S.elapsed=Math.floor((Date.now()-S.t0)/1000);
   const n=S.qs.length,ok=S.ans.filter((a,i)=>a===S.qs[i].c).length;
@@ -2368,7 +2420,8 @@ document.getElementById('retryWrong').onclick=()=>{
   if(!wrong.length){alert('No tienes preguntas falladas para repetir.');return;}
   setMode('practice');
   reviewWrongOnly=false;
-  startQuiz(wrong);window.scrollTo(0,0);
+  /* conserva el caracter efimero al repetir falladas de una lectura */
+  startQuiz(wrong,false,S.lectura?{lectura:true}:undefined);window.scrollTo(0,0);
 };
 document.getElementById('newQuiz').onclick=()=>{renderLifetime();renderAreaGrid();resumePinta();show('home');window.scrollTo(0,0);};
 document.getElementById('homeBtn').onclick=()=>{renderLifetime();renderAreaGrid();resumePinta();show('home');window.scrollTo(0,0);};
@@ -2559,6 +2612,74 @@ function pwaInicia(){
   pwaPinta();notiEstadoSync();notiPrograma();badgePinta();
   if(NOTI.activo&&notiPermiso())notiPeriodic();
 }
+
+/* ===================== PREGUNTAS DESDE TUS LECTURAS =====================
+   El estudiante pega un texto (guia, capitulo, apuntes) y el modelo redacta
+   preguntas de opcion multiple respondibles SOLO con ese texto, cada una con
+   su explicacion. Usa el mismo transporte y configuracion del Tutor con IA.
+   Las preguntas son efimeras: no entran al banco ni a la memoria de repasos. */
+const LEC_SYSTEM='Eres un redactor experto de preguntas del Examen Nacional de Residentado Médico del Perú (CONAREME). '+
+  'Recibirás un texto de estudio. Redacta preguntas de opción múltiple respondibles EXCLUSIVAMENTE con la información de ese texto, sin inventar datos externos; si el texto no da para todas, redacta solo las que sí se sustenten. '+
+  'Devuelve SOLO un arreglo JSON válido, sin texto adicional ni markdown, con este formato exacto: '+
+  '[{"q":"enunciado","o":["opción A","opción B","opción C","opción D"],"c":"A","e":"explicación breve: por qué la clave es correcta y por qué fallan las demás, citando el dato del texto"}] '+
+  'Reglas: 4 opciones por pregunta, una sola correcta ("c" es su letra), distractores plausibles del mismo tema, español formal médico, y reparte las claves entre A, B, C y D.';
+
+function lecStat(cls,txt){
+  const el=document.getElementById('lecStat');
+  el.style.display='';el.className='aistat'+(cls?' '+cls:'');
+  document.getElementById('lecStatTxt').textContent=txt;
+}
+function lecValida(d){
+  if(!Array.isArray(d))return null;
+  const ok=[];
+  for(const it of d){
+    if(!it||typeof it.q!=='string'||!it.q.trim())continue;
+    if(!Array.isArray(it.o)||it.o.length!==4||it.o.some(o=>typeof o!=='string'||!o.trim()))continue;
+    if(!'ABCD'.includes(it.c))continue;
+    ok.push({q:it.q.trim(),o:it.o.map(s=>s.trim()),c:it.c,e:typeof it.e==='string'?it.e.trim():''});
+  }
+  return ok.length?ok:null;
+}
+function lecPool(items){
+  const base='lec'+Date.now();
+  return items.map((it,i)=>({id:base+'-'+i,n:i+1,y:0,q:it.q,
+    o:it.o.map((t,j)=>['ABCD'[j],t]),c:it.c,e:it.e,area:'Tus lecturas',sp:'Tu lectura'}));
+}
+document.getElementById('lecTexto').oninput=function(){
+  document.getElementById('lecLargo').textContent=nf(this.value.length);
+};
+document.getElementById('lecGen').onclick=async()=>{
+  const txt=document.getElementById('lecTexto').value.trim();
+  const n=+document.getElementById('lecN').value||5;
+  const estilo=document.getElementById('lecDif').value;
+  if(txt.length<300)return lecStat('err','El texto es muy corto ('+txt.length+' caracteres). Pega al menos unas 10 líneas para que las preguntas valgan la pena.');
+  if(!aiReady())return lecStat('err','Primero conecta el Tutor con IA (sección 12): esta función usa esa misma configuración.');
+  const btn=document.getElementById('lecGen');
+  btn.disabled=true;btn.textContent='Leyendo tu texto...';
+  lecStat('','La IA está leyendo tu texto y redactando '+n+' preguntas. Suele tardar menos de un minuto...');
+  try{
+    const pedido='Texto de estudio:\n"""\n'+txt.slice(0,16000)+'\n"""\n\n'+
+      'Redacta exactamente '+n+' preguntas'+
+      (estilo==='clinica'
+        ?' en formato de caso clínico breve (viñeta de paciente realista) que obligue a aplicar el texto'
+        :' sobre los conceptos más importantes del texto')+
+      '. Recuerda: devuelve SOLO el arreglo JSON.';
+    const out=await aiPedir({model:AI.model,max_tokens:700+n*350,system:LEC_SYSTEM,
+      messages:[{role:'user',content:pedido}]});
+    let d=null;
+    try{d=JSON.parse(out.replace(/^```(?:json)?\s*/i,'').replace(/```\s*$/,''));}
+    catch(e){const m=out.match(/\[[\s\S]*\]/);if(m)try{d=JSON.parse(m[0]);}catch(e2){}}
+    const items=lecValida(d);
+    if(!items)throw new Error('El modelo no devolvió preguntas en el formato esperado. Vuelve a intentarlo.');
+    lecStat('ok',items.length+' preguntas generadas de tu lectura. ¡A resolver!');
+    startQuiz(lecPool(items),true,{lectura:true});
+    window.scrollTo(0,0);
+  }catch(e){
+    lecStat('err',(e&&e.message)||'No se pudo generar. Revisa tu conexión y la configuración del tutor.');
+  }finally{
+    btn.disabled=false;btn.innerHTML='Generar preguntas de mi lectura →';
+  }
+};
 
 /* ===================== PLAN DE ESTUDIOS =====================
    Un plan semanal hasta la fecha del examen. No inventa contenido: ordena
@@ -2907,12 +3028,9 @@ const AI_FALLO={
    Se limpia al recargar la pagina o al probar la conexion de nuevo. */
 let aiApagado=null;
 
-async function aiExplain(q,marcada){
-  if(!aiReady())throw aiError(0,'Tutor no configurado','otro');
-  const body={model:AI.model,max_tokens:900,system:AI_SYSTEM,
-    messages:[{role:'user',content:aiPrompt(q,marcada)}]};
-  if(AI.model!=='claude-haiku-4-5')body.output_config={effort:'low'};
-
+/* Transporte comun a todo lo que habla con el modelo: el tutor y el
+   generador de preguntas de lecturas usan la misma configuracion. */
+async function aiPedir(body){
   let res;
   if(AI.mode==='proxy'){
     /* La funcion cobra en dolares por cada explicacion, asi que exige lo mismo
@@ -2942,6 +3060,13 @@ async function aiExplain(q,marcada){
   const txt=(data.content||[]).filter(b=>b.type==='text').map(b=>b.text).join('\n').trim();
   if(!txt)throw new Error('Respuesta vacía del modelo.');
   return txt;
+}
+async function aiExplain(q,marcada){
+  if(!aiReady())throw aiError(0,'Tutor no configurado','otro');
+  const body={model:AI.model,max_tokens:900,system:AI_SYSTEM,
+    messages:[{role:'user',content:aiPrompt(q,marcada)}]};
+  if(AI.model!=='claude-haiku-4-5')body.output_config={effort:'low'};
+  return aiPedir(body);
 }
 
 /* markdown minimo y seguro: **negrita**, parrafos y vinetas */
