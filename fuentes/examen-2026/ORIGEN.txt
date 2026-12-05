@@ -1,0 +1,29 @@
+ORIGEN DE LOS DOCUMENTOS - EXAMEN DE RESIDENTADO MEDICO 2026 (CONAREME)
+=========================================================================
+
+Fecha de descarga: 2026-12-05
+Pagina fuente: https://www.conareme.org.pe/web/proceso-de-admision-2026.php
+(seccion "Claves de Examen")
+
+Archivos:
+
+1. cuadernillo-prueba-A.pdf
+   URL exacta: https://www.conareme.org.pe/web/Documentos/Admision2026/ESPECIALIADAD%20A.pdf
+   Contenido: Cuadernillo oficial de la Prueba A (Especialidad), 100 preguntas,
+   12 paginas, 342.802 bytes. Fecha del examen segun el documento: 06 de setiembre de 2026.
+
+2. cuadernillo-prueba-B.pdf
+   URL exacta: https://www.conareme.org.pe/web/Documentos/Admision2026/ESPECIALIADAD%20B.pdf
+   Contenido: Cuadernillo oficial de la Prueba B (Especialidad), 100 preguntas,
+   12 paginas, 274.879 bytes. Fecha del examen segun el documento: 06 de setiembre de 2026.
+
+Nota sobre las claves de respuestas:
+CONAREME no publica una tabla de claves separada para la Prueba A y la Prueba B.
+Los enlaces "PRUEBA A" y "PRUEBA B" de la seccion "Claves de Examen" apuntan a
+estos mismos cuadernillos, en los que la alternativa correcta de cada pregunta
+aparece RESALTADA EN AMARILLO. Es decir, cada PDF es a la vez el cuadernillo de
+preguntas y la clave oficial de respuestas.
+
+La misma seccion de la pagina tambien publica claves por subespecialidad
+(Anatomia Patologica, Anestesiologia, Cirugia General, Pediatria, etc.) que no
+se incluyeron aqui por corresponder a pruebas distintas de la Prueba A/B.
