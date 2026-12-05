@@ -302,7 +302,44 @@ select:focus{outline:none;border-color:var(--gold-deep)}
 .rbtns{display:flex;gap:12px;margin:26px 0 50px;flex-wrap:wrap}
 .rbtns .nbtn{min-width:150px}
 .foot{border-top:1px solid var(--line);padding:22px 0 34px;text-align:center;color:var(--ink-mut);font-size:12px}
-.seg{display:inline-flex;border:1px solid var(--line2);border-radius:9px;overflow:hidden}
+.seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line2);border-radius:9px;overflow:hidden}
+#kindSeg button{flex:1 1 auto}
+
+/* ---- Plan de estudios ---- */
+input[type=date]{width:100%;background:var(--panel2);border:1px solid var(--line2);color:var(--ink);
+  padding:12px 14px;border-radius:9px;font-size:14.5px;font-family:inherit;color-scheme:dark;appearance:none;-webkit-appearance:none;min-height:46px}
+input[type=date]:focus{outline:none;border-color:var(--gold-deep)}
+#planOut{margin-top:4px}
+.plcab{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:16px 0 14px}
+.plcab .pld{font-family:'IBM Plex Mono',monospace;font-size:12px;padding:5px 10px;border-radius:6px;
+  background:rgba(212,175,55,.1);border:1px solid rgba(212,175,55,.25);color:var(--gold-soft)}
+.plfase{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--gold);margin:18px 0 8px;display:flex;align-items:center;gap:10px}
+.plfase .rule{flex:1;height:1px;background:var(--line)}
+.plsem{border:1px solid var(--line);border-radius:11px;padding:14px 16px;margin-bottom:10px;background:rgba(255,255,255,.02)}
+.plsem h4{font-family:'Fraunces',serif;font-size:15px;font-weight:600;margin-bottom:2px}
+.plsem .plf{font-size:11.5px;color:var(--ink-mut);font-family:'IBM Plex Mono',monospace;margin-bottom:9px}
+.plsem ul{margin:0;padding-left:18px;font-size:13.5px;color:var(--ink-dim);line-height:1.6}
+.plsem ul b{color:var(--ink)}
+.plbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.plbtns button{border:1px solid var(--line2);border-radius:8px;padding:7px 12px;font-size:12.5px;font-weight:600;color:var(--gold-soft)}
+.plbtns button:hover{border-color:var(--gold-deep);background:rgba(212,175,55,.08)}
+.plnota{font-size:12.5px;color:var(--ink-mut);line-height:1.55;margin-top:14px}
+
+/* ---- Fuentes confiables ---- */
+.fnt{border:1px solid var(--line);border-radius:11px;margin-bottom:10px;background:rgba(255,255,255,.02);overflow:hidden}
+.fnt summary{list-style:none;cursor:pointer;padding:13px 16px;display:flex;align-items:center;gap:10px;font-weight:600;font-size:14px}
+.fnt summary::-webkit-details-marker{display:none}
+.fnt summary .fico{font-size:16px}
+.fnt summary .fn-n{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--ink-mut);margin-left:auto}
+.fnt summary:hover{background:rgba(255,255,255,.03)}
+.fnt[open] summary{border-bottom:1px solid var(--line)}
+.fnt .fbody{padding:12px 16px 14px}
+.fnt .fgrp{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-mut);font-weight:600;margin:10px 0 6px}
+.fnt .fgrp:first-child{margin-top:0}
+.fnt ul{margin:0;padding-left:18px;font-size:13.5px;color:var(--ink-dim);line-height:1.65}
+.fnt a{color:var(--gold-soft);text-decoration:none;border-bottom:1px dotted rgba(212,175,55,.4)}
+.fnt a:hover{color:var(--gold);border-bottom-style:solid}
 .seg button{padding:9px 16px;font-size:13.5px;font-weight:500;color:var(--ink-dim);transition:all .14s}
 .seg button.on{background:var(--gold);color:#1a1305;font-weight:600}
 .rev-toggle{cursor:pointer}
@@ -803,6 +840,7 @@ details.howto a{color:var(--gold-soft)}
         <div class="seg" id="kindSeg">
           <button data-kind="smart" class="on">&#129504; Inteligente</button>
           <button data-kind="free">Práctica libre</button>
+          <button data-kind="casos">&#129658; Casos clínicos</button>
           <button data-kind="oficial">&#128220; Examen completo</button>
         </div>
         <div class="fhint" id="kindHint">El sistema elige las preguntas: primero lo vencido, luego tus áreas débiles, y 30% nuevas.</div>
@@ -884,12 +922,48 @@ details.howto a{color:var(--gold-soft)}
     <div class="shead"><span class="en">04</span><h2 class="serif">Áreas del banco</h2><span class="rule"></span></div>
     <div class="agrid" id="areaGrid"></div>
 
-    <div class="shead"><span class="en">05</span><h2 class="serif">Logros</h2><span class="rule"></span>
+    <div class="shead"><span class="en">05</span><h2 class="serif">Plan de estudios</h2><span class="rule"></span></div>
+    <div class="panel"><div class="cfg">
+      <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
+        Dime cuándo rindes y armo tu plan semanal hasta el examen: combina el peso real de cada
+        área en el banco, tus especialidades más flojas y la repetición espaciada. Se actualiza
+        cada vez que lo vuelvas a generar.
+      </div>
+      <div class="row2">
+        <div class="field">
+          <label class="flabel" for="planFecha">Fecha del examen</label>
+          <input type="date" id="planFecha">
+        </div>
+        <div class="field">
+          <label class="flabel" for="planHoras">Horas de estudio al día</label>
+          <select id="planHoras">
+            <option value="2">2 horas</option>
+            <option value="4" selected>4 horas</option>
+            <option value="6">6 horas</option>
+            <option value="8">8 horas o más</option>
+          </select>
+        </div>
+      </div>
+      <button class="start" id="planGen">Armar mi plan de estudios &rarr;</button>
+      <div id="planOut"></div>
+    </div></div>
+
+    <div class="shead"><span class="en">06</span><h2 class="serif">Fuentes confiables</h2><span class="rule"></span></div>
+    <div class="panel"><div class="cfg">
+      <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
+        Bibliografía de referencia y portales oficiales para estudiar cada área: los textos que
+        usan las facultades y las guías de los organismos sanitarios. Los enlaces van a los
+        portales oficiales; verifica siempre la edición o norma vigente.
+      </div>
+      <div id="fuentesBox"></div>
+    </div></div>
+
+    <div class="shead"><span class="en">07</span><h2 class="serif">Logros</h2><span class="rule"></span>
       <span class="mono" style="font-size:12px;color:var(--gold-soft)" id="badgeCount">0/12</span>
     </div>
     <div class="badges" id="badgeGrid"></div>
 
-    <div class="shead"><span class="en">06</span><h2 class="serif">Respaldo de tu progreso</h2><span class="rule"></span></div>
+    <div class="shead"><span class="en">08</span><h2 class="serif">Respaldo de tu progreso</h2><span class="rule"></span></div>
     <div class="panel"><div class="aicfg">
       <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
         Tu avance vive en este navegador. Si cambias de equipo, borras datos o usas modo incógnito, se pierde.
@@ -905,7 +979,7 @@ details.howto a{color:var(--gold-soft)}
       <div class="aistat" id="bkStat" style="display:none"><span class="dot2"></span><span id="bkStatTxt"></span></div>
     </div></div>
 
-    <div class="shead"><span class="en">07</span><h2 class="serif">Tu cuenta en la nube</h2><span class="rule"></span></div>
+    <div class="shead"><span class="en">09</span><h2 class="serif">Tu cuenta en la nube</h2><span class="rule"></span></div>
     <div class="panel"><div class="aicfg">
       <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
         Opcional. Si entras con tu cuenta, tu progreso se guarda en Firebase y te sigue
@@ -957,7 +1031,7 @@ details.howto a{color:var(--gold-soft)}
       </details>
     </div></div>
 
-    <div class="shead"><span class="en">08</span><h2 class="serif">Tutor con IA</h2><span class="rule"></span></div>
+    <div class="shead"><span class="en">10</span><h2 class="serif">Tutor con IA</h2><span class="rule"></span></div>
     <div class="panel"><div class="aicfg">
       <div class="field">
         <label class="flabel">Modo de conexión</label>
@@ -1489,19 +1563,26 @@ function pintaOficiales(){
 const KIND_HINT={
   smart:'El sistema elige las preguntas: primero lo vencido, luego tus áreas débiles, y 30% nuevas.',
   free:'Tu eliges área, especialidad, años y orden. No alimenta la agenda de repasos con prioridad.',
+  casos:'Solo historias de pacientes: las viñetas clínicas reales de exámenes pasados, para entrenar el razonamiento diagnóstico.',
   oficial:'El examen entero, en su orden original y con reloj. Las explicaciones salen recién al entregar.'
 };
+/* Una pregunta cuenta como caso clinico si relata a un paciente: viñeta
+   larga con datos de la persona, no un enunciado teorico de una linea. */
+const CASO_RE=/paciente|varon|varón|mujer|gestante|niño|niña|lactante|neonato|recién nacido|recien nacido|adolescente|anciano|adulto mayor|acude|ingresa|es traído|es llevad|consulta por|años de edad|años que|años,|años con|meses de edad|días de nacido/i;
+function esCaso(q){return q.q.length>=110&&CASO_RE.test(q.q);}
 function setKind(k){
   cfg.kind=k;
   document.querySelectorAll('#kindSeg button').forEach(x=>x.classList.toggle('on',x.dataset.kind===k));
   document.getElementById('kindHint').textContent=KIND_HINT[k];
-  document.getElementById('freeBox').style.display=k==='free'?'':'none';
+  /* Los casos clinicos reusan los filtros de la practica libre: area,
+     especialidad y años valen igual, solo cambia el colador de viñetas. */
+  document.getElementById('freeBox').style.display=(k==='free'||k==='casos')?'':'none';
   document.getElementById('oficialBox').style.display=k==='oficial'?'':'none';
   /* En el examen completo no se elige cuantas preguntas ni cuando ves la
      explicacion: son las del examen y salen al final, como en la sala. */
   document.getElementById('cuantasBox').style.display=k==='oficial'?'none':'';
   document.getElementById('startBtn').textContent=
-    k==='oficial'?'Rendir el examen →':'Iniciar simulacro →';
+    k==='oficial'?'Rendir el examen →':k==='casos'?'Iniciar casos clínicos →':'Iniciar simulacro →';
   updateAvail();
 }
 document.querySelectorAll('#kindSeg button').forEach(b=>b.onclick=()=>setKind(b.dataset.kind));
@@ -1521,6 +1602,8 @@ function updateAvail(){
     el.innerHTML=rep
       ? nf(rep)+' de repaso + '+nf(n-rep)+' nuevas'
       : nf(n)+' preguntas nuevas de tus áreas más flojas';
+  }else if(cfg.kind==='casos'){
+    el.textContent=nf(poolFor().filter(esCaso).length)+' casos clínicos';
   }else{
     el.textContent=nf(poolFor().length)+' preguntas';
   }
@@ -2271,7 +2354,8 @@ document.getElementById('startBtn').onclick=()=>{
     if(!pool.length){alert('No quedan preguntas disponibles.');return;}
     startQuiz(pool,true);
   }else{
-    const pool=poolFor();
+    let pool=poolFor();
+    if(cfg.kind==='casos')pool=pool.filter(esCaso);
     if(pool.length<1){alert('No hay preguntas con esa selección. Ajusta los filtros.');return;}
     startQuiz(pool);
   }
@@ -2279,6 +2363,243 @@ document.getElementById('startBtn').onclick=()=>{
 };
 
 function show(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('on'));document.getElementById(id).classList.add('on');}
+
+/* ===================== PLAN DE ESTUDIOS =====================
+   Un plan semanal hasta la fecha del examen. No inventa contenido: ordena
+   las areas por su peso real en el banco y por la precision del estudiante,
+   y reparte fases de cimientos, integracion y recta final. Se guarda la
+   fecha y las horas para regenerarlo al volver. */
+const PLANLS='rm_plan_v1';
+let PLAN={fecha:'',horas:4};
+try{Object.assign(PLAN,JSON.parse(localStorage.getItem(PLANLS))||{});}catch(e){}
+function planGuarda(){try{localStorage.setItem(PLANLS,JSON.stringify(PLAN));}catch(e){}}
+
+function planOrden(){
+  return AREAS.map(a=>{
+    const st=aggAreaStats(a);
+    const peso=(ACOUNT[a]||0)/(TOTAL||1);
+    /* Sin datos suficientes se asume 60%: ni regala el area ni la condena. */
+    const acc=st.seen>=10?st.pct:60;
+    return{a,peso,acc,score:peso*(1.65-acc/100)};
+  }).sort((x,y)=>y.score-x.score);
+}
+function planDebiles(a){
+  const sps=Object.keys(BANK[a]||{});
+  const con=sps.map(sp=>{const s=STATS.bySp[sp];
+    return{sp,seen:s?s.seen:0,acc:s&&s.seen?s.ok/s.seen:null,n:BANK[a][sp].length};});
+  const flojas=con.filter(x=>x.seen>=3&&x.acc!==null).sort((x,y)=>x.acc-y.acc).slice(0,3);
+  if(flojas.length)return flojas.map(x=>x.sp);
+  return con.sort((x,y)=>y.n-x.n).slice(0,3).map(x=>x.sp);
+}
+function planRango(ini,fin){
+  const f=d=>d.toLocaleDateString('es-PE',{day:'numeric',month:'short'});
+  return f(ini)+' – '+f(fin);
+}
+function planArma(avisa){
+  const fv=document.getElementById('planFecha').value;
+  const horas=+document.getElementById('planHoras').value||4;
+  const out=document.getElementById('planOut');
+  if(!fv){if(avisa)out.innerHTML='<div class="plnota">Elige primero la fecha de tu examen.</div>';return;}
+  const[a,m,d]=fv.split('-').map(Number);
+  const examen=new Date(a,m-1,d);
+  const hoy=new Date();hoy.setHours(0,0,0,0);
+  const dias=Math.round((examen-hoy)/DIA);
+  if(dias<1){out.innerHTML='<div class="plnota">Esa fecha ya pasó o es hoy. Elige una fecha futura.</div>';return;}
+  PLAN.fecha=fv;PLAN.horas=horas;planGuarda();
+
+  const semanas=Math.max(1,Math.ceil(dias/7));
+  const porDia=Math.min(150,Math.max(metaDiaria(),horas*15));
+  /* Reparto de fases: cimientos (estudio por area), integracion (simulacros
+     mixtos) y recta final (repaso y descanso). Con poco tiempo se comprime. */
+  const recta=semanas>=2?1:0;
+  const integ=semanas>=6?Math.max(1,Math.round((semanas-recta)*0.3)):(semanas>=3?1:0);
+  const cim=semanas-integ-recta;
+  const orden=planOrden();
+
+  /* Las semanas de cimientos se reparten proporcionales a la necesidad de
+     cada area, con el metodo del mayor resto para que sumen exacto. */
+  let reparto=[];
+  if(cim>0){
+    const tot=orden.reduce((s,x)=>s+x.score,0)||1;
+    const crudos=orden.map(x=>({a:x.a,v:cim*x.score/tot}));
+    reparto=crudos.map(x=>({a:x.a,n:Math.floor(x.v),r:x.v%1}));
+    let falta=cim-reparto.reduce((s,x)=>s+x.n,0);
+    reparto.sort((x,y)=>y.r-x.r);
+    if(reparto.length)for(let i=0;falta>0;i=(i+1)%reparto.length){if(reparto[i].n<cim){reparto[i].n++;falta--;}}
+    reparto=reparto.filter(x=>x.n>0);
+    /* Devuelve el orden por prioridad: lo mas debil primero. */
+    reparto.sort((x,y)=>orden.findIndex(o=>o.a===x.a)-orden.findIndex(o=>o.a===y.a));
+  }
+  const colaAreas=[];
+  for(const r of reparto)for(let i=0;i<r.n;i++)colaAreas.push(r.a);
+
+  let html='<div class="plcab">'+
+    '<span class="pld">\u{1F4C5} '+dias+(dias===1?' día':' días')+' para el examen</span>'+
+    '<span class="pld">\u{1F4DA} '+semanas+(semanas===1?' semana':' semanas')+' de plan</span>'+
+    '<span class="pld">\u{270D} ~'+porDia+' preguntas/día</span></div>';
+
+  let si=0;
+  const semanaCard=(titulo,fechas,cuerpo,botones)=>
+    '<div class="plsem"><h4>'+titulo+'</h4><div class="plf">'+fechas+'</div>'+cuerpo+
+    (botones?'<div class="plbtns">'+botones+'</div>':'')+'</div>';
+  const fechasDe=i=>{
+    const ini=new Date(hoy.getTime()+i*7*DIA);
+    let fin=new Date(ini.getTime()+6*DIA);
+    if(fin>examen)fin=examen;
+    return planRango(ini,fin);
+  };
+
+  if(cim>0){
+    html+='<div class="plfase">Fase 1 · Cimientos por área<span class="rule"></span></div>';
+    for(let i=0;i<cim;i++,si++){
+      const area=colaAreas[i]||orden[i%orden.length].a;
+      const deb=planDebiles(area);
+      const st=aggAreaStats(area);
+      html+=semanaCard('Semana '+(si+1)+' · '+esc(area),fechasDe(si),
+        '<ul>'+
+        '<li>Diario: una sesión <b>Inteligente</b> (primero tus repasos vencidos) hasta llegar a ~<b>'+porDia+'</b> preguntas.</li>'+
+        '<li>3 días: <b>práctica libre de '+esc(area)+'</b>, con foco en '+deb.map(esc).join(', ')+'.</li>'+
+        '<li>1 día: <b>casos clínicos</b> del área, para armar el razonamiento diagnóstico.</li>'+
+        '<li>Fin de semana: revisa tus falladas y estudia la teoría con las <b>fuentes confiables</b> del área (sección 06).</li>'+
+        (st.seen?'<li>Vas <b>'+st.pct+'%</b> de precisión en '+esc(area)+' ('+nf(st.seen)+' respondidas): el plan le dio '+(reparto.find(r=>r.a===area)||{n:1}).n+' semana(s) por eso.</li>':'')+
+        '</ul>',
+        '<button data-plan-practica="'+esc(area)+'">Practicar '+esc(area)+' →</button>'+
+        '<button data-plan-casos="'+esc(area)+'">Casos clínicos →</button>');
+    }
+  }
+  if(integ>0){
+    html+='<div class="plfase">Fase 2 · Integración y simulacros<span class="rule"></span></div>';
+    for(let i=0;i<integ;i++,si++){
+      html+=semanaCard('Semana '+(si+1)+' · Simulacros mixtos',fechasDe(si),
+        '<ul>'+
+        '<li>Diario: sesión <b>Inteligente</b> corta para no dejar vencer repasos.</li>'+
+        '<li>3 días: simulacros mixtos de <b>50–100 preguntas</b> de todas las áreas.</li>'+
+        '<li>1 día: un <b>examen completo oficial</b> cronometrado, en horario parecido al real.</li>'+
+        '<li>Después de cada simulacro, repite tus <b>falladas</b> y anota el porqué de cada error.</li>'+
+        '</ul>',
+        '<button data-plan-kind="smart">Sesión inteligente →</button>'+
+        '<button data-plan-kind="oficial">Examen completo →</button>');
+    }
+  }
+  if(recta>0){
+    html+='<div class="plfase">Fase 3 · Recta final<span class="rule"></span></div>';
+    html+=semanaCard('Semana '+(si+1)+' · Repaso y descanso',fechasDe(si),
+      '<ul>'+
+      '<li>Solo <b>repasos vencidos</b> (sesiones Inteligentes cortas): nada de temas nuevos.</li>'+
+      '<li>Al inicio de la semana, un último <b>examen completo</b> de ensayo; ninguno en los 2 días finales.</li>'+
+      '<li>Últimos 2 días: repaso ligero de apuntes, tus falladas más repetidas y <b>dormir 7–8 horas</b>.</li>'+
+      '<li>La víspera: prepara documentos y ruta al local, cena ligero y acuéstate temprano.</li>'+
+      '</ul>',
+      '<button data-plan-kind="smart">Repasos vencidos →</button>');
+  }
+  html+='<div class="plnota">El plan usa el método con más respaldo en la evidencia: <b>práctica activa con preguntas</b> '+
+    '(testing effect) y <b>repetición espaciada</b>, por encima de releer o subrayar. Regenera el plan cada semana: '+
+    'se reacomoda solo con tu precisión más reciente.</div>';
+  out.innerHTML=html;
+  if(avisa)toast('\u{1F4C5}','Plan de estudios listo');
+}
+document.getElementById('planGen').onclick=()=>planArma(true);
+/* Los botones del plan preconfiguran el simulador y llevan a la seccion. */
+document.getElementById('planOut').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  const irCfg=()=>document.getElementById('kindSeg').closest('.panel')
+    .previousElementSibling.scrollIntoView({behavior:'smooth'});
+  if(b.dataset.planPractica){
+    setKind('free');cfg.area=b.dataset.planPractica;cfg.sp='all';
+    renderAreaChips();renderSpSelect();updateAvail();irCfg();
+  }else if(b.dataset.planCasos){
+    setKind('casos');cfg.area=b.dataset.planCasos;cfg.sp='all';
+    renderAreaChips();renderSpSelect();updateAvail();irCfg();
+  }else if(b.dataset.planKind){
+    setKind(b.dataset.planKind);irCfg();
+  }
+});
+function planInicia(){
+  const f=document.getElementById('planFecha');
+  const hoy=new Date();hoy.setHours(0,0,0,0);
+  f.min=isoMas(isoLocal(),1);
+  if(PLAN.fecha)f.value=PLAN.fecha;
+  if(PLAN.horas)document.getElementById('planHoras').value=String(PLAN.horas);
+  f.onchange=()=>planArma(false);
+  document.getElementById('planHoras').onchange=()=>{if(f.value)planArma(false);};
+  if(PLAN.fecha&&PLAN.fecha>isoLocal())planArma(false);
+  fuentesPinta();
+}
+
+/* ===================== FUENTES CONFIABLES =====================
+   Bibliografia academica de referencia y portales de organismos oficiales.
+   Solo enlaces a portadas institucionales: los documentos cambian de URL,
+   las instituciones no. */
+const FUENTES=[
+ {t:'Para todo el examen',ico:'⭐',gr:[
+   {g:'Oficiales del proceso',it:[
+     '<a href="https://www.conareme.org.pe" target="_blank" rel="noopener">CONAREME</a> — convocatoria, cronograma, temario y resultados oficiales del Residentado.',
+     '<a href="https://www.gob.pe/minsa" target="_blank" rel="noopener">MINSA</a> — normas técnicas de salud y guías de práctica clínica vigentes del Perú.',
+     '<a href="https://bvs.minsa.gob.pe" target="_blank" rel="noopener">BVS MINSA</a> — biblioteca virtual con los documentos normativos en texto completo.']},
+   {g:'Evidencia y consulta',it:[
+     '<a href="https://pubmed.ncbi.nlm.nih.gov" target="_blank" rel="noopener">PubMed</a> — buscador de literatura biomédica (NIH, EE.UU.).',
+     '<a href="https://www.cochranelibrary.com" target="_blank" rel="noopener">Cochrane Library</a> — revisiones sistemáticas, el mayor nivel de evidencia.',
+     '<a href="https://www.who.int/es" target="_blank" rel="noopener">OMS</a> y <a href="https://www.paho.org/es" target="_blank" rel="noopener">OPS</a> — lineamientos internacionales y material técnico en español.',
+     '<a href="https://www.nice.org.uk" target="_blank" rel="noopener">NICE</a> (Reino Unido) — guías clínicas de referencia mundial.']}]},
+ {t:'Clínicas',ico:'\u{1FA7A}',gr:[
+   {g:'Libros de referencia',it:[
+     '<b>Harrison</b>. Principios de Medicina Interna — el texto base de medicina interna.',
+     '<b>Farreras-Rozman</b>. Medicina Interna — referencia clásica en español.',
+     '<b>Manual Washington</b> de Terapéutica Médica — manejo práctico y dosis.']},
+   {g:'Guías y portales',it:[
+     'Guías de práctica clínica del <a href="https://www.gob.pe/minsa" target="_blank" rel="noopener">MINSA</a> y del IETSI (<a href="https://www.essalud.gob.pe" target="_blank" rel="noopener">EsSalud</a>).',
+     '<a href="https://www.cdc.gov" target="_blank" rel="noopener">CDC (EE.UU.)</a> — infectología, vacunas y manejo de brotes.',
+     'Guías por especialidad: ADA (diabetes), GOLD (EPOC), AHA/ACC (cardiología), KDIGO (nefrología) — búscalas siempre en su edición del año en curso.']}]},
+ {t:'Cirugía',ico:'\u{1F52A}',gr:[
+   {g:'Libros de referencia',it:[
+     '<b>Schwartz</b>. Principios de Cirugía — el texto más usado para el examen.',
+     '<b>Sabiston</b>. Tratado de Cirugía — referencia complementaria.',
+     '<b>ATLS</b> (Colegio Americano de Cirujanos) — manejo inicial del trauma, muy preguntado.']},
+   {g:'Guías y portales',it:[
+     'Guías de trauma y emergencias quirúrgicas de la <a href="https://www.facs.org" target="_blank" rel="noopener">ACS</a>.',
+     'Normas MINSA de manejo quirúrgico y listas de verificación de cirugía segura (<a href="https://bvs.minsa.gob.pe" target="_blank" rel="noopener">BVS MINSA</a>, OMS).']}]},
+ {t:'Gineco-Obstetricia',ico:'\u{1F930}',gr:[
+   {g:'Libros de referencia',it:[
+     '<b>Williams</b>. Obstetricia — la referencia obstétrica por excelencia.',
+     '<b>Berek y Novak</b>. Ginecología — texto base de ginecología.']},
+   {g:'Guías y portales',it:[
+     'Normas de salud materna y neonatal del <a href="https://www.gob.pe/minsa" target="_blank" rel="noopener">MINSA</a> (claves rojas, azul y amarilla; ITS; planificación familiar).',
+     '<a href="https://www.acog.org" target="_blank" rel="noopener">ACOG</a> — boletines de práctica de referencia internacional.',
+     '<a href="https://www.who.int/es" target="_blank" rel="noopener">OMS</a> — recomendaciones de atención del embarazo y parto.']}]},
+ {t:'Pediatría',ico:'\u{1F476}',gr:[
+   {g:'Libros de referencia',it:[
+     '<b>Nelson</b>. Tratado de Pediatría — el texto base pediátrico.']},
+   {g:'Guías y portales',it:[
+     'Normas MINSA muy preguntadas: <b>CRED</b>, <b>inmunizaciones</b> (esquema nacional vigente), <b>anemia infantil</b> y desnutrición (<a href="https://bvs.minsa.gob.pe" target="_blank" rel="noopener">BVS MINSA</a>).',
+     '<b>AIEPI</b> (OPS/OMS) — atención integrada de enfermedades prevalentes de la infancia.',
+     '<a href="https://www.aap.org" target="_blank" rel="noopener">AAP</a> — Academia Americana de Pediatría.']}]},
+ {t:'Salud Pública',ico:'\u{1F30E}',gr:[
+   {g:'Fuentes peruanas (las más preguntadas)',it:[
+     '<a href="https://www.dge.gob.pe" target="_blank" rel="noopener">CDC Perú</a> (Centro Nacional de Epidemiología) — vigilancia, definiciones de caso y boletines.',
+     '<a href="https://www.inei.gob.pe" target="_blank" rel="noopener">INEI / ENDES</a> — indicadores demográficos y de salud del país.',
+     '<a href="https://www.gob.pe/ins" target="_blank" rel="noopener">INS</a> — Instituto Nacional de Salud y su revista (RPMESP).',
+     'Normas y programas del <a href="https://www.gob.pe/minsa" target="_blank" rel="noopener">MINSA</a>: aseguramiento (SIS), redes integradas, TBC, VIH, metaxénicas.']},
+   {g:'Internacionales',it:[
+     '<a href="https://www.paho.org/es" target="_blank" rel="noopener">OPS</a> y <a href="https://www.who.int/es" target="_blank" rel="noopener">OMS</a> — epidemiología, RSI y salud internacional.']}]},
+ {t:'Ciencias Básicas',ico:'\u{1F9EC}',gr:[
+   {g:'Libros de referencia',it:[
+     '<b>Guyton y Hall</b>. Tratado de Fisiología Médica.',
+     '<b>Robbins y Cotran</b>. Patología Estructural y Funcional.',
+     '<b>Katzung</b>. Farmacología Básica y Clínica (o <b>Goodman &amp; Gilman</b>).',
+     '<b>Murray</b>. Microbiología Médica.',
+     '<b>Moore</b>. Anatomía con Orientación Clínica.']},
+   {g:'Consulta rápida',it:[
+     '<a href="https://medlineplus.gov/spanish/" target="_blank" rel="noopener">MedlinePlus en español</a> (NIH) — repaso rápido y confiable de conceptos.']}]}
+];
+function fuentesPinta(){
+  const box=document.getElementById('fuentesBox');
+  if(!box||box.childElementCount)return;
+  box.innerHTML=FUENTES.map(f=>
+    '<details class="fnt"><summary><span class="fico">'+f.ico+'</span>'+esc(f.t)+
+    '<span class="fn-n">'+f.gr.reduce((s,g)=>s+g.it.length,0)+' fuentes</span></summary><div class="fbody">'+
+    f.gr.map(g=>'<div class="fgrp">'+esc(g.g)+'</div><ul>'+g.it.map(i=>'<li>'+i+'</li>').join('')+'</ul>').join('')+
+    '</div></details>').join('');
+}
 
 /* ===================== TUTOR IA ===================== */
 const AILS='rm_ai_v1';
@@ -2642,6 +2963,7 @@ function arrancaApp(){
   document.getElementById('totalCount').textContent=nf(TOTAL)+' preguntas verificadas';
   podarDias();renderAreaChips();renderSpSelect();pintaAnios();pintaOficiales();
   renderAreaGrid();renderLifetime();aiPaintCfg();setKind(cfg.kind);resumePinta();
+  planInicia();
   show('home');
 }
 
