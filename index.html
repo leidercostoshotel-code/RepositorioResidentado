@@ -1709,15 +1709,17 @@ function pintaOficiales(){
   /* Simulacros de academia: mismo reloj y entrega, pero no tocan las
      estadisticas del banco oficial. */
   if(Array.isArray(SIMS)&&SIMS.length){
-    const og=document.createElement('optgroup');
-    og.label='Simulacros de academia';
+    /* Un grupo por academia (el nombre trae "Academia · Simulacro N · Parte X"). */
+    const grupos={};
     for(const x of SIMS){
+      const [acad,...resto]=x.nombre.split(' · ');
+      let og=grupos[acad];
+      if(!og){og=grupos[acad]=document.createElement('optgroup');og.label='Simulacros '+acad;s.appendChild(og);}
       const o=document.createElement('option');
       o.value='sim|'+x.id;
-      o.textContent=x.nombre+' · '+x.n+' preguntas';
+      o.textContent=resto.join(' · ')+' · '+x.n+' preguntas';
       og.appendChild(o);
     }
-    s.appendChild(og);
   }
   s.onchange=updateAvail;
   document.getElementById('oficialTime').onchange=updateAvail;
@@ -2064,6 +2066,10 @@ function buildFeedback(q,marcada,correcto,streak,errStreak,xpGanado){
     /* Pregunta generada de una lectura: trae su propia explicacion,
        fundamentada en el texto que el estudiante pego. */
     h+=esc(q.e);
+  }else if(q.area==='Simulacro de academia'){
+    h+=(correcto?'Elegiste <b>'+q.c+'</b>, la clave':'La clave es <b>'+q.c+'</b>')+' que publicó la academia para <b>'+esc(q.sp)+'</b>.'+
+       (correcto?'':' Tu opción <b>'+marcada+'</b> no coincide: repasa el dato del enunciado que la descarta.')+
+       ' Para una explicación detallada, usa el Tutor IA.';
   }else if(correcto){
     h+='Elegiste <b>'+q.c+'</b>, que es la clave oficial de esta pregunta del examen de '+esc(String(q.y||'año no registrado'))+
        ' en <b>'+esc(q.sp)+'</b>. El enunciado apuntaba a este concepto; conservalo como patron de reconocimiento.';
@@ -3125,7 +3131,7 @@ async function simPool(id,meta){
     }
     const LET='ABCDE';
     return d.map((p,i)=>({id:'sim-'+id+'-'+i,n:i+1,y:0,q:p.q,
-      o:p.o.map((t,j)=>[LET[j],t]),c:p.c,
+      o:p.o.map((t,j)=>[LET[j],t]),c:p.c,e:p.e||'',
       area:'Simulacro de academia',sp:meta.nombre}));
   }catch(e){return null;}
 }
