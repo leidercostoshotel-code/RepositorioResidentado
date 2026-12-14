@@ -1,0 +1,389 @@
+// Banco histórico Psiquiatría — solo preguntas con etiqueta
+// de examen oficial RM; origen: compilados QxMedic 2022 (Drive del usuario).
+// Clave extraída de la burbuja marcada del PDF (tools de esta rama).
+
+@ Clínicas / Psiquiatría
+
+# año: 2000
+
+1. La medicación más importante en manejo agudo de los trastornos de ansiedad es…
+A. Fenotiazínicos
+B. Tricíclicos
+C. Sales de litio
+D. Benzodiacepinas
+E. Inhibidores de la monoaminoxidasa
+Rpta: D
+
+2. La esquizofrenia implica cambios patológicos a nivel de…
+A. Lóbulo occipital
+B. Hipotálamo
+C. Sistema reticular
+D. Lóbulo frontal, temporal y ganglios de la base
+E. Cerebelo
+Rpta: D
+
+
+# año: 2002
+
+3. Es efecto adverso de los neurolépticos típicos…
+A. Pérdida de cabello
+B. Aumento de la libido
+C. Hiperreflexia
+D. Acatisia
+E. Hipo
+Rpta: D
+
+4. Un paciente de 25 años llega a la sala de emergencia porque se ha ocasionado un corte profundo en un antebrazo. La familia relata que es tímido, pero nunca tuvo síntomas psiquiátricos. Hace pocas semanas se recluyó en su habitación, muestra falta de concentración desinterés por sus obligaciones habituales, inapetencia, insomnio y cierto desaliño personal, para establecer el diagnóstico debe buscarse en primer lugar...
+A. Presencia de síntomas de un trastorno orgánico cerebral que afecta la memoria.
+B. Historia de consumo de drogas estimulantes.
+C. Antecedentes de estresores psicosociales severos de ocurrencia reciente.
+D. Antecedentes de rasgos histriónicos de la personalidad
+E. Presencia de síntomas de depresión severa o esquizofrenia inicial.
+Rpta: E
+
+5. La obtención de la excitación sexual solamente cuando el individuo imagina o realiza actos inusuales o extravagantes en forma insistente, e involuntariamente repetitiva, es el rasgo fundamental de.
+A. Disfunción sexual
+B. Parafilia
+C. Trastorno de la excitación sexual
+D. Trastorno de la identidad sexual
+E. Trastorno intersexual
+Rpta: B
+
+
+# año: 2004
+
+6. La presencia de convulsiones de tipo generalizado en la abstinencia alcohólica ocurre frecuentemente…
+A. En los dos primeros días
+B. En el segundo mes
+C. Entre tercer y quinto día
+D. Entre el sexto y décimo día
+E. En la segunda quincena
+Rpta: A
+
+
+# año: 2006
+
+7. Paciente de 45 años, con cuadro clínico de 2 años de evolución constante, caracterizado por marcada preocupación por hechos poco probables y no relevantes, intranquilo, tenso, irritable; temblor de manos, insomne. Cuando está muy preocupado tiene palpitaciones, sudoración, boca seca, aumenta su frecuencia de orinar y presenta diarrea. ¿Cuál es su diagnóstico?
+A. Trastorno por ansiedad generalizada
+B. Trastorno depresivo - ansioso
+C. Trastorno límite de la personalidad
+D. Trastorno obsesivo compulsivo
+E. Trastorno por estrés traumático
+Rpta: A
+
+8. ¿Qué entiende por acatisia?
+A. Actitud de acatamiento incondicional de una orden
+B. Necesidad imperiosa de moverse
+C. Grado extremo de la agitación psicomotriz
+D. Tipo de catalepsia
+E. Trastorno de afectividad
+Rpta: B
+
+9. ¿Qué sintomatología ocupa un lugar preeminente en la catatonía?
+A. Despersonalización
+B. Alteraciones psicomotoras
+C. Empobrecimiento afectivo
+D. Ideación delirante
+E. Trastornos sensoperceptivos
+Rpta: B
+
+10. Paciente de 8 años, proveniente de hogar bien constituido, sin antecedentes adversos pre y postnatales, con dificultad en el procesamiento del lenguaje oral y escrito, problemas para el dominio de la lectura y que confunde las instrucciones dadas por el profesor. El diagnóstico probable es...
+A. Espasmofemia
+B. Disfunción cerebral mínima
+C. Dislexia
+D. Rotacismo
+E. Trastorno socio patico del aprendizaje
+Rpta: C
+
+
+# año: 2007
+
+11. ¿Cuál de las siguientes condiciones puede producir alucinosis?
+A. Alcoholismo
+B. Bipolar
+C. Depresión
+D. Epilepsia
+E. Trastorno afectivo
+Rpta: A
+
+12. El antidepresivo con menor efecto sedante es:
+A. Fluoxetina
+B. Amitriptilina
+C. Clomipramina
+D. Doxepina
+E. Trazodona
+Rpta: A
+
+
+# año: 2010
+
+13. ¿Cuál es la principal hipótesis bioquímica que se relaciona con la esquizofrenia?
+A. Disminución de dopamina en la vía mesolímbica
+B. Exceso de GABA
+C. Disminución de Histamina
+D. Exceso de dopamina en la vía mesolímbica
+E. Exceso de noradrenalina
+Rpta: D
+
+
+# año: 2011
+
+14. ¿Cuál es el fármaco de elección en el tratamiento de una crisis de agitación psicomotriz?
+A. Benzodiazepinas
+B. Haloperidol
+C. Fenitoína
+D. Carbamazepina
+E. Litio
+Rpta: B
+
+15. Enfermedad más frecuente que puede llevar al suicidio:
+A. Esquizofrenia
+B. Personalidad limítrofe
+C. Alcoholismo
+D. Las fantasías y las pesadillas
+E. Depresión mayor
+Rpta: E
+
+
+# año: 2012
+
+16. En salud mental una de las consecuencias o efectos en los trabajadores de la salud es el síndrome de estrés postraumático. ¿Cuál es su factor de riesgo?
+A. irradiación
+B. Químico
+C. Biológico
+D. Psicosocial
+E. Ergonómico
+Rpta: E
+
+17. Mujer de 30 años, hace un mes estuvo a punto de asfixiarse por atragantamiento con un pedazo de carne; consulta porque cada vez intenta alimentarse se torna ansiosa, disneica, con palpitaciones, temblores y miedo a morir atragantada. El resto del tiempo está asintomático. Lo descrito corresponde a:
+A. Trastorno de adaptación
+B. Estrés post traumático
+C. Ataque de pánico
+D. Fobia específica
+E. Psicosis
+Rpta: D
+
+18. ¿Cuál de los siguientes antipsicóticos tiene mayor probabilidad de producir toxicidad extrapiramidal grave?
+A. Clozapina
+B. Haloperidol
+C. Olanzapina
+D. Ziprazidona
+E. Aripiprazol
+Rpta: B
+
+19. ¿Cuál es el neurotransmisor que se relaciona con el sueño REM (movimientos oculares rápidos)?
+A. Histamina
+B. Noradrenalina
+C. Serotonina
+D. Dopamina
+E. Acetilcolina
+Rpta: E
+
+
+# año: 2013
+
+20. ¿Cuál es el trastorno más frecuente asociado al suicidio?
+A. Esquizofrenia
+B. Alcoholismo
+C. Pánico
+D. Bipolaridad
+E. Depresión
+Rpta: E
+
+21. En un paciente con trastorno bipolar, con función cardíaca y renal normal. ¿Cuál es el medicamento de elección?
+A. Litio
+B. Valproato
+C. Carbamazepina
+D. Lamotrigina
+E. Oxcarbazepina
+Rpta: A
+
+
+# año: 2014
+
+22. Varón de 35 años evita salir a reuniones por temor a ser rechazado o por síntomas de ansiedad que llegan a ser muy intensos al punto de sentir que le falta aire. ¿Cuál es el trastorno que está más relacionado al caso descrito?
+A. Depresión mayor
+B. Pánico
+C. Ansiedad generalizada
+D. Fobia social
+E. Agorafobia
+Rpta: D
+
+23. Adolescente de 16 años es traído por presentar desde hace dos semanas tristeza, irritabilidad, insomnio, fatiga, ideas suicidas, bajo rendimiento académico y pérdida de peso. ¿Cuál es el diagnóstico más probable?
+A. Depresión mayor
+B. Trastorno obsesivo compulsivo
+C. Trastorno bipolar
+D. Trastorno distímico
+E. Estrés post traumático
+Rpta: A
+
+24. Paciente de 37 años, evaluado en Emergencia por intento de suicidio, cursa con desánimo marcado desde hace varios meses. ¿Cuál es el diagnóstico más probable?
+A. Trastorno de pánico
+B. Personalidad limítrofe
+C. Trastorno bipolar
+D. Trastorno de adaptación
+E. Depresión mayor
+Rpta: E
+
+25. Médico joven, cursa desde hace varios años con desánimo marcado, ansiedad, hipersomnia y aumento de apetito que perturba su rendimiento. ¿Cuál es el diagnóstico más probable?
+A. Bipolar II
+B. Distimia
+C. Bipolar I
+D. Ansiedad generalizada
+E. Depresión mayor
+Rpta: B
+
+
+# año: 2015
+
+26. El neurotransmisor del sistema mesolímbico involucrado en las conductas de recompensas y adicción es:
+A. Dopamina
+B. Serotonina
+C. Acetilcolina
+D. Glutamato
+E. Adrenalina
+Rpta: A
+
+27. En la adicción y la esquizofrenia, la disfunción de la vía dopaminérgica involucrada es:
+A. Nigroestriada
+B. Mesolímbica
+C. Mesocortical
+D. Talamocortical
+E. Tuberoinfundibular
+Rpta: B
+
+28. Mujer de 45 años, con falta de apetito, pérdida de peso, cansancio y fatiga desde hace dos meses. Actualmente no puede concentrarse y ha perdido interés por la vida. Además, se torna irritable, tiende al pesimismo, presenta insomnio y se queja de molestias digestivas. Todo ello se agravó por la pérdida del trabajo y retrasos en el pago al banco. ¿Cuál es el diagnóstico más probable?
+A. Depresión
+B. Ansiedad
+C. Demencia vascular
+D. Psicosis
+E. Paranoia
+Rpta: A
+
+
+# año: 2016
+
+29. Mujer de 35 años, constantemente preocupada por la enfermedad de su madre, se muestra intranquila, nerviosa y sufre de insomnio, en la última semana se levanta varias veces durante la noche. Se siente triste y evita las reuniones sociales. ¿Cuál es el diagnóstico más probable?
+A. Trastorno obsesivo
+B. Trastorno fóbico
+C. Estrés traumático
+D. Ansiedad generalizada
+E. Trastorno bipolar
+Rpta: D
+
+30. Varón de 40 años con historia personal donde prima la búsqueda de su propia satisfacción a costa del sufrimiento de los demás, sin capacidad de cambio ni culpa a pesar de las consecuencias. ¿Qué trastorno de personalidad presenta?
+A. Antisocial
+B. Limítrofe
+C. Obsesivo
+D. Paranoide
+E. Esquizoide
+Rpta: A
+
+
+# año: 2017
+
+31. 26. Mujer de 24 años que es traída por sus familiares porque en forma brusca presenta taquicardia, dificultad para respirar, sudoración, opresión precordial “como si me fuera morir”. Antecedente: 2 episodios similares de 30 a 50 min. de duración. TSH, T4, enzimas cardiacas, perfil hemático y lipídico normales. ¿Cuál es el diagnóstico probable?
+A. Trastorno depresivo recurrente
+B. Trastorno esquizoafectivo
+C. Episodio maniaco
+D. Trastorno de pánico
+E. Reacción al estrés grave
+Rpta: D
+
+32. Mujer de 20 años, tímida desde la niñez, presenta serios problemas de interrelación; últimamente se siente atraída por un compañero de aula, pero como se considera torpe y poco atractiva, tiene vergüenza por lo que prefiere no contestarle cada vez que le habla. ¿Qué trastorno de personalidad presenta?
+A. Evitativa
+B. Paranoide
+C. Esquizoide
+D. Antisocial
+E. Dependiente
+Rpta: A
+
+
+# año: 2018
+
+33. Adolescente en abandono, traído a emergencia con compromiso del sensorio. Examen: aliento alcohólico, al llamado responde incoherencias. TAC cerebral normal. Al día siguiente confuso, inquieto, diaforético, taquicárdico, con tremores, refiere que ve insectos en la pared. ¿Cuál es el diagnóstico probable?
+A. Abstinencia alcohólica
+B. Intoxicación aguda
+C. Abuso de alcohol
+D. Encefalopatía hepática
+E. Demencia de Korsakoff
+Rpta: A
+
+34. Varón de 48 años, desde hace un mes presenta cambios de carácter, irritabilidad y dificultad para realizar actividades en el trabajo, que se acentúan durante las mañanas. Esposa refiere que está más callado, demuestra poco interés por las actividades del hogar, con melancolía, adinamia y pérdida de peso. ¿Cuál es el diagnóstico más probable?
+A. Depresión mayor
+B. Obsesivo compulsivo
+C. Fobia social
+D. Trastorno distímico
+E. Ansiedad generalizada
+Rpta: A
+
+35. ¿Qué caracteriza al síndrome depresivo en adolescentes?
+A. Irritabilidad
+B. Insomnio
+C. Hiperfagia
+D. Verborrea
+E. Alucinaciones
+Rpta: A
+
+
+# año: 2019
+
+36. ¿Cuál es la concentración sanguínea de alcohol expresado en g/100 ml para definir una intoxicación alcohólica aguda?
+A. 0.06
+B. 0.08
+C. 0.05
+D. 0.07
+E. 0.04
+Rpta: B
+
+37. Varón de 38 que estuvo tomando licor todo el día, es llevado a emergencia donde después de instaurarle las medidas generales se le toma un dosaje sanguíneo de alcohol, encontrándose un valor de 0.20 g/100ml. ¿Cuál es el efecto habitual que se encuentra con este valor?
+A. Coma leve
+B. Disminución de funciones cognitivas
+C. Depresión de signos vitales
+D. Incoordinación motriz
+E. Inhibiciones reducidas
+Rpta: D
+
+38. Paciente de 15 años, desde hace 30 días presenta irritabilidad, pérdida de interés en actividades, sensación de inutilidad, alteración de sueño y pensamientos suicidas. ¿Cuál es el diagnóstico probable?
+A. Distimia
+B. Depresión mayor
+C. Ansiedad
+D. Autismo
+E. Trastorno bipolar
+Rpta: B
+
+39. Abogado de 45 años, consulta por presentar hace 2 meses, tristeza, apatía, pérdida de interés por su trabajo y sus familiares, "prefiere estar solo", Constantemente se muestra irritable, con incapacidad para concentrarse. Además, hiporexia, Pérdida de peso e insomnio de segunda mitad. ¿Cuál es el trastorno más probable?
+A. Estrés laboral
+B. Ansiedad generalizada
+C. Obsesivo- compulsivo
+D. Depresión mayor
+E. Orgánico cerebral
+Rpta: D
+
+40. ¿Por qué se caracterizan los problemas de violencia en la pareja?
+A. Extrovertido
+B. Hijos adolescentes
+C. Satisfacción laboral
+D. Comunicaciones negativas
+E. Expectativas reales
+Rpta: D
+
+
+# año: 2020
+
+41. Mujer de 52 años, acude a urgencias con una parálisis bilateral de las extremidades superiores, que se había instaurado de manera brusca dos horas antes; en la entrevista se muestra risueña y verbaliza no entender por qué sus familiares están tan preocupados. La familia refiere que el día anterior su hijo había sido detenido por la policía, por tráfico de drogas y todavía no había podido contactar con él. ¿Cuál es el diagnóstico más probable?
+A. Trastorno facticio
+B. Trastorno delirante
+C. Trastorno depresivo
+D. Hipocondriasis
+E. Trastorno conversivo
+Rpta: E
+
+42. ¿Cuál es el neurotransmisor involucrado en los trastornos del ánimo?
+A. Glutamato
+B. Acetilcolina
+C. Serotonina
+D. Glicina
+E. Dopamina
+Rpta: C
+

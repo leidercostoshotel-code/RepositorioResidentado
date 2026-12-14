@@ -1,0 +1,1105 @@
+// Banco histórico Endocrinología — solo preguntas con etiqueta
+// de examen oficial RM; origen: compilados QxMedic 2022 (Drive del usuario).
+// Clave extraída de la burbuja marcada del PDF (tools de esta rama).
+
+@ Clínicas / Endocrinología
+
+# año: 2000
+
+1. ¿Cuál es la alteración principal de la enfermedad de Cushing?
+A. Ausencia de tumor hipofisiario
+B. Mineralocorticoides bajos
+C. ACTH elevado
+D. Hipopigmentación de la piel
+E. Respuesta normal al stress
+Rpta: C
+
+2. El beri-beri es producto por carencia de…
+A. Niacina
+B. Tiamina
+C. Piridoxina
+D. Riboflavina
+E. Ácido ascórbico
+Rpta: B
+
+3. Anemia refractaria, osteoporosis, neutropenia, hipopigmentación, retardo de edad ósea, pseudoparálisis y ataxia son efectos de la carencia de…
+A. Hierro
+B. Cromo
+C. Zinc
+D. Cobre
+E. Yodo
+Rpta: D
+
+
+# año: 2001
+
+4. ¿A partir de cual semana de la gestación, las células tiroideas son capaces de concentrar yodo?
+A. 12 semanas
+B. 02 semanas
+C. 05 semanas
+D. 24 semanas
+E. 36 semanas
+Rpta: A
+
+5. ¿Cuál es el más importante factor inhibidor de prolactina?
+A. Dopamina
+B. Opioides
+C. Sueño
+D. Estrógeno
+E. Ejercicios
+Rpta: A
+
+6. Uno de los siguientes signos no es característico en la enfermedad de Graves Basedow…
+A. Hipertiroidismo
+B. Mixedema pretibial
+C. Macroglosia
+D. Exoftalmos
+E. Bocio difuso
+Rpta: C
+
+7. El cáncer de tiroides más frecuente es…
+A. Papilar
+B. Linfomatoso
+C. Medular
+D. Folicular
+E. Anaplásico
+Rpta: A
+
+8. En el aceite de pescado predomina…
+A. Ácido oleico
+B. Ácido araquidónico (aa)
+C. Ácido esteárico
+D. Ácido palmítico
+E. Ácido eicosapentaenoico (EPA)
+Rpta: E
+
+9. Mujer de 68 años de edad en estado de coma, al examen: PA 90/50 mm hg. Urea: 56 mg%; creatinina: 2.5 mg%; glucosa: 1.150 mg%; Na: 137 meq/L; bicarbonato: 23 meq/L; pH: 7.39, volumen urinario de 24 hora: 450 cc, el diagnóstico más probable es…
+A. Coma urémico
+B. Coma por hiponatremia
+C. Coma por cetoacidosis diabética
+D. Coma hiperosmolar no Cetoacidótico
+E. Coma por acidosis láctica
+Rpta: D
+
+10. Paciente de 15 años de edad, con náuseas, vómitos, boca seca y somnolencia, presión arterial: 60/40 mg/dl, IMC 17Kg/m2, glicemia 450mg/dl; pH: 7.15; HCO3. 12meq/L. La terapia indicada comprende fluidos más…
+A. Insulina cristalina por vía intramuscular
+B. Insulina cristalina en bolos
+C. Insulina cristalina por vía subcutánea
+D. Insulina intermedia por vía subcutánea
+E. Insulina cristalina en infusión
+Rpta: E
+
+11. Para la síntesis de colágeno es necesaria la presencia de…
+A. Ácido pantoténico
+B. Vitamina E
+C. Vitamina C
+D. Biotina
+E. Ácido fólico
+Rpta: C
+
+12. El Síndrome de Wernicke-Korsakoff se produce en alcohólicos por deficiencia de…
+A. Riboflavina
+B. Piridoxina
+C. Tiamina
+D. Niacina
+E. Ácido pantoténico
+Rpta: C
+
+
+# año: 2002
+
+13. La prolactina es una hormona…
+A. Esteroidea
+B. Lipoproteica
+C. Polipeptídica
+D. Glucoproteica
+E. Del grupo de las catecolaminas
+Rpta: C
+
+14. Mujer de 26 años de edad, gestante de 28 semanas, con diagnóstico de hipertiroidismo por enfermedad de Graves-Basedow. El tratamiento de elección es:
+A. Ácido yopanoico
+B. Propiltiouracilo - Metamizol
+C. Yodo radioactivo
+D. Metamizol
+E. Tiroidectomía
+Rpta: B
+
+15. Paciente de 44 años de edad con antecedentes de tiroidectomía, que acude por depresión, convulsiones, espasmos musculo esqueléticos, calambres musculares y parestesias en manos y pies. En el examen clínico se evidencia papiledema, cataratas inmaduras bilaterales, signo de Chvostek, signo de trousseau y arritmia cardíaca. El tratamiento indicado es...
+A. Calcio y relajantes musculares
+B. Calcio e hidrocortisona
+C. Restricción de calcio y mayor ingesta de líquidos
+D. Calcio y suplementos de vitamina D
+E. Espironolactona y Vitamina D
+Rpta: D
+
+16. ¿Cuál es la mayor reserva de energía (en Kilocalorías) que existe en el cuerpo humano?
+A. Triglicéridos
+B. Glucógeno hepático
+C. Glucosa sanguínea
+D. Proteína muscular
+E. Glucógeno muscular
+Rpta: A
+
+17. La leptina se sintetiza en el:
+A. Intestino delgado
+B. Hígado
+C. Hipotálamo
+D. Tejido adiposo
+E. Páncreas
+Rpta: D
+
+18. En los niños pequeños, el signo clínico de mayor valor diagnóstico de la deficiencia de vitamina "A" es:
+A. Conjuntivitis
+B. Ceguera nocturna
+C. Dermatitis
+D. Xeroftalmia
+E. Mancha de Bitot
+Rpta: E
+
+
+# año: 2003
+
+19. ¿Cuáles de las siguientes hormonas secreta la hipófisis anterior? 1. FSH. 2. ACTH. 3. Arginina- vasopresina. 4. Oxitocina. 5. Prolactina.
+A. 1, 2 y 5
+B. 2, 3 y 5
+C. 2,3 y 4
+D. 3, 4 y 5
+E. 2, 4 y 5
+Rpta: A
+
+20. Es función de la Vitamina E:
+A. Antioxidante
+B. Cicatrización de las heridas
+C. Síntesis del colágeno
+D. Síntesis de algunos factores de la coagulación
+E. Regulación sanguínea de los niveles de Ca y P.
+Rpta: A
+
+21. El beriberi es una enfermedad producida por deficiencia de:
+A. Piridoxina
+B. Folacina
+C. Riboflavina
+D. Niacina
+E. Tiamina
+Rpta: E
+
+22. Retardo en el crecimiento, anemia, ferropénica, hepatoesplenomegalia, hiperpigmentación, hipogonadismo, acrodermatitis enteropática, inmunodepresión y mala cicatrización de heridas son características de déficit de:
+A. Selenio
+B. Zinc
+C. Hierro
+D. Fósforo
+E. Cobre
+Rpta: B
+
+
+# año: 2004
+
+23. Mujer de 34 años acude a emergencia, soporosa, sudorosa con fiebre de 40ºC. Frecuencia cardiaca, 180 por minuto, arritmia completa. TA: 160/70, tiroides: aumento difuso de volumen. Facies rubicunda, piel caliente. Estuvo medicándose con METIMAZOL 30 mg/día, pero lo suspendió hace 72 horas. Se extrae sangre para dosaje de T3, T4, TSH y se inicia terapia inmediatamente con...
+A. Antitiroideos, dexametasona
+B. Digoxina, yodo radioactivo
+C. Antitiroideos, digoxina, betabloqueantes.
+D. Antitiroideos, betabloqueantes, yodo, dexametasona, cloruro de sodio 0.9%.
+E. Antitiroideos, betabloqueantes, yodo radioactivo
+Rpta: D
+
+24. Varón de 58 años, acude a emergencia por vómitos, dolor abdominal, diarreas (3 diarias). Historia previa de pérdida de peso de 10 kilos en tres meses, fatiga marcada, episodios de lipotimia. Al examen. Somnolencia, TA. 80/50, pulso: 120 por minuto, manchas de tipo vitíligo en manos y labios. Análisis: Hemoglobina: 8 g%, leucocitos: 14,000 uL; glicemia: 50 mg%, creatinina: 2,5 mg%, urea: 60 mg%, Na: 112 mEq/L; K: 6mEq/L; Cl: 108 mEq/L; bicarbonato: 12 mEq/L; Na urinario: 60mEq/L. ¿Cuál de las siguientes es su posibilidad diagnóstica?
+A. Hiponatremia dilucional por insuficiencia renal
+B. Hiponatremia con hipovolemia por pérdidas digestivas
+C. Insuficiencia suprarrenal
+D. Hiponatremia por secreción inapropiada de hormona antidiurética
+E. Hiperpotasemia por necrosis tubular aguda
+Rpta: C
+
+25. La dieta normal de un adulto contiene poca cantidad de ácidos grasos de cadena…
+A. Corta
+B. Media
+C. Media y larga
+D. Media y corta
+E. Larga
+Rpta: D
+
+26. ¿Qué porcentaje del gasto de energía total se consume en reposo?
+A. 30%
+B. 40%
+C. 50%
+D. 60%
+E. 20%
+Rpta: D
+
+27. Entre las funciones de la vitamina C se encuentra la:
+A. Síntesis de algunos factores de la coagulación
+B. Biosíntesis del colesterol
+C. Síntesis de homocisteína
+D. Síntesis de colágeno
+E. Biosíntesis de ácidos grasos
+Rpta: D
+
+28. El beriberi tipo húmedo cursa con…
+A. Edema
+B. Rinorrea
+C. Polaquiuria
+D. Lesiones dérmicas con exudado
+E. Incremento de la transpiración
+Rpta: A
+
+
+# año: 2005
+
+29. Cuando se produce lesión hipotalámica hipofisaria, ¿Cuál es la hormona hipofisaria que aumenta?
+A. GnRH
+B. TSH
+C. Prolactina
+D. GH
+E. FSH, LH
+Rpta: C
+
+30. De las siguientes opciones. ¿Cuáles son causa de Hiperprolactinemia? 1) Hipotiroidismo secundario, 2) Insuficiencia renal crónica, 3) Hipotiroidismo primario, 4) Embarazo, 5) Cirrosis, 6) Fármacos agonistas de dopamina.
+A. 2, 3, 4, 5
+B. 1, 3, 4, 5
+C. 1, 2, 3, 4
+D. 1, 2, 4, 6
+E. 2, 3, 4, 6
+Rpta: A
+
+31. De las siguientes condiciones clínicas. ¿Cuáles corresponden a Hiperprolactinemia primaria? (1) Hipotiroidismo primario. (2) Insuficiencia suprarrenal. (3) Ingesta de psicofármacos. (4) Sección funcional del tallo hipofisiario. (5) Ingesta de anticonceptivos orales. (6) Prolactinoma secretor do PRL TSH.
+A. 4, 6
+B. 1, 4
+C. 1, 5
+D. 2, 6
+E. 2, 3
+Rpta: A
+
+32. Es un fármaco antagonista de dopamina que inhibe la secreción de prolactina:
+A. Somatostatina
+B. Gonadorelina
+C. Menotropina
+D. Cabergolina
+E. Leiscoprolida
+Rpta: D
+
+
+# año: 2006
+
+33. Varón de 56 años, que presenta pérdida de peso de 6 kg en el último año, cambios de la voz, incremento de volumen de la glándula tiroides a predominio derecho. No adenomegalias y pruebas de función tiroidea normales. En el preoperatorio. ¿Qué examen complementario de tiroides solicitaría?
+A. Ultrasonografía con biopsia
+B. Aspiración con trocar
+C. Gammagrafía
+D. Resonancia magnética
+E. Tomografía
+Rpta: A
+
+34. Varón de 42 años conducido a Emergencia por dolor abdominal, despeños diarreicos y mareos. Desde hace 4 meses presenta debilidad, laxitud, a veces desvanecimiento y episodios de oliguria. Ha perdido 10 Kg de peso. Al examen: frialdad de piel, vitíligo en labios y manos. PA: 80/60 mmHg. Pulso: 110x', T: 38x', Hb: 7g%. Leucocitos 14.000, eosinófilos: 10%, linfocitos 40% Na: 118 mEq/L. Cl. 110mEq/L. K: 6 mEq/L HCO3: 14 mEq/L Ca: 107 mg%. Glicemia: 45 mg/dL. Creatinina: 3mg/dL. Sodio urinario: 60 mEq/L. ¿Cuál es su posibilidad diagnóstica?
+A. Necrosis tubular aguda
+B. Déficit de la enzima 11-hidroxilasa
+C. Gastroenteritis aguda
+D. Insuficiencia suprarrenal
+E. Secreción inapropiada de hormona antidiurética
+Rpta: D
+
+35. En el tratamiento de la diabetes mellitus tipo 2 con METFORMINA, se espera encontrar…
+A. Incremento de la absorción de glucosa intestinal
+B. Mejora de las condiciones clínicas del paciente con nefropatía
+C. Asociación frecuente con acidosis láctica
+D. Disminución de la gluconeogénesis hepática
+E. Liberación de insulina a partir del páncreas
+Rpta: D
+
+36. Mujer de 56 años, obesa, hipertensa, con síndrome metabólico. Recibe terapia estrogénica, Betabloqueadores y tratamiento combinado de fibratos y estatinas. Consulta por mialgias, por lo que usted debería solicitar preferentemente el dosaje de:
+A. Calcio sérico y calcio urinario
+B. Sodio y potasio
+C. Ácido fólico y Vitamina B12
+D. Creatinfosfoquinasa
+E. Glucosa, urea y creatinina
+Rpta: D
+
+37. La pelagra es una enfermedad producida por el déficit de:
+A. Niacina
+B. Biotina
+C. Piridoxina
+D. Riboflavina
+E. Vitamina C
+Rpta: A
+
+
+# año: 2007
+
+38. ¿Cuáles de las siguientes alteraciones están generalmente presentes en una crisis adrenal aguda? I Depresión sensorio II Hiperkalemia III Hipoglicemia IV Hiperglicemia V Hipokalemia
+A. II, III, IV
+B. I, III, V
+C. I, IV, V
+D. I, II, III
+E. II, III, V
+Rpta: D
+
+39. ¿Cuál de las siguientes características NO corresponde a la hiperplasia suprarrenal congénita?
+A. Virilización de genitales externos
+B. Deficiencia de 11 hidroxilasa
+C. Deficiencia de 21 hidroxilasa
+D. Precocidad sexual
+E. Incremento de deshidrogenasa de los 3-beta hidroxiesteroides
+Rpta: E
+
+40. ¿Después de cuántas horas de ayuno se debe medir el índice metabólico basal?
+A. Cuatro
+B. Doce
+C. Seis
+D. Ocho
+E. Diez
+Rpta: B
+
+41. ¿Cuál de las siguientes condiciones cursa con brecha iónica (anión GAP) elevada?
+A. Cetoacidosis diabética
+B. Ureterosigmoidostomía
+C. Administración de cloruro de amonio
+D. Diarrea
+E. Insuficiencia respiratoria
+Rpta: A
+
+42. ¿Cuál de las siguientes vitaminas se comporta como hormona esteroidea?
+A. E
+B. A
+C. B5
+D. D
+E. K
+Rpta: D
+
+
+# año: 2009
+
+43. ¿A qué se denomina segundo mensajero hormonal?
+A. Intermediarios de las respuestas intracelulares exclusivamente frente hormonas
+B. Intermediarios de las respuestas extracelulares frente hormonas y neurotransmisores diferentes
+C. Intermediarios de las respuestas intracelulares frente hormonas y neurotransmisores diferentes
+D. Intermediarios de las respuestas intracelulares exclusivamente frente neurotransmisores diferentes
+E. Intermediarios de las respuestas intracelulares exclusivamente frente neurotransmisores idénticos
+Rpta: C
+
+44. La secreción de insulina por el páncreas se realiza en forma…
+A. En picos
+B. En valle
+C. Bimodal
+D. Trimodal
+E. Progresiva
+Rpta: C
+
+45. ¿Qué hormonas se producen en el hipotálamo?
+A. TRH y PRL
+B. PRL y ADH
+C. Oxitocina y TSH
+D. Oxitocina y vasopresina
+E. TSH y TRH
+Rpta: D
+
+46. ¿Cuál es el parámetro que permite predecir la aparición de una crisis de hipertiroidismo durante el acto operatorio?
+A. Temperatura corporal
+B. Frecuencia cardíaca
+C. Frecuencia respiratoria
+D. Presión arterial
+E. Diámetro pupilar
+Rpta: D
+
+47. Mujer de 27 años, quien desde hace 4 meses presenta pérdida ponderal, irritabilidad, insomnio, bocio difuso estadio III, blando no doloroso y exoftalmos bilateral. ¿Cuál es el diagnóstico más probable?
+A. Cáncer de paratiroides
+B. SIDA
+C. Cáncer de mama
+D. Cáncer de tiroides
+E. Enfermedad de Graves-Basedow
+Rpta: E
+
+48. Paciente con diagnóstico de Enfermedad de Graves Basedow hace un año que no responde con antitiroideos. ¿Qué medida o acción se debe tomar?
+A. Aumentar dosis de antitiroideos
+B. Manejo expectante
+C. Administrar Yodo radioactivo
+D. Ablación glandular por radioterapia
+E. Ablación glandular quirúrgica
+Rpta: C
+
+49. El diagnóstico de la diabetes mellitus se puede realizar cuando…
+A. Glucosa mayor a 126 mg/dL en ayunas
+B. Glucosa mayor a 200 mg/dL
+C. Dosaje de insulina
+D. Prueba de intolerancia a la glucosa >126mg/dl
+E. Prueba de sobrecarga de glucosa >140mg/dl
+Rpta: A
+
+50. La reacción adversa a Medicamentos (RAM) típica del uso de Glibenclamida es:
+A. Hipertricosis
+B. Hiperglicemia
+C. Hipoglicemia
+D. Hiperplasia gingival
+E. Alopecia
+Rpta: C
+
+51. Paciente varón de 53 años, con diagnóstico de Diabetes Mellitus Tipo 2, en tratamiento con Glibenclamida, presenta hace 2 días mareos y debilidad, malestar general, sudoración y actualmente sensorio alterado. Al examen físico se encuentra pálido. ¿Cuál es el probable diagnóstico?
+A. Ataque de ansiedad
+B. Ataque isquémico transitorio
+C. Meningitis bacteriana
+D. Cetoacidosis
+E. Hipoglucemia
+Rpta: E
+
+52. Un paciente acude a consulta con los siguientes resultados de sus exámenes de laboratorio: colesterol total 250, colesterol - HDL 53, triglicéridos 215. De acuerdo con la fórmula de Friedewald, ¿cuál es su colesterol - LDL?
+A. 154 mg/dL
+B. 100 mg/dL
+C. 127 mg/dL
+D. 195 mg/dL
+E. 250 mg/dL
+Rpta: A
+
+53. El fármaco de elección para la hipertrigliceridemia masiva (1000 mg/dL) es…
+A. Gemfibrozilo
+B. Atorvastatina
+C. Rosuvastatina
+D. Simvastatina
+E. Aspirina
+Rpta: A
+
+
+# año: 2010
+
+54. ¿Cuál de estos fármacos, pueden inducir tiroiditis?
+A. Amoxicilina
+B. Paracetamol
+C. Furosemida
+D. Amiodarona
+E. Captopril
+Rpta: D
+
+55. Mujer de 50 años, que presenta un aumento progresivo en el volumen de la glándula tiroides, exoftalmos, nódulo tiroideo en aumento, de volumen difuso, liso. TSH indetectable, T3 y T4 elevadas. ¿Cuál es el diagnóstico más probable?
+A. Enfermedad de Graves-Basedow
+B. Tormenta tiroidea
+C. Tiroiditis de Hashimoto
+D. Hipotiroidismo
+E. Bocio endémico
+Rpta: A
+
+56. La insuficiencia suprarrenal crónica también es llamada:
+A. Síndrome de Addison
+B. Síndrome de Cushing
+C. Enfermedad de Cushing
+D. Síndrome de Bartter
+E. Síndrome de Little
+Rpta: A
+
+57. Paciente de 55 años, con presión arterial de 145/95mmHg, con IMC de 35 y glicemia de 220 mg/dL después de tolerancia oral de glucosa con 75g. ¿Cuál es el diagnóstico más probable?
+A. Obesidad
+B. Síndrome metabólico
+C. HTA
+D. Diabetes mellitus
+E. Síndrome de Cushing
+Rpta: B
+
+58. ¿Cuál es la hormona que se encuentra disminuida en la Cetoacidosis diabética?
+A. Glucosa
+B. Amilasa
+C. Colagenasa
+D. Insulina
+E. Lipasa
+Rpta: D
+
+59. ¿Qué déficit de vitamina produce el síndrome de Wernicke?
+A. Vitamina B12
+B. Vitamina K
+C. Ácido fólico
+D. Vitamina B6
+E. Vitamina B1
+Rpta: E
+
+
+# año: 2011
+
+60. Paciente mujer de 34 años sin hijos que lleva más de 5 años intentando salir embarazada, refiere oligomenorrea, y secreción de leche por pezones que mancha la ropa. En los exámenes de laboratorio usted encuentra valores elevados de prolactina sérica. Sospechando usted que la causa sea una prolactinoma, indica una TAC. ¿Cuál es la localización anatómica más frecuente donde piensa hallar la lesión tumoral?
+A. La silla turca
+B. Glándula Pineal
+C. Hipófisis
+D. Tallo hipofisiario
+E. Hipotálamo
+Rpta: A
+
+61. Mujer joven que al examen clínico tiene diagnóstico probable de hipotiroidismo. ¿Qué examen de laboratorio se debe solicitar para confirmar el diagnóstico?
+A. T3 y T4 libre
+B. Anticuerpos antitiroideos
+C. TSH y T4 libre
+D. Antitiroglobulina
+E. T3
+Rpta: C
+
+62. Los signos de Trousseau y Chvostek corresponden a:
+A. Hipocalcemia
+B. Hipoparatiroidismo
+C. Hiperparatiroidismo
+D. Hipotiroidismo
+E. Hipertiroidismo
+Rpta: A
+
+63. ¿Cuál de las siguientes características clínicas de un paciente con Cushing es la INCORRECTA?
+A. Estrías rojo vinosas
+B. Amenorrea
+C. Hipertelorismo
+D. Falta de libido
+E. Acné
+Rpta: C
+
+64. Paciente mujer 48 años, obesa, con acantosis nigricans, programada para colecistectomía, en exámenes preoperatorios sale glicemia 154 mg/dl, siguiente medida o prueba a realizar:
+A. Repetir glicemia basal
+B. Test de tolerancia a la glucosa
+C. Dosaje de Hemoglobina glicosilada
+D. Insulina sérica en ayunas
+E. Glicemia en ayunas y 2 horas postprandial
+Rpta: A
+
+65. Paciente varón de 45 años con DM tipo I. Acude por cefalea, somnolencia, náuseas y vómitos persistentes. Al examen físico, despierto, pálido y mucosa oral seca; PA 140/70, FC: 100; FR: 28; extremidades inferiores con fóvea++; Hb 10, pH: 7.24; Hcto: 44%; K: 2.9, Na: 139; HCO3 15. Glucosa 280. ¿Cuál es el diagnóstico?
+A. Insuficiente Renal Agudo
+B. Estado Hiperosmolar
+C. Pielonefritis crónica
+D. Cetoacidosis por ayuno
+E. Cetoacidosis Diabética
+Rpta: E
+
+66. ¿En quiénes se recomienda el uso de ESTATINAS como prevención primaria para evitar o prevenir problemas cardiovasculares?
+A. Obeso con hipertensión arterial
+B. Diabético con problemas cardíacos
+C. Diabético sin problemas cardíacos
+D. Post menopausia con hipercolesterolemia
+E. Obeso con HDL disminuido
+Rpta: A
+
+
+# año: 2012
+
+67. ¿Cuáles son las características clínicas del síndrome de Cushing?
+A. Atrofia muscular y palidez
+B. Debilidad muscular distal y estrías en la piel
+C. Obesidad central o centrípeta y plétora facial
+D. Estrías cutáneas violáceas e hipotensión arterial
+E. Hirsutismo y palidez generalizada
+Rpta: C
+
+68. Mujer de 40 años que presenta astenia, debilidad, náuseas y vómitos desde hace un mes. Al examen: hipotensión y coloración oscura de la piel. El examen de laboratorio muestra hiponatremia. ¿Cuál es el diagnóstico más probable?
+A. Enfermedad de Addison
+B. Hipotiroidismo
+C. Insuficiencia renal crónica
+D. Cirrosis hepática
+E. Insuficiencia cardiaca
+Rpta: A
+
+69. ¿Cuál de las siguientes manifestaciones corresponde a un episodio de hipoglicemia aguda?
+A. Confusión que progresa al coma
+B. Hipotensión arterial severa
+C. Bradicardia
+D. Sudoración seguida de fiebre
+E. Rubicundez facial
+Rpta: A
+
+70. Varón obeso de 57 años, con polidipsia y poliuria en primera consulta. ¿Cuál es el examen laboratorio más apropiado?
+A. Test de tolerancia a glucosa
+B. Osmolaridad urinaria
+C. Hemoglobina glicosilada
+D. Glucosa en ayunas
+E. Glicemia al azar
+Rpta: D
+
+71. Mujer de 70 años ingresa a Emergencia en coma. Examen: deshidratación severa, PA: 90/50 mmHg, urea 56 mg%, creatinina 3 mg%, glucosa 900mg%, sodio 157 mEq/L, bicarbonato 16 mEq/L, pH 7.3, examen de orina: no cuerpos cetónicos. ¿Cuál es el tipo de coma más probable?
+A. Urémico
+B. Cetoacidótico
+C. Hiperosmolar
+D. Lacto acidótico
+E. Hiponatrémico
+Rpta: C
+
+
+# año: 2013
+
+72. En una mujer de 30 años con diagnóstico de prolactinoma. ¿Qué cambios histológicos se presentan en las células de la hipófisis?
+A. Tirotropas incrementadas
+B. Corticotropas incrementadas
+C. Mamotropos disminuidos
+D. Mamotropos incrementados
+E. Tirotropas disminuidas
+Rpta: D
+
+73. ¿Cuál es el patrón hormonal frecuente en el síndrome del eutiroideo enfermo?
+A. T3 baja
+B. rT3 baja
+C. T4 elevada
+D. TSH elevada
+E. T3 elevada
+Rpta: A
+
+74. Mujer de 49 años, con intolerancia al frío, ha ganado 4 kg de peso y se siente lenta. Al Examen: piel seca, gruesa y alopecia. Tiroides no palpable. TSH: 11,7 mU/L, T4: 2,1 microgr/dL. Desde hace 2 años, presenta Anticuerpos Antitiroglobulina y antimicrosomal altos. ¿Cuál es la enfermedad más probable?
+A. Bocio no toxico
+B. Graves Basedow
+C. De Quervain
+D. Tiroiditis de Hashimoto
+E. Cáncer de tiroides
+Rpta: D
+
+75. Mujer de 35 años procedente de Lima con tumoración nodular tiroidea, indolora de crecimiento lento. TSH normal, anticuerpos antitiroideos negativos. ¿Cuál es el diagnóstico más probable?
+A. Bocio endémico
+B. Carcinoma folicular
+C. Carcinoma metastásico
+D. Carcinoma papilar
+E. Tiroiditis de Hashimoto
+Rpta: D
+
+76. Mujer de 29 años, llega a emergencia con 300 mg/dL de glucosa, pH: 7:35, bicarbonato: 24 mEq/L y osmolaridad: 285 mOsm/L. ¿Cuántas horas después de aplicar insulina subcutánea se obtiene su máximo efecto?
+A. 2
+B. 3
+C. 1.5
+D. 4
+E. 5
+Rpta: A
+
+
+# año: 2014
+
+77. El aumento de tamaño de la tiroides acompañada de dolor con síntomas sistémicos de inflamación y tirotoxicosis transitoria que suele preceder a un hipotiroidismo transitorio corresponde a:
+A. Tiroiditis subaguda
+B. Enfermedad de Graves
+C. Bocio multinodular tóxico
+D. Tiroiditis linfocítica
+E. Tiroiditis de Hashimoto
+Rpta: A
+
+78. ¿Cuál de las siguientes condiciones causa hipocalcemia?
+A. Inmovilización
+B. Insuficiencia suprarrenal
+C. Agenesia paratiroidea
+D. Ingesta de vitamina A
+E. Feocromocitoma
+Rpta: C
+
+79. En un paciente que presenta obesidad central, cara de luna lena, hipertensión arterial, intolerancia a la glucosa, acné e hirsutismo ¿Qué prueba diagnóstica precisa y económica solicita?
+A. Cortisol libre en orina de 24 horas
+B. Cortisol plasmático basal
+C. Dosaje de hormonas androgénicas
+D. Concentración plasmática basal de ACTH
+E. Cortisol urinario basal
+Rpta: A
+
+80. En la hiperplasia suprarrenal congénita ¿Qué examen corrobora su sospecha diagnóstica?
+A. Cortisol
+B. Sustancias reductoras
+C. 17 OH progesterona
+D. Galactosa
+E. Parathormona
+Rpta: C
+
+81. En la Diabetes Mellitus 1 o 2, la hiperglicemia en ayunas se produce principalmente por…
+A. Conversión directa de los ácidos grasos libres
+B. Elevación de glucógeno hepático
+C. Movilización acelerada de los depósitos de grasa
+D. Gluconeogénesis hepática aumentada
+E. Presencia de inhibidores de la glucogénesis
+Rpta: D
+
+82. El diagnóstico de Diabetes mellitus se realiza cuando por lo menos dos veces, el valor de la glicemia (mg/dL) en ayunas es igual o mayor a:
+A. 114
+B. 140
+C. 120
+D. 126
+E. 160
+Rpta: D
+
+83. ¿Cuál es la prueba que se utiliza para confirmar el diagnóstico de diabetes mellitus tipo 2?
+A. Glucosa mayor de 140 mg/dL a las 2h de una carga de glucosa
+B. Glucosa aleatoria mayor de 140 mg/dl.
+C. Hemoglobina glicosilada mayor de 7%
+D. Glucosa mayor de 126mg/dl
+E. Glucosa postprandial mayor de 180mg/dl
+Rpta: C
+
+84. Las manifestaciones clínicas como, náuseas, vómitos, dolor abdominal, polidipsia y poliuria en paciente diabético, es diagnóstico de:
+A. Hiperglicemia
+B. Cetoacidosis diabética
+C. Hipoglicemia
+D. Coma hiperosmolar
+E. Insulinorresistente
+Rpta: B
+
+
+# año: 2015
+
+85. Mujer de 40 años, que acude a consulta externa por nerviosismo, adelgazamiento, hiperfagia, intolerante al calor; al examen físico: piel caliente, suave e hiperhidrosis. La hormona que está incrementada es de naturaleza:
+A. Aminoacídica
+B. Lipídica
+C. Fosfolipídica
+D. Peptídica
+E. Glucoproteica
+Rpta: A
+
+86. En una paciente con diagnóstico de enfermedad de Graves Basedow. ¿Cuál de los siguientes exámenes confirma el diagnóstico?
+A. Tirotrofina
+B. T4 libre (tiroxina)
+C. Anticuerpos antirreceptor de TSH
+D. Triyodotironina (T3)
+E. Captación tiroidea de yodo.
+Rpta: C
+
+87. ¿Cuál de las siguientes alternativas es la más adecuada para el diagnóstico definitivo de nódulo tiroideo?
+A. Resonancia magnética nuclear
+B. Ecografía de superficie
+C. Gammagrafía cervical
+D. Punción y aspiración con aguja fina
+E. Tomografía axial computarizada
+Rpta: D
+
+88. ¿Cuál es la operación de elección en una paciente con enfermedad de Graves-Basedow severa?
+A. Tiroidectomía total
+B. Resección del nódulo
+C. Tiroidectomía subtotal
+D. Istmectomía
+E. Lobectomía
+Rpta: A
+
+89. Mujer de 46 años, hace 6 meses presenta fatiga, letargia, aumento de peso a pesar de pérdida del apetito, intolerancia al frío, ronquera y estreñimiento. Se realiza control de hormonas tiroideas y se encuentra TSH: 26 mUI/L y T4 Libre: disminuida, EKG: normal. Ud. Inicia tratamiento con Levotiroxina. ¿Cuál es la dosis inicial en microgramos por día?
+A. 50 - 100
+B. 150 - 200
+C. Oct-20
+D. 25 - 50
+E. 100 – 150
+Rpta: A
+
+90. La obesidad mórbida aumenta significativamente el riesgo de:
+A. Hiperdinamismo
+B. Hipertiroidismo
+C. Hipertensión arterial
+D. Hipocolesterolemia
+E. Cirrosis hepática
+Rpta: C
+
+91. Mujer de 46 años, obesa y diabética con tratamiento irregular. Ocho días antes de su ingreso presenta polidipsia, poliuria, cefalea, dolor abdominal difuso y deterioro del sensorio. No déficit motor. ¿Cuál es el diagnóstico más probable?
+A. Meningoencefalitis
+B. Accidente Cerebrovascular
+C. Cetoacidosis diabética
+D. Peritonitis
+E. Pancreatitis
+Rpta: C
+
+92. En un diabético, la combinación de hiperglicemia (> 300 mg/dL) y ausencia tanto de lipólisis como de cetonuria describen un estado:
+A. Hiperosmolar
+B. Cetoacidótico
+C. Mixto
+D. Ayuno prolongado
+E. Hiperglucemia reactiva
+Rpta: A
+
+93. Mujer de 55 años, con Diabetes mellitus tipo 2, de 10 años de evolución con tratamiento habitual con Metformina y Sitagliptina, con ejercicio escaso y dieta adecuada. Sus controles han pasado de glicemias basales de 110-140 a 170 a 200, Hb glicosilada: 8.5%. ¿Cuál es el tratamiento indicado?
+A. Asociar al tratamiento una dosis de insulina basal
+B. Sustituir Sitagliptina por Pioglitazona
+C. Aumentar ingesta de proteínas
+D. Sustituir Metformina por Glimepirida
+E. Asociar al tratamiento Acarbosa
+Rpta: A
+
+94. En qué caso está demostrada la utilidad del uso de antidepresivos en el manejo del dolor:
+A. Lumbalgia aguda
+B. Esguince de tobillo
+C. Neuropatía diabética
+D. Desgarro muscular
+E. Post colecistectomía
+Rpta: C
+
+95. Lactante de 6 meses, adelgazado. Examen físico: craneotabes, crecimiento palpable de uniones condrocostales y engrosamiento de muñecas y tobillos. ¿Cuál es la deficiencia vitamínica que presenta?
+A. E
+B. B12
+C. D
+D. C
+E. A
+Rpta: C
+
+
+# año: 2016
+
+96. Mujer de 53 años, acude por cansancio, sequedad de piel, caída de cabello y aumento de peso. Se sospecha hipotiroidismo primario. ¿Cuál de los siguientes hallazgos confirma el diagnóstico?
+A. TSH elevada y T4 baja
+B. TSH elevada y T4 normal
+C. TSH normal
+D. TSH normal y T4 baja
+E. TSH baja y T4 baja
+Rpta: A
+
+97. ¿Cuál es la operación indicada en un paciente con bocio difuso tóxico?
+A. Lobectomía parcial
+B. Istmectomía
+C. Tiroidectomía total
+D. Lobectomía total
+E. Tiroidectomía subtotal bilateral
+Rpta: E
+
+98. Mujer de 60 años, consulta por debilidad muscular, poliuria, polidipsia, dolores articulares y estreñimiento. Antecedente: úlcera péptica. Examen: PA: 150/95 mmHg. EKG: QT corto y onda T ensanchada. Laboratorio: calcio sérico y parathormona elevadas. ¿Cuál es el diagnóstico?
+A. Osteodistrofia renal
+B. Diabetes mellitus tipo II
+C. Hiperparatiroidismo secundario
+D. Hiperparatiroidismo primario
+E. Síndrome pluriglandular
+Rpta: D
+
+99. Paciente a la que se le realiza una lobectomía más istmectomía por nódulo tiroideo. En el post operatorio evoluciona con parestesias, espasmo carpo pedal y entra posteriormente en coma. ¿Qué disturbio hidroelectrolítico se ha producido?
+A. Hiperkalemia
+B. Hipernatremia
+C. Hipercalcemia
+D. Hipokalemia
+E. Hipocalcemia
+Rpta: E
+
+100. Según la Organización Mundial de la Salud, se define obesidad clase II cuando el IMC está entre ……… Kg/m2.
+A. 30 - 34.9
+B. 20 - 24.9
+C. 35 - 39.9
+D. 25 - 29.9
+E. 40 - 44.9
+Rpta: C
+
+101. Mujer de 25 años diabética mal controlada, acude a emergencia deshidratada y somnolienta. Examen: FC: 90 X', FR: 28 X', PA: 110/70 mmHg. Laboratorio: glicemia: 280 mg/dL, glucosuria y cetonuria. ¿En qué segmento de la nefrona se ha superado el mecanismo de transporte máximo de glucosa?
+A. Glomérulo.
+B. Asa de Henle
+C. Túbulo distal
+D. Túbulo colector
+E. Túbulo proximal
+Rpta: E
+
+102. Varón de 57 años, obeso, consulta por polidipsia y poliuria. ¿Cuál es un criterio que contribuye al diagnóstico de diabetes?
+A. Glicemia en ayunas superior a 126 mg/dL
+B. Glicemia postprandial menor a 160 mg/dL
+C. Hemoglobina glicosilada menor a 6.5%
+D. Test de tolerancia a la glucosa menor de 140 mg/dL
+E. Glicemia al azar de 160 mg/dL
+Rpta: A
+
+
+# año: 2017
+
+103. ¿Qué consecuencia tiene la deficiencia de yodo en la dieta?
+A. Los folículos tiroideos disminuyen de tamaño
+B. Aumenta la secreción de hormona estimuladora de tiroides
+C. Incrementa la producción de calor
+D. Disminuye la secreción de tiroglobulina coloide
+E. Incremento en la producción de triyodotironina
+Rpta: B
+
+104. ¿Cuál de los siguientes fármacos puede inducir hipertiroidismo?
+A. Digoxina
+B. Captopril
+C. Amiodarona
+D. Labetalol
+E. Propranolol
+Rpta: C
+
+105. ¿Cuál es el sitio más frecuente de metástasis a distancia del carcinoma papilar tiroideo?
+A. Pulmón
+B. Corazón
+C. Esófago
+D. Diafragma
+E. Tráquea
+Rpta: A
+
+106. Mujer de 48 años, con historia familiar de hipotiroidismo, es admitida a hospitalización por presentar sepsis secundaria a bronconeumonía, permaneciendo en ayuno durante 7 días. Considerando la historia familiar de hipotiroidismo se realizó estudio hormonal tiroideo; reportándose ser una paciente eutiroideo. ¿Cuál sería el resultado hormonal NO relacionado con su diagnóstico?
+A. T3 baja
+B. rT3 elevada
+C. TSH normal
+D. T4 normal
+E. TSH disminuido
+Rpta: E
+
+107. Mujer de 32 años con amenorrea e infertilidad secundaria de un año, piel seca, engrosada, pulso lento y aumento de peso en los dos últimos años. Ecografía pélvica: útero y ovarios sin alteraciones. Dosaje de FSH: 18 mUI/ml. ¿Cuál es el diagnóstico más probable?
+A. Hipotiroidismo
+B. Falla ovárica prematura
+C. Hiperprolactinemia
+D. Enfermedad de Addison
+E. Síndrome de Cushing
+Rpta: A
+
+108. Adolescente de 17 años que en la evaluación nutricional presenta un índice de masa corporal de 26. ¿Cuál es su diagnóstico?
+A. Delgadez extrema
+B. Normal
+C. Obesidad
+D. Sobrepeso
+E. Obesidad mórbida
+Rpta: D
+
+109. ¿Cuál de los siguientes medicamentos, es actualmente considerado de primera línea para el tratamiento de pacientes con Diabetes Mellitus 2 que no presenten nefropatía, alcoholismo o disfunción hepática?
+A. Exenatida
+B. Glibenclamida
+C. Nateglinida
+D. Acarbosa
+E. Metformina
+Rpta: E
+
+110. En el tratamiento de la neuropatía diabética. ¿Cuál de los siguientes fármacos actúa como un inhibidor selectivo de la recaptación de la serotonina y norepinefrina?
+A. Duloxetina
+B. Pregabalina
+C. Mexiletina
+D. Desipramina
+E. Gabapentina
+Rpta: A
+
+
+# año: 2018
+
+111. Mujer de 40 años, que presenta un nódulo tiroideo de 10 mm de diámetro asintomático. ¿Cuál es el procedimiento indicado?
+A. Dosaje de TSH
+B. Resección quirúrgica
+C. Biopsia de nódulo
+D. Gammagrafía tiroidea
+E. Biopsia por aspiración con aguja fina
+Rpta: E
+
+112. Mujer de 50 años, desde hace 6 años aumento progresivo del volumen en cuello, sin dolor. Hace un año se agrega tos y disfagia, cansancio. Examen: tiroides aumentada de tamaño, nódulo de 3 x 3 cm. superficie irregular y consistencia dura. Laboratorio: TSH elevado, ecografía, nódulo sólido hipoecogénico, contornos irregulares con microcalcificaciones centrales, más alto que ancho. ¿Cuál es el diagnóstico más probable?
+A. Carcinoma folicular
+B. Bocio endémico
+C. Carcinoma papilar
+D. Tiroiditis de Hashimoto
+E. Enfermedad de Plummer
+Rpta: C
+
+113. Según la guía práctica clínica para el diagnóstico, tratamiento y control de la diabetes mellitus tipo 2 en el primer nivel de atención. ¿Cuál es el factor de riesgo asociado al medio ambiente?
+A. Bajo grado de instrucción
+B. Riesgo ocupacional
+C. Sedentarismo
+D. Altitud de residencia
+E. Malos hábitos alimenticios
+Rpta: B
+
+114. Mujer obesa de 35 años, ingresa por vómitos biliosos, diarrea líquida abundante y dolor abdominal difuso tipo cólico que irradia en faja, luego de ingesta de cebiche en ambulante. Antecedente de polidipsia y poliuria hace 3 semanas. Examen: deshidratada, polipneica, diaforética. Glicemia capilar de 720 mg/dl, AGA: pH: 7.2, HCO3: 8mEq, osmolaridad plasmática: 330 mOsm, amilasa: 50 Ul. ¿Cuál es el diagnóstico?
+A. Cetoacidosis diabética
+B. Estado mixto
+C. Pancreatitis aguda
+D. Estado hiperosmolar
+E. Intoxicación alimentaria
+Rpta: A
+
+115. En el tratamiento de diabetes mellitus tipo 2. ¿Cuál de los siguientes fármacos aumenta la excreción urinaria de glucosa?
+A. Empagliflozina
+B. Metformina
+C. Sitagliptina
+D. Glimepirida
+E. Pioglitazona
+Rpta: A
+
+116. ¿Cuál es la deficiencia vitamínica que produce demencia, dermatitis y diarrea?
+A. Cianocobalamina
+B. Tiamina
+C. Niacina
+D. Riboflavina
+E. Piridoxina
+Rpta: C
+
+
+# año: 2019
+
+117. ¿Los TSI son anticuerpos que estimulan al receptor de TSH de?
+A. Bocio endémico
+B. Enfermedad de Plummer
+C. Adenoma tóxico
+D. Enfermedad de Graves Basedow
+E. Enfermedad de De Quervain
+Rpta: D
+
+118. Mujer de 40 años, hace un mes se palpa una pequeña tumoración no dolorosa en el cuello, actualmente sin cambio de tamaño. Examen físico: en la región tiroidea derecha se palpa nódulo de 10mm móvil no doloroso. ¿Cuál es la conducta a seguir?
+A. Concentración de tiroglobulina
+B. Concentración sérica de calcitonina
+C. Biopsia por aspiración con agua fina
+D. Gammagrafía tiroidea
+E. Ecografía tiroidea
+Rpta: C
+
+119. ¿Qué sustancia inhibe la ingesta alimentaria?
+A. Galanina
+B. Insulina
+C. Orexina
+D. Grelina
+E. Leptina
+Rpta: E
+
+120. En pacientes diabéticos que presentan hipoglicemia. ¿Cuál es el síntoma neuroglucopénico?
+A. Palpitaciones
+B. Rigidez
+C. Convulsiones
+D. Temblores
+E. Diaforesis
+Rpta: C
+
+121. Mujer de 45 años, consulta por polidipsia, poliuria y pérdida de peso marcada en los últimos meses. Examen: PA 150/80 mmHg. FC 88X', IMC 22, resto de examen sin alteraciones. Laboratorio: Hb 12 g/dl, glucosa 210 mg/dl, hemoglobina glicosilada 9.5%, creatinina 0.9 mg/dl, sodio sérico 135 mEq/l. ¿Cuál es el tratamiento recomendado?
+A. Insulina NPH
+B. Tlogitazona
+C. Dieta hipoglúcida
+D. Glimepirida
+E. Metformina
+Rpta: A
+
+122. Chofer de servicio público de 55 años, hace 4 meses presenta cefalea, mareos, cansancio y sueño incrementado. Antecedente: come en la calle y fuma ocasionalmente. Al examen: PA 140/90 mmHg, FC85 X', IMC: 35, aumento de tejido celular subcutáneo a predominio abdominal. Resto de examen sin alteraciones. Laboratorio: colesterol total 350 mg/dl, VLDL 150 mg/dl, HDL-C 35 mg/dl, LDL-C 175 mg/dl, triglicéridos 400 mg/dl. ¿Cuál es la causa de la dislipidemia?
+A. Consumo excesivo de alcohol
+B. Dieta abundante en carbohidratos
+C. Producción excesiva de VLDL en el hígado
+D. Incremento de la apolipoproteína B
+E. Aumento de la actividad de LPL
+Rpta: C
+
+123. La deficiencia de la vitamina B2 (Riboflavina), se caracteriza por...
+A. Desorientación
+B. Neuropatía periférica
+C. Ageusia
+D. Hepatomegalia
+E. Atrofia de las papilas linguales
+Rpta: E
+
+124. Lactante de 6 meses, irritable, con anorexia, diarrea, lesiones cutáneas y pobre ganancia pondo estatural. Examen: alopecia y lesiones vésico ampollosas en la región perioral, extremidades y región perigenital. Recibió lactancia mixta hasta los 4 meses, luego solo lactancia artificial. ¿En qué deficiencia sospecha?
+A. Zinc
+B. Vitamina A
+C. Tiamina
+D. Cobalamina
+E. Hierro
+Rpta: A
+
+
+# año: 2020
+
+125. Mujer de 40 años acude por fatiga y somnolencia. Funciones bilógicas: sueño: duerme 12 -14 horas al día; orina: sin alteraciones; deposiciones: estreñimiento; peso: aumentó 5 kilos en 2 meses. Examen: PA: 100/70 mmHg; FC: 45 X'; FR: 15 X'; voz gruesa, facies abotagada; piel seca y gruesa; edema de párpados inferiores; lentitud para el habla y el cálculo. ¿Qué déficit hormonal explica este cuadro clínico?
+A. Paratohormona
+B. Tiroxina
+C. Somatostatina
+D. Insulina
+E. Dehidroepiandrosterona
+Rpta: B
+
+126. Mujer de 20 años es traída a emergencia por incremento de debilidad de extremidades inferiores que se inició hace 1 semana. Antecedentes: hipertensión arterial diagnosticada hace 2 meses. No recibe tratamiento. Examen: PA: 160/100 mmHg; FC: 90 X'; FR: 20 X'. Despierta, disminución de fuerza muscular en miembros inferiores y reflejos osteotendinosos disminuidos. Laboratorio: pH 7.5, HCO3-: 38 mEq/l., pCO2: 57 mmHg, Na+: 139 mEq/l, K+: 2.3 mEq/l. TAC de abdomen: lesión nodular en glándula adrenal izquierda. ¿Dónde se sintetiza la hormona cuyo aumento explica el cuadro clínico antes descrito?
+A. Zona fascicular
+B. Zona reticular
+C. Médula adrenal
+D. Cápsula adrenal
+E. Zona glomerulosa
+Rpta: E
+
+127. Varón de 50 años con tuberculosis avanzada, desarrolló signos de insuficiencia suprarrenal aguda por enfermedad de Addison. ¿Cuál es indicación terapéutica más adecuada?
+A. Hidrocortisona y Fludrocortisona
+B. Triamcinolona y dexametasona
+C. Aldosterona y Fludrocortisona
+D. Dexametasona
+E. Metilprednisolona y Triamcinolona
+Rpta: A
+
+128. Mujer de 60 años, presenta hormigueo y disminución de sensibilidad de ambos pies y piernas, de 4 meses de evolución. Examen: PA: 130/85 mmHg, FC:84 X', FR:28 X'; se detecta polineuropatía sensorial distal y simétrica, además de una úlcera crónica en el talón derecho. Hace 10 meses tuvo IMA tratado con angioplastia. ¿Qué resultado de laboratorio corresponde a este cuadro?
+A. Cobalamina en plasma 6 pg/ml
+B. Proteinuria 150 mg/dl
+C. Plomo en sangre 50 ug/dl
+D. Glicemia 190 mg/dl
+E. Serología (+) para herpes simple
+Rpta: D
+
+129. Varón de 16 años, presenta vómitos, anorexia, astenia, constipación y poliuria de instalación progresiva en las últimas semanas. Antecedente: consumo de suplementos vitamínicos diariamente durante los últimos 7 meses, como parte de un entrenamiento físico intensivo. Laboratorio: calcio sérico: 13 mg/dl; concentraciones elevadas de 25(OH)D: 150 ng/dl e hiperfosfatemia. Ecografía renal: signos de hipercalcinosis. ¿El exceso de qué vitamina es la causa?
+A. A
+B. B
+C. D
+D. E
+E. C
+Rpta: C
+
+130. Mujer de 42 años con antecedente de diabetes, desarrolla eritema migratorio necrolítico de las extremidades inferiores, ¿Cuál es el diagnóstico más probable?
+A. Linfoma
+B. Glucagonoma
+C. Somatostatina
+D. Insulinoma
+E. Gastrinoma
+Rpta: B
+

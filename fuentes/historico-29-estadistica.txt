@@ -1,0 +1,357 @@
+// Banco histórico Estadística — solo preguntas con etiqueta
+// de examen oficial RM; origen: compilados QxMedic 2022 (Drive del usuario).
+// Clave extraída de la burbuja marcada del PDF (tools de esta rama).
+
+@ Salud Pública / Estadística
+
+# año: 2000
+
+1. En una muestra de 50 estudiantes la estatura promedio es de 1,65 m. luego, considerando un intervalo de confianza del 95% el límite inferior es de 1,56m. Y el superior es…
+A. No se puede calcular con la información disponible
+B. 1,68 m.
+C. 1,70 m.
+D. 1,77 m.
+E. 1,74 m.
+Rpta: E
+
+2. Respecto a la prueba de hipótesis, se comete el error tipo I cuando…
+A. La hipótesis nula es falsa y la prueba estadística la acepta
+B. Se aplica una prueba estadística inadecuada
+C. La hipótesis nula es verdadera y la prueba estadística la rechaza
+D. La hipótesis nula es falsa y la prueba estadística la rechaza
+E. La hipótesis nula es verdadera y la prueba estadística la acepta.
+Rpta: C
+
+
+# año: 2001
+
+3. Dada la distribución normal, el porcentaje ubicado entre la media y más/menos una desviación estándar, es el…
+A. 47,7% de la población.
+B. 31,8% de la población.
+C. 50% de la población.
+D. 68,2% de la población.
+E. 95.4% de la población.
+Rpta: D
+
+
+# año: 2002
+
+4. Respecto a tipos de muestreo. ¿Qué enunciados son correctos? 1. El muestreo aleatorio simple no requiere de marco muestral. 2. La solución aleatoria de la muestra es igual a la distribución aleatoria. 3. El muestreo estratificado permite obtener mayor grado de representación. 4. El muestreo de conglomerado se usa cuando la población es muy heterogénea. 5. El muestreo intencional es no probabilístico.
+A. 03-02-04
+B. 03-01-05
+C. 02-01-03
+D. 04-03-05
+E. 04-02-05
+Rpta: D
+
+5. La siguiente afirmación: "Los niños que nacen con circular de cordón umbilical desarrollan una conducta hiperactiva e irritable", es una hipótesis…
+A. De asociación
+B. De relación de producción
+C. De relación casual
+D. De covariación
+E. Nula
+Rpta: C
+
+
+# año: 2004
+
+6. Una característica de la distribución normal estándar es que:
+A. La media es "1" y la desviación estándar "0".
+B. La mediana es "0" y la desviación estándar "0".
+C. La moda es "1" y la desviación estándar "1".
+D. La media es "0" y la desviación estándar "1".
+E. La mediana es "0" y la moda "1".
+Rpta: D
+
+
+# año: 2006
+
+7. Cuando tenemos un conjunto de datos agrupados y ordenados y la variable en estudio es discontinua o discreta, la mejor forma de representar gráficamente los datos es…
+A. Gráfico de barras
+B. Histograma
+C. Ojiva
+D. Polígono de frecuencia
+E. Tendencias
+Rpta: A
+
+8. Para investigar la eficacia de un nuevo tratamiento que mejore el intercambio de gases en pacientes con problemas respiratorios crónicos severos, se mide la superficie corporal de 14 pacientes, obteniéndose los siguientes resultados, El valor modal es:
+A. 1.68
+B. 1.65
+C. 1.73
+D. 1.81
+E. 1.57
+Rpta: E
+
+9. En la prueba de hipótesis, el investigador comete un error tipo II o beta cuando…
+A. Rechaza la hipótesis alterna, siendo falsa.
+B. No establece el nivel significancia
+C. No rechaza la hipótesis nula, siendo falsa
+D. Rechaza la hipótesis alterna, siendo verdadera
+E. Rechaza la hipótesis nula, siendo verdadera
+Rpta: C
+
+10. La determinación de asociación entre dos variables cualitativas se realiza utilizando…
+A. Odds Ratio
+B. Distribución Z
+C. Chi cuadrado
+D. Riesgo relativo
+E. T de Student
+Rpta: C
+
+
+# año: 2007
+
+11. Una definición operacional se caracteriza por ser:
+A. El enunciado que especifica la forma de medir una variable.
+B. El enunciado de un concepto útil para la investigación.
+C. El resumen operativo de las definiciones teóricas existentes
+D. La expresión estadística de la escala de medición
+E. Un acuerdo de los términos de la investigación.
+Rpta: A
+
+12. La principal característica de la escala de intervalo es:
+A. Establecer distancias constantes entre los valores
+B. Clasificar las variables según sus categorías
+C. Ordenar los valores de una variable
+D. Permitir establecer razones o proporciones
+E. Tener un cero verdadero o absoluto.
+Rpta: A
+
+13. En un estudio sobre obesidad en adolescentes se obtuvo los resultados que se muestran en la tabla. ¿Cuál es la variable con menor variabilidad?
+A. Pliegue tricipital
+B. Colesterol total
+C. IMC
+D. Peso
+E. Circunferencia de cintura
+Rpta: E
+
+14. El error tipo I (alfa) en la prueba de una hipótesis estadística se define como la probabilidad de:
+A. Rechazar una hipótesis nula verdadera
+B. No rechazar una hipótesis nula falsa
+C. No rechazar una hipótesis nula verdadera
+D. Rechazar una hipótesis alternativa verdadera
+E. Rechazar una hipótesis nula falsa
+Rpta: A
+
+15. Ordene en forma secuencial los cinco pasos del procedimiento de la prueba de una hipótesis estadística: I Formular las reglas de asociación; II Revisar las suposiciones; III Calcular las estadísticas de prueba; IV Formular la hipótesis; V Determinar la distribución de la estadística de la prueba
+A. II-IV-III-I-V
+B. I-III-V-II-IV
+C. II-IV-V-I-III
+D. II-V-III-I-IV
+E. V-IV-II-III-I
+Rpta: C
+
+16. Se cuenta con 13 valores de nivel de bilirrubina en pacientes con ictericia y se desconoce la varianza poblacional para esta variable. En la construcción el intervalo de confianza al 95% para el valor promedio de bilirrubina en este grupo de pacientes, la prueba estadística requerida es:
+A. T. de Student
+B. ANOVA
+C. Binomial
+D. Chi-cuadrado
+E. Exacta de Fisher
+Rpta: A
+
+
+# año: 2009
+
+17. Valores de la media y la DE en una curva normal estándar:
+A. 0 y 1
+B. 0,1 y 1
+C. 1 y 3
+D. 0 y 2
+E. 1 y -1
+Rpta: A
+
+18. La posible relación entre dos variables cualitativas se establece mediante:
+A. Chi cuadrado
+B. Análisis de varianza
+C. Q de joule
+D. Riesgo relativo
+E. F de Fisher
+Rpta: A
+
+19. Mide el grado de disociación entre dos variables cualitativas.
+A. ODDS RATIO
+B. Coeficiente de asociación
+C. Coeficiente de dispersión
+D. Coeficiente de contingencia
+E. Coeficiente de correlación
+Rpta: D
+
+
+# año: 2010
+
+20. La variable número de hijos es…
+A. Cuantitativa discreta
+B. Nominal
+C. Cuantitativa continua
+D. Cualitativa discreta
+E. Cuantitativa ordinal
+Rpta: A
+
+21. Se desea estimar la prevalencia de una enfermedad que se sospecha tiene un comportamiento estacional. Para obtener una muestra representativa se debe optar por un muestro:
+A. Conglomerados
+B. Estratificado
+C. Sistemático
+D. Aleatorio simple
+E. Multietápico
+Rpta: B
+
+
+# año: 2011
+
+22. Se realiza un estudio en donde se determina la glucosa en sangre, medida en mg/dl, en una población distribuida por grupo de edades, es un tipo de escala…
+A. Ordinal
+B. De intervalo
+C. Nominal
+D. Discreta
+E. De razón
+Rpta: E
+
+23. El APGAR es un tipo de escala
+A. Dicotómica
+B. Nominal
+C. Intervalo
+D. De Razón
+E. Ordinal
+Rpta: E
+
+24. ¿Qué expresa significancia estadística?
+A. Riesgo absoluto
+B. Riesgo relativo
+C. Fuerza de asociación
+D. Error alfa
+E. Prevalencia
+Rpta: D
+
+
+# año: 2012
+
+25. En cuanto a las propiedades de la media aritmética. Indique la alternativa más adecuada:
+A. Para un conjunto de datos existe una sola media aritmética
+B. No es afectada por ninguno de los valores
+C. Se obtiene sumando los valores entre el mayor y el menor
+D. El cálculo requiere de fórmulas continuas de variables
+E. Es considerada una medida de dispersión
+Rpta: A
+
+26. Una distribución normal permite calcular probabilidades en variables
+A. continuas
+B. cualitativas
+C. categóricas
+D. nominales
+E. discretas
+Rpta: A
+
+
+# año: 2013
+
+27. Al realizar un estudio transversal sobre hipertensión arterial. ¿Qué sucederá si aumentamos el tamaño de la muestra?
+A. Disminuye la varianza y la desviación típica
+B. Aumenta la media
+C. Aumenta la varianza y la desviación típica
+D. Se reduce la Mediana
+E. Obtiene distribución Normal
+Rpta: A
+
+28. La medida de tendencia central que se utiliza para tomar decisiones cuando proviene de datos de una población simétrica es:
+A. Media
+B. Mediana
+C. Moda
+D. Rango
+E. Varianza
+Rpta: A
+
+
+# año: 2014
+
+29. Una característica observable y medible, que toma diferentes valores según el elemento muestral estudiado, es:
+A. Parámetro
+B. Dato
+C. Indicador
+D. Estadístico
+E. Variable
+Rpta: E
+
+30. ¿Cuáles son las medidas de elección para describir una distribución asimétrica?
+A. Media y desviación estándar
+B. Media y rango intercuartil
+C. Mediana y rango intercuartil
+D. Mediana y desviación estándar
+E. Moda y rango
+Rpta: C
+
+31. La estancia de 5 pacientes en el hospital es de: 4, 5, 6 5 y 7 días. La media es … días.
+A. 6.1
+B. 5.6
+C. 5.4
+D. 4.9
+E. 6.4
+Rpta: C
+
+
+# año: 2015
+
+32. ¿Cuál de los siguientes enunciados es característico de la curva Normal de Gauss?
+A. La distribución es simétrica de acuerdo con su media
+B. La mediana no se localiza en el centro de la distribución
+C. La distribución es asimétrica de acuerdo con su mediana
+D. El área comprendida por la curva es igual a cero
+E. La distribución es asimétrica respecto a su moda
+Rpta: A
+
+33. Se desea determinar la opinión que tienen los pobladores acerca de la vacunación. ¿Cuál es el muestreo indicado para este tipo de estudio?
+A. Accidental
+B. Estratificado
+C. Aleatorio simple
+D. Por saturación
+E. Conglomerados
+Rpta: D
+
+
+# año: 2016
+
+34. ¿Qué porcentaje del área bajo la curva normal estándar se localiza entre ± 2 desviaciones estándares de la media?
+A. 95.4
+B. 58
+C. 68.3
+D. 90.4
+E. 99
+Rpta: A
+
+35. ¿Cuál de las siguientes alternativas caracteriza a la "Distribución Estándar?
+A. Media 0 y desviación estándar 1
+B. Mediana 0 y desviación estándar 0
+C. Media 1 y desviación estándar 1
+D. Media 1 y desviación estándar 0
+E. Media 0 y moda 1
+Rpta: A
+
+36. En el resultado de los ensayos clínicos aleatorizados de fármacos para tratamiento nuevo. ¿A qué conclusión lleva un error tipo I?
+A. Se deben utilizar pruebas bilaterales
+B. Negativa falsa de que el tratamiento no es efectivo
+C. No hay influencia en la efectividad del tratamiento
+D. La selección de la variable no fue adecuada.
+E. Positiva falsa de que el tratamiento es efectivo
+Rpta: E
+
+
+# año: 2017
+
+37. ¿Cómo se denomina a la tabla, gráfica, fórmula u otro sistema utilizado para especificar todos los valores posibles de una variable aleatoria discreta junto a sus probabilidades?
+A. Distribución de probabilidad
+B. Distribución acumulada
+C. Parámetros binomiales
+D. Distribución de sistemas
+E. Distribución continua
+Rpta: A
+
+
+# año: 2019
+
+38. Se desea establecer si existe o no una correlación entre los valores de colesterol HDL (mg/dl) y albúmina (mg/dl) en pacientes con daño hepático; para ello se realiza un análisis de correlación lineal, obteniendo el coeficiente de correlación ®. Para probar la hipótesis nula que rho=0. ¿La distribución de qué prueba debe utilizar?
+A. F
+B. Binomial
+C. t de Student
+D. Chi cuadrado
+E. Z
+Rpta: C
+

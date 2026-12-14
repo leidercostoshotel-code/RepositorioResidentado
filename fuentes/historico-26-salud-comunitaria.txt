@@ -1,0 +1,562 @@
+// Banco histórico Salud Pública — solo preguntas con etiqueta
+// de examen oficial RM; origen: compilados QxMedic 2022 (Drive del usuario).
+// Clave extraída de la burbuja marcada del PDF (tools de esta rama).
+
+@ Salud Pública / Salud Comunitaria
+
+# año: 2003
+
+1. La tasa de mortalidad materna en nuestro país, según la encuesta demográfica y de salud familiar (ENDES, 2000) es:
+A. 185 muertes por cada 100,000 nacidos vivos
+B. 265 muertes por cada 10,000 nacidos vivos
+C. 185 muertes por cada 10,000 nacidos vivos
+D. 265 muertes por cada 100,000 nacidos vivos
+E. 185 muertes por cada 1,000 nacidos vivos
+Rpta: A
+
+2. En la historia natural de la enfermedad. Leavell y Clark, describen varios niveles de prevención. Marque la opción que considera la secuencia correcta: 1. Protección específica. 2. Promoción de salud. 3. Limitación de las secuelas. 4. Diagnóstico precoz. 5. Rehabilitación.
+A. 12354
+B. 12345
+C. 21435
+D. 21345
+E. 54321
+Rpta: C
+
+3. ¿Cuál de los siguientes programas nacionales de atención de salud no fue prioritario en la década anterior?
+A. Programa de salud materno perinatal.
+B. Programa de planificación familiar.
+C. Programa de enfermedades no transmisibles.
+D. Programa de salud escolar y del adolescente.
+E. Programa ampliado de inmunizaciones.
+Rpta: C
+
+
+# año: 2005
+
+4. Se llama mortalidad infantil a la mortalidad de los niños menores de:
+A. 1 año
+B. 2 años
+C. 3 años
+D. 4 años
+E. 5 años
+Rpta: A
+
+5. La expectativa de vida al nacer en el Perú para el periodo 2000 - 2005 es de: …
+A. 68,8 años
+B. 60.2 años
+C. 72,5 años
+D. 65,0 años
+E. 63,4 años
+Rpta: A
+
+
+# año: 2006
+
+6. En el proceso de coordinación para desarrollar entornos y estilos de vida saludables en los municipios, instituciones educativas y otras instituciones a nivel local. ¿Cuál de los lineamientos de política de promoción de la salud debe aplicarse?
+A. Reorientar los servicios de salud, con enfoque de promoción de la salud.
+B. Empoderar a la ciudadanía, la participación comunal y la interculturalidad.
+C. Promover la participación comunitaria conducente al ejercicio de la ciudadanía.
+D. Reorientar la inversión hacia la promoción de la salud y el desarrollo.
+E. Desarrollar alianzas intra e intersectoriales para la promoción de la salud.
+Rpta: E
+
+7. La prevención primaria tiene como propósito:
+A. Hacer estudios para poner de manifiesto enfermedades o defectos previamente desconocidos.
+B. Curar los pacientes y reducir las consecuencias más graves de la enfermedad.
+C. Limitar la incidencia de enfermedad mediante el control de sus causas y de los factores de riesgo.
+D. Implementar todas las medidas disponibles para la detección precoz de la enfermedad
+E. Reducir el progreso de las complicaciones de una enfermedad ya establecida.
+Rpta: C
+
+
+# año: 2009
+
+8. Es una característica de la pirámide poblacional del Perú…
+A. La población mayor de 65 años compone la base.
+B. La población mayor de 70 años compone la base.
+C. La edad media de la población peruana se sitúa en 25,2 años.
+D. La población menor de 30 años es minoritaria
+E. La edad media de la población peruana se sitúa en 45,6 años.
+Rpta: C
+
+
+# año: 2010
+
+9. ¿Cuál de las siguientes alternativas corresponde a nivel de prevención secundario?
+A. Realización de programas cribado (screening)
+B. Tratamiento precoz de cuadros hipertensivos
+C. Control diario de glucemia en diabéticos
+D. Fisioterapia respiratoria en pacientes con EPOC
+E. Realizar espirometría en población de asmáticos
+Rpta: A
+
+10. Las funciones del primer nivel de atención son:
+A. Transferir pacientes
+B. Diagnosticar casos difíciles
+C. Prevenir, curar la enfermedad y promover la salud
+D. Prevenir, tratar y diagnosticar
+E. Administrar, promover y transferir
+Rpta: C
+
+
+# año: 2011
+
+11. Política de acceso universal a la salud
+A. Atención priorizada de salud
+B. Atención integral de salud
+C. Aseguramiento universal
+D. Priorizar a niños y mujeres
+E. Seguro de salud a trabajadores
+Rpta: C
+
+
+# año: 2012
+
+12. En relación a los estadios de la transición demográfica, ¿a qué fase corresponde el descenso progresivo de la tasa de natalidad (TN) y el descenso de la tasa de mortalidad (TM)?
+A. Final de la transición
+B. Comienzo de la transición
+C. Antiguo régimen demográfico
+D. Régimen demográfico moderno
+E. Régimen demográfico clásico
+Rpta: A
+
+
+# año: 2013
+
+13. ¿Cuál es el método más simple y eficiente para comprender la estructura familiar en la visita domiciliaria?
+A. El genograma
+B. La historia familiar
+C. El APGAR familiar
+D. La anamnesis
+E. La entrevista personal
+Rpta: A
+
+14. El médico de un centro de salud atiende a un adolescente con diagnóstico de TB pulmonar. Con el objetivo de hacer un manejo integral del caso, realiza la visita domiciliaria para evaluar los aspectos psicológicos, sociales y culturales y reconocer como la enfermedad del paciente influye en la familia. En este caso ¿Qué modelo se está aplicando?
+A. Biopsicosocial
+B. Médico tradicional
+C. Biomédico
+D. Epidemiológico
+E. Ecológico
+Rpta: A
+
+15. En la salud laboral. ¿Qué acción es parte de la prevención primaria?
+A. Prevenir complicaciones
+B. Readaptar a nuevos puestos
+C. Realizar controles biológicos
+D. Declarar accidentes de trabajo
+E. Señalizar zonas de riesgo
+Rpta: E
+
+16. Dentro de las estrategias de promoción de la salud, se busca…
+A. Evitar factores de riesgo
+B. Diagnosticar tempranamente
+C. Encontrar a los enfermos en la comunidad
+D. Prevenir las enfermedades
+E. Fomentar la salud colectiva
+Rpta: E
+
+17. La participación comunitaria se basa fundamentalmente en:
+A. Promoción y prevención en salud
+B. Recuperación y rehabilitación
+C. Referencia y contra referencia
+D. Adecuación según niveles de atención
+E. Supervisión de establecimientos de salud
+Rpta: A
+
+18. ¿Cuál es la etapa de prevención que le corresponde al período pre patogénico de una enfermedad?
+A. Primaria
+B. Secundaria
+C. Terciaria
+D. Cuaternaria
+E. Primordial
+Rpta: A
+
+19. ¿Cuál de las siguientes alternativas corresponde a un estándar de calidad, para un establecimiento de salud de primer nivel de atención?
+A. Participación social
+B. Financiamiento
+C. Sistema de referencia
+D. Categorización
+E. Salud ambiental
+Rpta: A
+
+
+# año: 2014
+
+20. Una comunidad de San Juan de Lurigancho está infestada con Aedes aegypti, con una densidad aédica de 3.5; además en la vigilancia de febriles detectaron un caso autóctono en dicha jurisdicción. Según esta información en qué escenario epidemiológico se encuentra:
+A. III
+B. II
+C. II-A
+D. II-B
+E. I
+Rpta: A
+
+21. La causa de la mayor parte de las desigualdades sanitarias entre los países y dentro de cada país, son los determinantes sociales de la salud y estos corresponden a:
+A. Estilo de vida y hábitos de consumo
+B. Proceso de atención y demanda poblacional
+C. Accesibilidad y demanda poblacional
+D. Cultura y nivel socioeconómico
+E. Factores estructurales y circunstancias de vida
+Rpta: E
+
+22. Un establecimiento de salud realiza acciones de fluorización del agua para consumo humano en las localidades de su jurisdicción para prevenir la caries dental. Esta actividad corresponde a:
+A. Intervención sanitaria
+B. Promoción de la salud
+C. Participación comunitaria
+D. Acción social
+E. Intervención comunitaria
+Rpta: E
+
+23. En la educación sanitaria, el modelo que fomenta el autocuidado y promueve la participación activa y responsable de los usuarios en todos los niveles de decisión, corresponde al modelo:
+A. Crítico
+B. Biomédico
+C. Asistencial
+D. Preventivo
+E. Comunitario
+Rpta: E
+
+24. Durante sus prácticas en el establecimiento de salud se observa elevado número de casos de diarrea acuosa, neumonía, desnutrición infantil y parasitosis ¿Qué acciones de acuerdo a los niveles de prevención recomendaría en el ámbito de protección de la salud?
+A. Ampliar el número de camas del establecimiento
+B. Contratar a más médicos
+C. Compra de mayor cantidad de medicamentos
+D. Mejorar la emergencia del establecimiento
+E. Acceso a agua potable, mejoramiento de la vivienda y nutrición
+Rpta: E
+
+25. La educación para la salud de la población constituye una estrategia de:
+A. Participación en salud
+B. Prevención de la enfermedad
+C. Protección de la salud
+D. Reducción de la enfermedad
+E. Promoción de la salud
+Rpta: E
+
+26. El municipio de Lurigancho ha implementado 17 comedores que brindan apoyo alimentario (desayuno, almuerzo y lonche) a preescolares, escolares, madres gestantes y adultos mayores. Respecto a la promoción de la salud con esta actividad se está aplicando:
+A. Una acción solidaria
+B. Un apoyo comunal
+C. Un principio
+D. Un subsidio político
+E. Una medida fundamental
+Rpta: E
+
+27. ¿Cuál es la razón por la que la OPS renovó la Atención Primaria de Salud en las Américas (APS) en el 2005?
+A. Fortalece la capacidad de la sociedad para reducir inequidades en salud
+B. Incluye el fortalecimiento de la capacidad de los servicios locales de salud
+C. Impulsa las propuestas de capacitación y educación en salud
+D. Desarrolla programas para mejorar la salud materno infantil
+E. Implementa acciones para mejorar el saneamiento ambiental
+Rpta: A
+
+28. En los grupos educativos en Atención Primaria de Salud (APS). ¿Cuál es el grupo que enfoca su prioridad en el costo-beneficio y tiene un objetivo concreto?
+A. Informativo
+B. De comunicación
+C. Educativo
+D. De socialización
+E. De contención
+Rpta: A
+
+29. La nueva estructura de etapas del ciclo de vida según el modelo de atención integral de salud incluye a la etapa joven. ¿Cuál es el rango de edad que le corresponde?
+A. 19 a 30 años
+B. 19 a 29 años
+C. 20 a 29 años
+D. 18 a 29 años
+E. 20 a 30 años
+Rpta: D
+
+30. El componente de gestión "Desarrollo del proceso de gestión con enfoque territorial" del Modelo de Atención Integral en Salud Basado en Familia y Comunidad implica:
+A. Desarrollar instrumentos integrados de control gerencial y vigilancia ciudadana
+B. Retención de los equipos de salud en función de políticas de gestión
+C. Dotación de equipos de salud con criterios de equidad y pertinencia social
+D. Desarrollo de capacidades y competencias del equipo de salud
+E. Sistemas de reclutamiento, selección y contratación de equipos de salud
+Rpta: A
+
+31. Los residuos de la preparación de los alimentos de los pacientes y del personal del hospital, se consideran comunes. En cumplimiento de la norma debe disponerse que se:
+A. Lleven a esterilización
+B. Depositen en bolsas rojas
+C. Comercialicen
+D. Transporten en bolsas verdes
+E. Incineren
+Rpta: C
+
+
+# año: 2015
+
+32. La Declaración del Milenio, sitúa como máxima prioridad en el mundo, el…
+A. Erradicar la pobreza extrema
+B. Mejorar la salud materna
+C. Reducir la mortalidad infantil
+D. Combatir el VIH/SIDA
+E. Promover la igualdad entre los sexos
+Rpta: A
+
+33. El análisis del agua indica 2 a 3 bacterias coliformes por mm3. ¿Cuál de las recomendaciones es la más adecuada para la comunidad?
+A. Agregar yodo al agua antes de beber
+B. Poner el agua al sol al menos 3 horas
+C. Hervir el agua antes de beber
+D. Agregar cloro al agua
+E. Beber el agua sin temor
+Rpta: E
+
+34. En relación a la salud familiar, se puede precisar que:
+A. El estudio de la red social es imprescindible para la práctica de la atención familiar.
+B. El genograma es una representación gráfica de la familia y es un instrumento prescindible en la atención familiar.
+C. El APGAR familiar es un cuestionario con el que se obtiene en forma rápida y sencilla la descripción familiar.
+D. Las etapas del ciclo vital familiar son al azar, por lo que su conocimiento no permite realizar actividades preventivas.
+E. Los problemas psicosociales no intervienen en la crisis o disfunción familiar.
+Rpta: A
+
+35. Es una característica principal de los determinantes estructurales sociales de la salud.
+A. La actuación a nivel familiar
+B. La actuación a nivel comunitario
+C. Incidencia en el nivel primario de atención
+D. La integridad en salud
+E. La inequidad en salud
+Rpta: E
+
+36. El médico Jefe de un establecimiento de salud, recolecta datos de manera continua de niños con diarrea aguda, con el apoyo de todos los médicos de consultorios externos, solicitando datos mínimos como edad, sexo, procedencia y tiempo de enfermedad; con los cuales monitorea las tendencias y hace enfoque de riesgo geográfico para orientar sus intervenciones familiares y comunitarias. ¿Qué tipo de acción de Salud Pública realiza?
+A. Generación de estadísticas
+B. Investigación epidemiológica
+C. Vigilancia de salud
+D. Monitoreo de tendencias
+E. Promoción de la salud
+Rpta: C
+
+37. El médico de un centro de salud decide realizar una visita domiciliaria a todos los niños con más de cinco episodios de diarrea aguda en el último año. En una de las visitas reúne a los padres y 3 hermanos mayores; les habla sobre los factores de riesgo encontrados en la visita y sobre las acciones que deben desarrollar para reducirlos o eliminarlos. ¿Cuál es la acción de información, educación y comunicación (IEC) que ha realizado?
+A. Charla
+B. Entrevista
+C. Capacitación
+D. Coordinación sanitaria
+E. Educación comunitaria
+Rpta: A
+
+38. Las actividades de prevención y promoción van dirigidas a personas...
+A. Sanas y que se sienten libres de enfermedad
+B. Sanas y con leve riesgo de enfermar
+C. Sanas y con gran riesgo de enfermar
+D. Enfermas y que se sienten enfermas
+E. Enfermas y que se sienten libres de enfermedad
+Rpta: A
+
+39. Para la implementación de la estrategia sanitaria de alimentación y nutrición saludable se utilizan un conjunto de recursos y habilidades para influir en la opinión pública y movilizar fuerzas para apoyar políticas y propuestas específicas dirigidas a crear un ambiente favorable y una vida saludable. A eso se le conoce como:
+A. Abogacía
+B. Prestación
+C. Participación
+D. Provisión
+E. Organización
+Rpta: A
+
+40. La siguiente definición: "Es la provisión continua y con calidad de una atención orientada hacia la promoción, prevención, recuperación y rehabilitación en salud, para las personas, en el contexto de su familia y comunidad". Corresponde a:
+A. Atención orientada a la Comunidad
+B. Servicio de Salud Integral
+C. Modelo de Atención en Salud
+D. Atención Integral de Salud
+E. Atención Primaria de Salud
+Rpta: D
+
+41. En el contexto del Modelo de Atención Integral en Salud basado en la Familia y Comunidad. ¿Cuál es el intervalo de edad (en años) de la población objetivo en la etapa de vida adolescente?
+A. 13 -18
+B. Nov-17
+C. Dec-18
+D. Dec-17
+E. Nov-18
+Rpta: D
+
+42. Dentro del modelo de atención integral de salud: ¿Cuál de las siguientes alternativas es uno de los ejes de intervención del Plan Comunal de Salud?
+A. La intervención del Comité de Vigilancia Comunal de Salud
+B. El abordaje de los determinantes sociales multicausales
+C. Los riesgos epidemiológicos prioritarios individuales y comunitarios
+D. La atención integral al individuo por etapa de vida y a la familia como unidad.
+E. La intervención y abordaje de problemas a nivel comunitario
+Rpta: D
+
+43. El Centro de Salud del Distrito de Chikungunya, es el primer punto de contacto entre las personas y el sistema de servicios de salud. Esto implica que, en el quehacer de los equipos de salud, se debe reforzar la…
+A. Organización del establecimiento
+B. Tecnología para apoyo diagnóstico
+C. Atención del horario ampliado
+D. Dimensión familiar y comunitaria
+E. Atención intramural diaria
+Rpta: D
+
+44. De acuerdo a la clasificación de los residuos sólidos en cuanto a su origen. ¿Cuáles revisten mayor importancia para la salud pública?
+A. Mineros y de cantería
+B. Agrícolas y forestales
+C. Urbanos e industriales
+D. Ganaderos
+E. Asimilables a los urbanos
+Rpta: C
+
+
+# año: 2016
+
+45. La información sobre productos farmacéuticos al personal de salud es un lineamiento orientado al logro de:
+A. Control publicitario de productos farmacéuticos
+B. Acceso universal a productos farmacéuticos esenciales
+C. Control sanitario de productos y establecimientos
+D. Vigilancia sanitaria de productos y establecimientos farmacéuticos
+E. Uso racional de productos farmacéuticos y farmacovigilancia
+Rpta: E
+
+46. ¿Cuál de los siguientes es un indicador demográfico de la estructura poblacional?
+A. Tasa de crecimiento anual de población
+B. Tasa global de fecundidad.
+C. Esperanza de vida al nacer
+D. Razón de dependencia
+E. Densidad poblacional.
+Rpta: E
+
+47. En el Centro de Salud Ama Kella se está elaborando el Plan de Salud Local requiriéndose la asistencia técnica (apoyo técnico, recursos y ejecución de proyectos). Según el MAIS Basado en Familia y Comunidad. ¿En cuál de los paquetes está comprendida la asistencia técnica?
+A. Promoción de comunidades saludables
+B. Producción de servicios
+C. Metas de desarrollo sanitario local
+D. Desarrollo institucional
+E. Apoyo técnico de los servicios
+Rpta: A
+
+48. El alcalde de Chaclacayo se reúne con todos los sectores y organizaciones representativas del distrito, para elaborar el presupuesto participativo y el plan de desarrollo local. ¿Qué dimensión de la promoción de la salud aplicó?
+A. Política
+B. Social
+C. Económica
+D. Psicosocial
+E. Cultural
+Rpta: A
+
+
+# año: 2017
+
+49. ¿Cuáles son los campos de la salud planteados por Marc Lalonde?
+A. Acceso a los servicios de salud, educación, calidad de atención, medio ambiente
+B. Pobreza, violencia familiar, analfabetismo, carencia de servicios básicos
+C. Biología humana, medio ambiente, estilos de vida, organización de servicios de salud
+D. Contaminación del aire, agua, suelos, pobreza
+E. Biología humana, medio ambiente, acceso a los servicios de salud, pobreza
+Rpta: C
+
+50. En el marco conceptual de la Comisión sobre Determinantes Sociales de la Salud. ¿Cuál de los siguientes corresponde a un determinante estructural?
+A. Políticas
+B. Gobernanza
+C. Educación
+D. Cohesión social
+E. Factores biológicos
+Rpta: C
+
+51. ¿Cuál de los siguientes aspectos corresponde a una de las funciones esenciales de la Salud Pública?
+A. Desarrollo de los determinantes sociales de la salud
+B. Desarrollar la prevención secundaria
+C. Promover la responsabilidad social por la salud
+D. Promover el desarrollo de la infraestructura de salud
+E. Promover la vigilancia en salud
+Rpta: C
+
+52. ¿En qué contexto la OPS propone la implementación de Redes Integradas de Servicios de Salud (RISS)?
+A. Atención Primaria
+B. Intersectorialidad
+C. Educación sanitaria
+D. Vigilancia en Salud
+E. Determinantes sociales
+Rpta: A
+
+53. ¿A través de qué mecanismo la vigilancia ciudadana contribuye a mejorar el diálogo, el entendimiento y el respeto entre los representantes de la población, del Estado y de la sociedad civil?
+A. Empoderamiento social
+B. Participación comunitaria
+C. Comités de vigilancia ciudadana en salud
+D. Consejo municipal
+E. Prefectura
+Rpta: C
+
+
+# año: 2018
+
+54. Dentro del Plan Esencial de Aseguramiento en Salud. ¿Cuál de las siguientes condiciones en su nivel resolutivo, corresponde al Tercer Nivel de Atención?
+A. Vulvovaginitis
+B. Malaria
+C. Absceso cutáneo
+D. Anemia nutricional
+E. SIDA
+Rpta: E
+
+55. Dentro de los Determinantes Sociales de la Salud. ¿Cuáles son Determinantes Intermediarios?
+A. Circunstancias materiales, género, raza.
+B. Normas y valores culturales, posición social.
+C. Cohesión social, conducta, factores biológicos.
+D. Ocupación, educación, posición social.
+E. Contexto político, gobernanza, atención sanitaria.
+Rpta: C
+
+56. En relación a los planes de contingencia antes, durante, después de "cuando los probables daños son significativos y su respuesta demanda la utilización de recursos por encima de las posibilidades locales, alterando las condiciones de desarrollo de manera significativa"; se conoce como:
+A. Riesgo local
+B. Riesgo aceptable
+C. Riesgo de desastre
+D. Probabilidades en desastre
+E. Sobre riesgo
+Rpta: C
+
+57. ¿A qué política de Estado, según el Acuerdo Nacional, corresponde el Acceso Universal a los Servicios de Salud y a la Seguridad Social?
+A. Equidad y Justicia Social
+B. Estado Eficiente y Transparente
+C. Seguridad Ciudadana
+D. Democracia y Estado de Derecho
+E. Acercamiento del Estado al Ciudadano
+Rpta: A
+
+58. La siguiente definición: "Estrategia de la promoción que combina acciones individuales y sociales destinadas a superar resistencias, prejuicios y controversias; así como a conseguir compromisos y apoyo para las políticas de salud, aceptación social y apoyo de los sistemas para un determinado objetivo o programa de salud". Corresponde a:
+A. Participación
+B. Concertación
+C. Interculturalidad
+D. Intersectorialidad
+E. Abogacía
+Rpta: E
+
+59. En el Modelo de Atención Integral de Salud basado en Familia y Comunidad, el eje de los determinantes de la salud corresponde a:
+A. La dimensión política
+B. Los prestadores de servicios
+C. El eje de las necesidades de salud
+D. La dimensión técnico operativa
+E. Las actividades sectoriales
+Rpta: A
+
+60. La siguiente definición: "una red de organizaciones que presta o hace arreglos para prestar, servicios de salud equitativos e integrales a una población definida y que está dispuesta a rendir cuentas por sus resultados clínicos y económicos y por el estado de salud de la población a la que sirve"; corresponde a:
+A. Redes Integradas de Servicios de Salud
+B. Sistema de Integración Horizontal
+C. Modelo de Atención Integral de Salud
+D. Asociación Pública Privada de Salud
+E. Modelo Mixto de Atención de Salud
+Rpta: A
+
+
+# año: 2019
+
+61. Tomar beta- bloqueadores tras un infarto de miocardio para evitar las complicaciones del mismo. ¿A qué tipo de prevención corresponde?
+A. Secundaria
+B. Primaria
+C. Primordial
+D. Terciaria
+E. Cuaternaria
+Rpta: D
+
+
+# año: 2020
+
+62. En una comunidad de Loreto, con población nativa en contacto inicial, sin casos de COVID-19, la autoridad sanitaria decide impedir el ingreso de personas ajenas a la comunidad ya que los casos se vienen incrementando rápidamente en las grande ciudades. ¿Qué tipo de prevención se aplica?
+A. Secundaria
+B. Cuaternaria
+C. No es una medida de prevención
+D. Terciaria
+E. Primaria
+Rpta: E
+
+63. De acuerdo al modelo de Leavell y Clarke, el uso de la prueba denominada "gota gruesa" para la detección de casos de malaria ¿A qué prevención corresponde?
+A. Secundaria
+B. Cuaternaria
+C. Terciaria
+D. Primaria
+E. Primordial
+Rpta: A
+
+64. ¿Cuál es el requerimiento mínimo de agua en litros/habitante/día que la Organización Mundial de la Salud recomienda suministrar a las poblaciones rurales?
+A. 80
+B. 90
+C. 120
+D. 150
+E. 100
+Rpta: E
+

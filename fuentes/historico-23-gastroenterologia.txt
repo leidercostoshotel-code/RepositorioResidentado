@@ -1,0 +1,1142 @@
+// Banco histórico Gastroenterología — solo preguntas con etiqueta
+// de examen oficial RM; origen: compilados QxMedic 2022 (Drive del usuario).
+// Clave extraída de la burbuja marcada del PDF (tools de esta rama).
+
+@ Clínicas / Gastroenterología
+
+# año: 2000
+
+1. La causa más frecuente de hemorragia digestiva baja masiva es…
+A. Colitis ulcerativa
+B. Pólipos
+C. Carcinoma
+D. Diverticulitis
+E. Diverticulosis
+Rpta: E
+
+2. Ante un paciente de 5 años que presenta astenia, fiebre, náuseas, vómitos, dolor abdominal, luego aparece ictericia y coluria. Usted está frente a un caso de…
+A. Ictericia hemolítica
+B. Hepatitis viral B
+C. Carotinemia
+D. Hepatitis viral A
+E. Enfermedad hemolítica
+Rpta: D
+
+3. En pacientes con ataques repetidos de pancreatitis biliar, es típica la existencia de…
+A. Narcomanía
+B. Fibrosis pancreática
+C. Esprue
+D. Colangitis
+E. Diabetes
+Rpta: D
+
+
+# año: 2002
+
+4. El cambio reversible en el cual una célula adulta (epitelial o mesenquimal) es sustituida por otra de un tipo diferente se denomina…
+A. Hipertrofia
+B. Hiperplasia
+C. Metaplasia
+D. Hipoplasia
+E. Displasia
+Rpta: C
+
+5. Es consejo que la única indicación aceptada en todos los casos, para tratar la infección por Helicobacter pylori en úlcera duodenal es…
+A. Evitar las complicaciones
+B. Aliviar con mayor rapidez la sintomatología
+C. Evitar la recidiva de la úlcera
+D. Acelerar la cicatrización
+E. Evitar el tratamiento quirúrgico
+Rpta: C
+
+6. De los siguientes enunciados. ¿Cuáles son correctos? 1. La hemorragia por úlcera duodenal es cuatro veces más frecuente que la debida a úlcera gástrica. 2. El síndrome de Mallory Weiss es la laceración de la mucosa a la altura de la unión gastroduodenal. 3. Hematemesis es la pérdida de sangre originada desde la orofaringe hasta el ángulo de Treitz. 4. Puede presentarse hemorragia por la administración de antinflamatorios no esteroides, alcohol y corticoides. 5. El signo endoscópico de Forrest III indica sangrado activo. 6. En una hemorragia digestiva alta el primer examen auxiliar solicitado debe ser una radiografía de esófago, estómago y duodeno a doble contraste.
+A. 1;2;3
+B. 1;5;6
+C. 2;3;$
+D. 1;3;4
+E. 4;5;6
+Rpta: D
+
+7. Tras la infección por el virus de hepatitis B el primer marcador detectable en si suero del paciente es…
+A. HBc Ag
+B. Anti-HBc IgM
+C. HBs Ag
+D. Hbe Ag
+E. Anti-HBs
+Rpta: C
+
+8. En pancreatitis aguda se utilizan los criterios de RANSON para…
+A. Evaluar sensibilidad
+B. Diagnóstico
+C. Evaluar exámenes de laboratorio
+D. Pronóstico
+E. Evaluar especificidad
+Rpta: D
+
+
+# año: 2003
+
+9. ¿Cuál de los siguientes parámetros es el menos útil para valorar la presencia de actividades en la colitis ulcerativa?
+A. Más de tres deposiciones al día
+B. Albúmina sérica inferior a 3.5 g/L
+C. Fiebre
+D. Plaquetopenia
+E. Dolor abdominal crónico
+Rpta: D
+
+10. Ante una úlcera gástrica de aspecto benigno, diagnosticada por radiografía de esófago, estómago y duodeno, la conducta siguiente debe ser…
+A. Tratarla con inhibidores de bomba de protones por 4 semanas
+B. Endoscopía digestiva alta con biopsia
+C. Endoscopía alta + test de ureasa
+D. Medir la acidez gástrica máxima
+E. Tratarla con bloqueadores de receptores h2 por 8 semanas
+Rpta: B
+
+11. En la Hemorragia digestiva alta, ¿Cuál de los siguientes signos endoscópicos clasifica como Forrest I?
+A. Manchas rojas o negruzcas en el fondo ulceroso
+B. Vaso visible no sangrante
+C. Estigmas o sangrado reciente
+D. Presencia de sangrado activo
+E. Ausencia de signos hemorrágicos
+Rpta: D
+
+12. De los siguientes fármacos. ¿Cuál no es responsable de colestasis intrahepática?
+A. Clorpromazina
+B. Carbamazepina
+C. Ampicilina
+D. Nifedipino
+E. Anovulatorios
+Rpta: D
+
+13. Una de las siguientes pruebas de laboratorio es indicador pronóstico de empeoramiento en un paciente con hepatitis viral aguda…
+A. Aumento marcado de la gammaglutamil-transpeptidasa
+B. Incremento marcado de la transaminasa pirúvica
+C. Elevación marcada de transaminasa oxalacética
+D. Elevación marcada de fosfatasa alcalina
+E. Prolongación del tiempo de protrombina
+Rpta: E
+
+14. Un paciente con cirrosis hepática descompensada y ascitis presenta dolor abdominal difuso y fiebre. Se sospecha peritonitis bacteriana espontánea porque en el análisis del líquido ascítico se encuentra…
+A. Cuenta elevada de eosinófilos
+B. Hematíes mayores de 100/L
+C. Concentración baja de albúmina
+D. Leucocitos mayores de 500 cel/L a predominio de polimorfonucleares
+E. Leucocitos mayores de 10,000 cel/L
+Rpta: D
+
+15. La complicación más frecuente del pseudoquiste pancreático es...
+A. Infección por Aspergillus fumigaus
+B. Obstrucción coledociana
+C. Hemorragia
+D. Rotura
+E. Obstrucción duodenal
+Rpta: D
+
+16. ¿Cuál de los siguientes criterios de RANSON/lmrie, sugieren mayor riesgo de mortalidad, a la admisión, en un paciente con pancreatitis aguda?
+A. Mayor de 60 años, hipoxemia, hipocalcemia.
+B. Mayor de 55 años, baja de hematocrito > 10% LDH > 400 Ul/L.
+C. Mayor de 55 años, leucocitos > 16,000 uL, glucosa > 200 mg/dL.
+D. Mayor de 50 años, leucocitos > 10,000 uL, déficit de fluidos > 4 litros.
+E. Mayor de 50 años, hipotensión, hipoalbuminemia
+Rpta: C
+
+
+# año: 2004
+
+17. La afección primaria de la motilidad del esófago en la acalasia se debe a…
+A. Trastorno del esfínter esofágico inferior
+B. Espasmo difuso del esófago
+C. Alteración del ángulo de Hiss
+D. Reflujo gastroesofágico
+E. Hernia del hiato esofágico
+Rpta: A
+
+18. En relación con la enfermedad de Crohn. ¿Cuál de las siguientes afirmaciones es incorrecta?
+A. La inflamación es un proceso transmural.
+B. Se inicia siempre en el recto y se extiende a todo el colon.
+C. Las fístulas, fisuras y abscesos perineales son frecuentes.
+D. La lesión aftoide es la manifestación más temprana
+E. Son frecuentes los síntomas sistémicos.
+Rpta: B
+
+19. Paciente de 36 años con episodios de diarrea de presentación diurna y dolor hipogástrico que calma con la defecación. No fiebre, heces sin moco ni sangre. El diagnóstico más probable es…
+A. Enfermedad inflamatoria del intestino
+B. Colon irritable
+C. Neoplasia de colon
+D. Giardiasis
+E. Salmonelosis
+Rpta: B
+
+20. Seleccione una de las características que no corresponde al Helicobacter pylori:
+A. Es un bacilo curvado, Gram negativo
+B. Es microaerófilo
+C. Se encuentra asociado a cuadros de gastritis, úlcera péptica y adenocarcinoma gástrico.
+D. Es resistente a la cefalotina
+E. Produce ureasa
+Rpta: D
+
+21. La causa más frecuente de hipertensión portal en el adulto es:
+A. Síndrome de Budd-Chiari
+B. Cirrosis hepática nutricional
+C. Cirrosis biliar primaria
+D. Cavernomatosis de la porta
+E. Cirrosis hepática postnecrótica
+Rpta: B
+
+22. Paciente con pancreatitis aguda posterior a su resolución presenta tumoración de 2x3cm al estudio ecográfico en cuerpo de páncreas esto corresponde a
+A. necrosis infectada
+B. necrosis estéril
+C. pseudoquiste pancreático
+D. absceso
+E. flemón
+Rpta: C
+
+23. En pancreatitis aguda y en las primeras 48 horas. ¿Cuál de los siguientes criterios de RANSON, representa peor pronóstico?
+A. LDH sérica de 350 U/L
+B. Caída de más de 10 puntos porcentuales del hematocrito.
+C. Leucocitosis de 16,000 u/L
+D. Glicemia de 200 mg
+E. AST (SGOT) mayor de 250 U/L.
+Rpta: B
+
+
+# año: 2005
+
+24. En el 85% de los pacientes con enteritis tuberculosa, el sitio de afección es…
+A. Yeyuno
+B. Duodeno
+C. Región Ileocecal
+D. Yeyuno-íleon
+E. Ciego
+Rpta: C
+
+25. Mujer de 22 años, presenta fatiga, coluria y fiebre moderada desde hace 3 meses. Al examen físico: telangiectasias en tórax anterior, hígado palpable a 4 cm. de reborde costal, doloroso, bazo palpable a 2 cm de reborde costal. Análisis: TGO: 780 U; bilirrubina total: 10mg%, bilirrubina directa: 6mg%; fosfatasa alcalina: 150 U/L, albúmina: 2,5g%, globulinas: 6,5 g%, tiempo de protrombina: 14 segundos. Aglutinaciones negativas. Serología negativa para hepatitis D y C. Anticuerpos antimúsculo liso: positivos. ¿Cuál es su presunción diagnóstica?
+A. Cirrosis biliar secundaria
+B. Cirrosis biliar primaria
+C. Colangitis esclerosante
+D. Hepatitis crónica autoinmune
+E. Cirrosis micronodular nutricional
+Rpta: D
+
+26. La causa más frecuente de pancreatitis aguda en nuestro medio es…
+A. Ingesta alcohólica
+B. Cálculos biliares
+C. Causa idiopática
+D. Síndrome tumoral
+E. Origen metabólico
+Rpta: B
+
+27. La tomografía en un cuadro de pancreatitis aguda se solicita a las
+A. 24 horas
+B. 72 horas
+C. 5 día
+D. a la semana
+E. primeras horas
+Rpta: B
+
+
+# año: 2006
+
+28. Paciente con reflujo gastroesofágico, pirosis y discreto dolor retroesternal. En relación con frecuencia, ¿Qué tipo de hernia hiatal espera encontrar?
+A. Tipo I asociada a úlcera péptica
+B. Tipo I por deslizamiento
+C. Tipo II asociada a esofagitis
+D. Tipo II por arrollamiento o paraesofágica
+E. Tipo III combinación de las anteriores
+Rpta: B
+
+29. Varón de 60 años, operado de neoplasia pulmonar. En el posoperatorio desarrolla neumonía nosocomial, por lo que recibe betalactámicos y luego levofloxacina. Dos semanas después presenta dolor abdominal, deposiciones líquidas y fiebre. El examen no presenta signos de irritación peritoneal. ¿Cuál de las siguientes medidas diagnósticas será la más adecuada?
+A. Ecografía abdominal
+B. Coprocultivo
+C. Determinación de huevos de parásitos en heces
+D. Detección de toxina de Clostridium difficile en heces
+E. Proctosigmoidoscopía con biopsia, para cultivo e histología
+Rpta: D
+
+30. En la enfermedad celiaca, la respuesta inmunitaria al gluten ocasiona en el intestino delgado…
+A. Hiperplasia de las vellosidades e hipertrofia de las criptas
+B. Atrofia de las vellosidades e hiperplasia de las criptas
+C. Hiperplasia de las vellosidades y de las criptas
+D. Hipertrofia de las vellosidades y de las criptas
+E. Hipotrofia de las vellosidades y de las criptas
+Rpta: B
+
+31. ¿En cuál de las siguientes bacterias la ureasa indica virulencia?
+A. Campylobacter coli
+B. Helicobacter pylori
+C. Campylobacter jejuni
+D. Campylobacter lari
+E. Campylobacter upsaliensis
+Rpta: B
+
+32. ¿Qué tipo de prueba tiene menor sensibilidad y especificidad para el diagnóstico de Helicobacter pylori?
+A. Inmunohistoquímica
+B. Histológica
+C. Serológica
+D. Test de ureasa
+E. Test de aliento
+Rpta: C
+
+33. Paciente de 58 años, presenta lumbalgia aguda con irradiación a la pierna izquierda. Le prescriben un medicamento 3 veces al día, pero al cuarto día refiere dolor epigástrico intenso asociado con melena. ¿Qué fármaco sería el responsable de este cuadro clínico?
+A. Orfenadrina
+B. Gabapentina
+C. Indometacina
+D. Paracetamol
+E. Vitamina B12
+Rpta: C
+
+34. Paciente de 72 años, que acude a Emergencia por hematoquecia. Durante la evaluación presenta hipotensión y shock hipovolémico que responde al tratamiento médico. Se coloca sonda nasogástrica no evidenciándose sangrado. Por frecuencia. ¿Cuál sería su primera posibilidad diagnóstica?
+A. Cáncer de colon derecho
+B. Hemorragia diverticular de colon
+C. Colitis ulcerativa hemorrágica
+D. Hemorroides
+E. Malformación arteriovenosa
+Rpta: B
+
+35. En la evaluación inmunológica del paciente diagnosticado con hepatitis B, el marcador que indica un incremento en el riesgo de transmisión (infectividad) de la enfermedad es:
+A. AntiHBc
+B. HbeAg
+C. AntiHBe
+D. HbcAg
+E. HbsAg
+Rpta: B
+
+36. Mujer de 23 años, que desde hace 5 meses presenta fatiga, coluria y fiebre. Al examen: ictericia, telangiectasias en tórax y cara, hígado, a 4 cm del reborde costal, duro, doloroso; esplenomegalia de 3 cm. Análisis: TGO: 74U. TGP: 900U. Bilirrubinas 10 mg%, directa 6 mg%; fosfatasa alcalina: 160U/L, albúmina: 2,4 g%, globulina: 7g%, tiempo de protrombina: 15 seg. ANA 1/600, patrón moteado, test de virus B y C negativos. Para sustentar mejor un probable diagnóstico, se solicitaría preferentemente...
+A. Anticuerpos antimitocondriales
+B. Anticuerpos anticitoplasmáticos de neutrófilo (ANCA)
+C. Anticuerpos anti-músculo liso
+D. ERCP (endoscopía retrógrada colangiopancreática)
+E. TAC de hígado y vías biliares
+Rpta: C
+
+37. Paciente de 40 años con diagnóstico de cirrosis hepática con ascitis; hace dos días inicia fiebre, escalofríos y dolor abdominal difuso. Estudio del líquido ascítico muestra más de 250 leucocitos polimorfonucleares. ¿Cuál es la mejor probabilidad diagnóstica?
+A. Peritonitis bacteriana espontánea
+B. Ascitis refractaria
+C. Neoplasia hepática
+D. Peritonitis tuberculosa
+E. Síndrome paraneoplásico
+Rpta: A
+
+38. Varón de 42 años, quien luego de beber alcohol presenta dolor intenso en epigastrio, irradiado en cinturón. Al examen físico se encuentra: PA: 80/40 mmHg, distensión abdominal, ausencia de ruidos hidroaéreos, dificultad para eliminar gases y signo de Cullen positivo. ¿Cuál es el diagnóstico más probable?
+A. Perforación de víscera hueca
+B. Diverticulitis
+C. Colecistitis aguda
+D. Pancreatitis aguda
+E. Apendicitis aguda
+Rpta: D
+
+39. ¿Cuál de las siguientes características NO corresponde al pseudoquiste pancreático?
+A. Se comunica con los conductos pancreáticos
+B. Contiene abundante cantidad de enzimas pancreáticas
+C. Está presente en el 25% de los casos de pancreatitis
+D. Posee recubrimiento epitelial
+E. Tiene pared mal definida y esfacelos necróticos estériles
+Rpta: D
+
+
+# año: 2007
+
+40. ¿Cuál de los siguientes es un fenómeno de adaptación celular?
+A. Cariólisis
+B. Apoptosis
+C. Autolisis
+D. Metaplasia
+E. Cariorrexis
+Rpta: D
+
+41. Varón de 40 años, refiere desde hace 3 años dolor retroesternal y pirosis. No pérdida de peso ni anemia. El diagnóstico más probable es…
+A. Gastritis crónica
+B. Cáncer gástrico
+C. Dispepsia
+D. Reflujo gastroesofágico
+E. Úlcera péptica
+Rpta: D
+
+42. Varón de 40 años natural de Arequipa. Desde hace 6 meses y manera intermitente presenta dificultad para el pasaje de alimentos manifiesta: "El alimento se me queda atracado en el pecho", "he bajado de peso"; además dolor al deglutir. Antecedente de episodios de neumonía. El diagnóstico más probable es:
+A. Divertículo de Zenker
+B. Acalasia cricofaríngea
+C. Anillo esofágico
+D. Acalasia esofágica
+E. Espasmo esofágico difuso
+Rpta: D
+
+43. Mujer de 44 años, refiere cinco meses de estreñimiento y diaria en alternancia. Al examen: no presenta pérdida de peso, dolor abdominal ni anemia. Parasitológico y Thevenon en heces positivo. Hace 4 meses examen colonoscópico negativo diagnóstico más probable es:
+A. Enteritis regional
+B. Cáncer de colon
+C. Enfermedad celíaca
+D. Color irritable
+E. TBC enteroperitoneal
+Rpta: D
+
+44. ¿En cuál de las siguientes entidades clínicas el dolor abdominal se describe cómo recurrente?
+A. Intususcepción
+B. Apendicitis
+C. Colon irritable
+D. Obstrucción intestinal
+E. Pancreatitis
+Rpta: C
+
+45. ¿Cuál es el microorganismo que se asocia con el linfoma gástrico?
+A. Citomegalovirus
+B. Helicobacter pylori
+C. Virus de la hepatitis B
+D. Virus de la hepatitis C
+E. Virus papiloma humano (VPH)
+Rpta: B
+
+46. ¿Cuál de los tumores del páncreas está en relación con el síndrome de Zollinger-Ellison
+A. Tumores de los acinos pancreáticos
+B. Insulinoma
+C. Tumor causante de hipoclorhidria
+D. Gastrinoma
+E. Vipoma
+Rpta: D
+
+47. La úlcera péptica se perfora más frecuentemente en el borde mesentérico de las porciones:
+A. Cara anterior del duodeno
+B. Cara interior de antro
+C. Cara anterior del cuerpo gástrico
+D. Cara posterior del duodeno
+E. Curvatura mayor del cuerpo
+Rpta: A
+
+48. Paciente de 25 años con abdomen agudo quirúrgico por úlcera péptica perforada. ¿Cuál es el examen auxiliar de imágenes de primera elección que en el mayor porcentaje de los casos confirma el diagnóstico?
+A. Gammagrafía abdominal con tecnecio
+B. Ecografía abdominal superior
+C. Radiografía frontal toraco-abdominal de pie.
+D. Resonancia magnética de tórax y abdomen
+E. Tomografía de tórax y abdomen contrastado.
+Rpta: C
+
+49. Paciente de 74 años que es atendido en emergencia por sangrado intestinal bajo masivo. La causa más frecuente del sangrado es:
+A. Colitis ulcerativa
+B. Enfermedad diverticular
+C. Divertículo de Meckel
+D. Neoplasia de colon derecho
+E. Úlcera tífica sangrante
+Rpta: B
+
+50. Mujer de 42 años, refiere prurito generalizado y edema de miembros inferiores desde hace varios meses. TGP: 180/U/L, TGO: 120 U/L, bilirrubina total: 1,3 mg% (directa 0,90mg%), fosfatasa alcalina: 800 UI. Anticuerpos mitocondriales: positivo. ¿Cuál es la primera posibilidad diagnóstica?
+A. Hepatitis crónica
+B. Enfermedad de Wilson
+C. Hemocromatosis
+D. Hepatitis colestásica
+E. Cirrosis biliar primaria
+Rpta: E
+
+51. Paciente de 3 años con antecedente de cateterismo umbilical durante el periodo neonatal y actualmente con várices esofágicas. ¿Cuál de las siguientes entidades está relacionada con esta patología?
+A. Síndrome de Budd Chiari
+B. Cirrosis hepática
+C. Fístula arteriovenosa de la porta
+D. Hepatitis crónica
+E. Trombosis de la porta
+Rpta: E
+
+52. Mujer de 45 años, portadora de litiasis vesicular, 8 horas después de ingesta rica en grasas presenta dolor intenso en mesogastrio irradiado a región lumbar, náuseas, vómitos y sed intensa. Examen clínico, mal estado general, deshidratada, expresión dolorosa. Abdomen distendido, a la palpación dolor de moderado a intensos en mesogastrio. RHA muy disminuidos: PA: 90/45. FC: 134 X'. ¿Cuál es la primera posibilidad diagnóstica?
+A. Porfiria intermitente aguda
+B. Absceso hepático
+C. Cólico nefrítico
+D. Pancreatitis aguda
+E. Úlcera péptica complicada
+Rpta: D
+
+53. En la pancreatitis aguda, los criterios de gravedad y pronóstico se establecen por tomografía axial computarizada. El hallazgo de edema local o difuso del páncreas con cambios inflamatorios en la grasa e infiltración del espacio peripancreático, corresponde según la clasificación de Baltazar, al grado:
+A. E
+B. A
+C. B
+D. D
+E. C
+Rpta: E
+
+54. ¿Cuál de los siguientes estados clínicos en pancreatitis aguda tiene indicación quirúrgica?
+A. Colección líquida peripancreática
+B. Necrosis pancreática menor del 25%
+C. Presencia de tres o más criterios de Ranson
+D. Necrosis pancreática infectada
+E. Baltazar B
+Rpta: D
+
+
+# año: 2009
+
+55. El signo más común del reflujo gastroesofágico es…
+A. Náuseas
+B. Vómitos
+C. Pirosis
+D. Diarrea
+E. Flatulencia
+Rpta: C
+
+56. No se utiliza en el tratamiento contra el Helicobacter pylori…
+A. Amoxicilina
+B. Metronidazol
+C. Eritromicina
+D. Claritromicina
+E. Omeprazol
+Rpta: C
+
+57. El mecanismo fisiopatológico más importante que da origen a la formación de úlceras de estrés a nivel del tracto gastrointestinal es:
+A. El retardo en el vaciamiento gástrico
+B. El reflujo gastroesofágico
+C. La isquemia de la mucosa gástrica
+D. La hiperclorhidria
+E. La hipersecreción gástrica
+Rpta: C
+
+58. Niño en edad escolar presenta malestar general, dolor abdominal y astenia. En su salón de clases varios de sus compañeros cursaron con un cuadro clínico similar e ictericia en los últimos días. ¿Cuál es el diagnóstico más probable?
+A. Fiebre amarilla
+B. Hepatitis B
+C. Leptospirosis
+D. Hepatitis A
+E. Fiebre tifoidea
+Rpta: D
+
+59. Niño que recientemente había recibido vacunación contra la hepatitis y la madre solicitaba que la vacunasen nuevamente en campaña. ¿Qué prueba laboratorial se tenía que pedir como certificado de que está protegida?
+A. Anti-H Be
+B. HBsAg
+C. Anti HBs
+D. HBeAg
+E. AntiHBc
+Rpta: C
+
+60. El signo de Cullen es característico de:
+A. Pancreatitis
+B. Apendicitis
+C. Vólvulo de sigmoides
+D. Colecistitis
+E. Orquitis
+Rpta: A
+
+61. Paciente con 4 días de evolución de pancreatitis. ¿Qué enzima es conveniente medir para evaluar la evolución del paciente?
+A. Amilasa
+B. Lipasa
+C. Creatinfosfoquinasa
+D. Ureasa
+E. Fosfoquinasa
+Rpta: B
+
+
+# año: 2010
+
+62. La afirmación correcta con relación al síndrome de intestino irritable es:
+A. Es un trastorno gastrointestinal por exceso de neurotransmisores
+B. Es un trastorno gastrointestinal por atrofia de vellosidades intestinales
+C. Es un trastorno gastrointestinal funcional crónico
+D. Es un trastorno gastrointestinal por atrofia de vellosidades intestinales
+E. Es un trastorno gastrointestinal por inervación anómala del músculo liso
+Rpta: C
+
+63. ¿Qué factor no se relaciona con la etiología de la úlcera péptica?
+A. Infección por H pylori
+B. Uso de AINES
+C. Uso de corticoides
+D. Grupo sanguíneo B
+E. Hipersecreción ácida
+Rpta: D
+
+64. ¿Cuál es el órgano que se compromete en casos de úlcera duodenal penetrada?
+A. Cola de páncreas
+B. Bazo
+C. Cabeza de páncreas
+D. Cuerpo de páncreas
+E. Yeyuno
+Rpta: C
+
+65. Varón 58 años, alcohólico crónico, con diagnóstico de cirrosis hepática hace 8 años. Actualmente presente hemorragia digestiva alta. ¿Cuál es la etiología probable?
+A. Úlcera esofágica
+B. Úlcera duodenal
+C. Várices esofágicas
+D. Ruptura de esófago
+E. Perforación duodenal
+Rpta: C
+
+66. Varón de 78 años, ingresa a Emergencia con cuadro de hemorragia digestiva baja. Además de sospechar enfermedad diverticular por su importancia. ¿Cuál es la otra posibilidad diagnóstica?
+A. Colecistitis
+B. Diverticulitis
+C. Vólvulo de ciego
+D. Apendicitis
+E. Cáncer de colon
+Rpta: E
+
+67. Un paciente de 58 años, crónicamente enfermo, sin antecedentes de transfusiones sanguíneas ni alcoholismo, con ictericia, circulación colateral periumbilical, edema, ascitis. Pesando en cirrosis hepática. ¿Qué pruebas usted solicitaría para determinar la etiología de la enfermedad?
+A. VHA, Anti HBs
+B. AgsHB, VHC, AcHB
+C. VHA, AntiHBs, AntiHBe
+D. Hbe, VHC, VHA
+E. VHA, VHB, VHC
+Rpta: B
+
+
+# año: 2011
+
+68. El síndrome de Zoilinger - Ellinson ocurre a expensas de:
+A. Células alfa
+B. Células no beta
+C. Células beta
+D. Células delta
+E. Células no delta
+Rpta: B
+
+69. Paciente varón de 25 años, obrero de construcción, que acude a consulta por cursar con ictericia leve, náuseas y disminución del apetito. Al examen físico: leve hepatomegalia y cuenta con análisis clínicos positivos para Hepatitis A. ¿Cuál es la vía de transmisión más probable por el cual adquirió la infección?
+A. Transplacentario
+B. Sanguínea
+C. Contacto directo
+D. Fecal - oral
+E. Jeringas
+Rpta: D
+
+70. ¿Cuál es el resultado de laboratorio que indica signo de gravedad en la devolución de la hepatitis A?
+A. Transaminasa Pirúvica
+B. Tiempo de Protrombina alargado
+C. Transaminasa Oxalacética
+D. Fosfatasa Alcalina disminuida
+E. Alfa glutamiltransferasa aumentada
+Rpta: B
+
+71. ¿Cuál de las siguientes patologías es la causa más frecuente de abdomen agudo médico?
+A. Porfiria aguda
+B. Intoxicación aguda por plomo
+C. Pancreatitis aguda
+D. Neumonía adquirida en la comunidad
+E. Anemia Falciforme
+Rpta: C
+
+
+# año: 2012
+
+72. ¿Cuál es el tratamiento quirúrgico indicado para el reflujo gastroesofágico grave?
+A. Banda gástrica
+B. Vagotomía troncular
+C. Gastrectomía en manga
+D. Funduplicatura
+E. Gastrectomía subtotal
+Rpta: D
+
+73. ¿Cuál es la complicación más frecuente de la úlcera péptica?
+A. Pancreatitis aguda
+B. Perforación duodenal
+C. Estenosis pilórica
+D. Infección entérica
+E. Hemorragia digestiva
+Rpta: E
+
+74. El hallazgo en líquido ascítico de más de 250 polimorfonucleares por mL es criterio para el diagnóstico de:
+A. Tuberculosis peritoneal
+B. Peritonitis bacteriana espontánea
+C. Hipertensión portal idiopática
+D. Poliserositis
+E. Linfoma peritoneal
+Rpta: B
+
+75. ¿Cuál es el tipo de hipertensión portal en el Síndrome de Budd Chiari?
+A. Sinusoidal
+B. Intra hepática
+C. Pre sinusoidal
+D. Post hepática
+E. Extrahepática
+Rpta: D
+
+76. En países en vías de desarrollo, la pancreatitis crónica denominada pancreatitis tropical se relaciona con:
+A. Páncreas dividido
+B. Traumatismo pancreático
+C. Hiperparatiroidismo
+D. Alcoholismo
+E. Deficiencias nutricionales
+Rpta: E
+
+77. El marcador bioquímico ideal para el pronóstico de la pancreatitis aguda debe tener alta sensibilidad y especificidad y poder diferenciar entre la forma grave y leve. ¿Cuál cumple mejor estos requisitos?
+A. Interleucina-6
+B. Elastasa polimorfonuclear
+C. Alfa 1 antitripsina
+D. Proteína C reactiva (PCR)
+E. Péptido de activación del tripsinógeno urinario (TAP)
+Rpta: D
+
+
+# año: 2013
+
+78. En el Síndrome de Intestino irritable cuyo síntoma predominante es el estreñimiento. ¿Cuál es el fármaco contraindicado?
+A. Lactulosa
+B. Loperamida
+C. Polietilenglicol
+D. Sorbitol a 70%
+E. Metilcelulosa
+Rpta: B
+
+79. ¿Cuáles son las complicaciones más frecuentes de la úlcera péptica?
+A. Perforación, diarrea y estreñimiento
+B. Hemorragia, perforación y diarrea
+C. Obstrucción, hemorragia y estreñimiento
+D. Hemorragia, perforación y obstrucción
+E. Perforación, gastritis y obstrucción
+Rpta: D
+
+80. ¿Cuál es el examen de apoyo diagnóstico de elección en cirrosis hepática con ascitis?
+A. Fluoroscopia
+B. Tomografía abdominal
+C. Ecografía Doppler portal
+D. Resonancia magnética.
+E. Gammagrafía hepática
+Rpta: C
+
+81. Mujer de 25 años, presenta desde hace 6 horas dolor epigástrico opresivo intenso, que se irradia hacia el flanco izquierdo y espalda. Se acompaña de náuseas y vómitos. Examen físico: Facies dolorosa, FC: 100 x'. PA: 90/60 mmHg. Dolor en hemiabdomen superior, RHA ausentes, signo de Grey-Turner positivo. ¿Cuál es el examen que confirma el diagnóstico?
+A. Aminotransferasa de Aspartato
+B. Calcio sérico
+C. Amilasa sérica
+D. Deshidrogenasa láctica
+E. Electrolitos séricos
+Rpta: C
+
+
+# año: 2014
+
+82. Varón de 30 años con dolor abdominal continuo desde hace 6 horas luego de esfuerzo físico. Antecedente: úlcera péptica. Examen físico: diaforético, quejumbroso, abdomen plano, tenso y con dolor difuso en hemiabdomen superior, Blumberg (++) y ruidos hidroaéreos disminuidos. ¿Cuál es el examen auxiliar inicial de preferencia?
+A. Ecografía abdominal
+B. Radiografía de abdomen de pie
+C. Radiografía de estómago y duodeno
+D. Tomografía computarizada
+E. Resonancia magnética
+Rpta: B
+
+83. En pacientes hospitalizados por hemorragia digestiva alta. ¿Cuál es el origen más frecuente?
+A. Desgarros de Mallory-Weiss
+B. Várices esofágicas
+C. Úlcera péptica
+D. Esofagitis erosiva
+E. Cáncer gástrico
+Rpta: C
+
+84. ¿Cuál es la indicación terapéutica adecuada en un paciente con hemorragia digestiva alta por AINES?
+A. Bloqueadores H2
+B. Inhibidores de bomba de protones
+C. Antiácidos
+D. Atropina
+E. Antiespasmódicos
+Rpta: B
+
+85. ¿Cuál es la causa más frecuente de hemorragia digestiva baja?
+A. Colitis aguda
+B. Neoplasia maligna colorrectal
+C. Enfermedad de Crohn
+D. Diverculosis colónica
+E. Angiodisplasia colónica
+Rpta: D
+
+86. ¿Cuál de los siguientes exámenes de laboratorio, al incrementarse indica obstrucción de las vías biliares?
+A. Fosfatasa alcalina y aminotransferasa
+B. Fosfatasa alcalina y gamma glutamil transferasa
+C. Amilasa sérica y gamma glutamil transferasa
+D. Gamma glutamil transferasa y transaminasa glutámico pirúvica
+E. Aminotransferasa y transaminasa glutámico pirúvica
+Rpta: B
+
+87. Mujer de 30 años en un examen de rutina se encuentra Ags HB positivo. Antecedente de pareja sexual consumidor de drogas. Los marcadores para hepatitis B son: Anti HBc IgG positivo, anti - Age HB positivo, anti - Ags HB positivo, Hbe negativo. Con estos resultados se afirma que la paciente presenta hepatitis B.…
+A. crónica activa
+B. en periodo de convalecencia
+C. curada
+D. aguda
+E. crónica persistente
+Rpta: B
+
+88. Varón de 25 años con ictericia de piel y mucosas precedida de 4 días de fiebre alta. Exámenes: Anti HAV IgG positivo, con Anti-HBsAg positivo, Anti HCV positivo y Anti HDV negativo. ¿Cuál es el tipo de hepatitis que presenta?
+A. B
+B. A
+C. C
+D. D
+E. E
+Rpta: C
+
+89. Varón de 60 años con antecedente de alcoholismo crónico y hemorragia digestiva alta. Examen físico: febril, distensión y matidez abdominal desplazable, descompresión abdominal dolorosa. ¿Cuál es el diagnóstico más probable?
+A. Apendicitis aguda
+B. Tuberculosis peritoneal
+C. Globo vesical a tensión
+D. Peritonitis bacteriana espontánea
+E. Neoplasia peritoneal
+Rpta: D
+
+90. ¿Cuál es la causa más frecuente de pancreatitis aguda en nuestro medio?
+A. Traumática
+B. Idiopática
+C. Medicamentosa
+D. Biliar
+E. Post Colangiopancreatografía
+Rpta: D
+
+91. El signo de Cullen, color azulado periumbilical orienta al diagnóstico de:
+A. Peritonitis generalizada
+B. Enfermedad inflamatoria pélvica
+C. Masa inflamatoria pélvica
+D. Hemoperitoneo
+E. Hipertensión portal
+Rpta: D
+
+92. Varón de 30 años, alcohólico crónico, que después de ingesta de grasas, presenta bruscamente dolor intenso en epigastrio tipo opresivo que no cede a los antiespasmódicos, vómitos de 24 h de evolución. Tiene historia de dispepsia a grasa. ¿Cuál es el diagnóstico más probable?
+A. Esofagitis
+B. Gastritis
+C. Gastroduodenitis
+D. Apendicitis
+E. Pancreatitis aguda
+Rpta: E
+
+93. Mujer de 42 años, hace 7 días presenta dolor en epigastrio irradiado en ambos flancos, urente. Antecedente de litiasis vesicular. Ex. Físico: aparente mal estado general y de hidratación, regular estado de nutrición, lúcida, murmullo vesicular disminuido en base de hemitórax izquierdo, taquicárdica, abdomen distendido, ruidos hidroaéreos disminuidos y equimosis periumbilical. Ex. de Laboratorio: amilasas 3000 Ul/ml, lipasa 600 Ul/ml, leucocitos 15000 x ml, Calcio: 8mg/ml. ¿Cuál de los siguientes estudios de imágenes es el indicado para evaluar la gravedad del caso?
+A. RMN
+B. TAC
+C. PET - SCAN
+D. Ecografía
+E. Angio TEM
+Rpta: B
+
+94. Mujer de 45 años, consulta por presentar dolor en epigastrio de moderada intensidad. Refiere haber estado hospitalizada hace un mes por pancreatitis aguda, saliendo de alta a la semana. Examen físico: tumoración en epigastrio de 6 cm. ¿Cuál es el diagnóstico más probable?
+A. Absceso pancreático
+B. Pseudoquiste pancreático
+C. Pancreatitis crónica
+D. Neoplasia de cabeza de páncreas
+E. Hidrocolecisto
+Rpta: B
+
+
+# año: 2015
+
+95. Varón de 40 años, con reflujo gastroesofágico, presenta epigastralgia y dolor tipo quemante en región retroesternal. En el estudio funcional el denominador común de esta enfermedad es:
+A. Disminución de contracciones peristálticas del esófago
+B. Desigualdad de presiones intragástrica y esofágica
+C. La igualdad de presiones esófago-estómago
+D. Retraso del vaciamiento gástrico
+E. Reflujo de sales biliares y enzimas pancreáticas
+Rpta: C
+
+96. La acalasia, es una patología de:
+A. Estómago
+B. Esófago
+C. Faringe
+D. Duodeno
+E. Yeyuno
+Rpta: B
+
+97. En la colitis ulcerosa. ¿Cuál es la manifestación extraintestinal más frecuente?
+A. Eritema nodoso
+B. Uveítis
+C. Colangitis esclerosante primaria
+D. Artropatía
+E. Pioderma gangrenoso
+Rpta: D
+
+98. ¿Cuál de los antibióticos es más eficaz para el tratamiento de infecciones intestinales causadas por Clostridium difficile?
+A. Nitaxozanida
+B. Bacitracina
+C. Ácido Fusídico
+D. Eritromicina
+E. Vancomicina
+Rpta: E
+
+99. Varón de 35 años con sintomatología ulcerosa de varios años. Se realiza endoscopía alta, encontrándose lesión ulcerada en la mucosa del cuerpo gástrico y otra a nivel duodenal. Según la clasificación de Johnson. ¿A qué grado de úlcera péptica corresponde?
+A. II
+B. IV
+C. III
+D. I
+E. V
+Rpta: A
+
+100. Varón de 36 años, quien refiere dolor epigástrico como de sensación de hambre dolorosa, que ocurre 3-4 horas después de ingerir alimentos. Se le realiza endoscopía digestiva y se le diagnostica úlcera péptica. Hace 1 día presenta distensión abdominal y dolor intenso en epigastrio seguido de irritación peritoneal. ¿Cuál es el examen inmediato de elección para el paciente?
+A. Radiografía contrastada de esófago y estómago
+B. Tomografía axial computarizada
+C. Resonancia magnética nuclear
+D. Ecografía abdominal total
+E. Radiografía simple de abdomen de pie
+Rpta: E
+
+101. La dispepsia es inducida mayormente por ingesta de…
+A. Tabaco
+B. AINES
+C. Café
+D. Alcohol
+E. Lácteos
+Rpta: C
+
+102. ¿Cuál es la causa más frecuente de hemorragia digestiva alta en adultos?
+A. Varices esofágicas
+B. Úlcera péptica
+C. Desgarro de Mallory-Weiss
+D. Esofagitis erosiva
+E. Cáncer gástrico
+Rpta: B
+
+103. ¿Cuál es la causa más frecuente de hemorragia digestiva alta?
+A. Malformaciones arteriovenosas
+B. Desgarro del esófago
+C. Gastritis
+D. Esofagitis
+E. Úlcera péptica
+Rpta: E
+
+104. Una de las causas más frecuentes de hiperbilirrubinemia conjugada es:
+A. Anemia Hemolítica
+B. Síndrome de Gilbert
+C. Síndrome de Rotor
+D. Síndrome de Dubin-Johnson
+E. Síndrome de Crigler-Najjar
+Rpta: D
+
+105. ¿Cuál es el primer marcador que se presenta en Hepatitis B?
+A. Anti Hbe
+B. El anti HBs
+C. Anti Hba
+D. HBsAg
+E. El anticuerpo IgM
+Rpta: D
+
+106. Mujer de 35 años con antecedentes de pancreatitis aguda hace 3 semanas, acude por presentar fiebre, náuseas y vómitos, dolor en hemiabdomen superior desde hace 5 días. Examen: T: 39º C, PA: 120/80 mmHg, FC: 100xmin, FR: 24xmin. Ictericia moderada en piel y escleras. Abdomen: blando, depresible, dolor a la presión en hemiabdomen superior, RHA presentes. Hemograma: leucocitos 20,000xmm3, abastonados: 10%. Bilirrubinas totales: 6mg% a predominio de la directa TAC: presencia de colección líquida con burbujas de aire en cuerpo y cola de páncreas. El diagnóstico más probable es:
+A. Necrosis pancreática
+B. Pseudoquiste de páncreas
+C. Absceso pancreático
+D. Quiste verdadero del páncreas
+E. Tumor flemonoso de páncreas
+Rpta: C
+
+107. Mujer de 50 años que acude al servicio de Emergencia por presentar dolor abdominal en cinturón, náuseas y vómitos. Al examen físico: deshidratación severa. Exámenes de laboratorio: glucosa: 250 mg/dL, leucocitos: 6,000; deshidrogenasa láctica: 400 UI/L, calcio: 6 mg/dl, deficiencia de bases > 6 meq/L, descenso de hematocrito > al 10%. De acuerdo con los criterios pronóstico de Ranson, el cuadro corresponde a una pancreatitis...
+A. Aguda
+B. Moderada
+C. Severa
+D. Leve
+E. Crónica
+Rpta: C
+
+
+# año: 2016
+
+108. Varón de 37 años, presenta: halitosis, ronquera, disfagia a sólidos y líquidos, regurgitaciones de alimentos sin digerir y mal olientes. Antecedentes de faringitis crónica, niega otra enfermedad. ¿Cuál es el diagnóstico más probable?
+A. Candidiasis esofágica
+B. Acalasia
+C. Divertículo de Zenker
+D. Cáncer de estómago
+E. Esclerodermia
+Rpta: C
+
+109. ¿Dónde se ubica la lesión en el síndrome de Mallory-Weiss?
+A. Antro pilórico
+B. Triángulo de Killian
+C. Gastroduodenal
+D. Gastroesofágica
+E. Tercio medio del esófago
+Rpta: D
+
+110. ¿En cuál de los siguientes segmentos digestivos se localiza con mayor frecuencia la angiodisplasia vascular?
+A. Íleon terminal
+B. Colon descendente
+C. Colon ascendente
+D. Sigmoides
+E. Recto
+Rpta: C
+
+111. ¿Cuál es el grupo de mayor riesgo para contraer la hepatitis C?
+A. Poli transfundidos
+B. Promiscuos sexuales
+C. Veganos
+D. Consumidores de marihuana
+E. Alcohólicos
+Rpta: A
+
+112. ¿Cuál es la causa más frecuente de mortalidad en pacientes con pancreatitis aguda grave o severa en su primera fase?
+A. Insuficiencia renal
+B. Falla multiorgánica
+C. Sepsis
+D. Insuficiencia respiratoria aguda
+E. Cetoacidosis
+Rpta: B
+
+
+# año: 2017
+
+113. Varón de 55 años, hace 3 meses presenta epigastralgia y diarreas abundantes. Antecedente de tumor de hipófisis sin tratamiento. Laboratorio: hipercalcemia moderada. Endoscopia alta: múltiples úlceras en primera porción de duodeno. ¿Cuál es el diagnóstico más probable?
+A. Síndrome de Zollinger-Ellison
+B. Duodenitis crónica
+C. Úlceras pépticas duodenales
+D. Neoplasia de duodeno
+E. Síndrome carcinoide
+Rpta: A
+
+114. Varón de 60 años, con tratamiento irregular por úlcera péptica, ingresa por emergencia presentando: dolor abdominal intenso de inició súbito hace 1 hora. Examen: PA: 100/70mmHg.Pulso:100 X’; abdomen dolor difuso a la palpación y resistente, RHA ausentes, signo de rebote (+). ¿Qué solicita para llegar al diagnóstico inicial?
+A. Ecografía abdominal
+B. Hemograma
+C. Dosaje de amilasas y lipasas
+D. Rx. tórax-abdomen de pie
+E. E. Rx. abdomen en decúbito
+Rpta: D
+
+115. Mujer de 30 años, en examen de rutina se detecta AgsHB positivo. Antecedente de conducta de riesgo: pareja sexual es consumidor de drogas, convivió hasta hace 5 meses. Se solicita marcadores para hepatitis B: Anti-HBc (+), IgG HB (+), Ag eHB (+). ¿En qué estadio se encuentra la hepatitis?
+A. Crónica activa
+B. Curada
+C. Aguda
+D. Convalecencia
+E. Portador sano
+Rpta: A
+
+116. ¿Cuál es la característica de la amilasa con respecto a la pancreatitis aguda?
+A. Permanece elevado hasta el 10° día
+B. Se eleva entre las 2 a 12 primeras horas
+C. Es un signo característico
+D. Su magnitud determina el pronóstico
+E. Solo se eleva en esta patología
+Rpta: B
+
+
+# año: 2018
+
+117. Varón de 22 años, desde hace 3 días presenta deposiciones líquidas sanguinolentas 2 a 3 veces/día, con vómitos, fiebre y dolor abdominal tipo cólico. Antecedente de tratamiento antimicrobiano hace 1 semana. Examen: T: 38°C, FP: 98X', deshidratado, abdomen con ligera distensión y aumento de ruidos hidroaéreos. ¿Cuál es el agente causal más frecuente?
+A. Rotavirus
+B. Vibrión cholerae
+C. Clostridium difficile
+D. Campylobacter jejuni
+E. Shigella sp
+Rpta: C
+
+118. Infante de 3 años, con diarrea crónica, que se exacerba luego de ingesta de leche. Sospecha de deficiencia de lactasa. ¿En qué monosacáridos se fragmenta la lactosa?
+A. Sacarosa y manosa
+B. Galactosa y glucosa
+C. Glucosa y celulosa
+D. Fructosa y galactosa
+E. Manosa y fructosa
+Rpta: B
+
+119. Mujer de 30 años, presenta hace 3 meses dolor abdominal recurrente que dura cuatro días por mes, que mejora con la defecación, con cambios en la frecuencia de las deposiciones y en la forma de las heces. ¿Cuál es el diagnóstico probable?
+A. Síndrome de colon irritable
+B. Megacolon tóxico
+C. Enfermedad de Crohn
+D. Gastroparesia
+E. Diverticulosis colónica
+Rpta: A
+
+120. Mujer de 42 años, con artritis reumatoidea en tratamiento irregular con AINES, hace 8 horas dolor abdominal intenso en epigastrio que dificulta la respiración y sensación nauseosa. Examen: PA: 100/60 mmHg, FR: 28'X, T°36.7 °C, abdomen: distendido y dolor difuso a la palpación, signo de Blumberg (+) Mc Burney (+), RHA: ausentes. Rx Tórax: Niveles hidroaéreos debajo de ambos hemidiafragmas. ¿Cuál es el probable diagnóstico?
+A. Perforación duodenal
+B. Obstrucción intestinal aguda
+C. Diverticulitis complicada
+D. Apendicitis aguda complicada
+E. Aneurisma disecante
+Rpta: A
+
+121. Niño de 6 años, con ictericia, fiebre y dolor abdominal en hipocondrio derecho. ¿Qué análisis de laboratorio confirma la sospecha diagnóstica?
+A. Amilasa-lipasa
+B. IgM-HVA
+C. Hemograma - glicemia
+D. Hemoglobina - reticulocitos
+E. Bilirrubina - GGT
+Rpta: B
+
+122. Varón de 28 años, procede de Ayacucho, presenta náuseas, vómitos, malestar general y artralgias. Examen: ictericia, hepatomegalia. Laboratorio: HBsAg (+), Anti-HBs (-), Anti-HBc (IgM) (+), HBeAg (+), AntiHBe (-). ¿Cuál es el diagnóstico?
+A. Hepatitis B aguda
+B. Hepatitis B crónica
+C. Portador de bajo nivel
+D. Convalecencia
+E. Inmunización reciente
+Rpta: A
+
+
+# año: 2019
+
+123. Según los criterios de ROMA III para el diagnóstico de dispepsia funcional, los síntomas deben tener por lo menos…
+A. 2 meses
+B. 6 meses
+C. 3 meses
+D. 8 meses
+E. 4 meses
+Rpta: B
+
+124. Mujer de 25 años sin antecedentes de importancia, desde hace 2 semanas malestar general, cansancio y rash en cuello, se agrega coluria e ictericia, niega otras molestias. Examen: discreta ictericia. Laboratorio: leucocitos 9250/µ, Hb 13.2 g/dl, ALT 1475 U/L, BT 4,29 mg/dl, BD 3,55 mg/dl, AgHBs negativo, Anti VHC negativo, Anti VHA Ig M negativo, ANA y ASMA negativos. Biopsia hepática: células plasmáticas con infiltración de los espacios porta y necrosis centrolobular. ¿Cuál es el diagnóstico?
+A. Hepatitis alcohólica
+B. Esteatosis hepática no alcohólica
+C. Hepatitis crónica B
+D. Hepatitis autoinmune
+E. Hepatitis crónica C
+Rpta: D
+
+
+# año: 2020
+
+125. ¿Cuál de las siguientes condiciones hace más lento el vaciamiento gástrico?
+A. Proteína en el duodeno
+B. Almidón en el duodeno
+C. pH alto en el quimo duodenal
+D. NaCl isotónico en el duodeno
+E. Grasa en el duodeno
+Rpta: E
+
+126. Varón de 50 años, acude a consulta por deglución difícil. La nanometría esofágica muestra ausencia de peristaltismo y falta de relajación del esfínter esofágico inferior. ¿Cuál es el diagnóstico más probable?
+A. Espasmo difuso del esófago
+B. Síndrome Plummer - Vinson
+C. Esófago de Barret
+D. Cáncer esofágico
+E. Acalasia
+Rpta: E
+
+127. En un paciente con Enfermedad de Crohn. ¿En que condición, la indicación más común es quirúrgica?
+A. Obstrucción recurrente
+B. Fístula
+C. Absceso
+D. Hemorragia
+E. Carcinoma
+Rpta: A
+
+128. Mujer de 35 años, presenta diarrea de 30 días de evolución con importante astenia, artralgias y pérdida de 12 kg de peso en los últimos meses; pese a lo cual nunca ha acudido al médico y se ha automedicado con diversos antibióticos. Examen: destaca la delgadez. Laboratorio: examen de heces: no se observan parásitos y coprocultivos fueron negativos; grasa en heces de 24 horas fue de 12 g al día; pruebas de D-xilosa y lactulosa fueron negativos. Biopsia intestinal: infiltrado linfoplasmocitario y macrófagos con infiltrado PAS+. ¿Cuál es el diagnóstico más probable?
+A. Sindrome de sobrecrecimiento bacteriano intestinal alto
+B. Enfermedad de Whipple
+C. Hipogammaglobulinemia congénita
+D. Infección por Mycobacterium avium intracelular
+E. Infección por Criptosporidium
+Rpta: B
+
+129. Varón de 58 años, hace 6 meses presenta epigastralgia y deposiciones diarreicas abundantes. Antecedentes de tumor de hipófisis. Endoscopía alta: múltiples úlceras en primera porción de duodeno; además del tumor hipofisario. ¿En qué otros tumores se deben sospechar?
+A. Páncreas y paratiroides
+B. Tiroides y gónadas
+C. Tiroides e hipotálamo
+D. Páncreas y glándulas suprarrenales
+E. Paratiroides y tiroides
+Rpta: A
+
+130. El principal daño hepático que puede ser ocasionado por .... es de tipo colestasis
+A. Ibuprofeno
+B. Metimazol
+C. Metildopa
+D. Ketoconazol
+E. Isoniacida
+Rpta: B
+
+131. La elevación de ….... es un indicador sensible de injuria celular hepática, siendo útil para identificar enfermedad hepatocelular aguda
+A. Gamma glutamil transpeptidasa
+B. 5' Nucleotidasa
+C. Alanina aminotransferasa
+D. Fosfata de alcalina
+E. Albúmina
+Rpta: C
+
+132. Varón de 25 años, presenta de forma brusca astenia e ictericia. Laboratorio: ALT y AST superiores a 2000 UI/l; los marcadores serológicos muestran el siguiente patrón: Anti-VHA IgM negativo, HBsAg positivo, anti-HBc IgM positivo y anti-VHC negativo. ¿Cuál es el diagnóstico?
+A. Hepatitis aguda tóxica
+B. Hepatitis B aguda
+C. Hepatitis A aguda
+D. Sobreinfección por virus D
+E. Hepatitis B crónica
+Rpta: B
+
+133. Varón de 54 años, acude a consulta por presentar desde hace 2 meses distensión abdominal y aumento de volumen en pierna. Antecedente de ingesta de alcohol 3 veces a la semana desde hace 10 años, hasta hace 1 año. Examen físico: ictericia en conjuntivas y mucosas, equimosis en miembros superiores, telangiectasias en tórax anterior; distensión abdominal con circulación colateral. ¿Qué hallazgo de laboratorio corresponde a este cuadro?
+A. TGP:35 UI/l
+B. Albumina en 2 g/dl
+C. Bilirrubina en 1mg/dl
+D. Sodio_ 150 mEq/l
+E. INR: 0.98
+Rpta: B
+
+134. Mujer de 65 años, acude a emergencia con 2 días de enfermedad por dolor cólico en hipocondrio derecho, con irradiación subescapular, luego de una comida rica en grasas; el dolor no cede con antiespasmódicos y luego de 24 horas se agregan náuseas, vómitos y el dolor se torna más intenso con una distribución en barra. Hemograma: Hto:29%, leucocitos: 16500 por μL; Glicemia: 230 mg/dL; LDH: 300 UI/L y GOT: 200 UI/L. Se le diagnostica pancreatitis aguda. ¿Cuál es la causa más frecuente en nuestro medio?
+A. Quiste del colédoco
+B. Pólipo vesicular
+C. Alcoholismo
+D. Litiasis vesicular
+E. Tratamiento con hipolipemiantes
+Rpta: D
+
+135. Diabético de 58 años con dolor abdominal de 6 días de evolución que se acompaña da náuseas y vómitos biliosos. Examen: PA: 100/60 mmHg, FC: 110 X', T°: 39° C; Sat.O2: 95%. Abdomen doloroso a la palpación superficial en hemiabdomen superior, Signo de Blumberg (++), Murphy (+). TAC contrastada: pancreatitis aguda Baltazar D. ¿Cuál es la conducta terapéutica más adecuada?
+A. Laparotomía y desbridamiento quirúrgico
+B. Lavado y drenaje percutáneo
+C. Laparotomía y lavado peritoneal
+D. Laparotomía y drenaje
+E. Antibioticoterapia de amplio espectro
+Rpta: A
+

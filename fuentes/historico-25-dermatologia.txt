@@ -1,0 +1,244 @@
+// Banco histórico Dermatología — solo preguntas con etiqueta
+// de examen oficial RM; origen: compilados QxMedic 2022 (Drive del usuario).
+// Clave extraída de la burbuja marcada del PDF (tools de esta rama).
+
+@ Clínicas / Dermatología
+
+# año: 2000
+
+1. La lesión elemental del acné vulgar es…
+A. Comedón
+B. Pústula
+C. Nódulo
+D. Quiste
+E. Úlcera
+Rpta: A
+
+
+# año: 2001
+
+2. La pitiriasis versicolor es ocasionada por un hongo.
+A. Levaduriforme
+B. Artrosporado
+C. Esporulado
+D. Filamentoso
+E. Dermatofito
+Rpta: A
+
+
+# año: 2002
+
+3. Las lesiones dérmicas en la lepra lepromatosa presentan gran cantidad de los siguientes elementos celulares.
+A. Macrófagos
+B. Células plasmáticas
+C. Neutrófilos
+D. Linfocitos
+E. Células gigantes multinucleadas
+Rpta: A
+
+
+# año: 2004
+
+4. En la anafilaxia y la atopía, la inmunoglobulina que se encuentra elevada es…
+A. D
+B. M
+C. G
+D. E
+E. A
+Rpta: D
+
+
+# año: 2006
+
+5. El agente causal del impétigo ampollar en lactantes y niños pequeños es…
+A. Estafilococo aureus coagulasa positivo
+B. Aeromona hydrophila
+C. Estreptococo piógeno
+D. Estafilococo aureus coagulasa negativo
+E. Legionella
+Rpta: A
+
+6. En la lepra lepromatosa, para mantener la eficacia y disminuir la aparición de resistencia a la dapsona se recomienda asociarla con…
+A. Rifampicina
+B. Capreomicina
+C. Cicloserina
+D. Etambutol
+E. Pirazinamida
+Rpta: A
+
+
+# año: 2007
+
+7. Paciente de 80 años que presenta en ambas extremidades ampollas grandes, tensas, algunas con contenido sanguíneo, sobre una base urticariana y con moderado prurito. No hay compromiso del estado general y la histopatología muestra lesiones subdérmicas con acumulo de eosinófilos en la dermis papilar. La inmunofluorescencia muestra depósito lineal de IgG y de C3. ¿Cuál es la dermatopatía más probable?
+A. Pénfigo seborreico
+B. Dermatitis herpetiforme
+C. Pénfigo cicatricial
+D. Penfigoide ampollar
+E. Pénfigo vulgar
+Rpta: D
+
+8. De las siguientes. ¿Cuál es una neoplasia maligna intraepitelial?
+A. Enfermedad fibroquística de la mama
+B. Enfermedad de Darier
+C. Enfermedad de Takayasu
+D. Enfermedad de Bowen
+E. Esófago de Barrett
+Rpta: D
+
+9. ¿Qué hongo produce la tiña versicolor?
+A. Epidermophyton floccosum
+B. Cándida albicans
+C. Malassezia-furfur
+D. Microsporum ovale
+E. Trichophyton rubrum
+Rpta: C
+
+
+# año: 2009
+
+10. Es característico de la urticaria:
+A. Ausencia de eritema, prurito y dermografismo
+B. Fiebre, dermografismo y compromiso de mucosas
+C. Prurito intenso, fiebre y eritema marginado
+D. Triple respuesta de Lewis, prurito y dermografismo
+E. Dermografismo, compromiso de mucosas y eritema
+Rpta: D
+
+11. En el tratamiento de la urticaria no están indicados…
+A. Corticoides
+B. H2 antagonistas
+C. Antidepresivos tricíclicos
+D. Antihistamínicos tópicos
+E. Antihistamínicos H1
+Rpta: D
+
+12. El cáncer de piel más frecuente en nuestro medio es:
+A. Mixto
+B. Melanoma maligno
+C. Espinocelular
+D. Basocelular
+E. Epidermoide
+Rpta: D
+
+
+# año: 2011
+
+13. ¿Cuál es el tratamiento de elección en el angioedema SEVERO?
+A. Prednisona
+B. Hidrocortisona
+C. Dexametasona
+D. Adrenalina
+E. Atropina
+Rpta: D
+
+14. ¿Cuál es el tipo de lesión típica INICIAL en la escabiosis?
+A. Surco lineal
+B. Lesión papular eritematosa
+C. Pápula pruriginosa
+D. Pápula eritematosa
+E. Roncha
+Rpta: C
+
+15. Niño de 2 años con tiempo de enfermedad de 7 días, al examen físico presenta lesión eritematosa con secreción mielicérica en región peri oral.
+A. Ectima
+B. Forunculosis
+C. Impétigo
+D. Celulitis
+E. Prurigo
+Rpta: C
+
+
+# año: 2012
+
+16. Niño de 5 años, con lesiones micropapulares costrosas de distribución lineal a predominio de manos, brazos, glúteos y zona del cinturón; prurito vespertino intenso. ¿Cuál es el diagnóstico más probable?
+A. Acarosis
+B. Dermatitis atópica
+C. Herpes
+D. Urticaria
+E. Impétigo
+Rpta: A
+
+
+# año: 2014
+
+17. ¿Qué lesión caracteriza al acné juvenil grado III?
+A. Pústula
+B. Pápulas
+C. Comedones
+D. Nódulos
+E. Nódulo quiste
+Rpta: A
+
+18. Adolescente de 15 años, presenta desde hace 2 años en cara y tronco de las siguientes lesiones: pápulas, pústulas, comedones y lesiones nódulo-quísticas. ¿Cuál es el tratamiento tópico de primera elección?
+A. Retinoides
+B. Peróxido de benzoilo
+C. Clindamicina gel
+D. Ácido azelaico 20%
+E. Azufre
+Rpta: A
+
+19. ¿Cuál es la etiopatogenia del liquen escleroso vulvar?
+A. Autoinmune
+B. Metabólica
+C. Viral
+D. Desconocida
+E. Hormonal
+Rpta: D
+
+
+# año: 2015
+
+20. Adolescente de 15 años con acné, presente a nivel de cara lesiones: comedones, pústulas, pápulas y nódulos. ¿Cuál es el grado de acné?
+A. Grave
+B. Leve
+C. Moderado
+D. Moderadamente grave
+E. Moderadamente leve
+Rpta: A
+
+21. ¿Cuál de los siguientes gérmenes es el causante de forunculosis?
+A. Bartonella bacilliformis
+B. Bacillus anthracis
+C. Estafilococos aureus
+D. Clostridium perfringens
+E. Streptococcus piógenes
+Rpta: C
+
+
+# año: 2019
+
+22. En la lactancia de 2 años con acarosis, el compromiso cutáneo fundamentalmente es en:
+A. Región perineal
+B. Palmas y plantas
+C. Glúteos
+D. Muñecas
+E. Pliegues axilares
+Rpta: B
+
+
+# año: 2020
+
+23. ¿Qué aminoácido es el precursor para la síntesis de melanina?
+A. Prolina
+B. Tirosina
+C. Lisina
+D. Arginina
+E. Glutamina
+Rpta: B
+
+24. ¿En qué capa de la piel los melanocitos y complejos melanoproteinicos alcanzan su máxima concentración?
+A. Espinosa
+B. Córnea
+C. Basal
+D. Granulosa
+E. Dermis
+Rpta: A
+
+25. ¿Qué zona de la piel se caracteriza por presentar epidermis gruesa, numerosos corpúsculos de Meissner, corpúsculos de Pacini a nivel dérmico y comunicaciones arteriovenosas especializadas como cuerpos glómicos?
+A. Cuero cabelludo
+B. Axilar
+C. Espalda
+D. Abdomen
+E. Pulpejos de dedos
+Rpta: E
+

@@ -1,0 +1,419 @@
+// Banco histórico CT y CV — solo preguntas con etiqueta
+// de examen oficial RM; origen: compilados QxMedic 2022 (Drive del usuario).
+// Clave extraída de la burbuja marcada del PDF (tools de esta rama).
+
+@ Cirugía / Cirugía de Tórax y Cardiovascular
+
+# año: 2000
+
+1. El triángulo de la auscultación está delimitado por el dorsal ancho, el ………. y el ……………
+A. Romboides mayor / romboides menor
+B. Serrato mayo / trapecio
+C. Trapecio / borde medial de la escápula
+D. Redondeo mayor / romboides mayor
+E. Redondo menor / trapecio
+Rpta: C
+
+2. El hallazgo clínico de pulso paradójico, ingurgitación yugular e hipotensión arterial es diagnóstico de…
+A. Taponamiento cardíaco
+B. Embolia pulmonar aguda
+C. Fibrilación auricular
+D. Crisis hipertensiva
+E. Taquicardia paroxística
+Rpta: A
+
+3. El test de PERTHES (ligadura elástica supracondílea y deambulación) en pacientes con várices, al provocar dolor, informa la presencia de…
+A. Insuficiencia de venas perforantes
+B. Insuficiencia de venas comunicantes
+C. Patología del sistema venoso profundo
+D. Fístula arteriovenosa
+E. Insuficiencia valvular superficial.
+Rpta: C
+
+4. La causa más frecuente de valvulopatía mitral es…
+A. Fiebre reumática
+B. Lupus eritematoso sistémico
+C. Endocarditis bacteriana
+D. Cardiopatía congénita
+E. Hipertensión arterial crónica
+Rpta: A
+
+
+# año: 2001
+
+5. Un paciente de 24 años es conducido a la sala de urgencias después de una caída por las escaleras presentando dificultad respiratoria con cianosis, al examen el campo pulmonar derecho es hipersonoro a la percusión, el tratamiento inicial de urgencia es...
+A. Obtener radiografía de tórax de inmediato
+B. Cricotiroidotomía
+C. Instalar sonda endotraqueal por la boca
+D. Administración de oxígeno mediante mascarilla con válvula
+E. Toracotomía mínima para drenaje
+Rpta: E
+
+
+# año: 2002
+
+6. En el estudio del sistema venoso de los miembros inferiores en pacientes con várices, el método auxiliar más sensible para el diagnóstico de la patología venosa es…
+A. Resonancia magnética nuclear
+B. Pletismografía
+C. Flebografía percutánea
+D. Tomografía cutánea
+E. Tomografía computarizada
+Rpta: C
+
+7. Con respecto a las valvulopatías, el diagnóstico clínico se confirma en:
+A. Radiografía de tórax y electrocardiograma
+B. Electrocardiograma y enzima cardíacas
+C. Ecocardiograma y cateterismo cardíaco
+D. Tomografía axial computarizada
+E. Electrocardiograma y prueba de esfuerzo
+Rpta: C
+
+8. Paciente varón de 60 años, con historia clínica de disnea de esfuerzo, angina de pecho y episodio sincopal. Al examen físico: soplo sistólico III/VI. El diagnóstico clínico más probable es…
+A. Ductus arterioso persistente
+B. Cardiopatía coronaria: Angina inestable
+C. Estenosis aórtica
+D. Estenosis mitral
+E. Insuficiencia pulmonar
+Rpta: C
+
+
+# año: 2004
+
+9. De las siguientes causas de insuficiencia mitral aguda, señale cuál no es verdadera.
+A. Fiebre reumática aguda
+B. Endocarditis infecciosa
+C. Prolapso de la válvula mitral
+D. Disfunción con necrosis del músculo papilar
+E. Ruptura de cuerda tendinosa
+Rpta: A
+
+
+# año: 2005
+
+10. En el examen físico de una paciente con várices de miembros inferiores, la prueba clínica que indicaba la existencia de obstrucción del sistema venoso profundo como causa de las várices secundarias, se llama prueba de:
+A. Mahoner-Oschner
+B. Perthes
+C. Pratt
+D. Schwartz
+E. Brodie-Trendelemburg
+Rpta: B
+
+11. ¿Cuál de las siguientes enfermedades NO se asocia con insuficiencia aórtica?
+A. Sarcoidosis
+B. Espondilitis anquilopoyética
+C. Aneurisma disecante de la aorta
+D. Sífilis
+E. Vasculitis de células gigantes
+Rpta: A
+
+
+# año: 2006
+
+12. Varón de 63 años, fumador de dos cajetillas de cigarrillos al día, con enfermedad pulmonar obstructiva crónica moderada e hipertensión arterial de larga evolución. En una radiografía de tórax se encuentra una imagen paraaórtica redondeada que hace sospechar aneurisma de la aorta torácica. El examen auxiliar más indicado es:
+A. Tomografía computada de tórax
+B. Radiografía lateral de tórax
+C. Broncoscopia
+D. Cultivo de esputo
+E. Ecografía transesofágica
+Rpta: A
+
+
+# año: 2009
+
+13. En Pacientes que padecen trombosis venosa profunda, el procedimiento más sensible para observar el trombo y analizar el flujo sanguíneo es…
+A. La resonancia magnética
+B. La venografía
+C. El ultrasonido Doppler
+D. El gammagrama venoso
+E. La pletismografía
+Rpta: C
+
+
+# año: 2010
+
+14. Paciente de 68 años con disnea progresiva, que se presenta incluso en reposo. Examen físico: tórax amplio, vibraciones vocales disminuidas, hipersonoridad, murmullo vesicular disminuido. ¿Cuál es el diagnóstico más probable?
+A. Neumonía Adquirida en la Comunidad (NAC)
+B. Bronquiectasia
+C. Síndrome aspirativo
+D. Neumotórax
+E. Atelectasia
+Rpta: D
+
+15. Paciente mujer de 62 años, presenta disnea de esfuerzo, a veces angina y últimamente ha presentado sincope. ¿Cuál es su diagnóstico?
+A. Pericarditis
+B. Estenosis aórtica
+C. Infarto de miocardio
+D. Insuficiencia mitral
+E. Estenosis pulmonar
+Rpta: B
+
+
+# año: 2011
+
+16. Paciente varón 22 años con neumotórax a tensión disnea y palidez el tratamiento más adecuado es:
+A. Intubación orotraqueal
+B. Toracotomía
+C. Corticoides
+D. Hidratación
+E. Drenaje pleural
+Rpta: E
+
+
+# año: 2012
+
+17. Paciente con drenaje por hemotórax traumático, con volumen persistente de 200 a 300 ml/hora, es indicación para:
+A. Transfusión de sangre
+B. Toracotomía de emergencia
+C. Radiografía de control
+D. Tomografía
+E. Observación
+Rpta: B
+
+18. Paciente sufre herida con arma blanca en hemitórax derecho, se encuentra Hemodinámicamente estable y a la radiografía se evidencia neumotórax del 15% ¿Cuál es el manejo apropiado?
+A. Toracoscopia
+B. Tubo de drenaje
+C. Observación
+D. Tomografía
+E. Toracotomía exploradora
+Rpta: C
+
+
+# año: 2013
+
+19. El signo de Homans positivo consiste en… y sugiere trombosis venosa profunda de miembro inferior.
+A. palidez y cianosis de pies a la exposición al frío.
+B. eritema doloroso de pierna afectada
+C. formación de fóvea a la presión de zona inflamada
+D. dolor en pantorrilla retropoplíteo con la dorsiflexión del tobillo
+E. dolor que aparece con la marcha y calma con el reposo
+Rpta: D
+
+20. ¿Cuáles son las manifestaciones clínicas que caracterizan a la estenosis aórtica?
+A. Palpitaciones, dolor precordial y nicturia
+B. Dolor precordial, disnea y sincope
+C. Angina, palpitaciones y edemas
+D. Hemoptisis, disnea y fatiga
+E. Hepatomegalia, disnea y ortopnea
+Rpta: B
+
+
+# año: 2014
+
+21. Varón de 18 años presenta impacto de bala en hemitórax derecho. Hemodinámicamente inestable, murmullo vesicular abolido en el mismo lado. Se hace diagnóstico de hemotórax a tensión. Se realiza drenaje torácico obteniéndose 1500 cc. de sangre. ¿Cuál es la conducta a seguir?
+A. Observación en emergencia
+B. Sólo transfusión de sangre
+C. Toracotomía diferida
+D. Control periódico del drenaje
+E. Toracotomía de emergencia
+Rpta: E
+
+22. Paciente de 20 años en tratamiento irregular por Tuberculosis pulmonar que súbitamente presenta dolor en hemitórax izquierdo tipo punzada, disnea y shock. ¿Cuál es el diagnóstico más probable?
+A. Hernia diafragmática
+B. Neumotórax
+C. Atelectasia masiva
+D. Hemotórax
+E. Piotórax
+Rpta: B
+
+23. ¿Cuál es el hallazgo ecocardiográfico que sugiere taponamiento cardiaco?
+A. Miocardio engrosado
+B. Engrosamiento pericárdico
+C. Ventrículo derecho pequeño
+D. Calcificación pericárdica
+E. Derrame pericárdico escaso
+Rpta: C
+
+24. ¿Cuál de los siguientes datos radiográficos sugiere lesión de grandes vasos en el traumatismo de tórax?
+A. Enfisema subcutáneo
+B. Neumotórax
+C. Hemotórax
+D. Ensanchamiento del mediastino
+E. Desviación de la tráquea
+Rpta: D
+
+25. ¿Cuál de los siguientes estudios está indicado para evaluar la insuficiencia valvular y la obstrucción venosa de miembros inferiores?
+A. Flebografía
+B. Eco Doppler
+C. Resonancia magnética
+D. Captación de fibrinógeno con yodo 125
+E. Impedancia
+Rpta: B
+
+26. Varón de 80 años, acude a emergencia por presentar síncope mientras subía la escalera. Examen físico: soplo sistólico eyectivo III/VI. Electrocardiograma: ritmo sinusal normal con signos de hipertrofia del ventrículo izquierdo. ¿Cuál es el diagnóstico más probable?
+A. Comunicación interventricular
+B. Estenosis aórtica
+C. Insuficiencia aórtica
+D. Insuficiencia mitral
+E. Estenosis mitral
+Rpta: B
+
+27. ¿En qué patología valvular cardiaca se ausculta el soplo de Austin Flint?
+A. Estenosis tricúspidea
+B. Insuficiencia aórtica
+C. Insuficiencia tricúspidea
+D. Estenosis mitral
+E. Estenosis aórtica
+Rpta: B
+
+
+# año: 2015
+
+28. El líquido pleural obtenido por toracocentesis tiene características hemáticas. ¿Cuál es la relación en % entre el hematocrito del líquido pleural y la sangre periférica, para confirmar diagnóstico de hemotórax?
+A. 20
+B. 45
+C. 30
+D. 50
+E. 10
+Rpta: D
+
+29. Varón de 18 años, que ha sufrido hace 30 minutos, herida por bala, manifiesta dolor y dificultad para respirar. Examen: PA: 90/60 mm Hg, FR: 30x, FC: 100x, herida de ingreso en cara posterior de hemitórax derecho. Murmullo vesicular abolido en el hemitórax derecho. RX tórax: imagen radiopaca 1/3 inferior y pulmón colapsado. Mediastino normal. ¿Cuál de las siguientes medidas se debe tomar de inmediato?
+A. Transfusión sanguínea
+B. Toracotomía
+C. Drenaje torácico
+D. Esternotomía media.
+E. Toracocentesis
+Rpta: C
+
+30. ¿Cuál es el criterio para realizar toracotomía abierta, en un paciente con lesión penetrante en tórax?
+A. Lesión pulmonar en TAC
+B. Drenaje mayor de 1,500 cc de sangre de inicio
+C. Neumotórax a tensión
+D. Drenaje mayor de 200 cc/hora en tres horas
+E. Fuga de aire persistente
+Rpta: B
+
+31. El taponamiento pericárdico traumático se caracteriza clínicamente por:
+A. Hipotensión ortostática
+B. Pulso Paradojal
+C. Ruidos cardíacos aumentados
+D. Ansiedad y sudoración
+E. Bradicardia persistente
+Rpta: B
+
+32. ¿Cuál es la medida conservadora que ayuda al tratamiento de la tromboflebitis superficial?
+A. Colocación de compresas calientes
+B. Evitar ingesta de AINES
+C. Uso de anticoagulantes
+D. Elevación de las extremidades
+E. Uso de medias elásticas
+Rpta: D
+
+33. ¿Cuál es la tumoración más frecuente que se presenta en el mediastino del adulto?
+A. Quiste no tímico
+B. Tumor neurógeno
+C. Tumor de células germinales
+D. Timoma
+E. Linfoma
+Rpta: D
+
+
+# año: 2016
+
+34. Varón de 20 años, llega a emergencia presentando herida por arma blanca a nivel subescapular izquierda y dificultad respiratoria. Se diagnostica hemoneumotórax izquierdo. ¿Cuál es el procedimiento a seguir?
+A. Toracotomía en sala de operaciones
+B. Toracocentesis evacuatoria
+C. Videotoracoscopía
+D. Observación + oxigenoterapia
+E. Toracotomía mínima con drenaje cerrado
+Rpta: E
+
+35. ¿Cuál es el método ideal para el diagnóstico de insuficiencia venosa periférica?
+A. Prueba de Brodie-Trendelenburg
+B. Flebografía
+C. Pletismografía
+D. Doppler
+E. Prueba de Perthes
+Rpta: D
+
+36. Mujer de 42 años, luego de viaje prolongado, refiere dolor e inflamación de las pantorrillas y bruscamente dificultad respiratoria; por lo que acude a emergencia. Examen: PA: 100/60 mmHg, FC:118 X', FR: 26 X', peso: 88 kg. Pulmones normales. Extremidad inferior derecha con aumento de volumen y signo de Homans positivo. Gases arteriales: pH: 7.20; pCO2: 19 mmHg; PaO2: 68 mmHg. SaO2: 80% con FiO2: 0.21. ¿Cuál es el tratamiento farmacológico inicial?
+A. Fondaparinux 7.5 mg SC cada 24 horas
+B. Tinzaparina 15 U/Kg cada 24 horas
+C. Warfarina 5 mg. VO cada 24 horas
+D. Daltaparina 50 UI VO cada 24 horas
+E. Enoxaparina 1mg/Kg SC cada 12 horas
+Rpta: E
+
+37. ¿Cuál es el tipo de soplo que caracteriza a la insuficiencia mitral?
+A. Sistólico eyectivo de timbre rudo, irradiado al cuello
+B. Mesodiastólico regurgitativo con chasquido de apertura
+C. Diastólico en ápex, irradia a la axila
+D. Holosistólico de tono alto en ápex, irradiado a axila
+E. Diastólico aspirativo irradiado a borde paraesternal izquierdo.
+Rpta: D
+
+
+# año: 2017
+
+38. Varón de 45 años, que sufre herida por arma punzo cortante en el 6º espacio intercostal izquierdo y línea media axilar, presenta disnea severa, cianosis, ingurgitación yugular y presencia de ruidos hidroaéreos en el hemitórax izquierdo. ¿Cuál es el diagnóstico presuntivo?
+A. Volet costal
+B. Lesión diafragmática
+C. Lesión esplénica
+D. Trauma traqueal
+E. Neumotórax
+Rpta: B
+
+39. ¿Cuál es la prueba ideal de evaluación de las várices?
+A. Brodie
+B. Pletismografía
+C. Doppler
+D. Flebografía
+E. Perthes
+Rpta: C
+
+40. Mujer de 55 años con diagnóstico de várices, que refiere eritema, calor y dolor en las venas afectadas y que pueden palparse como un cordón indurado. ¿Cuántas semanas es aconsejable la anticoagulación?
+A. Cuatro
+B. Tres
+C. Dos
+D. Seis
+E. Una
+Rpta: D
+
+
+# año: 2018
+
+41. Varón de 25 años, llega a emergencia luego de haber sido atropellado, con disnea y dificultad respiratoria marcada, sudoración profusa y extremidades frías. Examen: PA: 80/50 mmHg. FR: 28X'. Sat O2: 85%, se aprecia desviación traqueal a nivel de la horquilla del esternón, MV ausente de hemitórax izquierdo. Se diagnostica neumotórax a tensión. ¿Cuál es el procedimiento inmediato?
+A. Tracción costal izquierda
+B. Descompresión torácica con angiocatéter
+C. Ventilación asistida
+D. Toracotomía mínima con drenaje laminar
+E. Toracotomía a cielo abierto
+Rpta: B
+
+42. En un adulto sano. ¿Qué estructura se localiza habitualmente en el mediastino posterior?
+A. Nervio frénico
+B. Tráquea
+C. Arteria mamaria interna
+D. Aorta descendente
+E. Glándula timo
+Rpta: D
+
+
+# año: 2019
+
+43. Varón de 23 años llega a emergencia con herida por arma blanca en región precordial, con dolor y dificultad respiratoria. Examen: PA: 100/60 mmHg, FC 110X', Sat O₂ 95%. Ingurgitación yugular moderada. Herida punzo cortante penetrante en región, ruidos cardiacos disminuidos de intensidad. Pulmones: murmullo vesicular disminuido en ambos hemitórax sin estertores. PVC. 15cm de agua. ¿Cuál es el diagnóstico probable?
+A. Neumotórax a tensión
+B. Embolla pulmonar
+C. Taponamiento cardiaco
+D. Ruptura ventricular
+E. Infarto agudo de miocardio
+Rpta: C
+
+
+# año: 2020
+
+44. Varón de 35 años, traído a emergencia después de haber sido asaltado, presentando dificultad respiratoria y dolor torácico, Examen: PA: 100/60 mmHg, FC: 110X’, FR: 26 X’; sudoroso y pálido; pulmones: herida punzo penetrante en HTD y dolor que aumenta a la inspiración, murmullo vesicular abolido; corazón: taquicardia; resto de examen sin alteraciones. Ante la sospecha clínica de neumotórax a tensión. ¿Cuál es el tratamiento inmediato?
+A. Observación y remisión espontánea
+B. Preparación para la sala de operaciones
+C. Descompresión con una aguja gruesa y larga
+D. Colocar drenaje de tubo pleural
+E. Toracocentesis
+Rpta: C
+
+45. Varón de 35 años, sufre accidente de tránsito como peatón hace 6 horas, presenta dolor, con tórax inestable por fracturas costales derechas (tres) y del lado contralateral (4), Examen: muy disneico, cianótico, PA: 100/60 mmHg, movimientos paradójicos al respirar, hipoventilación. ¿Cuál es la indicación más apropiada?
+A. Fijación costal
+B. Intubación
+C. Toracostomía
+D. Cricotiroidotomía
+E. Broncoscopia
+Rpta: B
+

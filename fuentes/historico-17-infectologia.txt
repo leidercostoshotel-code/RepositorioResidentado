@@ -1,0 +1,1409 @@
+// Banco histórico Infectología — solo preguntas con etiqueta
+// de examen oficial RM; origen: compilados QxMedic 2022 (Drive del usuario).
+// Clave extraída de la burbuja marcada del PDF (tools de esta rama).
+
+@ Clínicas / Infectología
+
+# año: 2000
+
+1. ¿Cuál de los componentes del Bacteroides fragilis induce la formación del absceso?
+A. Betalactamasa
+B. Cápsula
+C. Aglutinas
+D. Neuraminidasa
+E. Heparinasa
+Rpta: B
+
+2. Varón de 65 años, con T: 38º C, náuseas, vómitos y deposiciones líquidas con moco, sangre y tenesmo. Estando hospitalizado presenta una convulsión por primera vez. ¿Cuál es el agente causal?
+A. Entamoeba histolytica
+B. Shigella
+C. Salmonella
+D. Escherichia coli
+E. Clostridium perfringens
+Rpta: B
+
+3. Paciente de 12 años, con historia de diarreas y vómitos, 6 horas antes ingirió alimentos en ambulante. ¿Qué diagnóstico propondría?
+A. Fiebre tifoidea
+B. Meningoencefalitis
+C. Infección urinaria
+D. Parasitosis
+E. Intoxicación por toxina estafilocócica
+Rpta: E
+
+4. ¿Cuál es el parásito intestinal que con más frecuencia se aísla en niños menores de 5 años?
+A. Taenia solium
+B. Giardia lamblia
+C. Ascaris lumbricoides
+D. Entamoeba histolytica
+E. Diphyllobothrium latum
+Rpta: B
+
+5. En la fiebre amarilla, las alteraciones patológicas principales ocurren en los órganos…
+A. Riñón - pulmón
+B. Cerebro - bazo
+C. Hígado - riñón
+D. Pulmón - hígado
+E. Hígado y bazo
+Rpta: C
+
+6. El agente etiológico más frecuente de meningitis en un paciente con Sida es…
+A. Candida albicans
+B. Cryptococcus neoformans
+C. Toxoplasma gondii
+D. Aspergillus fumigaus
+E. Treponema pallidum
+Rpta: B
+
+
+# año: 2001
+
+7. La sustancia responsable del shock tóxico originado por el Staphylococcus aureus es…
+A. Leucocidina
+B. Coagulasa
+C. Fibrinolisina
+D. Toxina exfoliativa
+E. Toxina I
+Rpta: E
+
+8. El enteropatógeno parasitario que con más frecuencia causa diarrea con mala absorción intestinal en niños menores de 5 años y en desnutridos es…
+A. Isospora belli
+B. Giardia lamblia
+C. Entamoeba histolytica
+D. Strongyloides stercoralis
+E. Ascaris lumbricoides
+Rpta: B
+
+9. En el paciente con infección por VIH-SIDA, el compromiso neurológico que con más frecuencia da signos de focalización es causado por…
+A. Tuberculosis
+B. Linfoma primario cerebral
+C. Criptococosis
+D. Ameba de vida libre
+E. Toxoplasmosis
+Rpta: E
+
+
+# año: 2002
+
+10. Mujer de 37 años ingresa a emergencia por diarrea intensa acuosa, náuseas y vómitos. Hace aproximadamente dos horas almorzó mariscos. Su acompañante en dicha comida también ingresa por diarreas copiosas. ¿Cuál de los siguientes agentes es con mayor probabilidad el responsable de esta enfermedad?
+A. Campylobacter jejuni
+B. Streptococcus pyogenes
+C. Haemophilus influenzae
+D. Staphylococcus aureus
+E. Escherichia coli enterohemorrágica
+Rpta: D
+
+11. El agente quimioterápico de elección en el caso de una obstrucción intestinal o biliar por Ascaris lumbricoides en niños es…
+A. Mebendazol
+B. Albendazol
+C. Sales de piperazina
+D. Palmoato de pirantelo
+E. Niclosamida
+Rpta: C
+
+12. Relacione las siguientes parasitosis, con el tratamiento de elección. A. Balantidiasis. B. Ciclosporiasis. C. Giardiasis. D. Estrongiloidiasis. 1) Metronidazol 250mg 3v/día x VO x 5 días. 2) Tetraciclina 500mg 4v/día x 10 días. 3)Trimetropim-sulfametoxazol 160/800mg 2v/día x 7 días. 4) Tiabendazol 50mg/Kg/día 2v/día x 2 días.
+A. (A,3) (B,1) (C,2) (D,4)
+B. (A,1) (B,4) (C,2) (D,3)
+C. (A,2) (B,3) (C,1) (D,4)
+D. (A,1) (B,2) (C,4) (D,3)
+E. (A,4) (B,2) (C,3) (D,1)
+Rpta: C
+
+13. En un niño mayor de dos años. Asintomático, con examen de heces positivo para quistes de Entamoeba histolytica, el tratamiento de elección indicado es…
+A. Dihidroemetina
+B. Cloroquina
+C. Metronidazol
+D. Albendazol
+E. Furoato de diloxanida
+Rpta: E
+
+14. Uno de los siguientes estadios no forma parte del ciclo evolutivo del género Anopheles
+A. Huevo
+B. Pupa
+C. Adulto
+D. Ninfa
+E. Larva
+Rpta: D
+
+15. Ud. sospechará resistencia al tratamiento antimalárico si…
+A. La parasitemia no desaparece a los 5 días.
+B. El nivel de parasitemia no disminuye por debajo del 25% a las 48 horas.
+C. Aparece ictericia
+D. El recuento plaquetario disminuye al 10(5)
+E. El recuento leucocitario está muy aumentado.
+Rpta: B
+
+16. El "CUERPO DE NEGRI" es la inclusión viral intracitoplasmática que aparece en la infección por…
+A. Herpes genital
+B. Poliomielitis
+C. Rabia
+D. Papiloma virus
+E. Moluscum contagioso
+Rpta: C
+
+
+# año: 2003
+
+17. De los factores de virulencia de Staphylococcus aureus. ¿Cuál inhibe la opsonización y fagocitosis?
+A. Proteína A
+B. Membrana citoplasmática
+C. Cápsula
+D. Peptidoglicano
+E. Ácido teicoico
+Rpta: C
+
+18. El fármaco de elección para el tratamiento de la histoplasmosis es…
+A. Ketoconazol
+B. Fluconazol
+C. Itraconazol
+D. Caspofungina
+E. Anfotericina B.
+Rpta: E
+
+19. Paciente varón de 14 años, quien es visto en emergencia con historia de 3 semanas de fiebre entre 38.3º C y 38.9ºC, letargia, pérdida de 2 kilos, al examen físico marcada adenopatía cervical posterior, amígdalas con exudado y aumento de volumen, pequeñas hemorragias en paladar blando, en hemograma 50% de linfocitos (10% atípicos), esplenomegalia. ¿El diagnóstico probable sería?
+A. Enfermedad de Kawasaki
+B. Varicela
+C. Mononucleosis infecciosa
+D. Infección estreptocócica
+E. Enfermedad por VIH
+Rpta: C
+
+
+# año: 2004
+
+20. En la fiebre tifoidea. ¿Cuál de las siguientes pruebas de laboratorio da un mayor porcentaje de positividad?
+A. Mielocultivo
+B. Hemocultivo
+C. Coprocultivo
+D. Urocultivo
+E. Aglutinaciones
+Rpta: A
+
+21. ¿Cuál es la forma infectante de Strongyloides stercoralis?
+A. Huevo
+B. Larva filariforme
+C. Larva rhabditiforme
+D. Parásito adulto hembra
+E. Parásito adulto macho
+Rpta: B
+
+22. ¿Cuál de las siguientes afirmaciones respecto a Trichomonas vaginales es incorrecta?
+A. La transmisión es por contacto directo.
+B. Adopta forma quística
+C. El hombre es el único huésped.
+D. Se encuentra en la mucosa de vías urinarias y genitales
+E. El trofozoíto es la forma infectante
+Rpta: B
+
+23. La cifra límite de linfocitos T CD4 para considerar a una infección por VIH como estadio de sida, es…
+A. 100
+B. 300
+C. 200
+D. 500
+E. 50
+Rpta: C
+
+
+# año: 2005
+
+24. Seleccione el esquema terapéutico indicado en el tratamiento de la brucelosis humana:
+A. Doxiciclina más cotrimoxazol por 21 días
+B. Doxiciclina más rifampicina por 45 días
+C. Doxiciclina más rifampicina por 21 días
+D. Doxiciclina más estreptomicina por 15 días
+E. Doxiciclina más gentamicina por 15 días
+Rpta: B
+
+25. Relacione la patología infecciosa con el microorganismo causal más frecuente de la misma: A. Neumonía atípica. B) Meningitis bacteriana del adulto. C) Osteomielitis hematógena. D) Fascitis necrotizante. E) Colitis pseudomembranosa. 1) Estreptococo grupo A. 2) Estafilococo aureus. 3) Mycoplasma pneumoniae. 4) Clostridium difficile. 5) Neumococo.
+A. (a,1) (b,5) (c,5) (d,5) (e,4)
+B. (a,3) (b,2) (c,1) (d,2) (e,2)
+C. (a,3) (b,5) (c,2) (d,1) (e,4)
+D. (a,3) (b,5) (c,4) (d,2) (e,4)
+E. (a,4) (b,5) (c,1) (d,2) (e,3)
+Rpta: C
+
+26. Existe parásitos que realizan un ciclo a nivel pulmonar. Entre ellos se encuentra: (1) Ascaris lumbricoides. (2) Necator americanus. (3) Toxocara canis. (4) Enterobius vermicularis. (5) Ancylostoma
+A. 1--2--5
+B. 1--3--5
+C. 2--3--5
+D. 1--3--4
+E. 2--3--4
+Rpta: A
+
+27. ¿Cuál de las siguientes medidas para el control del Dengue es inapropiada?
+A. Fumigación
+B. Uso de larvicidas
+C. Uso de repelentes
+D. Cuarentena
+E. Eliminación de criaderos
+Rpta: D
+
+28. Paciente con SIDA y neumonía aguda en quien sospechaba infección oportunista por Pneumocystis carinii. ¿Cuál de las siguientes muestras NO es útil para determinar el agente etiológico?
+A. Muestra de esputo inducido
+B. Aspiración bronquial
+C. Muestra de sangre para hemocultivo
+D. Biopsia pulmonar
+E. Lavado broncoalveolar
+Rpta: C
+
+29. En un paciente adulto con VIH, ¿cuál es la terapia antimicrobiana de elección para el tratamiento de toxoplasmosis aguda?
+A. Sulfadiazina + Dapsona
+B. Pirimetamina + Sulfadiazina
+C. Pirimetamina + Sulfadoxina
+D. Trimetoprim + Sulfadoxina
+E. Sulfadiazina + Dapsona
+Rpta: B
+
+
+# año: 2006
+
+30. De las siguientes pruebas, ¿cuál se deba realizar para el diagnóstico de neurosífilis?
+A. FTA absorbido en LCR
+B. Examen de campo oscuro en LCR
+C. VDRL en LCR
+D. Inmovilización del Treponema pallidum en LCR
+E. Inmunofluorescencia directa en LCR
+Rpta: C
+
+31. Paciente de 10 años, procede de la sierra central del departamento de Ancash, llega con un tiempo de enfermedad de 12 días, presenta decaimiento general, fiebre alta, escalofrío, palidez progresiva y visceromegalia. El diagnóstico probable es…
+A. Bartonelosis
+B. Brucelosis
+C. Dengue
+D. Fiebre amarilla
+E. Malaria
+Rpta: A
+
+32. El germen más frecuente en la diarrea del viajero es…
+A. Shigella
+B. Campylobacter
+C. Salmonella
+D. Escherichia coli enterotoxigénica
+E. Vibrio cholerae
+Rpta: D
+
+33. Niño de 10 años, que presenta desde hace 10 días fiebre de 39 a 40º C, decaimiento general, dolor abdominal, diarreas, palidez y visceromegalia. Antecedente de ingerir alimentos ofrecidos por ambulantes. ¿Cuál es el diagnóstico probable?
+A. Bartonelosis
+B. Fiebre tifoidea
+C. Brucelosis
+D. Hepatitis viral
+E. Tuberculosis
+Rpta: B
+
+34. Paciente que ingresó de la selva, presentó a las pocas horas malestar general, anorexia, dolor abdominal y diarreas acuosas abundantes. Al día siguiente se agrega debilidad, vómitos e hipotensión; en el cultivo de heces se aisló Vibrio cholerae. ¿Qué tipo de receptor de membrana está comprometido en el desarrollo de esta enfermedad?
+A. Gangliósido Gm2
+B. Gangliósido Gm1
+C. Gangliósido Gm3
+D. Proteína G
+E. Receptor PDGF (factor de crecimiento derivado de plaquetas)
+Rpta: B
+
+35. Paciente de 12 años con historia de diarreas y vómitos, seis horas antes ingirió alimentos en ambulante. Usted propondría el siguiente diagnóstico…
+A. Infección urinaria
+B. Meningoencefalitis
+C. Intoxicación por toxina estafilocócica
+D. Parasitosis
+E. Fiebre tifoidea
+Rpta: C
+
+36. La estreptolisina S, indicador de virulencia del Streptococcus pyogenes, tiene múltiples factores biológicos. Seleccione el que NO le corresponde.
+A. Lisa plaquetas
+B. Libera enzimas lisosomales
+C. Lisa eritrocitos
+D. Lisa leucocitos
+E. Inmunogenicidad
+Rpta: E
+
+37. ¿Cuál de los siguientes entero-parásitos NO se transmite por fecalismo?
+A. Entamoeba histolytica
+B. Ascaris lumbricoides
+C. Cryptosporidium parvum
+D. Strongyloides stercolaris
+E. Trichuris trichiura
+Rpta: D
+
+38. ¿Cuál de las siguientes características NO corresponde al Blastocystis hominis?
+A. Emite pseudópodos
+B. Anaerobio estricto
+C. Ácido - alcohol resistente
+D. Posee mitocondrias
+E. Se detecta por inmunofluorescencia
+Rpta: C
+
+39. La zidovudina es un fármaco antirretroviral caracterizado por…
+A. Tener gran actividad en macrófago - monocitos humanos
+B. Aumentar sus efectos tóxicos a mayor número de linfocitos CD4
+C. Incrementar el ARN plasmático del VIH
+D. Incrementar su concentración cuando se asocia con rifampicina
+E. Ser eficaz en pacientes con linfocitos CD4 < 500 células/mm3
+Rpta: E
+
+40. En el paciente con VIH la tuberculosis se presenta en…
+A. Fase de latencia clínica del VIH
+B. Fase aguda de VIH
+C. Fase avanzada del VIH
+D. Cualquiera de fases VIH
+E. Fase terminal del VIH
+Rpta: D
+
+41. Relacione las enfermedades no transmisibles con su respectivo agente etiológico: 1) Úlcera péptica. 2) Carcinoma hepatocelular. 3) Cáncer cervical. 4) Sarcoidosis. a) Virus de hepatitis B y hepatitis C. b) VHH-9. c) Helicobacter pylori. d) VPH.
+A. (1b) (2c) (3d) (4a)
+B. (1b) (2a) (3d) (4c)
+C. (1c) (2a) (3d) (4b)
+D. (1c) (2b) (3a) (4d)
+E. (1d) (2a) (3b) (4c)
+Rpta: C
+
+
+# año: 2007
+
+42. Paciente de 45 años, presenta abruptamente deposiciones líquidas blanquecinas frecuentes, tenesmo y dolor abdominal precedido de vómitos. Examen: signos de deshidratación moderada. Es diagnosticado como infección por cólera. ¿Cuál es el tratamiento inmediato?
+A. Controlar el proceso infeccioso
+B. Restaurar pérdida de líquidos
+C. Mejorar la dieta proteica
+D. Localizar el foco epidémico
+E. Lavado frecuente de manos
+Rpta: B
+
+43. Respecto a la fiebre tifoidea. ¿Cuál enunciado es FALSO?
+A. Se transmite por vía fecal-oral
+B. Cursa con leucopenia y desviación izquierda
+C. Presenta frecuentemente hepato y esplenomegalia
+D. Puede provocar enterorragia y perforación intestinal
+E. Afecta además del hombre a los animales domésticos
+Rpta: E
+
+44. ¿Cuál es el mecanismo primario de la producción de diarrea por Vibrio cholerae?
+A. Invasión de mucosa
+B. Aumento de motilidad
+C. Disminución de motilidad
+D. Secretorio
+E. Osmótico
+Rpta: D
+
+45. Varón de 25 años, pescador. Consulta por parestesias, adinamia y letargia. Hb: 8,7 g/dL. VCM: 106. La causa de infestación más probable es por:
+A. Echinococcus granulosus
+B. Diphyllobothrium pacificum
+C. Strongyloides stercolaris
+D. Taenia saginata
+E. Taenia solium
+Rpta: B
+
+46. El quiste hidatídico se localiza en diferentes partes del cuerpo. Indique cuál es el órgano más afectado.
+A. Hígado
+B. Bazo
+C. Ovario
+D. Pulmón
+E. Riñón
+Rpta: A
+
+47. Paciente de 13 años, procedente de Arequipa con 10 días de fiebre. Posteriormente presenta dolor en cuadrante superior derecho del abdomen, ictericia, diarrea. Al examen: hepatomegalia y efusión pleural. ¿Cuál es el diagnóstico probable?
+A. Hepatitis fulminante
+B. Colecistitis aguda
+C. Fasciolasis hepática
+D. Absceso hepático amebiano
+E. Hepatitis granulomatosa
+Rpta: D
+
+48. ¿Cuál es el tratamiento de elección para giardiasis?
+A. Albendazol
+B. Metronidazol
+C. Fluconazol
+D. Mebendazol
+E. Mintezol
+Rpta: B
+
+49. ¿Cuál de las siguientes enfermedades es causada por un parásito intracelular?
+A. Tuberculosis
+B. Aspergilosis
+C. Histoplasmosis
+D. Lepra
+E. Malaria
+Rpta: E
+
+50. ¿Cuál es el fármaco de elección para el tratamiento de la encefalitis herpética?
+A. Zidovudina
+B. Amantadina
+C. Indinavir
+D. Ritonavir
+E. Aciclovir
+Rpta: E
+
+
+# año: 2009
+
+51. ¿Cuál de los componentes estructurales del Bacteroides fragilis induce a formación abscesos?
+A. Flagelo
+B. Toxinas
+C. Cápsula
+D. Membrana
+E. Lipopolisacárido
+Rpta: C
+
+52. ¿Cuál es el agente que causa la Fiebre por arañazo de gato?
+A. Streptococcus viridans
+B. Bartonella baciliformes
+C. Staphylococcus aureus
+D. Bartonella henselae
+E. Virus de la influenza
+Rpta: D
+
+53. La localización más frecuente de la focalización de la brucelosis es:
+A. Linfáticos
+B. Miocardio
+C. Sangre
+D. Osteoarticular
+E. Válvulas cardíacas
+Rpta: D
+
+54. La muestra preferida para el diagnóstico de Legionella es:
+A. Secreciones pulmonares
+B. Orina
+C. Heces
+D. Sangre
+E. Tejido pulmonar
+Rpta: A
+
+55. Fármaco de elección para el tratamiento de la histoplasmosis es:
+A. Nistatina
+B. Ketoconazol
+C. Metronidazol
+D. Fluconazol
+E. Anfotericina B
+Rpta: E
+
+56. Tratamiento de elección para Ascaris lumbricoides:
+A. Prazicuantel
+B. Albendazol
+C. Tinidazol
+D. Mebendazol
+E. Metronidazol
+Rpta: B
+
+57. El palmoato de pirantel actúa inhibiendo la:
+A. Descarboxilasa de glutamato
+B. Monoaminooxidasa
+C. Acetilcolinesterasa
+D. Histaminasa
+E. N-Metil-Transferasa
+Rpta: C
+
+58. Tratamiento de elección en caso de infestación por Strongyloides stercoralis:
+A. Tinidazol
+B. Triclabendazol
+C. Metronidazol
+D. Mebendazol
+E. Ivermectina o Albendazol
+Rpta: E
+
+59. La parasitosis que se asocia frecuentemente a prolapso rectal es…
+A. Trichuris trichiura
+B. Ascaris lumbricoides
+C. Hymenolepis nana
+D. Oncocerca volvulus
+E. Strongyloides stercoralis
+Rpta: A
+
+60. Ganadero cajamarquino de 48 años, acude por presentar vómica, dolor en flanco derecho y hepatomegalia. Entre los antecedentes el paciente refiere que alimenta con vísceras crudas a sus perros. ¿Cuál es el diagnóstico probable?
+A. Oxiuriasis
+B. Diphyllobothriasis
+C. Ascariasis
+D. Hidatidosis
+E. Trichuriasis
+Rpta: D
+
+61. Campesino criador de cerdos, quien abruptamente desarrolla dolor abdominal asociado a diarrea sanguinolenta. ¿Qué diagnóstico plantearía usted?
+A. Trichuriasis
+B. Equinococosis
+C. Cisticercosis
+D. Malaria
+E. Balantidiasis
+Rpta: E
+
+62. El principal mecanismo de transmisión del parásito causante de la Giardiasis es…
+A. Fómites
+B. El aire
+C. Los alimentos
+D. Fecal - oral
+E. Sangre
+Rpta: D
+
+63. ¿Qué animal sirve como reservorio para la malaria?
+A. Los crustáceos
+B. Los monos
+C. Los perros
+D. Las ardillas
+E. El humano
+Rpta: B
+
+64. El tratamiento de malaria por Plasmodium falciparum resistente a cloroquina en adultos es…
+A. Cloroquina + primaquina
+B. Primaquina
+C. Mefloquina
+D. Cloroquina + clindamicina
+E. Sulfadoxina + pirimetamina
+Rpta: E
+
+65. El tratamiento de segunda línea para malaria por Plasmodium vivax, es:
+A. Primaquina
+B. Artesunato
+C. Mefloquina
+D. Quinina
+E. Cloroquina
+Rpta: B
+
+66. Tratamiento de primera línea para Plasmodium Vivax:
+A. Cloroquina + primaquina
+B. Mefloquina + artesunato
+C. Quinina + Clindamicina
+D. Halofantrina + proguanil
+E. Atuovacuona + pirimetamina
+Rpta: A
+
+67. ¿Cuál es el tratamiento de elección contra toxoplasmosis aguda?
+A. Cotrimoxazol
+B. Pirimetamina + Sulfadiazina
+C. Clindamicina
+D. Dapsona + Rifampicina
+E. Clindamicina + Cotrimoxazol
+Rpta: B
+
+68. ¿Cuál es el vector del ciclo de transmisión selvático de la fiebre amarilla en América del Sur?
+A. Aedes aegypti
+B. Haemagogus sp
+C. Anopheles darlingii
+D. Triatoma infestaos
+E. Lutzomyia verrucarum
+Rpta: B
+
+69. El signo de Faget (disminución del número de pulsaciones mientras que la fiebre permanece elevada asciende) puede encontrarse en la infección por el virus causante de:
+A. Virus de la fiebre amarilla
+B. Plasmodium falciparum
+C. Virus del dengue
+D. Leishmania
+E. Bartonella bacilliformis
+Rpta: A
+
+70. ¿En qué órganos se producen las principales alteraciones en los casos de fiebre amarilla?
+A. Sistema retículo endotelial
+B. Encéfalo
+C. Páncreas
+D. Hígado - Riñón
+E. Bazo
+Rpta: D
+
+71. Niño de 10 años, desde hace 2 semanas presenta fiebre entre 38,5 a 39º C, letargia y pérdida de peso de casi 1 kg. Al examen físico: adenopatía cervical posterior, orofaringe congestiva, amígdalas aumentadas de volumen y pequeñas hemorragias en paladar blando. A la palpación de abdomen impresiona una ligera esplenomegalia. ¿Cuál es el diagnóstico más probable?
+A. Rubéola
+B. Escarlatina
+C. Infección por citomegalovirus
+D. Mononucleosis infecciosa
+E. Exantema súbito
+Rpta: D
+
+72. Varón de 18 años, cursa febril, con garganta congestiva, al examen se detectan múltiples adenopatías de presentación cervical y rash cutáneo. El Hemograma cursa con linfocitosis relativa y prueba de los anticuerpos heterófilos positivo. ¿Cuál es el diagnóstico?
+A. Faringitis estreptocócica
+B. Infección VIH
+C. Mononucleosis infecciosa
+D. Rubéola
+E. Linfoma
+Rpta: C
+
+73. El agente etiológico del Sarcoma de Kaposi es…
+A. Virus JC
+B. Herpes virus tipo 8
+C. Virus de Epstein Barr
+D. Papilomavirus
+E. Poxvirus
+Rpta: B
+
+74. La cifra de linfocitos T CD4 para considerar VIH como estadio de SIDA:
+A. Menor a 100
+B. Entre 200 y 350
+C. Entre 350 y 500
+D. Mayor a 500
+E. Menor a 200
+Rpta: E
+
+75. En pacientes infectados por el VIH, la profilaxis contra Toxoplasma Gondii es recomendable si cifras de Linfocitos T CD4 son:
+A. Menor a 200 células
+B. Menor a 100 células
+C. Menor a 350 células
+D. Menor a 50 células
+E. Menor a 500 células
+Rpta: A
+
+76. En el paciente con VIH la tuberculosis se presenta en:
+A. En el estadio SIDA
+B. En fases avanzadas de la enfermedad
+C. A inicios de la enfermedad
+D. Durante la fase asintomática
+E. Cualquiera de fases VIH
+Rpta: E
+
+
+# año: 2010
+
+77. Varón de 20 años, con fiebre vespertina y sudoración parcelar, hiporexia, astenia, dolor en la cintura pélvica (sacroileitis) y esplenomegalia. ¿Cuál es el diagnóstico más probable?
+A. Bartonelosis
+B. Espondilitis anquilosante
+C. Síndrome de Pott
+D. Malaria
+E. Fiebre malta
+Rpta: E
+
+78. La diarrea del viajero puede reducirse mediante el uso profiláctico de:
+A. Clindamicina
+B. Eritromicina
+C. Moxifloxacino
+D. Amoxicilina
+E. Metronidazol
+Rpta: B
+
+79. La perforación intestinal tífica es una complicación que suele ocurrir hacia la segunda o tercera semana de la enfermedad y que suele afectar…
+A. Estómago
+B. Duodeno
+C. Íleon terminal
+D. Colon ascendente
+E. Colon transverso
+Rpta: C
+
+80. Fármaco útil para erradicar la fase hepática de los plasmodios:
+A. Hidroxicloroquina
+B. Quinidina
+C. Primaquina
+D. Sulfasalacina
+E. Cedilanid
+Rpta: C
+
+81. La enfermedad metaxénica cuya prevalencia es elevada en la región suroccidental del Perú es…
+A. Bartonelosis
+B. Leishmania
+C. Enfermedad de Chagas
+D. Shigelosis
+E. Ascariasis
+Rpta: C
+
+82. ¿Cuál es el periodo de incubación del dengue en el ser humano?
+A. 7-28 días
+B. 1-5 días
+C. 4-10 días
+D. 14-28 días
+E. 10-14 días
+Rpta: C
+
+83. ¿Cuál es el tumor cerebral más frecuente en pacientes con VIH:
+A. Astrocitoma
+B. Linfoma
+C. Meningioma
+D. Metástasis
+E. Glioma
+Rpta: B
+
+
+# año: 2011
+
+84. Agente etiológico de la sífilis secundaria:
+A. Chlamydia
+B. Neisseria gonorrhoeae
+C. Haemophilus ducreyi
+D. Treponema pallidum
+E. Gardnerella
+Rpta: D
+
+85. ¿Cuál es el fármaco de elección para el tratamiento de la diarrea por Campylobacter jejuni?
+A. Azitromicina
+B. Ampicilina
+C. Ciprofloxacina
+D. Cotrimoxazol
+E. Furazolidona
+Rpta: A
+
+86. ¿Qué examen de laboratorio indicaría usted para hacer el diagnóstico de certeza de fiebre tifoidea?
+A. Reacción Widal
+B. Hemocultivo
+C. Hematocrito
+D. Serológico
+E. Transaminasas
+Rpta: B
+
+87. ¿Cuál es la complicación más grave de Fiebre Tifoidea?
+A. Dolor
+B. Fiebre
+C. Sepsis
+D. Melena
+E. Perforación
+Rpta: E
+
+88. ¿Cuál es la ubicación más frecuente del quiste hidatídico en abdomen?
+A. Bazo
+B. Páncreas
+C. Hígado
+D. Riñón
+E. Mesenterio
+Rpta: C
+
+89. Paciente varón de 35 años con diagnóstico de neurocisticercosis quística tratada con ALBENDAZOL, ¿en cuál de ellas tiene más efectividad este tratamiento?
+A. Parenquimatosa
+B. Racémica
+C. Meníngea
+D. Intraventricular
+E. Bulbar
+Rpta: A
+
+90. El tratamiento de la diarrea aguda por Giardia es:
+A. Albendazol
+B. Cotrimoxazol
+C. Amoxicilina
+D. Metronidazol
+E. Furazolidona
+Rpta: D
+
+91. Síntomas de mal pronóstico en la enfermedad por Plasmodium falciparum (paludismo).
+A. Dolor y anuria
+B. Anuria y convulsiones
+C. Diarrea y fiebre
+D. Fiebre y anuria
+E. Convulsiones y dolor
+Rpta: B
+
+92. ¿Cuál es la prueba de confirmación para VIH - SIDA?
+A. Cultivo
+B. Western Blot
+C. PCR
+D. ELISA
+E. Inmunofluorescencia
+Rpta: B
+
+93. Paciente joven, con antecedentes de conducta sexual de riesgo, presenta tos sin expectoración, fiebre, crepitante e infiltrados en Rx Tórax, ¿cuál es el agente causal más probable?
+A. Pneumocystis carinii
+B. S. pneumoniae
+C. N. meningitidis
+D. H. influenzae
+E. S. aureus
+Rpta: A
+
+94. Paciente con diagnóstico de VIH, ¿cuál es el agente oportunista más frecuente del SNC?
+A. Criptococo
+B. Aspergillus
+C. Citomegalovirus
+D. Candida
+E. Tuberculosis
+Rpta: A
+
+95. ¿Qué enfermedad NO requiere de aislamiento estricto?
+A. Peste
+B. Fiebre de Lassa
+C. Quemaduras externas
+D. Rabia
+E. Cólera
+Rpta: C
+
+
+# año: 2012
+
+96. En la neurosífilis el tratamiento de elección es:
+A. Penicilina benzatínica 7.2 millones IM semanal x 3 semanas
+B. Penicilina benzatínica 2.4 millones IM semanal x 3 semanas
+C. Penicilina procaínica 1'000,000 IM diario por 10 días
+D. Ceftriaxona 250 mg EV cada 12 horas x 10 días
+E. Penicilina G acuosa 3 - 4 millones EV cada 4 horas por 14 días
+Rpta: E
+
+97. Mujer de 24 años con varios días de fiebre, de mayor intensidad por las tardes. Recibe tratamiento sintomático sin mejoría; hace 3 días se agrega dolor a nivel sacro iliaco, persistiendo el cuadro febril. ¿Cuál es el diagnóstico más probable?
+A. Malaria
+B. Salmonelosis
+C. Brucelosis
+D. Pielonefritis aguda
+E. Leptospirosis
+Rpta: C
+
+98. En el lactante las pústulas solitarias y lesiones ampollares que se esfacelan rápidamente son producidas con más frecuencias por…
+A. Candida albicans
+B. Klebsiella sp.
+C. Treponema pallidum
+D. Staphylococcus aureus
+E. Herpes virus
+Rpta: D
+
+99. ¿Cuál es el fármaco de elección para el tratamiento de la estrongiloidiasis?
+A. Triclabendazol
+B. Secnidazol
+C. Nitaxozanida
+D. Ivermectina
+E. Albendazol
+Rpta: D
+
+100. Comprobada una ingesta de carne de cerdo poco cocida contaminada con cisticercos. ¿Qué debe esperarse que ocurra en los primeros 2 meses?
+A. Diarrea
+B. Dolor abdominal
+C. Ninguna sintomatología
+D. Náuseas y vómitos
+E. Adelgazamiento
+Rpta: C
+
+101. Niña de 14 años que, al acomodar sus zapatos en un rincón del dormitorio, siente un dolor punzante y al mirar nota la presencia de una araña y es llevada a un establecimiento de salud. Lo más probable es que se trate de:
+A. Loxosceles arizonica
+B. Latrodectus mactans
+C. Loxosceles laeta
+D. Loxosceles gaucho
+E. Loxosceles unicolor
+Rpta: C
+
+102. Paciente de 13 años, 15 días antes viajó a Piura. Presenta fiebre desde hace 5 días, artralgia, cefalea, dolor retro ocular y erupción cutánea. ¿Cómo se clasifica el caso?
+A. Dengue descartado
+B. Probable dengue con signos de alarma
+C. Probable dengue grave
+D. Dengue confirmado
+E. Probable dengue sin signos de alarma
+Rpta: E
+
+103. Según la Guía Técnica del MINSA para el manejo del dengue-grupo B. ¿Qué acción sanitaria corresponde?
+A. Tratamiento higiénico dietético
+B. Manejo ambulatorio
+C. Tratamiento de emergencia
+D. Referido para manejo hospitalario
+E. Administración de medicación vía IM
+Rpta: D
+
+104. El lapso comprendido entre el ingreso del agente infeccioso en el organismo y la aparición de los primeros signos clínicos de la enfermedad es conocido como periodo:
+A. Prodrómico
+B. De incubación
+C. De estado
+D. Clínico
+E. Subclínico
+Rpta: B
+
+
+# año: 2013
+
+105. Varón de 30 años gasfitero. Hace 18 días refiere malestar general, alza térmica, cefalea intensa y dolores osteomusculares a predominio de pantorrillas. A la semana presenta ictericia, oliguria, compromiso del sensorio y signos meníngeos. ¿Cuál es el diagnóstico más probable?
+A. Leptospirosis
+B. Fiebre amarilla
+C. Tiroidea
+D. Hepatitis B
+E. Malaria
+Rpta: A
+
+106. ¿Cuál de las siguientes pruebas de laboratorio para sífilis es treponémica?
+A. Mazzini
+B. VDRL
+C. Khan
+D. FTA
+E. RPR
+Rpta: D
+
+107. ¿Cuál de los siguientes nemátodos durante el proceso de su patogenia, se localiza en el intestino grueso?
+A. Ascaris lumbricoides
+B. Strongyloides stercoralis
+C. Necator americanus
+D. Ancylostoma duodenale
+E. Trichuris trichiura
+Rpta: E
+
+108. Varón de 24 años, que procede de la selva con 10 días de enfermedad caracterizada por alza térmica cada dos días y escalofríos, cefalea, hipersomnia, palidez e ictericia. Si la sospecha es Paludismo. El agente causal es el Plasmodium…
+A. Knowlesi
+B. Ovale
+C. Vivax
+D. Malariae
+E. Falciparum
+Rpta: E
+
+109. ¿Cuál de los siguientes medicamentos es el más adecuado para el tratamiento de la tricomoniasis?
+A. Metronidazol
+B. Claritromicina
+C. Ciprofloxacino
+D. Ceftriaxona
+E. Fluconazol
+Rpta: A
+
+110. ¿Cuál es la enzima demonecrótica más importante del veneno de la Loxosceles laeta?
+A. Colagenasa
+B. Hidrolasa
+C. Hialuronidasa
+D. Lipasa
+E. Esfingomielinasa D
+Rpta: E
+
+111. ¿Cuál es el efecto que produce el veneno del Loxosceles laeta?
+A. Dolor torácico opresivo
+B. Hipertensión arterial
+C. Hemólisis
+D. Abdomen en tabla
+E. Diaforesis marcada
+Rpta: C
+
+112. Los serotipos del Dengue se reconocen por la variación de la proteína:
+A. E2
+B. C2
+C. M4
+D. C3
+E. E4
+Rpta: E
+
+
+# año: 2014
+
+113. ¿Cuál es el agente causal de uretritis no gonocócica transmitida sexualmente?
+A. Adenovirus
+B. Neisseria gonorrhoeae
+C. Chlamydia trachomatis
+D. Bacilos gram negativos
+E. Microsporidios
+Rpta: C
+
+114. ¿Cuál es el agente etiológico de la Enfermedad por arañazo de gato?
+A. Bordetella pertusis
+B. Chlamydia trachomatis
+C. Bartonella henselae
+D. Staphylococcus epidermidis
+E. Streptococcus pyogenes
+Rpta: C
+
+115. ¿En cuál de las infecciones, los gérmenes anaerobios se encuentran con menos frecuencia?
+A. Partes blandas profundas
+B. Abscesos uretrales
+C. Maxilofaciales
+D. Tracto genital femenino
+E. Infecciones urinarias
+Rpta: E
+
+116. ¿Cuál de las siguientes características macroscópicas tiene el contenido de un absceso hepático amebiano?
+A. Pardo rojizo
+B. Cristal de roca
+C. Cremoso
+D. Seroso
+E. Verdoso
+Rpta: A
+
+117. ¿Cuál de las siguientes patologías produce síndrome pseudo ulceroso?
+A. Amebiasis
+B. Fiebre tifoidea
+C. Giardiasis
+D. Shiguellosis
+E. Cólera
+Rpta: C
+
+118. Varón de 30 años, procedente de zona endémica de malaria que presenta fiebre cuartana. ¿Cuál es la especie de Plasmodium más probable?
+A. Malarie
+B. Falciparum
+C. Difficile
+D. Ovale
+E. Vivax
+Rpta: A
+
+119. En casos de malaria, el índice parasitario anual (IPA) relaciona el número de casos …………… sobre la población………
+A. Confirmados / en riesgo
+B. Probables / en riesgo
+C. Confirmados / de casos probables
+D. Probables / de casos confirmados
+E. Confirmados / del total de casos
+Rpta: A
+
+120. Ama de casa que al limpiar detrás de cuadros siente un lancetazo en mano. A las 36 horas presenta hematuria y la presencia de una placa azulado violáceo (placa livedoide). ¿Cuál es el diagnóstico más probable?
+A. Latrodectismo
+B. Bohotropismo
+C. Picadura de escorpión
+D. Loxoscelismo
+E. Picadura de abeja
+Rpta: D
+
+121. ¿Cuál de los siguientes criterios corresponde al síndrome de respuesta inflamatoria generalizada?
+A. Hemocultivo positivo
+B. Frecuencia respiratoria 20 pm
+C. Leucocitos 10 000 pmm3
+D. Frecuencia cardiaca 86 pm
+E. Tº menor 36º C
+Rpta: E
+
+122. ¿Cuál es la característica que corresponde al sarcoma de Kaposi?
+A. Las lesiones son dolorosas y pruriginosas
+B. Es una neoplasia maligna
+C. No invaden la cavidad oral
+D. Es infrecuente en el tracto digestivo
+E. La etiología es el VIH
+Rpta: B
+
+123. ¿Cuál es la infección oportunista en SIDA que cursa con CD4 mayor de 300/uL al momento del diagnóstico?
+A. Retinitis por citomegalovirus
+B. Neumonía por Pneumocystis
+C. Toxoplasmosis
+D. Criptococosis
+E. Tuberculosis
+Rpta: E
+
+124. ¿Cuál es la causa frecuente de infecciones secundarias del sistema nervioso central, en pacientes con SIDA?
+A. Candidiasis cerebral
+B. Linfoma primario
+C. Meningitis criptocócica
+D. Toxoplasmosis cerebral
+E. Encefalopatía viral
+Rpta: D
+
+125. El hábitat en el cual un agente infeccioso vive crece y se multiplica se denomina:
+A. Vehículo
+B. Reservorio
+C. Huésped
+D. Fuente
+E. Vector
+Rpta: B
+
+126. La capacidad de un agente infeccioso de producir enfermedad en una persona infectada se denomina:
+A. Infectividad
+B. Antigenicidad
+C. Inmunogenicidad
+D. Patogenicidad
+E. Virulencia
+Rpta: D
+
+127. ¿Cuál de las siguientes alternativas indica una infección preclínica o subclínica?
+A. Ausencia o presencia de signos y síntomas clínicos inespecíficos
+B. Aislamiento e identificación de un agente infeccioso
+C. Elevación o descenso de los títulos de anticuerpos
+D. Grado de infectividad inespecífica
+E. Signos y síntomas moderados o graves
+Rpta: A
+
+128. ¿Cuál es la vía de diseminación infecciosa más importante y difícil de controlar?
+A. La placenta
+B. La piel
+C. El tracto digestivo
+D. El tracto urinario
+E. El tracto respiratorio
+Rpta: E
+
+
+# año: 2015
+
+129. Paciente de 45 años, presenta abruptamente deposiciones líquidas blanquecinas frecuentes, tenesmo y dolor abdominal precedido de vómitos. Examen: signos de deshidratación moderada. Es diagnosticado como infección por cólera. ¿Cuál es el tratamiento inmediato?
+A. Restaurar perdida de líquidos
+B. Controlar el proceso infeccioso
+C. Mejorar la dieta proteica
+D. Localizar el foco epidémico
+E. Lavado frecuente de manos
+Rpta: A
+
+130. Si una persona antes de orinar elimina pus por la uretra. ¿Cuál es el diagnóstico más probable?
+A. Gonorrea
+B. VIH/SIDA
+C. Sífilis
+D. VPH
+E. Chancroide
+Rpta: A
+
+131. La complicación más severa de la infección por estreptococo betahemolítico es:
+A. Fiebre reumática
+B. Artritis séptica
+C. Síndrome urémico hemolítico
+D. Miocarditis
+E. Osteomielitis
+Rpta: A
+
+132. Se consideran parasitosis transmitida desde el suelo a…
+A. Amebiasis, Fasciolasis
+B. Anquilostomiasis, oxiuriasis
+C. Paragonimiosis, Trichuriosis
+D. Fasciolasis, anquilostomiasis
+E. Ascaridiasis, Trichuriosis
+Rpta: D
+
+133. Gestante de 19 años, acude a consulta externa por fiebre continua de 39º C que comenzó ese mismo día. Refiere mialgia intensa en todo el cuerpo, dolor retroorbital. Hace 03 días estuvo en Tumbes visitando a un familiar. La fiebre cae luego de terapia antifebril, pero no a la normalidad. ¿Cuál es la indicación a seguir?
+A. Dar de alta con indicación de paracetamol
+B. Dar de alta con indicación de AINES
+C. Internamiento con vigilancia continua
+D. Prescribir 3 litros de agua y citar al día siguiente para análisis
+E. Dar de alta y sólo prescribir medios físicos
+Rpta: C
+
+134. Se realiza una vigilancia comunitaria a 200 viviendas en la localidad de Tacarpo y se encuentra que hay 60 viviendas con criaderos de larvas de Aedes aegypti. Esto significa… de un brote de dengue.
+A. Mediano riesgo
+B. Poca probabilidad
+C. Bajo riesgo
+D. No riesgo
+E. Alto riesgo
+Rpta: E
+
+135. Mujer de 26 años, con fiebre de 39º C, de 4 semanas de evolución que calma con antipiréticos; fatiga intensa y malestar general. Al Examen físico: Linfoadenopatías cervicales, submaxilares y supraclaviculares y hepatoesplenomegalia. Hemograma con 15% de linfocitos atípicos y leve trombocitopenia. ¿Cuál es el diagnóstico más probable?
+A. Mononucleosis infecciosa
+B. Dengue
+C. Fiebre tifoidea
+D. Fiebre Chikungunya
+E. Tuberculosis Pulmonar
+Rpta: A
+
+136. En cuanto a las enfermedades oportunistas en los pacientes con SIDA. ¿Cuál es el tratamiento de elección en neumonía de Pneumocystis carinii?
+A. Trimetoprim-sulfametoxazol
+B. Ceftazidima
+C. Vancomicina
+D. Penicilina
+E. Ciprofloxacino
+Rpta: A
+
+
+# año: 2016
+
+137. La neumonía eosinofílica caracterizada por infiltrados alveolares migratorios y mínimas manifestaciones clínicas corresponde a:
+A. Granulomatosis alérgica de Churg-Strauss
+B. Síndrome de Loeffler
+C. Micosis pulmonar alérgica
+D. Neumonía eosinófila aguda
+E. Síndrome de Goodpasture
+Rpta: B
+
+138. ¿Cuál es el medicamento a utilizar en la prevención de las recaídas de la infección por Plasmodium vivax u ovale?
+A. Doxiciclina
+B. Cloroquina
+C. Quinina
+D. Quinidina
+E. Primaquina
+Rpta: E
+
+139. Varón de 25 años con fiebre reciente de cinco días de evolución y antecedente epidemiológico de exposición a dengue, refiere artralgias, mialgias, cefaleas, dolor retroocular, dolor lumbar y se evidencia erupción cutánea. ¿A qué tipo de caso de la clasificación de dengue corresponde?
+A. Sospechoso con signos de alarma
+B. Probable sin signos de alarma
+C. Confirmado por laboratorio
+D. Descartado
+E. Grave
+Rpta: B
+
+140. En vigilancia de Aedes, al elaborar un mapa de riesgo entomológico, localidad en escenario II, mediano riesgo, con índice aédico: 1 - <2%. ¿Qué color le corresponde?
+A. Amarillo
+B. Blanco
+C. Gris
+D. Verde
+E. Rojo
+Rpta: A
+
+141. ¿Cuál de las siguientes patologías está relacionada a la infección por virus del Zika durante la gestación?
+A. Agenesia pulmonar
+B. Agenesia renal
+C. Hidrocefalia
+D. Gastrosquisis
+E. Microcefalia
+Rpta: E
+
+142. El método de ELISA de tercera generación, para detectar infección por VIH, frecuentemente se hace positivo a partir de las…
+A. 5 a 6 semanas
+B. 0 a 1 semana
+C. 2 a 4 semanas
+D. 7 a 8 semanas
+E. 9 a 10 semanas
+Rpta: C
+
+143. Mujer de 30 años, VIH positivo, hace 15 días presenta fiebre y cefalea. Examen: signos meníngeos presentes. Cultivo de líquido cefalorraquídeo positivo a Cryptococcus neoformans. ¿Cuál es el tratamiento de inducción para la meningitis?
+A. Ganciclovir + Corticoides
+B. Trimetropim + sulfametoxazol
+C. Anfotericina B + Flucitosina
+D. Fluconazol + Corticoides
+E. Sulfadiazina + Pirimetamina
+Rpta: C
+
+
+# año: 2017
+
+144. Varón de 35 años, presenta tos esporádica con expectoración hemoptoica. Antecedente de TB pulmonar hace 5 años, recibió tratamiento completo. Examen: IMC: 28; FR: 22 X’, FC: 90 X’. Tórax: vibraciones vocales aumentadas en tercio superior de HTD. BK en esputo: (-), TAC de tórax: cavidad en región infraclavicular derecha conteniendo una imagen hipodensa. ¿Cuál es el diagnóstico más probable?
+A. Nódulo de Kaplan
+B. Aspergiloma
+C. Adenocarcinoma
+D. Absceso piógeno
+E. Hidatidosis pulmonar
+Rpta: B
+
+145. Mujer de 35 años, presenta fiebre, escalofríos y sudoración hace 1 semana con periodos de remisión cada dos días. Además, cefalea global, vómitos, mialgias y artralgias. Viaje a Piura hace dos semanas. Examen: palidez e ictericia, FR: 20 X´. FC: 90 X´. Abdomen: hepatoesplenomegalia. Laboratorio: Hb: 10 g/dl; Plaquetas: 90,000. TGO: 250 mg/dl; Bil. Totales: 3.5 g/dl. ¿Cuál es el diagnóstico más probable?
+A. Dengue grave
+B. Brucelosis subaguda
+C. Malaria no complicada
+D. Fiebre tifoidea
+E. Hepatitis granulomatosa
+Rpta: C
+
+146. Ama de casa que al limpiar detrás de cuadro siente un lancetazo en mano; a las 18 horas presenta orina oscura y presencia de una lesión livedoide en dicha zona. ¿Cuál es el diagnóstico?
+A. Picadura de abeja
+B. Picadura de escorpión
+C. Bothropismo
+D. Latrodectismo
+E. Loxoscelismo
+Rpta: E
+
+147. Paciente varón de 45 años, que acude al establecimiento de salud por fiebre de 4 días de evolución, cefalea, artralgias, rash y dolor abdominal intenso y continuo; con antecedente de haber estado en zona endémica de dengue hace 10 días; según esto la definición de CASO es:
+A. Probable sin señales de alarma
+B. Sospechoso
+C. Probable con señales de alarma
+D. Grave
+E. Confirmado
+Rpta: C
+
+148. Varón de 35 años, presenta hace 5 días en forma súbita malestar general, fiebre, escalofríos intermitentes cada 2 días, concomitantemente mialgias y artralgias. Al cuarto día de enfermedad exantema pruriginoso con adenopatía generalizada sin hepatoesplenomegalia. Antecedente: en su domicilio su hermano con dengue confirmado. ¿Cuál es la conducta contraindicada?
+A. Uso de metamizol para controlar la fiebre
+B. Reposición cuidadosa de líquidos y electrolitos
+C. Urgente solicitud de hemograma y recuento de plaquetas
+D. Uso de paracetamol para control de la fiebre
+E. Solicitar Ig M para dengue
+Rpta: A
+
+149. ¿Cuál es el virus causal de sarcoma de Kaposi en el paciente con VIH/SIDA?
+A. Herpes genital
+B. Herpes VHH tipo 8
+C. Herpes VHH tipo 6
+D. Herpes VHH tipo 2
+E. Citomegalovirus
+Rpta: B
+
+
+# año: 2018
+
+150. Varón de 28 años, hace una semana presenta dolor torácico, fiebre, escalofríos y tos exigente. Antecedente de viaje a la selva hace 4 semanas. Examen: FR: 26 X', FC: 95 X', pulmones: crepitantes en base de hemitórax derecho. Rx de tórax: infiltrado parahiliar derecho. ¿Cuál es el agente etiológico más probable?
+A. Histoplasma capsulatum
+B. Coxiella burnetii
+C. Cryptococcus neoformans
+D. Especies de Legionella
+E. Francisella tularensis
+Rpta: A
+
+151. ¿Cuál es una señal de alarma en el Dengue?
+A. Trombocitosis
+B. Dolor abdominal intenso y continuo
+C. Nauseas persistentes
+D. Poliuria
+E. Fiebre
+Rpta: B
+
+152. ¿Cuál es una de las medidas de prevención de la fiebre amarilla en zonas enzoóticas?
+A. Serología de susceptibles
+B. Quimioprofilaxis
+C. Monitoreo de cobertura de vacunación
+D. Eliminación de reservorios silvestres
+E. Eliminación de vectores
+Rpta: C
+
+153. Preescolar de 4 años, desde hace una semana presenta fiebre, cefalea, mialgias y dolor faríngeo. Examen: exantema máculo-papular en el tronco, múltiples adenopatías cervicales e inguinales de 2x2 cm y esplenomegalia. ¿Cuál es el diagnóstico?
+A. Escarlatina
+B. Rubéola
+C. Kawasaki
+D. Mononucleosis infecciosa
+E. Eritema infeccioso
+Rpta: D
+
+154. ¿Cuál es el patrón radiológico más frecuente de tuberculosis pulmonar en pacientes VIH, con linfocitos CD4 < 200 μl?
+A. Infiltrado intersticial difuso
+B. Linfoadenopatía intratorácica
+C. Cavitaria en ápices
+D. Neumónico basal
+E. Derrame pleural
+Rpta: A
+
+
+# año: 2019
+
+155. Varón de 25 años, que consume comida de la calle, así como carne enlatada, acude a consultorio por presentar hace 30 días mialgias, fiebre, cefalea y deposiciones líquidas en regular cantidad, sin moco, sin sangre; diagnosticado de diarrea crónica. ¿Cuál es el agente causal más probable?
+A. Listeria monocytogenes no invasiva
+B. Staphylococcus aureus
+C. Escherichia coli enterohemorrágica
+D. Giardia lamblia
+E. Escherichia coli enterotoxigénica
+Rpta: A
+
+156. Varón de 30 años es llevado a emergencia por odinofagia, hiporexia, baja ponderal desde hace 3 semanas, fiebre desde hace 1 semana y desde hace 3 días somnolencia. Antecedente: VIH (+) Dx hace 2 meses, sin tratamiento. Examen: PA: 120/70 mmHg, FC: 100X', FR: 24X'. T°: 39°C. Sat.O2: 95%. Adelgazado, ictericia, en cavidad oral lesiones maculares blanquecinas que se remueven con el raspado y revelan una superficie hemorrágica. Rigidez de nuca (+). Laboratorio: hemocultivo y cultivo de LCR (+) Candida krusei. Creatinina: 3 mg/dl. Bil D: 3 mg/dl, Bil I: 1 mg/dl, TGO: 300 UI/L, TGP: 200 UI/L, Endoscopia: candidiasis esofágica. ¿Qué fármaco indica en este caso?
+A. Anidulafungina
+B. Flucitosina
+C. Ketoconazol
+D. Griseofulvina
+E. Anfotericina B deoxicolato
+Rpta: A
+
+157. En la transmisión del paludismo. ¿En qué fase del ciclo evolutivo el mosquito Anopheles inocula al ser humano los plasmodios?
+A. Gametocitos
+B. Esporozoítos
+C. Hipnozoítos
+D. Trofozoítos
+E. Merozoitos
+Rpta: B
+
+158. ¿Hasta cuántas horas es el tiempo ideal para aplicar el suero antiloxocélico?
+A. 48
+B. 6
+C. 24
+D. 12
+E. 8
+Rpta: B
+
+159. Adolescente de 16 años es llevado a consulta por presentar fiebre, nódulos cervicales, dolor abdominal e hiporexia. Examen: linfadenopatía cervical, axilar e inguinal, hepatomegalia. Se sospecha de mononucleosis infecciosa. ¿Qué esperaría encontrar en el hemograma?
+A. Trombocitosis
+B. Granulocitos pequeños
+C. Linfocitos atípicos
+D. Microcitosis
+E. Macrocitosis
+Rpta: C
+
+
+# año: 2020
+
+160. ¿Cuál de los siguientes microorganismos tiene un estado de portador que NO es considerado como contagioso?
+A. Herpes simplex
+B. Virus sincitial respiratorio
+C. Chlamydia trachomatis
+D. Escherichia coli
+E. Streptococcus del grupo A
+Rpta: A
+
+161. Mujer de 30 años, soltera, sexualmente activa, cuya última relación sexual fue hace 7 días; consulta porque hace dos días nota "herida" en genitales externos. Examen: lesión ulcerativa, única, no dolorosa de bordes indurados, no adenopatía inguinal. ¿Cuál es el diagnóstico más probable?
+A. Absceso de Bartholino
+B. Linfogranuloma venéreo
+C. Herpes genital
+D. Sífilis
+E. Chancroide
+Rpta: D
+
+162. Una madre informa que ha visto gusanos en la evacuaciones de su hija de tres años de edad; los describe de 1 cm de largo aproximadamente, blanquecinos y parece que se mueven. ¿Cuál es la causa de infestación más probable?
+A. Toxocara canis
+B. Diphyllobothrium latum
+C. Enterobius vermicularis
+D. Taenia solium
+E. Ascaris lumbricoides
+Rpta: C
+
+163. Varón de 40 años, chófer interprovincial, acude por cefalea crónica, que desde hace una semana es muy intensa, limitando sus actividades laborales. Examen: fondo de ojo con edema de papila, ataxia, fotofobia, rigidez de nuca. La cefalea se incrementa al cambio de posición de la cabeza. TAC cerebral: múltiples imágenes quísticas lobuladas en el IV ventrículo y las cisternas ventriculares, además algunas calcificaciones en el parénquima cerebral. ¿Cuál es el diagnóstico más probable?
+A. Quistes aracnoideos
+B. Quistes hidatídicos cerebrales
+C. Malformaciones arteriovenosas
+D. Neurocisticercosis
+E. Astrocitoma quístico
+Rpta: D
+
+164. Varón de 30 años, llega a emergencia por presentar convulsiones repetidas, entrando en coma. Antecedentes: hace un mes que ha regresado de Bagua, familiares reportan que inicia su enfermedad con dolor de cabeza, fiebre y escalofríos. Examen: PA: 100/60 mmHg. FR 24 X', T°: 38.3 C°. Laboratorio: HB: 10 g/dl, urea en sangre:150 mg/dl; creatinina: 3 mg/dl; BT: 2.4 mg/dl, dímero D: 3 ug/dl; glucosa: 70 mg/dl; pH: 6.9; gota gruesa (+). ¿Cuál es el Plasmodium involucrado?
+A. Knowlesi
+B. Malariae
+C. Falciparum
+D. Vivax
+E. Ovale
+Rpta: C
+
+165. Escolar de 14 años, llega a emergencia indicando que fue mordido en la zona glútea derecha, por una araña que tenía en la parte inferior del abdomen una marca en forma de reloj de arena posterior a la mordedura, presenta dolor muy intenso en dicha zona, hipotensión, hipersalivación y espasmos musculares difusos. ¿Cuál es el tratamiento inicial de elección?
+A. Ampicilina IM
+B. Dopamina EV
+C. Albúmina EV
+D. Vancomicina IM
+E. Antídoto específico EV
+Rpta: E
+
+166. Varón de 60 años, procedente de Piura, presenta malestar general, fiebre, dolor retroocular, artralgias y diarrea desde hace tres días; señala "parece que me hubiese pasado un carro por encima". No hay evidencia de descompensación hemodinámica ni de sangrado. ¿Cuál es el tratamiento inicial?
+A. Medicación antipalúdica vía oral
+B. Antibioticoterapia empírica
+C. Corticoides más antibioticoterapia
+D. Reposo y paracetamol
+E. Ácido acetilsalicílico como sintomático
+Rpta: D
+
+167. Paciente de 43 años, acude con su cuarto episodio de herpes zoster (demostrado por cultivo vírico) en el territorio del dermatoma T7. ¿Con qué condición se relaciona más frecuentemente este trastorno?
+A. Leucemia
+B. Linfoma
+C. Síndrome de inmunodeficiencia adquirida
+D. Tratamiento crónico con prednisona
+E. Diabetes mellitus
+Rpta: C
+
+168. Mujer de 25 años, acude por malestar general, fiebre, dolor y ardor vulvar luego de haber tenido relaciones sexuales con un nuevo compañero hace 8 días. Examen ginecológico: vesículas en racimo a nivel vulva y úlceras en los labios mayores; linfadenopatía inguinal dolorosa. ¿Cuál es el diagnóstico más probable?
+A. Chancro blando
+B. Sífilis
+C. Molusco contagioso
+D. Granuloma inguinal
+E. Herpes genital
+Rpta: E
+

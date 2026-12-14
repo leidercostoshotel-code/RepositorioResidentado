@@ -1,0 +1,1521 @@
+// Banco histórico Neumología — solo preguntas con etiqueta
+// de examen oficial RM; origen: compilados QxMedic 2022 (Drive del usuario).
+// Clave extraída de la burbuja marcada del PDF (tools de esta rama).
+
+@ Clínicas / Neumología
+
+# año: 2000
+
+1. Señale el fármaco antimuscarínico broncodilatador que se administra por vía inhalatoria:
+A. Ipratropio
+B. Metaproterenol
+C. Albuterol
+D. Ritodrina
+E. Fenoterol
+Rpta: A
+
+2. En un paciente inmunocompetente, con neumonía adquirida en la comunidad, el agente etiológico más frecuente es…
+A. Haemophilus influenzae
+B. Klebsiella pneumoniae
+C. Streptococcus pneumoniae
+D. Mycoplasma pneumoniae
+E. Staphylococcus aureus
+Rpta: C
+
+3. En el tratamiento de la tuberculosis, la administración de Etambutol puede ocasionar el siguiente efecto adverso:
+A. Neuritis óptica
+B. Interacción con anticoagulantes
+C. Hepatitis
+D. Ototoxicidad
+E. Interacción con anticonceptivos orales.
+Rpta: A
+
+
+# año: 2001
+
+4. En un paciente adulto inmunocompetente, con neumonía adquirida en la comunidad, el agente etiológico más frecuente es…
+A. Streptococcus pneumoniae
+B. Klebsiella pneumoniae
+C. Mycoplasma pneumoniae
+D. Haemophilus influenzae
+E. Staphylococcus aureus
+Rpta: A
+
+5. En una neumonía por aspiración, causada por un microorganismo anaerobio, la terapia antibiótica más eficaz entre las siguientes es…
+A. Clindamicina
+B. Amikacina
+C. Claritromicina
+D. Ciprofloxacino
+E. Vancomicina
+Rpta: A
+
+6. Paciente alcohólico, diagnosticado clínica y radiológicamente de absceso pulmonar, ¿Qué combinación de antimicrobianos es más eficaz?
+A. Metronidazol más Clindamicina
+B. Claritromicina mas Ciprofloxacino
+C. Dicloxacilina más Amikacina
+D. Doxiciclina más Ceftriaxona
+E. Clindamicina más Ceftriaxona
+Rpta: E
+
+7. La respuesta dérmica al antígeno de la tuberculina es positiva …. después de iniciada la infección.
+A. 2 - 6 semanas
+B. 7 - 10 días
+C. 6 - 12 días
+D. 6 - 12 días
+E. 12- 18 meses
+Rpta: A
+
+8. Cuando se administra un tratamiento antituberculoso y aparece neuritis óptica, la droga que debe suspenderse es…
+A. Rifampicina
+B. Isoniacida
+C. Estreptomicina
+D. Pirazinamida
+E. Etambutol
+Rpta: E
+
+9. La hipertrofia ganglionar cervical con ganglios duros e indoloros, adheridos entre sí, que luego se reblandecen y fistulizan, corresponde a:
+A. Linfoma
+B. Leucemia linfática crónica
+C. Sífilis
+D. Neoplasia metastásica
+E. Tuberculosis
+Rpta: E
+
+10. ¿En cuál de los siguientes cuadros patológicos no se observa derrame pleural exudativo?
+A. Insuficiencia cardíaca congestiva
+B. Tuberculosis pleural
+C. Neoplasia metastásica a pleura
+D. Lupus eritematoso sistémico
+E. Granulomatosis de Wegener
+Rpta: A
+
+11. El tumor benigno más común del pulmón es…
+A. Hamartoma
+B. Fibroma
+C. Hemangioma
+D. Leiomioma
+E. Carcinoide
+Rpta: A
+
+
+# año: 2002
+
+12. Se considera falta de la terapia anti TBC, si el cultivo de esputo permanece positivo después de …. Meses y/o el examen médico de esputo permanece positivo después de ... Meses.
+A. 3.5
+B. 1.3
+C. 5.6
+D. 6.9
+E. 6.12
+Rpta: A
+
+13. En la tuberculosis osteoarticular existe una TRIADA INICIAL caracterizada por: dolor, impotencia funcional y…
+A. Absceso frío
+B. Fístulas supurativas
+C. Contractura muscular
+D. Atrofia muscular
+E. Deformaciones
+Rpta: C
+
+
+# año: 2003
+
+14. En el tratamiento del asma, la forma más eficaz de combatir el episodio agudo (crisis) se basa en …
+A. Cromoglicato sódico por inhaladores
+B. Aminofilina endovenosa
+C. Aerosoles beta 2 agonistas
+D. Adrenalina subcutánea
+E. Sulfato de atropina endovenoso
+Rpta: C
+
+15. En el adulto, la causa más frecuente del síndrome de Distrés respiratorio agudo (SDRA) es…
+A. Poli transfusiones
+B. Pancreatitis
+C. Politraumatismo
+D. Embolia grasa
+E. Sepsis
+Rpta: E
+
+16. En la neumonía grave adquirida en la comunidad (NAC) se recomienda utilizar la siguiente combinación de antibióticos:
+A. Cefalosporina de tercera generación más un Macrólido
+B. Penicilina cristalina más aminoglucósidos
+C. Cotrimoxazol más ampicilina-sulbactam
+D. Ampicilina-sulbactam más cloranfenicol
+E. Dicloxacilina más cefalotina
+Rpta: A
+
+17. En los niños menores de 2 años con tuberculosis pulmonar primaria el hallazgo radiológico más frecuente es:
+A. Adenopatías hiliares o mediastínicas
+B. Infiltrado micronodular en lóbulo superior.
+C. Derrame pleural
+D. Atelectasia lobar o segmentaria
+E. Neumotórax
+Rpta: A
+
+
+# año: 2004
+
+18. ¿Cuál es el agente etiológico más frecuente en la neumonía intrahospitalaria?
+A. Bacterias Gram positivas
+B. Legionella pneumophila
+C. Bacterias Gram negativas
+D. Bacterias anaeróbicas
+E. Mycoplasma pneumoniae
+Rpta: C
+
+19. Escolar de 8 años con neumonía aguda por Mycoplasma pneumoniae. El antibiótico de elección es…
+A. Penicilina
+B. Cefradina
+C. Amoxicilina
+D. TMP-SFX
+E. Claritromicina
+Rpta: E
+
+20. Correlacione cada medicamento antituberculoso con su respectivo efecto secundario: a. H, b. R, c. Z, d. E - 1. Hepatitis, 2. Polineuropatía, 3. Gota, 4. Neuropatía óptica
+A. (a,4)(b,3)(c,2)(d,1)
+B. (a,4)(b,1)(c,3)(d,2)
+C. (a,3)(b,1)(c,2)(d,4)
+D. (a,2)(b,1)(c,3)(d,4)
+E. (a,1)(b,4)(c,3)(d,2)
+Rpta: D
+
+21. ¿Cuál de las siguientes entidades causa derrame pleural tipo trasudado?
+A. Metástasis pleural
+B. Neumonía bacteriana
+C. Tuberculosis pleural
+D. Insuficiencia cardíaca izquierda
+E. Mesotelioma
+Rpta: D
+
+22. La Toracoscopia se indica más comúnmente en pacientes con…
+A. Nódulos pulmonares centrales
+B. Derrame pleural sin diagnóstico
+C. Pericarditis constrictiva
+D. Hernias diafragmáticas
+E. Carcinoma broncogénico
+Rpta: B
+
+
+# año: 2005
+
+23. Una capacidad de transferencia de monóxido de carbono (DLCO) elevada es sugestiva de:
+A. Hemorragia pulmonar
+B. Anemia
+C. Hemoglobinopatía
+D. Enfisema pulmonar
+E. Neumopatía intersticial
+Rpta: A
+
+24. El medicamento de primera elección como terapia de rescate en crisis asmática es…
+A. Cromoglicato
+B. Beta-2 agonista de acción corta
+C. Corticoide inhalatorio
+D. Teofilina
+E. Antileucotrienos
+Rpta: B
+
+25. ¿Cuáles de los siguientes gérmenes son los más frecuentes causantes de neumonía intrahospitalaria, en la unidad de cuidados intensivos?
+A. Estafilococo aureus, Pseudomonas aeruginosa
+B. Mycoplasma pneumoniae, estafilococo aureus
+C. Neumococo, Pseudomonas aeruginosa
+D. Neumococo, estafilocócico aureus
+E. Mycoplasma pneumoniae, Pseudomonas aeruginosa
+Rpta: A
+
+26. Varón de 47 años, alcohólico, consulta por la presentación brusca desde hace 72 horas de dolor intenso en el hemitórax derecho; refiere además fiebre, escalofríos y sudoración desde hace 10 días, así como tos persistente con abundante expectoración maloliente. Radiografía de pulmones: consolidación redondeada con nivel hidroaéreos en el 1/3 medio del hemitórax derecho. Se envía muestras de esputo para examen directo, cultivo y BK. ¿Cuál de las siguientes sería la terapia inicial indicada?
+A. Doxiciclina + amoxicilina con ácido clavulánico
+B. Claritromicina + Amikacina
+C. Ceftriaxona + Clindamicina
+D. INH + RFP + PZA + Etambutol
+E. Cotrimoxazol + Ciprofloxacino
+Rpta: C
+
+27. El complejo primario tuberculosis está formado por…
+A. Nódulo parenquimal, adenitis hiliar, linfangitis pulmonar
+B. Neumonitis, pleuritis, laringitis pulmonar.
+C. Pleuritis, adenitis hiliar, bronco alveolitis
+D. Ganglio calcificado, bronquitis, neumonitis.
+E. Infiltrado intersticial, pleuritis, bronquitis
+Rpta: A
+
+28. De las siguientes localizaciones de tuberculosis extrapulmonar. ¿Cuál tiene mayor probabilidad de contagiar la enfermedad?
+A. Laringe
+B. Piel
+C. Riñón
+D. Intestino
+E. Hueso
+Rpta: A
+
+29. En el 85% de pacientes con enteritis tuberculosa, el sitio de afección es:
+A. Región ileocecal
+B. Duodeno
+C. Yeyuno
+D. Yeyuno-íleon
+E. Ciego
+Rpta: A
+
+
+# año: 2006
+
+30. Varón de 65 años, refiere desde hace 4 años períodos de tos con expectoración mucosa. Cada periodo dura varios meses. Desde hace 5 semanas, presenta disnea asociada a esfuerzo físico. Fumador desde los 14 años, actualmente fuma 1 1/2 cajetillas de cigarrillos al día. Ha laborado en una fábrica de pinturas. Examen físico: normal. Relación entre el volumen espiratorio forzado y la capacidad vital forzada: mayor de 50%. Se decide terapia broncodilatadora, estando indicado...
+A. Glucocorticoide vía oral
+B. Anticolinérgico
+C. Anticolinérgico más beta-2 agonista
+D. Beta-2 agonista a demanda
+E. Hidrocortisona 100 mg endovenoso
+Rpta: D
+
+31. Adulto joven, desde hace 5 días presenta fiebre, cefalea, malestar general, odinofagia, tos improductiva y otalgia. Examen físico: membranas timpánicas congestivas, roncantes pulmonares. Hemograma dentro de límites normales y crioaglutininas elevadas. ¿Cuál es la probable etiología?
+A. Haemophilus influenzae
+B. Chlamydia psittaci
+C. Mycoplasma pneumoniae
+D. Staphylococcus aureus
+E. Streptococcus pneumoniae
+Rpta: C
+
+32. Paciente con antecedente de shock anafiláctico por penicilina que presenta infección neumónica severa por Pseudomonas aeruginosa. ¿Cuál es el antimicrobiano de elección?
+A. Aztreonam
+B. Ceftazidima
+C. Meropenem
+D. Mezlocilina
+E. Piperacilina / tazobactam
+Rpta: A
+
+33. Mujer de 27 años que en una radiografía torácica de control posterior a una neumonía aguda tratada con penicilina G sódica, presenta una imagen quística con nivel hidroaéreos en el lóbulo inferior izquierdo. La comparación con una radiografía previa a la neumonía revela que ya presentaba una masa homogénea de densidad tipo agua en dicha localización. Sospechando un secuestro pulmonar, le pide una prueba complementaria para intentar el diagnóstico. ¿De qué prueba se trata?
+A. Mediastinoscopia cervical
+B. Biopsia pulmonar transbronquial
+C. Gammagrafía con Ga67
+D. Aortografía
+E. Punción pulmonar transparietal aspirativa
+Rpta: D
+
+34. Varón de 65 años de edad, con asma crónica y uso continuo de corticoides sistémicos por frecuencia de las crisis. Una semana antes de su ingreso al Hospital presenta tos, expectoración amarillenta (en ocasiones con sangre), fiebre y disnea. No responde a terapia antibiótica con amoxicilina / ácido clavulánico. La radiografía de tórax muestra múltiples nódulos pulmonares mal definidos, algunos de ellos tabicados. De los siguientes diagnósticos. ¿Cuál es el más probable?
+A. Neumonía viral
+B. Infección por Mycoplasma pneumoniae
+C. Infección por Streptococcus pneumoniae
+D. Neumonía por Cándida albicans
+E. Infección por Aspergillus fumigatus
+Rpta: E
+
+
+# año: 2007
+
+35. ¿Cuáles son los parámetros indispensables para diagnosticar con certeza una insuficiencia respiratoria aguda?
+A. Presión arterial de CO2, fracción inspirada de O2, bicarbonato en sangre
+B. Presión arterial de CO2, fracción inspirada de O2, saturación de O2.
+C. Presión arterial de O2, presión arterial de CO2, fracción inspirada de O2.
+D. Presión arterial de O2, presión arterial de CO2, saturación de O2.
+E. Presión arterial de O2, presión arterial de CO2, bicarbonato en sangre.
+Rpta: C
+
+36. ¿Cuál es el microorganismo que con mayor frecuencia causa neumonía nosocomial?
+A. Mycoplasma
+B. Legionella
+C. Bacilo entérico gramnegativo
+D. Neumococo
+E. Pneumocystis carinii
+Rpta: C
+
+37. En un anciano con neumonía adquirida en la comunidad NO es frecuente la presentación de:
+A. Fiebre
+B. Dolor torácico
+C. Respiración superficial
+D. Signos de condensación
+E. Tos productiva
+Rpta: A
+
+38. Paciente de 23 años con antecedente de TBC pulmonar. Actualmente acude por presentar hematuria macroscópica, pequeñas nodulaciones no dolorosas en ambos testículos, examen con azoospermia. El diagnostico más probable es:
+A. Granulomas espermático
+B. Orquiepididimitis tuberculosa
+C. Hidrocele comunicante
+D. Existencia de citoquinas en el urotelio
+E. Existencia de mucinas en la mucosa vesical
+Rpta: B
+
+39. En un anciano con derrame pleural, el primer paso a seguir es:
+A. Solicitar ECG y pruebas hepáticas
+B. Iniciar Antibioticoterapia
+C. Realizar biopsia pleural
+D. Demostrar si es exudado o trasudado
+E. Tratar con diurético de asa
+Rpta: D
+
+40. La neumonía que con más frecuencia se complica con empiema es causada por:
+A. Estafilococo
+B. Haemophilus influenzae
+C. Klebsiella pneumoniae
+D. Mycoplasma pneumoniae
+E. Neumococo
+Rpta: E
+
+
+# año: 2009
+
+41. ¿Qué fármaco está indicado en el manejo inicial de la crisis asmática?
+A. Corticoides inhalados
+B. Beta agonistas de acción prolongada inhalados
+C. Beta agonistas de acción corta inhalados
+D. Anticolinérgicos vía endovenosa
+E. Adrenalina vía endovenosa
+Rpta: C
+
+42. ¿En qué diagnóstico debemos sospechar ante un paciente varón de 54 años, fumador de larga data que presenta tos con expectoración purulenta de varios meses y se le detecta déficit de alfa 1 antitripsina?
+A. Bronquitis Crónica
+B. Enfisema pulmonar
+C. Fibrosis pulmonar
+D. Neumonía adquirida en la comunidad
+E. Asma bronquial
+Rpta: B
+
+43. Paciente de 53 años con sobrepeso fumador, presenta tos productiva de 3 meses de evolución y en ocasiones hemoptisis; de forma similar se ha comportado en los últimos cuatro años. ¿Qué diagnóstico le corresponde?
+A. Asma bronquial
+B. Enfisema pulmonar
+C. Fibrosis pulmonar
+D. Bronquitis crónica
+E. Cáncer pulmonar
+Rpta: D
+
+44. Agente etiológico más frecuente en la neumonía intrahospitalaria:
+A. Streptococcus viridans
+B. Streptococcus pneumoniae
+C. Staphylococcus aureus
+D. Streptococcus pneumoniae
+E. Enterococos faecium
+Rpta: C
+
+45. Paciente con diagnóstico de neumonía por estafilococo. Recibe tratamiento por varios días con Oxacilina, pero no mejora ¿a qué antibiótico se debe rotar?
+A. Gentamicina
+B. Ceftriaxona
+C. Clindamicina
+D. Vancomicina
+E. Ciprofloxacino
+Rpta: D
+
+46. El COMPLEJO DE GHON es característico de…
+A. Tuberculosis diseminada
+B. Tuberculosis de reactivación
+C. Tuberculosis primaria
+D. Signo de inmunización activa por vacuna BCG
+E. Signo de Tuberculosis activa
+Rpta: C
+
+47. ¿Cuál es el tratamiento correcto de un paciente diagnosticado de TBC pulmonar, que cumplió 2 meses de tratamiento quimioterápico y presenta cultivo positivo para BK:
+A. Seguir la fase 2
+B. Interrumpir el tratamiento
+C. Pasar al esquema MDR
+D. Suspender el tratamiento y reiniciar con resultados de sensibilidad
+E. Prolongar la fase 1
+Rpta: A
+
+48. La mejor manera de diagnosticar TBC Sistémica:
+A. Hemocultivos
+B. Examen de LCR
+C. BK en esputo
+D. BK en heces
+E. Biopsia hepática
+Rpta: E
+
+49. Es una causa frecuente de derrame pleural tipo trasudado:
+A. Insuficiencia cardíaca congestiva
+B. Tuberculosis pleural
+C. Neumonía bacteriana
+D. Neumonía viral
+E. Cáncer pulmonar
+Rpta: A
+
+50. La prueba de examen Gold Estándar ante la sospecha de tromboembolia pulmonar es:
+A. Gammagrafía
+B. Radiografía de tórax
+C. Tomografía
+D. Resonancia magnética.
+E. Arteriografía
+Rpta: E
+
+
+# año: 2010
+
+51. ¿Cuál de las siguientes causas está relacionada con hipoxia citotóxica?
+A. Choque hipovolémico
+B. Infarto agudo de miocardio
+C. Paro cardíaco
+D. Intoxicación por monóxido de carbono
+E. Asfixia por inmersión
+Rpta: D
+
+52. ¿Cuál es el germen que con mayor frecuencia ocasiona complicaciones infecciosas en los pacientes con EPOC?
+A. Mycoplasma
+B. E. coli
+C. Klebsiella
+D. Haemophilus influenzae
+E. Streptococcus
+Rpta: D
+
+53. Varón de 42 años, con cuadro de EPOC desde hace 10 años de evolución. En su control por consultorio externo y le diagnostican osteoporosis. ¿Cuál de los siguientes fármacos podría asociarse a esta complicación?
+A. Fenoterol
+B. Glucocorticoides inhalados
+C. Glucocorticoides orales
+D. Teofilina
+E. Bromuro de Ipratropio
+Rpta: C
+
+54. ¿Cuál de los hallazgos en radiografía de tórax, se considera un criterio para diagnosticar síndrome de Distrés respiratorio del adulto?
+A. Patrón en forma de vidrio esmerilado
+B. Lesiones en panal de abeja en bases
+C. Imágenes vasculares en ala de mariposa
+D. Infiltrados alveolares intersticiales bilaterales
+E. Lesiones de tipo reticulonodular difusos
+Rpta: D
+
+55. Varón de 35 años, presenta tos esporádica con expectoración hemoptoica. Antecedente de TB pulmonar hace 5 años, recibió tratamiento completo. Examen: IMC: 28; FR: 22 X’, FC: 90 X’. Tórax: vibraciones vocales aumentadas en tercio superior de HTD. BK en esputo: (-), TAC de tórax: cavidad en región infraclavicular derecha conteniendo una imagen hipodensa. ¿Cuál es el diagnóstico más probable?
+A. Aspergiloma
+B. Adenocarcinoma
+C. Nódulo de Kaplan
+D. Absceso piógeno
+E. Hidatidosis pulmonar
+Rpta: A
+
+56. Niña de 10 meses de edad, con TBC miliar. ¿Cuál de los siguientes estudios serviría de ayuda diagnóstica?
+A. Biopsia pulmonar
+B. Rx de tórax
+C. Baciloscopía de esputo
+D. Gammagrafía
+E. Tomografía pulmonar
+Rpta: B
+
+57. El esquema de tratamiento de la TBC en un niño, fase II, esquema I es:
+A. Kanamicina, isoniacida
+B. Isoniacida, rifampicina, pirazinamida, etambutol
+C. Pirazinamida, etambutol
+D. Isoniazida, rifampicina
+E. Isoniacida, rifampicina, ciprofloxacino
+Rpta: D
+
+58. El Etambutol está contraindicado para el tratamiento de la TBC en niños menores de 7 años, debido a que puede provocar…
+A. Resistencia a los demás antituberculosos
+B. Neuritis óptica
+C. Desnutrición
+D. Hepatotoxicidad
+E. Hiperuricemia
+Rpta: B
+
+59. El diagnostico más especifico de pleuritis tuberculosa se realiza mediante:
+A. Radiografía
+B. Biopsia de pleura
+C. Tomografía
+D. Prueba de esputo
+E. Estudio de líquido pleural
+Rpta: B
+
+
+# año: 2011
+
+60. Varón de 82 años en quien se inicia transfusión de una unidad de sangre total, momentos después presenta un cuadro de edema pulmonar. ¿Cuál es la causa probable de este evento?
+A. Sobrecarga circulatoria
+B. Sobrecarga de incompatibilidad en el sistema ABO
+C. Reacción anafiláctica
+D. Contaminación bacteriana
+E. Reacción de incompatibilidad de Rh
+Rpta: A
+
+61. En el tratamiento del asma bronquial, ¿Cuál de los siguientes fármacos bloquea los receptores de los Leucotrienos?
+A. Montelukast
+B. Cromoglicato
+C. Teofilina
+D. Fluticasona
+E. Formoterol
+Rpta: A
+
+62. Varón de 58 años con diagnóstico de EPOC, evaluado en consultorio de neumología por 03 días de fiebre de 38º C y aumento de la tos y la disnea ya existentes. Antecedente de enfisema pulmonar desde hace 5 años. La radiografía de tórax muestra el clásico "tórax en tonel" pero no muestra signos de condensación clásica. La acción inmediata a tomar será:
+A. Inicio de antibióticos con actividad en el alveolo
+B. Ejercicios respiratorios de exhalación cada dos horas
+C. Prescribir antitusígenos
+D. Solicitar una espirometría
+E. Solicitar una tomografía de alta resolución
+Rpta: A
+
+63. La triada de un síndrome de condensación pulmonar se caracteriza por:
+A. Subcrepitantes - soplo en "0" - vibraciones vocales disminuidas
+B. Subcrepitantes - soplo tubárico - vibraciones vocales aumentadas
+C. Crepitantes - soplo cavitario - vibraciones vocales aumentadas
+D. Crepitantes - soplo tubárico - vibraciones vocales aumentadas
+E. Crepitantes - soplo en "0" - vibraciones vocales disminuidas
+Rpta: D
+
+64. Respecto a la terapia de tuberculosis pulmonar en adultos fase I. ¿Cuál es la dosis de Isoniacida?
+A. 5 mg/Kg/día (máximo 300 mg/día)
+B. 10-15 mg/Kg/día
+C. 20 a 25 mg/kg/día (máximo 400 mg)
+D. 600 mg/día
+E. Se puede dar hasta 450 mg/día
+Rpta: A
+
+65. ¿Cuál es la localización más frecuente de Tuberculosis Ganglionar?
+A. Axilar
+B. Cervical
+C. Inguinal
+D. Epitroclear
+E. Rodilla
+Rpta: B
+
+66. En un paciente con cirrosis hepática se encuentra derrame pleural. La confirmación de que el derrame es debido a la cirrosis, la proporcionan una relación proteínas en líquido pleural / suero igual a… y LDH en líquido pleural / suero igual a…
+A. <0.6, < 0.5
+B. >0.6, > 0.5
+C. < 0.5, < 0.6
+D. > 0.5, > 0.6
+E. > 0.5, < 0.6
+Rpta: C
+
+67. ¿Cuál es el síndrome Paraneoplásico de mayor importancia clínica que se presenta en el cáncer pulmonar?
+A. Hiperprolactinemia
+B. Hipercalcemia
+C. Hipergastrinemia
+D. Hipercalcitoninemia
+E. Incremento del factor estimulador de la tiroides
+Rpta: B
+
+
+# año: 2012
+
+68. Niño de 4 años que presenta tos y dificultad respiratoria todas las noches y con la actividad física. ¿Cuál es el tratamiento a seguir?
+A. Corticoide inhalado a bajas dosis y adrenalina
+B. Corticoide inhalado de acción corta y teofilina
+C. Corticoide inhalado a altas dosis y beta 2 de acción prolongada
+D. Corticoide inhalado a baja dosis y cromonas
+E. Bromuro de ipratropio y fluticasona
+Rpta: C
+
+69. En un paciente con neumonía Extrahospitalaria ¿Qué características debe tener una muestra de esputo x campo para ser cultivo?
+A. > 25 neutrófilos y < 10 células epiteliales
+B. < 20 neutrófilos y < 20 células epiteliales
+C. < 5 neutrófilos y > 15 células epiteliales
+D. 15 neutrófilos y > 10 células epiteliales
+E. 10 neutrófilos y < 20 células epiteliales
+Rpta: A
+
+70. ¿Cuál es el factor de riesgo asociado a tuberculosis resistente y MDR?
+A. Corticoterapia de corta duración
+B. Insuficiencia renal aguda
+C. Comorbilidad VIH
+D. Personal que trabaja en servicios de salud
+E. Antecedentes de tratamiento regular de TB
+Rpta: C
+
+71. ¿Cuál es la causa más probable de derrame pleural de tipo trasudado?
+A. Neoplasia maligna
+B. Neumonía
+C. Cirrosis hepática
+D. Pancreatitis aguda
+E. Absceso abdominal
+Rpta: C
+
+72. ¿Cuál es la causa más frecuente de quilotórax?
+A. Tumores mediastinales
+B. Pancreatitis aguda necrotizante
+C. Traumatismo
+D. Embolia grasa
+E. TBC pulmonar exudativa
+Rpta: A
+
+
+# año: 2013
+
+73. Varón de 18 años presenta tos seca, sensación de opresión en el tórax y disnea intermitente que empeora en el invierno desde hace 2 años. Examen: sibilantes en ambos campos pulmonares. Se sospecha de asma bronquial. ¿Qué parámetro de la función pulmonar se encuentra más disminuido en el paciente?
+A. Volumen espiratorio forzado al primer segundo
+B. Volumen de reserva inspiratoria
+C. Volumen de ventilación pulmonar
+D. Capacidad inspiratoria
+E. Capacidad vital
+Rpta: A
+
+74. En el tratamiento del asma persistente grave se indica…
+A. Cromoglicato sódico
+B. antihistamínico
+C. antileucotrienos
+D. corticoide sistémico
+E. Teofilina
+Rpta: D
+
+75. Varón de 50 años, fumador, con EPOC que presenta episodios de descompensación frecuente a pesar del tratamiento múltiple. ¿Cuál es el único tratamiento que ha demostrado retrasar la evolución clínica de la EPOC?
+A. Abandono del tabaquismo
+B. Broncodilatadores de acción corta
+C. Corticoide inhalado
+D. Trasplante de pulmón
+E. Bromuro de Ipratropio inhalado
+Rpta: A
+
+76. Paciente con meduloblastoma recidivante, en tratamiento médico oncológico ambulatorio, sufre convulsión tónico-clónica en su domicilio. Al recibirlo en la emergencia, paciente con agitación psicomotriz, no ubicado en tiempo, espacio y persona, temperatura 39ºC, a la auscultación roncantes difusos en ambos campos pulmonares. Usted sospecha una Neumonía aspirativa por broncoaspiración. ¿Cuál sería el antibiótico de elección?
+A. Gentamicina + Ceftriaxona
+B. Ceftriaxona + Ceftazidima
+C. Amikacina + Clindamicina
+D. Clindamicina + Ceftriaxona
+E. Cloranfenicol
+Rpta: D
+
+77. Mujer de 25 años, refiere: tos seca, dolor torácico punzante en cara posterior de hemitórax derecho de 3 semanas de evolución. Examen físico: vibraciones vocales y murmullo vesicular abolidos en base de hemitórax derecho. Radiografía de tórax: derrame pleural derecho. BK en esputo negativo. ADA en líquido pleural en valor superior normal. ¿Qué examen solicita para confirmar el diagnóstico?
+A. Biopsia pleural
+B. Prueba de esputo
+C. Radiografía de Tórax
+D. TAC torácico
+E. Toracoscopia
+Rpta: A
+
+78. Varón de 62 años con antecedente de tabaquismo y baja de peso, presenta en la Rx tórax nódulo pulmonar de 2.5 cm. de bordes irregulares en el ápice pulmonar derecho. ¿Cuál es el diagnóstico más probable?
+A. Aspergiloma
+B. Histoplasmosis
+C. Carcinoma broncogénico
+D. Nódulo reumatoide
+E. Sarcoidosis pulmonar
+Rpta: C
+
+79. ¿Cuál es el tipo de cáncer de pulmón más frecuente?
+A. Carcinoma de células pequeñas
+B. Carcinoma epidermoide
+C. Adenocarcinoma
+D. Carcinoma de células grandes
+E. Linfoma
+Rpta: C
+
+
+# año: 2014
+
+80. Varón asmático que desde la última semana incrementa el uso de broncodilatadores hasta una frecuencia de cada hora. Examen físico: frecuencia respiratoria: 38 x'. Pulmones: sibilantes inspiratorios y espiratorios. Ex. Laboratorio: gases arteriales a oxígeno ambiental: pH: 7.32, PCO2: 55 mm Hg, PO2: 70 mm Hg y Bicarbonato: 18 mmol/L. ¿Cuál es el diagnóstico más probable?
+A. Insuficiencia respiratoria oxigenaría
+B. Síndrome de Distrés respiratorio agudo
+C. Insuficiencia respiratoria ventilatoria
+D. Insuficiencia respiratoria mixta
+E. Injuria pulmonar aguda
+Rpta: C
+
+81. Mujer de 28 años, inmunocompetente, ingresa a Emergencia por presentar disnea, cianosis, palpitaciones y episodios de euforia. Al Examen físico: PA: 90/60 mm Hg, FC: 110x', FR: 26x', SatO2: 85% y FiO2 ambiental: cianosis central, polipnea, algo agitada. Rx tórax: patrón alveolar basal bilateral. ¿Cuáles son los hallazgos en el AGA que confirman una insuficiencia respiratoria aguda?
+A. PO2: 65, PCO2: 35, pH: 7.36
+B. PO2: 65, PCO2: 35, pH: 7.33
+C. PO2: 65, PCO2: 35, pH: 7.45
+D. PO2: 65, PCO2: 35, pH: 7.37
+E. PO2: 50, PCO2: 35, pH: 7.30
+Rpta: E
+
+82. La triada fisiopatológica del asma bronquial se caracteriza por:
+A. Broncoconstricción -mucosa con descamación epitelial- broncorrea
+B. Broncoconstricción-sangrado de mucosa-broncorrea
+C. Broncoespasmo-flogosis de mucosa-escasa secreción bronquial
+D. Broncoespasmo-edema de mucosa-hipersecreción bronquial
+E. Broncoespasmo-edema de mucosa-secreción mucopurulenta
+Rpta: D
+
+83. Acude a consulta una joven de 14 años. Refiere que hace un par de meses presenta opresión en el pecho, acompañada de dificultad para respirar. Estos episodios se presentan durante el día, a veces en forma espontánea y otras cuando corre para alcanzar el colectivo. Interrogada por la frecuencia semanal de estos episodios, le manifiesta que se presentan entre 4-5 veces por semana. En el examen físico: taquicardia, taquipnea y cierta dificultad respiratoria. A la auscultación torácica: sibilancias espiratorias manifiestas. ¿Cuál es el diagnóstico clínico en esta paciente?
+A. Asma persistente leve
+B. Asma persistente moderada
+C. Insuficiencia cardiaca
+D. Asma intrínseca
+E. Asma persistente severa
+Rpta: A
+
+84. ¿Qué se puede presentar en una crisis grave de asma con riesgo vital?
+A. Disnea permanente y bradicardia
+B. Disnea
+C. Sibilancias
+D. Roncantes y taquicardia
+E. Eliminación de CO2
+Rpta: A
+
+85. Paciente en crisis asmática acude a Emergencia porque no mejora aún con 10 puff de salbutamol. ¿Cuál de las siguientes alternativas es signo de severidad?
+A. Espiración prolongada
+B. Taquipnea
+C. Taquicardia
+D. Sibilantes y roncantes abundantes
+E. Pulso paradojal
+Rpta: E
+
+86. Varón de 20 años con diagnóstico de asma bronquial desde hace cinco años y en tratamiento con Salmeterol de larga data. ¿Cuál de los siguientes efectos adversos está relacionado a su administración?
+A. Hiperglicemia
+B. Hiperkalemia
+C. Hipocalcemia
+D. Bradicardia
+E. Disminución de ácidos grasos libres
+Rpta: A
+
+87. ¿Qué medida ha demostrado aumentar la sobrevida en pacientes con EPOC?
+A. Bromuro de tiotropio
+B. Inhaladores de beta-agonistas
+C. Corticoides sistémicos
+D. Dejar de fumar
+E. Dieta
+Rpta: D
+
+88. El síndrome de Distrés respiratorio del adulto (SDRA) se diferencia de la injuria pulmonar aguda (IPA) por que el PAFI O2 está entre…
+A. 50-200
+B. 251-300
+C. 201-250
+D. 301-350
+E. 351-400
+Rpta: A
+
+89. Paciente varón que presenta fiebre de 39º C, tos con flema color verdosa. A la auscultación hay crepitantes en base de hemitórax derecho. En la radiografía, foco neumónico, se ve lesión en base de pulmón derecho que no borra aurícula derecha. ¿Qué lóbulo está infectado?
+A. Inferior
+B. Língula
+C. Apical
+D. Medio
+E. Superior
+Rpta: A
+
+90. Paciente anciano con diagnóstico de neumonía, por protocolo que prueba solicitaría antes de iniciar tratamiento:
+A. Lavado alveolar
+B. Realizar GRAM en esputo
+C. Aspirado traqueal
+D. Hemograma
+E. Hemocultivo
+Rpta: E
+
+91. Mujer de 54 años, desde 3 días presenta tos con secreciones verdosas y sensación de alza térmica. Al Examen físico: polipneica, Sat O2: 85%, Glasgow 13, Rx tórax: radiopacidad en lóbulo inferior izquierdo; leucocitosis. ¿Cuál es el tratamiento más adecuado?
+A. Intubación orotraqueal, Ciprofloxacino 200 mg EV
+B. Oxigenoterapia, Ceftriaxona 2 gr EV asociado a Amikacina
+C. Oxigenoterapia, Ceftriaxona 2 gr EV asociado con Azitromicina
+D. Ceftriaxona 2 gr EV, Claritromicina VO por 10 días
+E. Ciprofloxacino 400 mg EV, nebulizaciones un ciclo completo
+Rpta: C
+
+92. ¿Qué segmentos pulmonares compromete típicamente la tuberculosis post primaria o del adulto?
+A. Apicales y posteriores de lóbulos superiores
+B. Anteriores y laterales de lóbulos inferiores
+C. Superiores y basales de lóbulos medios
+D. Superiores y basales medios de lóbulos inferiores
+E. Anteriores y lingulares de lóbulos inferiores
+Rpta: A
+
+93. ¿En cuál de las siguientes patologías se agrega corticoides al tratamiento específico?
+A. Meningitis tuberculosa
+B. Tuberculosis primaria
+C. Tuberculosis miliar
+D. Pleuritis tuberculosa
+E. Tuberculosis peritoneal
+Rpta: A
+
+94. ¿Cuál es el examen por imágenes que mejor confirma la presencia de bronquiectasia?
+A. Resonancia magnética
+B. Radiografía de tórax
+C. Gammagrafía pulmonar
+D. Tomografía axial computarizada
+E. Ecografía torácica
+Rpta: D
+
+95. ¿En qué patología el derrame pleural es un trasudado?
+A. D. Neumonía
+B. Tuberculosis
+C. Neoplasia pulmonar
+D. Insuficiencia cardiaca congestiva
+E. Síndrome de Meigs
+Rpta: D
+
+96. El diagnóstico más específico de pleuritis tuberculosa se realiza mediante:
+A. Prueba de esputo
+B. Radiografía
+C. Tomografía
+D. Biopsia de pleura
+E. Estudio del líquido pleural
+Rpta: D
+
+97. Mujer de 25 años, refiere: tos seca, dolor torácico punzante en cara posterior de hemitórax derecho de 3 semanas de evolución. Examen físico: vibraciones vocales y murmullo vesicular abolidos en base de hemitórax derecho. Radiografía de tórax: derrame pleural derecho. BK en esputo negativo. ADA en líquido pleural en valor superior normal. ¿Qué examen solicita para confirmar el diagnóstico?
+A. Radiografía de Tórax
+B. Prueba de esputo
+C. Biopsia pleural
+D. TAC torácico
+E. Toracoscopia
+Rpta: C
+
+98. ¿Qué neoplasia pulmonar representa un peor pronóstico?
+A. Hamartomatoso
+B. Adenocarcinoma
+C. Carcinoma de células grandes
+D. Cáncer microcítico
+E. Epidermoide
+Rpta: D
+
+
+# año: 2015
+
+99. En el asma bronquial. ¿Cuál de las siguientes células son responsables en desencadenar la respuesta bronco constrictora aguda?
+A. Macrófagos
+B. Mastocitos
+C. Células dendríticas
+D. Linfocitos T
+E. Neutrófilos
+Rpta: B
+
+100. En el asma bronquial ¿Cuál de los mediadores de la respuesta asmática aguda produce broncodilatación?
+A. Leucotrienos
+B. Acetilcolina
+C. Histamina
+D. Óxido nítrico
+E. Lipoxinas
+Rpta: D
+
+101. La relación entre el ritmo circadiano y la presentación de crisis de asma bronquial ocasiona que ésta predomine en el siguiente horario:
+A. Entre las 4 y 6 de la mañana
+B. Entre las 8 - 10 de la noche
+C. Entre las 6 y 8 de la mañana
+D. Post ingesta de alimentos
+E. Entre las 4 y 6 de la tarde
+Rpta: A
+
+102. ¿Qué se encuentra en la espirometría de un niño de 10 años con diagnóstico de asma aguda?
+A. VEF 1 normal
+B. Capacidad pulmonar total aumentado
+C. VEF 1 aumentado
+D. VEF 1 disminuido
+E. Volumen residual disminuido
+Rpta: D
+
+103. ¿Cuál es el trastorno más frecuente asociado al síndrome de dificultad respiratoria aguda (SDRA)?
+A. Sepsis
+B. Pancreatitis
+C. Embolia grasa
+D. Tuberculosis miliar
+E. Edema pulmonar neurogénico
+Rpta: A
+
+104. Tratamiento de elección absceso pulmonar:
+A. Broncoscopía
+B. Toracotomía
+C. Drenaje percutáneo
+D. Antibiótico prolongado
+E. Tomografía
+Rpta: D
+
+105. Una prueba de PPD positiva significa:
+A. TBC pulmonar
+B. TBC miliar
+C. Evidencia de primoinfección
+D. TBC meníngea
+E. TBC curada
+Rpta: C
+
+106. Se tiene un paciente en cuyo estudio de líquido pleural se observa: albúmina de 1.5 y DHL de 200. Además: Albúmina sérica 5 y DHL sérica 400. Un líquido pleural con las características mencionadas podría estar asociado a:
+A. ICC
+B. Cáncer
+C. Tuberculosis
+D. Artritis reumatoide
+E. Lupus Eritematoso Sistémico
+Rpta: A
+
+107. El derrame pleural con características de exudado se puede presentar en la siguiente enfermedad:
+A. Síndrome de Meiggs
+B. Obstrucción de la venta cava superior
+C. Insuficiencia cardíaca congestiva
+D. Cirrosis hepática
+E. Síndrome nefrótico
+Rpta: A
+
+108. Varón de 40 años, con tratamiento antibiótico por neumonía, presenta fiebre de 40 grados, dolor torácico, disnea y sudoración profusa. Rx tórax: derrame pleural derecho. Toracocentesis: líquido turbio con bacilos gramnegativos y cocos Gram positivos. ¿Cuál es la conducta terapéutica más adecuada?
+A. Instilación de antibióticos en cavidad pleural
+B. Rotar antibióticos
+C. Pleurodesis química
+D. Colocación de una válvula pleuroperitoneal
+E. Drenaje pleural
+Rpta: E
+
+109. Mujer de 45 años, obesa, dos horas después de haber sido operada de histerectomía total, súbitamente presenta dolor intenso en el pecho, disnea, lipotimia y sensación de muerte inminente. Examen: no ingurgitación yugular, reforzamiento del segundo ruido en foco pulmonar, cianosis y taquicardia. Pulmones: normal. ¿Cuál es el diagnóstico más probable?
+A. Tromboembolismo pulmonar
+B. Coartación de aorta
+C. Infarto de miocardio
+D. Aneurisma de aorta
+E. Neumonía aspirativa
+Rpta: A
+
+
+# año: 2016
+
+110. Para el diagnóstico apropiado de insuficiencia respiratoria se requiere:
+A. Análisis de gases arteriales
+B. Examen físico detallado
+C. Radiografía de Tórax
+D. Anamnesis detallada
+E. Hemograma completo
+Rpta: A
+
+111. La cianosis central es manifestación clínica de:
+A. Anormalidad morfológica del eritrocito
+B. Aumento del volumen minuto cardíaco
+C. Incremento de la hemoglobina reducida
+D. Incremento de la masa eritrocitaria
+E. Disminución de la carboxihemoglobina
+Rpta: C
+
+112. Si el cuadro clínico de asma bronquial cursa con sibilancias, tos, disnea menos de 2 veces por semana, exacerbaciones breves (desde horas a días), síntomas nocturnos de asma menos de 2 veces por mes, asintomático entre exacerbaciones. ¿Qué clasificación de gravedad le corresponde?
+A. Persistente moderado
+B. Intermitente moderado
+C. Persistente leve
+D. Intermitente
+E. Persistente grave
+Rpta: D
+
+113. De los fármacos usados en el tratamiento del ASMA. ¿Cuál de ellos tiene acción parasimpaticolítica?
+A. Salbutamol
+B. Cromoglicato
+C. Fenoterol
+D. Bromuro de Ipratropio
+E. Beclometasona
+Rpta: D
+
+114. ¿Cuál es el fármaco que se utiliza para el tratamiento de los episodios agudos de asma?
+A. Albuterol
+B. Ketotifeno
+C. Bromuro de Ipratropio
+D. Cromoglicato sódico
+E. Teofilina
+Rpta: A
+
+115. Varón de 18 años, luego de carrera en bicicleta presenta por primera vez, sensación de falta de aire. Al Examen clínico: sibilantes y espiración prolongada. ¿Cuál es el mejor tratamiento preventivo para evitar una nueva crisis?
+A. Anticolinérgicos
+B. Metilxantinas
+C. Corticoides inhalados
+D. Antileucotrienos
+E. Beta 2 agonistas antes del ejercicio
+Rpta: E
+
+116. Paciente de 62 años. Hospitalizado desde hace una semana por desorden cerebrovascular. Inicia fiebre, tos con expectoración purulenta y presenta crepitantes y subcrepitantes en la base de hemitórax derecho. Usted sospecha una neumonía intrahospitalaria. ¿Cuál es el germen etiológico más frecuente para iniciar tratamiento empírico?
+A. Mycobacterium
+B. Haemophilus
+C. Neumococo
+D. Pseudomona
+E. Streptococcus
+Rpta: D
+
+117. Adulto mayor, obeso, hipertenso, con bronquitis crónica; hace 7 días fiebre, disnea y tos. Examen físico: Tº: 37.8º C, FR: 28/minuto. RX Tórax: infiltrado alveolar en base de hemitórax derecho. ¿Cuál es el diagnóstico más probable?
+A. EPOC infectado
+B. Bronconeumonía
+C. Trombo embolismo pulmonar
+D. Neumonía adquirida en la comunidad
+E. Tuberculosis Pulmonar
+Rpta: D
+
+118. Según la norma técnica de salud para el control de la tuberculosis, se considera como tratamiento complementario:
+A. Terapia alternativa
+B. Nutrición
+C. Actividad física
+D. Higiene personal
+E. Aislamiento
+Rpta: B
+
+119. La tuberculosis MDR se define cuando el bacilo es resistente por lo menos a:
+A. Ciprofloxacino y Kanamicina
+B. Rifampicina y Estreptomicina
+C. Pirazinamida y Etambutol
+D. Isoniacida y Rifampicina
+E. Isoniacida y Kanamicina
+Rpta: D
+
+120. ¿Cuál de las siguientes poblaciones son consideradas de alto riesgo para infección por tuberculosis y deben recibir tratamiento preventivo?
+A. Personal de salud con reacción de PPD mayor de 5mm
+B. Fumadores crónicos con fibrosis pulmonar
+C. Usuarios de drogas por vía oral
+D. Convertidores recientes de tuberculina mayor de 5mm
+E. Contactos VIH (+) con PPD mayor de 5mm
+Rpta: E
+
+121. Paciente senil, hospitalizado por bronquiectasias infectadas con Pseudomona aeruginosa. ¿Cuál de los siguientes antibióticos se indica?
+A. Azitromicina
+B. Amoxicilina + Ácido clavulánico
+C. Doxiciclina
+D. Piperacilina / Tazobactam
+E. Trimetropim + Sulfametoxazol
+Rpta: D
+
+122. ¿Cuál de las siguientes patologías se asocia con mayor frecuencia a cáncer pulmonar?
+A. Neumoconiosis
+B. Bronquiectasias
+C. Aspergilosis pulmonar
+D. Neumonías recurrentes
+E. Histoplasmosis pulmonar
+Rpta: A
+
+123. Varón de 65 años, con EPOC, presenta aumento de disnea, tos y expectoración mucopurulenta. Se considera que hay baja probabilidad clínica de tromboembolia pulmonar añadida (TEP), Dímero-D negativo. ¿Cuál es la conducta a seguir?
+A. Iniciar tratamiento anticoagulante con heparina sódica a dosis totales
+B. Solicitar arteriografía pulmonar para descarte de tromboembolia pulmonar
+C. Excluir TEP por baja probabilidad clínica más negatividad de Dímero-D
+D. No descartar TEP pese a los resultados negativos del Dímero-D
+E. Iniciar tratamiento anticoagulante con heparina de bajo peso molecular
+Rpta: C
+
+
+# año: 2017
+
+124. ¿Cuál es la vía de ingreso más frecuente, de los agentes o sustancias industriales peligrosas a los que se exponen los trabajadores?
+A. Inhalatoria
+B. Cutánea
+C. Oral
+D. Percutánea
+E. Inmersión
+Rpta: A
+
+125. Varón de 40 años, acude por dificultad respiratoria. Antecedente de asma bronquial. Examen físico: cianosis distal, sibilantes y roncantes en ambos campos pulmonares. Se sospecha de asma bronquial grave. ¿Cuál es su volumen porcentual espiratorio máximo en el primer segundo?
+A. Menor de 50
+B. Entre 50 y 60
+C. Mayor de 60
+D. Menor de 80
+E. Entre 55 y 75
+Rpta: A
+
+126. Varón de 10 años, presenta “silbidos de pecho” ocasionales y tos seca una vez por semana o con cambios estacionales. Niega síntomas nocturnos. Antecedente: Madre y hermano asmáticos. Examen: sibilantes espiratorios escasos, sin aleteo nasal ni retracciones. Espirometría: patrón obstructivo reversible. Volumen espiratorio forzado al minuto > 80%. ¿Cuál es el tratamiento de elección?
+A. Inhibidor de Leucotrienos vía oral
+B. Corticosteroides inhalado
+C. Metilxantinas vía oral
+D. B2 adrenérgico inhalado
+E. Antimuscarínicos inhalado
+Rpta: D
+
+127. En un paciente con neumonía adquirida en la comunidad. ¿Cuál es el microorganismo causal más frecuente?
+A. Streptococcus pneumoniae
+B. Staphylococcus aureus
+C. Mycoplasma pneumoniae
+D. Haemophilus influenzae
+E. Chlamydia pneumoniae
+Rpta: A
+
+128. Varón de 50 años alcohólico crónico. Presenta desde hace 3 días fiebre, malestar general, tos con expectoración purulenta y disnea. Examen: FR: 30 x', FC: 100 x'. Ansioso, polipneico y tirajes supraclaviculares. Murmullo vesicular disminuido y crepitantes en base de hemitórax derecho. ¿Cuál es la conducta a seguir?
+A. BK en esputo seriado y AGA
+B. TAC de tórax y velocidad de sedimentación
+C. AGA y hemograma
+D. Radiografía de tórax y hemograma
+E. Examen directo y cultivo de esputo
+Rpta: D
+
+129. Varón de 50 años, refiere tos con expectoración blanquecina, diaforesis vespertina y pérdida de peso desde hace un mes. Examen: murmullo vesicular pasa bien en ambos campos pulmonares, no estertores patológicos. Radiografía de tórax: infiltrado apical derecho. ¿Cuál es el diagnóstico más probable?
+A. Tuberculosis pulmonar
+B. Aspergilosis pulmonar
+C. Neumonía atípica
+D. EPOC
+E. Silicosis
+Rpta: A
+
+130. Mujer de 20 años con tos, hemoptisis y baja de peso que es atendida con los siguientes resultados: BK++, cultivo en proceso; prueba rápida de sensibilidad: resistente Rifampicina e Isoniacida, sensible a Etambutol y pirazinamida. El diagnóstico bajo criterios de la estrategia es un caso de TBC pulmonar es:
+A. totalmente resistente
+B. resistente
+C. extremadamente resistente
+D. Multidrogoresistente
+E. Sensible
+Rpta: D
+
+131. Varón de 20 años, desde hace 2 semanas presenta dolor torácico y disnea progresiva. Al examen: Amplexación disminuida, matidez y abolición de murmullo vesicular en hemitórax derecho y egofonía. ¿Cuál es el diagnóstico más probable?
+A. Tromboembolismo pulmonar
+B. Atelectasia
+C. Neumotórax
+D. Derrame pleural
+E. Neumonía
+Rpta: D
+
+132. En el estudio de líquido pleural obtenido mediante toracocentesis se obtuvo una relación de proteínas en líquido pleural / proteínas séricas menor a 0.5; DHL en líquido pleural / DHL sérico menor a 0.6. Estos hallazgos orientan al diagnóstico de:
+A. Mesotelioma
+B. Derrame paraneumónico
+C. Empiema pleural
+D. Pleuritis tuberculosa
+E. Insuficiencia cardiaca congestiva
+Rpta: E
+
+133. Mujer de 25 años, refiere desde hace 3 semanas tos seca, dolor torácico tipo hincada en cara posterior de hemitórax derecho que aumenta con la respiración profunda. Examen: vibraciones vocales y murmullo vesicular abolidos en base de hemitórax derecho. Rx Tórax: derrame pleural derecho. BK en esputo negativo. ADA en líquido pleural aumentado. ¿Qué estudio solicita para confirmar el diagnóstico?
+A. RMN de tórax
+B. AGA
+C. BK en jugo gástrico
+D. TAC pulmonar
+E. Biopsia pleural
+Rpta: E
+
+
+# año: 2018
+
+134. ¿Cuál es la presión de oxígeno en mmHg a nivel del capilar pulmonar, después de pasar por el alveolo, en un individuo sano?
+A. 80
+B. 60
+C. 100
+D. 120
+E. 140
+Rpta: C
+
+135. Varón de 38 años, es llevado a emergencia con disnea severa; cerca del trabajo se produjo un incendio. Examen: pálido, sudoroso, FC: 120X', FR: 30X', PA: 100/70 mmHg, politirajes, pulmones: crepitantes y roncantes difusos, corazón: RC rítmicos, taquicárdicos. AGA: pH: 7.28, CO2: 55 mmHg, HCO3: 20mOsm/L, PaO2: 70mmHg, Sat O2: 85 %. ¿Cuál es el tratamiento inicial?
+A. Oxígeno a flujo alto
+B. Prostaciclinas
+C. Antibióticos
+D. Fluidoterapia
+E. Corticoides
+Rpta: A
+
+136. ¿Qué sustancia química produce broncodilatación?
+A. Leucotrieno D4
+B. Histamina
+C. Prostaglandina D2
+D. Prostaglandina E2
+E. Factor activador de plaquetas
+Rpta: D
+
+137. ¿Cuál es el mecanismo de acción del bromuro de Ipratropio?
+A. Activa los receptores adrenérgicos beta 2
+B. Inhibe la fosfodiesterasa del músculo liso
+C. Bloquea los receptores Cis_LT1
+D. Disminuye el número de células inflamatorias
+E. Antagoniza los receptores muscarínicos
+Rpta: E
+
+138. ¿Cuál es el fármaco inhibidor de la fosfodiesterasa que se emplea en el tratamiento del asma?
+A. Teofilina
+B. Tiotropio
+C. Salmeterol
+D. Budesonida
+E. Montelukast
+Rpta: A
+
+139. ¿En qué cuadro está mejor indicada la ventilación no invasiva en el ámbito hospitalario?
+A. Inestabilidad hemodinámica
+B. Isquemia miocárdica aguda
+C. Obstrucción de la vía aérea alta
+D. Arritmia cardiaca grave
+E. EPOC agudizado
+Rpta: E
+
+140. Varón de 28 años, hace 1 semana presenta dolor torácico, fiebre, escalofríos y tos exigente. Antecedente de viaje a la selva hace 4 semanas. Examen: FR: 26X', FC: 95X', pulmones: crepitantes en base de hemitórax derecho. Rx de tórax: infiltrado parahiliar derecho. ¿Cuál es el agente etiológico más probable?
+A. Cryptococcus neoformans
+B. Francisella tularensis
+C. Coxiella burnetii
+D. Especies de Legionella
+E. Histoplasma capsulatum
+Rpta: E
+
+141. De acuerdo con la norma técnica de tuberculosis, al paciente que se le realiza uno o más baciloscopia de esputo, corresponde a sintomático respiratorio…
+A. Examinado
+B. Descartado
+C. Sospechoso
+D. Detectado
+E. Identificado
+Rpta: A
+
+142. En el estudio de líquido cefalorraquídeo se encuentra: recuento de leucocitos 50 células por μl, a predominio de linfocitos, con hipoglucorraquia e hiperproteinorraquia. ¿Cuál es el agente etiológico más probable?
+A. Virus de inmunodeficiencia humana
+B. Mycobacterium tuberculosis
+C. Cryptococcus neoformans
+D. Diplococcus pneumoniae
+E. Klebsiella spp
+Rpta: B
+
+143. ¿En cuál de las siguientes enfermedades se encuentra derrame pleural de tipo trasudado?
+A. Mixedema
+B. Hernia diafragmática
+C. Granulomatosis de Wegener
+D. Mesotelioma
+E. Lupus eritematoso sistémico
+Rpta: A
+
+144. Varón de 50 años, con baja de peso y tos productiva. Antecedentes: consumo de cigarrillos desde los 15 años. Luego de evaluación y estudios, se diagnostica carcinoma epidermoide pulmonar. En estadios iniciales de cáncer. ¿A qué tipo de epitelio se transforma el pseudoestratificado cilíndrico?
+A. Poliestratificado mucinoso
+B. Simple cilíndrico
+C. Estratificado escamoso
+D. Simple granular
+E. Simple cúbico
+Rpta: C
+
+145. Varón de 75 años, consulta por pérdida de peso, tos con expectoración hemoptoica y cefalea global persistente. Sin antecedentes. Examen: adelgazado, pálido, polipneico y pulmones normales. Rx de tórax: masa parahiliar derecha. Tomografía cerebral: imágenes compatibles con metástasis. ¿Cuál es el tipo de cáncer más frecuente?
+A. Macrocítico de pulmón
+B. Adenocarcinoma
+C. Carcinoide bronquial
+D. Microcítico de pulmón
+E. Epidermoide
+Rpta: D
+
+146. Mujer de 50 años, obesa, hipertensa, con antecedente de cáncer de colon, viaja en bus de Tumbes a Lima, al llegar presenta súbitamente dolor torácico, disnea y síncope. Ingresa a emergencia con PA: 120/60 mm Hg, FC: 120 X'. FR: 30X'. Sat O2: 96%. Con diagnóstico de tromboembolismo pulmonar. ¿Cuál es la dosis de enoxaparina que se debe administrar?
+A. 1 mg/Kg cada 12 horas SC
+B. 1 mg/Kg cada 24 horas EV
+C. 1 mg/Kg cada 24 horas SC
+D. 1 mg/Kg cada 12 horas EV
+E. 2 mg/Kg cada 12 horas EV
+Rpta: A
+
+
+# año: 2019
+
+147. ¿Cuál es el músculo principal de la inspiración?
+A. Trapecio
+B. Diafragma
+C. Esternocleidomastoideo
+D. Transverso del tórax
+E. Serrato posterior superior
+Rpta: B
+
+148. ¿Qué factor favorece el proceso de difusión de gases a nivel pulmonar?
+A. Mayor densidad
+B. Mayor gradiente de presión parcial
+C. Menor área tisular
+D. Menor solubilidad
+E. Mayor espesor de la membrana
+Rpta: B
+
+149. ¿Qué tipo celular sintetiza la sustancia surfactante?
+A. Ciliada
+B. Calciforme
+C. Alveolar
+D. Bronquiolar
+E. Macrófago
+Rpta: C
+
+150. Los bronquiolos terminales de pulmones sanos carecen de células…
+A. Caliciformes
+B. De clara
+C. Ciliadas
+D. Musculares lisas
+E. Epiteliales simples
+Rpta: A
+
+151. ¿Qué fármaco actúa como antagonista competitivo de la acetilcolina endógena en los receptores muscarínicos?
+A. Albuterol
+B. Metilxantina
+C. Sulfato de magnesio
+D. Bromuro de ipratropio
+E. Teofilina
+Rpta: D
+
+152. Varón de 55 años consulta por cefalea, mareos y visión borrosa. Antecedente de asma con tratamiento irregular. Examen: FR:20X', FC: 88X', IMC: 30, PA: 150/80 mmHg. Edema en miembros inferiores, fóvea (+). Cardiovascular: RC rítmicos, no soplos. Pulmones: roncantes y sibilantes escasos. ¿Cuál es el estudio básico en la valoración inicial de este paciente?
+A. Electrolitos, Hcto, ecografía
+B. Hemoglobina, creatinina, albúmina
+C. Urea, glicemia, ecocardiograma
+D. EKG, creatinina, Rx de tórax
+E. Glucosa postprandial, TSH, urea
+Rpta: D
+
+153. ¿Cuáles son los alérgenos que con mayor frecuencia inducen el asma?
+A. Esporas fúngicas
+B. Polen de árboles
+C. Cucarachas
+D. Macotas domésticas
+E. Dermatophagoides
+Rpta: E
+
+154. ¿Cuál es el fármaco de elección en el tratamiento del asma crónico, persistente leve, en niños?
+A. Bromuro de ipratropio
+B. Salbutamol
+C. corticoides inhalados
+D. Teofilina
+E. Antileucotrienos
+Rpta: C
+
+155. En un paciente escolar en crisis asmática. ¿Cuándo usaría sulfato de magnesio?
+A. Desde el inicio de la crisis
+B. Crisis asmática moderada
+C. Crisis asmática severa
+D. Crisis asmática leve
+E. En ningún momento
+Rpta: C
+
+156. Varón de 30 años, asmático, es llevado a emergencia por opresión retroesternal, sibilancias y disnea que no ceden con inhaladores. Examen: habla con frases sueltas, jadeante, FR: 24X', FC: 108X', PA: 100/60mmHg, politiraje, sibilantes espiratorias en ambos hemitórax. AGA: PaO2: 85mmHg y PCO2: 44mmHg. ¿Cuál es la gravedad de la exacerbación del asma?
+A. Intermitente
+B. Moderado
+C. Leve
+D. Grave
+E. Persistente
+Rpta: B
+
+157. ¿Cuál es un efecto secundario asociado al uso principalmente oral de ß2 agonistas en el manejo del asma?
+A. Hipoglicemia
+B. Hipercloremia
+C. Hipotrigliceridemia
+D. Hiponatremia
+E. Hipokalemia
+Rpta: E
+
+158. Varón de 64 años, fumador, diagnosticado de EPOC, con 3 episodios de exacerbación en este año; acude a emergencia por disnea y tos productiva que se han intensificado en la última semana. Examen: disneico, cianótico, angustiado, T°: 38°C, PA: 120/80mmHg, FC: 110X', FR: 26X'; pulmones: sibilancias en ambos hemitórax. Laboratorio: AGA: hipercapnia (PCO2 49mmHg), acidosis respiratoria e hipoxemia. ¿Cuál es la principal medida a tomar?
+A. Agonistas beta 2 por inhalación
+B. Apoyo mecánico ventilatorio
+C. Anticolinérgicos por vía IV
+D. Seleccionar la antibioticoterapia
+E. Uso de glucocorticoides
+Rpta: B
+
+159. ¿Cuál es la característica fisiopatológica durante la primera fase de evolución del síndrome de distrés respiratorio agudo?
+A. Presencia de exudado rico en proteínas
+B. Proliferación de fibroblastos
+C. Disrupción de la barrera endotelial
+D. Predominio de lesión alveolar
+E. Pérdida de la producción de tensoactivo
+Rpta: E
+
+160. En la neumonía adquirida en la comunidad, los criterios de CURB-65 recomiendan el indispensable internamiento en la unidad de cuidados intensivos de los pacientes que alcanzan una puntuación de:
+A. 0
+B. ≥ 1
+C. ≥ 3
+D. ≥ 1.5
+E. ≥ 2
+Rpta: C
+
+161. Varón de 70 años que ha estado sano en los último 3 meses y viene a consulta porque hace 3 días presenta fiebre precedida de escalofríos y tos productiva con expectoración purulenta. Examen: T: 38°C, PA: 130/80mmHg, FC: 100X', FR: 24X', pulmones: crepitantes en tercio medio de hemitórax izquierdo, roncus en ambos hemitórax. ¿Cuál es el tratamiento empírico de inicio?
+A. Cefuroxima 500 mg VO 2v/día
+B. Moxifloxacino de 400 mg VO/día
+C. Claritromicina de 500 mg VO 2v/día
+D. Cefotaxima 2g IV cada 8 horas
+E. Amoxicilina/ácido clavulánico 2 g VO 2v/día
+Rpta: C
+
+162. Niño con diagnóstico de infección tuberculosa latente. ¿Cuál es el tratamiento?
+A. Etambutol
+B. Rifampicina
+C. Isoniacida
+D. Pirazinamida
+E. Estreptomicina
+Rpta: C
+
+163. ¿En qué circunstancia se interpreta positiva una prueba de tuberculina con induración de 8 mm?
+A. Viajes a un país con elevada prevalencia de TBC
+B. Enfermedad de Hodgkin
+C. Exposición frecuente a adultos infectados por VIH
+D. Niños que acuden a guardería
+E. Niño con infección por VIH
+Rpta: E
+
+164. Varón de 50 años acude por dolor abdominal difuso, fiebre y ascitis de 2 meses de evolución, sin antecedente de importancia. Examen: paciente adelgazado, pálido, fiebre 38°C, PA: 110/70 mmHg, Abdomen distendido con dolor difuso y sin localización preferente, signo de oleada positiva. Liquido ascítico exudativo con aumento de linfocitos. ¿Qué examen o procedimiento ayuda al diagnóstico definitivo?
+A. Velocidad de sedimentación globular elevado
+B. Resonancia magnética
+C. Biopsia peritoneal
+D. Tomografía abdomino pélvica
+E. ADA de líquido ascítico
+Rpta: C
+
+165. ¿Cuál es la causa más común del derrame pleural?
+A. Neumonía bacteriana
+B. Cirrosis hepática
+C. Mesotelioma
+D. Carcinoma de mama
+E. Insuficiencia ventricular izquierda
+Rpta: E
+
+166. En relación a la cuantificación del riesgo de cáncer en pacientes con nódulos pulmonares solitarios; encontramos: diámetro 1.5 - 2.2 cm, los bordes de los nódulos son festoneados. Edad 45-60 años, fumador actual (<20 cigarrillos/día). ¿Cuál es el nivel de riesgo?
+A. Bajo
+B. Alto
+C. Intermedio
+D. No cuantificable
+E. Sin riesgo
+Rpta: C
+
+167. Mujer de 45 años, hospitalizada hace 4 días por celulitis de pierna derecha, en forma brusca presenta dificultad respiratoria y dolor torácico. Antecedente de cáncer de mama hace un año, recibe quimioterapia. Examen: cianosis de mucosas, FR: 28X', FC: 100X', PA: 100/60mmHg, pulmones: disminución del murmullo vesicular en base de HTD, cardiovascular: soplo sistólico en foco pulmonar. ¿Cuál es el diagnóstico más probable?
+A. Embolia pulmonar
+B. Infarto agudo de miocardio
+C. Insuficiencia cardiaca congestiva
+D. Angina inestable
+E. Neumonía intrahospitalaria
+Rpta: A
+
+168. Puérpera tardía, obesa, que bruscamente presenta disnea, dolor torácico, cianosis, hemoptisis. Se sospecha de embolia pulmonar. ¿Cuál es el método de elección para el diagnóstico?
+A. Estudio de dímero D en plasma
+B. Angiografía pulmonar con TC multidetectores
+C. Ultrasonografía venosa de compresión
+D. Angiografía por resonancia magnética
+E. Gammagrafía pulmonar
+Rpta: B
+
+
+# año: 2020
+
+169. ¿Cuál es el principal componente del surfactante pulmonar?
+A. Fosfatidilglicerol
+B. Dipalmitoilfosfatidilcolina
+C. Colesterol
+D. Fosfatidinol
+E. Fosfatidilserina
+Rpta: B
+
+170. ¿Por qué se caracteriza la insuficiencia respiratoria tipo II?
+A. Hipoxemia más hipercapnia
+B. Hipercapnia
+C. Hipoxemia
+D. Hipoxemia más normocapnia
+E. Normocapnia
+Rpta: A
+
+171. Varón de 20 años, sin enfermedad pulmonar subyacente, es traído inconsciente con disminución de las respiraciones después de una sobredosis de heroína. ¿Cuáles son los hallazgos de gasometría?
+A. CO2 disminuido; gradiente A-a elevada
+B. CO2 elevado; gradiente A-a elevada
+C. CO2 normal; gradiente A-a normal
+D. CO2 elevado; gradiente A-a normal
+E. CO2 normal; gradiente A-a elevada
+Rpta: D
+
+172. ¿Cuál es el patrón radiológico típico en las enfermedades pulmonares intersticiales difusas?
+A. Vidrio esmerilado
+B. Mosaicos
+C. Engrosamiento septal
+D. nodulillar y reticulonodulillar
+E. Lineales
+Rpta: D
+
+173. Mujer de 60 años, presenta disnea de esfuerzo en los últimos 8 meses; actualmente con disnea a pequeños esfuerzos, tos seca durante todo el día. Antecedente de cocinar con leña desde la infancia hasta la actualidad. Examen: afebril, PA: 100/75 mmHg, FC: 88X', FR: 24 X', uñas en vidrio de reloj y dedos en palillo de tambor; pulmones: crepitantes secos tipo velcro en ambas bases pulmonares; cardiovascular: normal; no hepatomegalia, no edemas ¿cuál es el diagnóstico más probable?
+A. Granulomatosis de Wegener
+B. Fibrosis pulmonar por colagenopatías
+C. Insuficiencia cardiaca congestiva
+D. Enfermedad pulmonar intersticial difusa
+E. Sarcoidosis
+Rpta: D
+
+174. Varón de 25 años, natural de Lima, viaja por primera vez a Puno (3827 msnm); al llegar presenta cefalea, mareos, hipoacusia parcial, palpitaciones y disnea de esfuerzo. Al examen: edema en región maleolar bilateral. ¿Qué fármaco pudo tomar antes del viaje para evitar este cuadro?
+A. Hidroclorotiazida
+B. Espironolactona
+C. Bumetanida
+D. Furosemida
+E. Acetazolamida
+Rpta: E
+
+175. Mujer de 18 años con antecedentes de rinitis alérgica, presenta tos y silbido de pecho por las noches. Examen físico: murmullo vesicular pasa bien en ambos campos pulmonares, no ruidos agregados. Espirometría: VEF1/CVF 60%. Para confirmar el diagnóstico de asma bronquial. ¿Cuál es la prueba indicada?
+A. TAC de tórax
+B. Test de respuesta a vasodilatadores
+C. Test de respuesta al broncodilatador
+D. Test de respuesta a antihistamínicos
+E. Radiografía de tórax
+Rpta: C
+
+176. Niño de 5 años, traído a emergencia por tos y taquipnea. Antecedente de síndrome obstructivo bronquial a repetición, rinitis y dermatitis atópica. Examen físico: FR:65 X', FC:150 X', presenta tirajes, sibilancia y estertores gruesos. ¿Cuál es el diagnóstico más probable?
+A. Bronquitis aguda
+B. Reflujo gastroesofágico
+C. Cuerpo extraño en vía aéreo
+D. Asma
+E. Bronquiolitis
+Rpta: D
+
+177. Paciente de 62 años, hospitalizado desde hace una semana por desorden cerebrovascular, presenta fiebre, tos con expectoración purulenta, crepitantes y subcrepitantes en la base del hemitórax derecho. Se sospecha de neumonía intrahospitalaria. ¿Cuál es el agente etiológico más frecuente para iniciar tratamiento empírico?
+A. Pseudomonas
+B. Streptococcus
+C. Neumococo
+D. Haemophilus
+E. Mycobacterium
+Rpta: A
+
+178. Varón de 40 años, consulta por fiebre de 38°C, tos productiva y dolor torácico desde hace 5 días. Antecedente: fumador desde los 20 años. Examen: FR: 24 X’, FC: 100 X’, PA: 110/60 mmHg; Pulmones: respiración ruda, soplo tubárico y crepitantes en parte inferior de hemitórax derecho. ¿Cuál es el diagnóstico más probable?
+A. Aspergilosis pulmonar
+B. Derrame pleural
+C. Tuberculosis pulmonar
+D. Neumonía adquirida en la comunidad
+E. Neumonitis intersticial
+Rpta: D
+
+179. ¿Cuál es el esquema para TB sensible, según la norma técnica peruana?
+A. 3RHZE/2R3 H4
+B. 4RHZE/2R3 H3
+C. 2RHZE/2R2 H2
+D. 2RHZE/6Z2 E2
+E. 2RHZE/4R3 H3
+Rpta: E
+
+180. Mujer de 30años con sudoración nocturna, astenia, tos y pérdida de peso desde hace 3 semanas. Antecedente de hepatitis viral tipo B en la infancia. Examen: FR: 22X'; adelgazada, pálida, pulmones, roncantes difusos; resto de examen normal. Rx de tórax: infiltrados focales en tercio superior de hemitórax derecho. ¿Qué exámenes son los más indicados a solicitar antes de iniciar el tratamiento antituberculoso?
+A. Hemograma, electrolitos
+B. Biopsia hepática, ecografía
+C. Electromiografía, PCR
+D. Transaminasas, bilirrubinas
+E. Tomografía, agudeza visual
+Rpta: D
+
+181. ¿Cuáles son los componentes del complejo primario tuberculoso?
+A. Ganglio calcificado, bronquitis, neumonitis
+B. Infiltrado intersticial, pleuritis, bronquitis
+C. Neumonía, pleuritis, linfangitis pulmonar
+D. Pleuritis, adenitis hiliar, bronquio alveolitis
+E. Neumonitis, adenitis hiliar, linfagitis pulmonar
+Rpta: E
+
+182. Varón de 23 años, llega a emergencia por presentar hace una hora dolor agudo e intenso en región posterior de hemitórax derecho durante un acceso de tos exigente, el dolor se incrementa durante la inspiración. Antecedente de tabaquismo. Examen: PA: 120/70 mmHg, FR: 26X', FC: 98 X'; adelgazado; pulmones: disminución de vibraciones vocales con aumento de la sonoridad y disminución de murmullo vesicular en hemitórax derecho. ¿Cuál es el diagnóstico más probable?
+A. Tromboembolia pulmonar
+B. Neumotórax espontáneo
+C. Derrame pleural
+D. Neumotórax hipertensivo
+E. Hemotórax
+Rpta: B
+

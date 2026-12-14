@@ -1,0 +1,395 @@
+// Banco histórico Cirugía Pediátrica — solo preguntas con etiqueta
+// de examen oficial RM; origen: compilados QxMedic 2022 (Drive del usuario).
+// Clave extraída de la burbuja marcada del PDF (tools de esta rama).
+
+@ Cirugía / Cirugía Pediátrica
+
+# año: 2001
+
+1. El diagnóstico más probable en un neonato que presenta aumento de salivación, tos, cianosis o atragantamiento al alimentarse y con antecedente materno de Polihidramnios sería…
+A. Atresia yeyunoileal
+B. Esófago corto
+C. Estenosis pilórica
+D. Atresia esofágica
+E. Ano imperforado
+Rpta: D
+
+
+# año: 2002
+
+2. La causa más común de obstrucción intestinal en el recién nacido es…
+A. Onfalocele
+B. Gastrosquisis
+C. Hernia diafragmática
+D. Atresia intestinal
+E. Enfermedad de Hirschsprung
+Rpta: D
+
+3. ¿Cuál de las siguientes patologías está asociada a displasia neuronal del intestino?
+A. Colon irritable espástico
+B. Íleo meconial
+C. Megacolon secundario
+D. Enfermedad de Hirschsprung
+E. Duplicación de colon
+Rpta: D
+
+
+# año: 2003
+
+4. Paciente de 3 semanas de edad que inicia su enfermedad con vómitos lácteos postprandiales, en buen estado general y con buena succión. El diagnóstico probable es…
+A. Bridas de Ladd
+B. Páncreas anular
+C. Hernia diafragmática
+D. Estenosis hipertrófica pilórica
+E. Quiste de colédoco
+Rpta: D
+
+
+# año: 2005
+
+5. No es característica de la estenosis hipertrófica del píloro…
+A. Buena succión
+B. Vómitos copiosos
+C. Pérdida de peso
+D. Vómitos desde el nacimiento
+E. Estreñimiento
+Rpta: D
+
+
+# año: 2006
+
+6. Lactante de un mes de edad, con historia de una semana de enfermedad caracterizada por regurgitación y vómitos postprandiales. Luce deshidratado e hipoactivo. Ha ganado solo 300 gramos de peso desde el nacimiento. El diagnóstico probable es…
+A. Acalasia
+B. Estenosis hipertrófica del píloro
+C. Calasia
+D. Estenosis duodenal
+E. Estenosis yeyunal
+Rpta: B
+
+7. Paciente de dos años que inicia un cuadro catarral, cuatro días después presenta dolor abdominal intenso, seguido por deposiciones sanguinolentas. Se palpa una masa en fosa ilíaca derecha. El diagnóstico más probable es…
+A. Linfoma intestinal
+B. Divertículo de Meckel
+C. Duplicación intestinal
+D. Intususcepción intestinal
+E. Perforación tífica
+Rpta: D
+
+8. La manifestación clínica más común de un divertículo de Meckel es…
+A. Diverticulitis
+B. Hemorragia gastrointestinal
+C. Obstrucción intestinal
+D. Perforación y peritonitis
+E. Vólvulo del intestino delgado
+Rpta: B
+
+
+# año: 2007
+
+9. ¿Qué patología se acompaña de abdomen escafoide?
+A. Atresia ileal
+B. Hernia diafragmática congénita
+C. Íleo meconial
+D. Obstrucción de la vena porta
+E. Páncreas anular
+Rpta: B
+
+10. La forma quística de la dilatación congénita del colédoco exterioriza clínicamente antes de los 20 años de edad en la mayoría de los casos y se manifiesta con la triada:
+A. Ictericia, dolor, fiebre
+B. Ictericia, dolor, masa
+C. Ictericia, dolor, acolia
+D. Baja de peso, masa, dolor
+E. Baja de peso, ictericia, masa
+Rpta: B
+
+
+# año: 2009
+
+11. ¿Qué segmento muscular se encuentra afectado en la estenosis hipertrófica de píloro?
+A. Músculo circular y longitudinal
+B. Sólo músculo circular
+C. Sólo músculo longitudinal
+D. Músculo circundante no relacionado
+E. No existe verdadera afectación del músculo
+Rpta: B
+
+12. El cuadro clínico clásico de la estenosis hipertrófica de píloro en niños, es:
+A. Vómitos biliosos
+B. Vómitos no biliosos
+C. Astenia
+D. Hiporexia
+E. Ictericia
+Rpta: B
+
+13. Neonato de 20 días de edad, desde hace una semana presenta vómitos alimentarios frecuentes. Al examen: sequedad de piel y mucosas. Se palpa una tumoración de 1,5 cm. en el hemiabdomen superior. ¿Cuál es el diagnóstico más probable?
+A. Atresia de esófago
+B. Estenosis hipertrófica del píloro
+C. Atresia duodenal
+D. Páncreas anular
+E. Vólvulo de estómago
+Rpta: B
+
+
+# año: 2010
+
+14. Neonato varón que cursa con vómitos biliosos y distensión abdominal que aparece en las primeras 14 horas de vida, sugiriendo un cuadro de obstrucción intestinal baja. ¿Cuál es la causa más frecuente?
+A. Estenosis anal
+B. Atresia duodenal
+C. Atresia esofágica
+D. Hipertrofia de píloro
+E. Atresia yeyuno-ileal
+Rpta: E
+
+
+# año: 2011
+
+15. Neonato que cursa con vómitos biliosos y distensión abdominal, sugiriendo un cuadro de obstrucción intestinal baja. ¿Cuál es la causa más frecuente?
+A. Estenosis hipertrófica de Píloro
+B. Atresia duodenal
+C. Bridas congénitas
+D. Diverticulitis
+E. Atresia yeyunal o ileal
+Rpta: E
+
+16. RN a término desarrolla dificultad respiratoria, cianosis. Al examen físico: hipersonoridad en hemitórax izquierdo y abdomen excavado. El diagnóstico más probable es:
+A. Neumonía Congénita
+B. Neumotórax
+C. Hemotórax
+D. Membrana Hialina
+E. Hernia Diafragmática
+Rpta: E
+
+17. En los casos de RN con ano imperforado se indica colostomía temporal. ¿A qué nivel del intestino debe realizarse la colostomía?
+A. Ángulo esplénico
+B. Colon transverso
+C. Colon ascendente
+D. Ciego
+E. Colon descendente
+Rpta: E
+
+
+# año: 2012
+
+18. Neonato que presenta vómitos biliosos a repetición y pobre ganancia ponderal. Al examen distensión marcada de hemiabdomen superior. Radiografía simple de abdomen: signo de doble burbuja. ¿Cuál es el diagnóstico?
+A. Intususcepción
+B. Hipertrofia-pilórica
+C. Vólvulo intestinal
+D. Malrotación intestinal
+E. Atresia duodenal
+Rpta: E
+
+19. ¿Cuál es la afirmación que corresponde al cuadro clínico de estenosis hipertrófica del píloro?
+A. Los vómitos biliosos son explosivos
+B. Los vómitos comienzan en la décima semana de edad
+C. La ictericia es un signo frecuente e importante
+D. Se asocia al Síndrome de Turner
+E. Los vómitos comienzan después de la tercera semana de edad
+Rpta: E
+
+20. Neonato con antecedente de asfixia severa al nacer, recibe lactancia materna, presenta vómitos, distensión abdominal y ausencia de ruidos hidroaéreos. ¿Qué espera encontrar en la radiografía simple de abdomen?
+A. Dilatación gástrica
+B. Signo del grano de café
+C. Íleo segmentario
+D. Signo de la doble burbuja
+E. Neumatosis intestinal
+Rpta: E
+
+
+# año: 2013
+
+21. Neonato de 18 horas de nacido presenta vómitos biliosos a repetición. El estudio radiográfico muestra el signo de la doble burbuja. ¿Cuál es el diagnóstico más probable?
+A. Páncreas anular
+B. Íleo meconial
+C. Atresia duodenal
+D. Malrotación intestinal
+E. Membrana duodenal
+Rpta: C
+
+22. ¿Cuál es la actitud inmediata en un neonato con estenosis pilórica?
+A. Administrar cloruro de amonio
+B. Corrección de la acidosis
+C. Reposición precoz de fluidos
+D. Resolver la estenosis por cirugía
+E. Administrar bicarbonato de sodio
+Rpta: C
+
+23. Lactante de 11 meses, presenta dolor agudo en la región periumbilical y abdomen inferior, aletargado, posición de defensa con rodillas flexionadas, heces en jalea de grosella. ¿Cuál es el diagnóstico probable?
+A. Litiasis renal
+B. Apendicitis
+C. Invaginación
+D. Cólico vesicular
+E. Color irritable
+Rpta: C
+
+24. Lactante de 8 meses, bien nutrido que despierta bruscamente con dolor abdominal acompañado de vómitos. Examen: abdomen distendido, RHA de timbre metálico. Horas después evacua sangre con moco por el recto. ¿Cuál es la posibilidad diagnóstica?
+A. Atresia intestinal
+B. Vólvulo del colon
+C. Megacolon congénito
+D. Hernia interna del colon
+E. Intususcepción
+Rpta: E
+
+
+# año: 2014
+
+25. ¿Cuál es el tipo más frecuente de fistula traqueo esofágica en los recién nacidos?
+A. Atresia esofágica aislada (tipo a)
+B. Fistula traqueo esofágica sin atresia esofágica (tipo e)
+C. Atresia esofágica con fistula traqueo esofágica distal (tipo c)
+D. Atresia esofágica con fistula traqueo esofágica proximal (tipo b)
+E. Atresia esofágica con fistula proximal y distal de esófago a la tráquea (tipo d)
+Rpta: C
+
+26. Recién nacido de parto eutócico domiciliario con peso de 3450 g y llanto inmediato al nacer. Madre sin control prenatal, no refiere patología durante la gestación. Trae a su hijo al segundo día de nacido por presentar vómitos post lactancia, tos y sialorrea abundante. ¿Cuál es el diagnóstico más probable?
+A. Gastritis aguda
+B. Reflujo gastroesofágico
+C. Atresia esofágica
+D. Atresia intestinal
+E. Sepsis neonatal
+Rpta: C
+
+27. La enterocolitis necrotizante del prematuro se asocia a:
+A. Atresia intestinal
+B. Alimentación parenteral
+C. Alimentación enteral
+D. Divertículo de Meckel
+E. Pólipos duodenales
+Rpta: C
+
+28. Recién nacido pretérmino con enterocolitis necrotizante. ¿Qué examen solicitaría para confirmar el diagnóstico?
+A. Ecografía abdominal
+B. Tomografía de abdomen
+C. Rx abdomen anteroposterior y lateral
+D. Cultivo de líquido amniótico
+E. Endoscopía digestiva alta
+Rpta: C
+
+29. ¿Cuál es el signo indicativo de cirugía en enterocolitis necrotizante?
+A. Dilatación intestinal
+B. Edema inter asas
+C. Neumoperitoneo
+D. Vaciamiento gástrico retardado
+E. Signo de doble burbuja
+Rpta: C
+
+
+# año: 2015
+
+30. Recién nacido de tres días, con vómitos biliosos, distensión abdominal e incapacidad para eliminar meconio. En el examen se encuentra abdomen poco distendido. Ex simple de abdomen: niveles hidroaéreos con patrón de obstrucción proximal y con ausencia de gas distal. ¿Cuál es el diagnóstico más probable?
+A. Atresia yeyuno ileal
+B. Atresia duodenal
+C. Estenosis pilórica hipertrófica
+D. Atresia de colon
+E. Síndrome del tapón meconial
+Rpta: A
+
+31. Lactante de 3 semanas de vida, primogénito, presenta vómitos no biliosos que aumentaron progresivamente haciéndose más frecuente y en "proyectil". Examen: onda peristáltica que se proyecta de epigastrio a mesogastrio, tumoración pequeña palpable en cuadrante superior derecho. Rx simple de abdomen: burbuja de gas en el estómago. ¿Cuál es el diagnóstico más probable?
+A. Estenosis hipertrófica del píloro
+B. Atresia de esófago
+C. Atresia duodenal
+D. Páncreas anular
+E. Vólvulo de estómago
+Rpta: A
+
+32. RN de parto vaginal, que, en la primera hora de vida, presenta taquipnea, politirajes, cianosis. Se evidencia abdomen escafoide y a la auscultación ruidos intestinales en hemitórax izquierdo. ¿Cuál es el diagnóstico más probable?
+A. Hernia diafragmática congénita
+B. Enfermedad de membrana hialina
+C. Neumonía aspirativa
+D. Taquipnea transitoria neonatal
+E. Aspiración meconial
+Rpta: A
+
+33. Lactante de 10 meses con dolor abdominal agudo tipo cólico con espasmos y periodos sin dolor (llanto intermitente), hematoquecia (heces en jalea de grosella) y con piernas encogidas. ¿Cuál es el diagnóstico más probable?
+A. Invaginación intestinal
+B. Sub oclusión intestinal
+C. Enterocolitis necrotizante
+D. Colitis ulcerativa
+E. Infección del sistema urinario
+Rpta: A
+
+
+# año: 2016
+
+34. Neonato de 18 horas de vida que presenta vómitos biliosos. El estudio radiográfico muestra el signo de doble burbuja. ¿Cuál es el diagnóstico?
+A. Atresia duodenal
+B. Atresia esofágica
+C. Páncreas anular
+D. Malrotación intestinal
+E. Estenosis pilórica hipertrófica
+Rpta: A
+
+
+# año: 2017
+
+35. Recién nacido que presenta vómitos biliosos y distensión abdominal progresiva. ¿Cuál el diagnóstico probable?
+A. Atresia intestinal
+B. Hipertrofia pilórica
+C. Vólvulo de intestino medio
+D. Íleo por meconio
+E. Entero colitis necrotizante
+Rpta: A
+
+36. En la evaluación inmediata del recién nacido se evidencia abdomen excavado y gran dificultad respiratoria con cianosis. Rx: imágenes radiolúcidas circulares en hemitórax izquierdo. ¿Cuál es la sospecha diagnóstica?
+A. Hernia diafragmática
+B. Hidrotórax
+C. Neumotórax
+D. Páncreas anular
+E. Membrana duodenal
+Rpta: A
+
+37. ¿Cuál es la malformación anorrectal más frecuente en varones?
+A. Fístula recto-uretral bulbar
+B. Fístula recto-uretral prostática
+C. Fístula recto vesical
+D. Fístula cutánea perineal
+E. Ano imperforado sin fístula
+Rpta: A
+
+
+# año: 2018
+
+38. Recién nacido de 4 semanas con vómitos en "proyectil", le diagnostican: estenosis hipertrófica del píloro. ¿Cuál es el tratamiento quirúrgico de elección?
+A. Piloromiotomía laparoscópica
+B. Gastrectomía distal
+C. Esofagostomía
+D. Gastrostomía
+E. Gastro duodeno anastomosis
+Rpta: A
+
+
+# año: 2019
+
+39. Recién nacido de 5 semanas con vómitos alimentarios "en proyectil", que progresivamente lo lleva a una deshidratación moderada con alcalosis metabólica, abdomen sin alteraciones significativas. Se sospecha probable estenosis hipertrófica del píloro. ¿Cuál es el tratamiento quirúrgico más recomendado?
+A. Derivación gastroyeyunal
+B. Antrectomía
+C. Piloroplastía
+D. Gastrectomía Billroth I
+E. Piloromiotomía
+Rpta: E
+
+
+# año: 2020
+
+40. Recién nacido a término, presenta marcada dificultad respiratoria con cianosis a los pocos minutos después de nacer. Al examen físico se aprecia excavación abdominal profunda. ¿Cuál es el diagnóstico más probable?
+A. Agenesis pulmonar
+B. Enfermedad de membranas hialinas
+C. Enterocolitis necrotizante
+D. Hernia diafragmática congénita
+E. Síndrome de aspiración meconial
+Rpta: D
+
+41. ¿Qué manifestación clínica obliga a la resolución quirúrgica de un recién nacido con enterocolitis necrotizante?
+A. Diarrea persistente
+B. Shock hipovolémico
+C. Vómitos biliosos
+D. Hematoquecia
+E. Neumoperitoneo
+Rpta: E
+
+42. Niña de dos años, diagnosticada de reflujo vesicoureteral unilateral grado II (reflujo al uréter, pelvis y cálices sin dilatación de la vía urinaria y morfología papilar normal). ¿Cuál es la conducta inicial más adecuada?
+A. Reimplantación ureteral por vía abierta
+B. Reimplantación ureteral laparoscópica
+C. Corrección endoscópica
+D. Observación
+E. Inyección endoscópica de dextranómero en el trayecto ureteral
+Rpta: D
+

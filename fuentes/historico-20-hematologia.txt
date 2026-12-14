@@ -1,0 +1,550 @@
+// Banco histórico Hematología — solo preguntas con etiqueta
+// de examen oficial RM; origen: compilados QxMedic 2022 (Drive del usuario).
+// Clave extraída de la burbuja marcada del PDF (tools de esta rama).
+
+@ Clínicas / Hematología
+
+# año: 2000
+
+1. En los países occidentales. ¿Cuál es la causa más frecuente de anemia ferropénica en el adulto?
+A. Disminución del aporte
+B. Aumento de las necesidades de hierro.
+C. Pérdida crónica de pequeñas cantidades de sangre.
+D. Atransferrinemia congénita
+E. Disminución de la absorción
+Rpta: C
+
+2. La triada: palidez, ictericia y esplenomegalia hace presumir básicamente el diagnóstico de…
+A. Anemia aplásica
+B. Anemia hemolítica
+C. Proceso mieloproliferativo
+D. Anemia mieloptísica
+E. Anemia megaloblástica
+Rpta: B
+
+3. La anemia megaloblástica ocurre por déficit de…
+A. Niacina
+B. Tiamina
+C. Piridoxina
+D. Cianocobalamina
+E. Ácido fólico
+Rpta: D
+
+
+# año: 2001
+
+4. La causa más frecuente de anemia ferropénica en el adulto varón es…
+A. Disminución de la absorción de hierro
+B. Aumento de las necesidades de hierro.
+C. Atransferrinemia congénita
+D. Pérdida crónica de pequeñas cantidades de sangre.
+E. Disminución del aporte de hierro
+Rpta: D
+
+5. La anemia megaloblástica ocurre por déficit de…
+A. Hierro
+B. Niacina
+C. Tiamina
+D. Piridoxina
+E. Ácido fólico
+Rpta: E
+
+6. ¿Cuál es la causa menos frecuente de la anemia por cáncer?
+A. Supresión de médula ósea por quimioterapia
+B. Pérdida por el tubo digestivo.
+C. Mieloptisis
+D. Falta de transporte de hierro.
+E. Anticuerpos asociados al tumor
+Rpta: D
+
+
+# año: 2002
+
+7. Una de las causas de anemia hemolítica es…
+A. Presencia de células blanco
+B. Pérdida crónica de sangre
+C. Deficiencia de vitamina B12
+D. Falta de absorción de ácido fólico
+E. Presencia de células falciformes
+Rpta: E
+
+8. La prueba de laboratorio más útil para diferenciar la hemofilia de la deficiencia de vitamina K es…
+A. Recuento de plaquetas
+B. Tiempo de protrombina
+C. Tiempo de tromboplastina
+D. Concentración de fibrinógeno
+E. Tiempo de sangría
+Rpta: B
+
+9. Paciente varón de 50 años, con dolor lumbar persistente, insuficiencia renal crónica sin factores de riesgo, con anemia moderada, calcio sérico 11.5 mg/dL, proteínas totales 8.6 gr/dL. La primera posibilidad diagnóstico es…
+A. Mieloma múltiple
+B. Linfoma óseo
+C. Macroglobulinemia de Waldestrom
+D. Osteoporosis primaria
+E. TBC renal
+Rpta: A
+
+
+# año: 2003
+
+10. De las anemias microcíticas e hipocrómicas la más frecuente es…
+A. Ferropénica
+B. Intoxicación por plomo
+C. Talasemia beta
+D. Carencia de ácido fólico
+E. Esferocitosis
+Rpta: A
+
+11. No es causa de anemia hemolítica microangiopática…
+A. Vasculitis
+B. Púrpura trombocitopénica autoinmune
+C. Síndrome urémico-hemolítico
+D. Coagulación intravascular diseminada
+E. Púrpura trombótica trombocitopénica
+Rpta: B
+
+12. De las siguientes enfermedades. ¿Cuál está asociada más frecuentemente con priapismo?
+A. Anemia falciforme
+B. Neuropatía diabética
+C. Mieloma múltiple
+D. Psicosis maniacodepresiva
+E. Síndrome de inmunodeficiencia
+Rpta: A
+
+
+# año: 2005
+
+13. Mujer de 72 años, con debilidad marcada que le impide caminar, diarreas de 3 meses de duración, pérdida de peso 15 kg en un año. Antecedentes no relacionados. Al examen: palidez severa de piel y mucosas, glositis, edema de miembros inferiores. Hb: 4 g%, VCM: 130, HCM: 37; leucocitos: 2.500; plaquetas: 25.000; creatininemia: 1 mg%, glucosa: 160mg%, lámina periférica: macrocitosis y polisegmentación de neutrófilos. ¿Cuál es su posibilidad diagnóstica?
+A. Anemia megaloblástica
+B. Leucemia aguda aleucémica
+C. Anemia megaloblástica por déficit de folatos
+D. Aplasia medular
+E. Púrpura trombótica trombocitopénica
+Rpta: A
+
+
+# año: 2006
+
+14. En un niño de un año cuatro meses con el siguiente hemograma: Leucocitos: 2.400, abastonados: 0%, segmentados: 20%, linfocitos: 74%, monocitos: 6%, Hb: 7,6 g/dL y plaquetas: 30.000 x mm3. El cuadro hematológico corresponde a…
+A. Púrpura trombocitopénica
+B. Eritroblastopenia transitoria
+C. Leucopenia con neutropenia moderada
+D. Pancitopenia con neutropenia severa
+E. Síndrome anémico con neutropenia leve
+Rpta: D
+
+15. Lactante de 3 meses con lactancia materna exclusiva, de madre rigurosamente vegetariana. ¿Qué suplemento vitamínico debe recibir la madre?
+A. B6
+B. B12
+C. Biotina
+D. Folato
+E. K
+Rpta: B
+
+16. Mujer de 50 años en tratamiento con heparina por diagnóstico reciente de fibrilación auricular que presenta hematuria, hematoma en codo derecho de 4 x 4 cm y equimosis en piernas. El monitoreo de PTT sugiere sobredosis de heparina. Hg: 9 g%. La primera acción será:
+A. Retiro de heparina + plasma fresco
+B. Cambiar heparina por warfarina
+C. Retiro de heparina + sulfato de protamina
+D. Transfusión de plaquetas
+E. Transfusión sanguínea
+Rpta: C
+
+
+# año: 2007
+
+17. ¿En qué órgano se presentan infartos blancos o anémicos, debido a una oclusión arterial?:
+A. Intestino delgado
+B. Bazo
+C. Intestino grueso
+D. Ovario
+E. Pulmón
+Rpta: B
+
+18. ¿Cuáles de los siguientes resultados de laboratorio se pueden observar en la pérdida de sangre por hemorragia?
+A. Elevación de la bilirrubina no conjugada y descenso de la haptoglobina
+B. Descenso de haptoglobina y elevación de DHL.
+C. Descenso de la haptoglobina e hiperregeneración eritroblástica
+D. Elevación de DHL y bilirrubina no conjugada
+E. Reticulocitosis e hiperregeneración eritroblástica
+Rpta: E
+
+19. Se puede observar una reacción leucemoide neutrofílica en…
+A. Neoplasia gástrica no metastásica
+B. Infestación parasitaria masiva
+C. Mononucleosis infecciosa
+D. Post hemólisis o hemorragia aguda
+E. TBC pulmonar aguda
+Rpta: D
+
+20. Varón de 23 años, refiere fácil sangrado de las encías al uso del cepillo dental. Al examen: palidez de piel y mucosas, ausencia de gingivitis; punta de bazo palpable. Hematocrito 31%, leucocitos 2.300/dL, plaquetas 100.000/dL. Frotis de sangre periférica: cuerpos de Auer. El diagnóstico presuntivo es:
+A. Mononucleosis infecciosa
+B. Leucemia linfoide aguda
+C. Leucemia mieloide crónica
+D. Mielofibrosis
+E. Leucemia mieloide aguda
+Rpta: E
+
+21. Paciente de 67 años con dolor óseo difuso de 8 meses de duración. El examen de sangre revela un pico monoclonal de gammaglobulina, orientado al diagnóstico de…
+A. Anemia aplásica
+B. Mieloma múltiple
+C. Enfermedad de Paget
+D. Leucemia mielomonocítica
+E. Osteoporosis senil
+Rpta: B
+
+22. El hiperesplenismo secundario se presenta ocasionalmente en:
+A. Enfermedad de Gaucher
+B. Policitemia vera
+C. Leucemia
+D. Linfoma
+E. Sarcoidosis
+Rpta: B
+
+
+# año: 2009
+
+23. ¿Cuál es el agente infeccioso que causa anemia megaloblástica?
+A. D. latum
+B. S. stercoralis
+C. A. lumbricoides
+D. N. americanus
+E. T. trichiura
+Rpta: A
+
+24. Las complicaciones hemorrágicas más frecuentes en la hemofilia "A" son:
+A. Musculares
+B. Cerebrales
+C. Articulares
+D. Ligamentarias
+E. Viscerales
+Rpta: C
+
+25. El signo de Hoster en la enfermedad de Hodgkin, se refiere a:
+A. Dificultad para respirar
+B. Edema bipalpebral
+C. Equimosis periorbitaria
+D. Intolerancia alcohólica
+E. Balonamiento abdominal
+Rpta: D
+
+26. Las células patognomónicas de Enfermedad de Hodgkin en la anatomía patológica son…
+A. Células bipolares
+B. Células Kultchitsky
+C. Células cromatófilas
+D. Células de Reed Sternberg
+E. Células en palizada
+Rpta: D
+
+
+# año: 2010
+
+27. ¿Qué no está recomendado durante el tratamiento de la anemia ferropénica con sulfato ferroso?
+A. Tomar el hierro vía oral junto con antiácidos
+B. Tomar el hierro con jugo de naranja
+C. Tomar el hierro en ayunas
+D. Consumir espinacas
+E. Consumir carnes rojas
+Rpta: A
+
+
+# año: 2011
+
+28. ¿En qué patología se puede encontrar anemia ferropénica?
+A. Déficit de ácido fólico
+B. Cáncer gástrico
+C. Déficit de vitamina B12
+D. Anemia hemolítica
+E. Hemorragias
+Rpta: B
+
+29. Niña de 6 años con gingivorragia, lesiones petequiales en tronco y extremidades, no adenopatías, no visceromegalia, leucocitos normales. Plaquetas 80 000 x mm3. El diagnóstico probable es:
+A. Leucemia linfoblástica aguda
+B. Síndrome de Wiskott Aldrich
+C. Púrpura trombocitopénica idiopática
+D. Linfoma de Hodgkin
+E. Purpura trombocitopénica idiopática
+Rpta: E
+
+30. Paciente varón de 60 años que toma warfarina y presenta hematemesis y hematomas. ¿Cuál es el tratamiento a seguir?
+A. Gluconato de calcio
+B. Fitomenadiona
+C. Ácido tranexámico
+D. Heparina
+E. Protamina
+Rpta: B
+
+31. Varón de 66 años con lumbalgia de un año de evolución. Cansancio y astenia. Examen físico: palidez en piel y mucosas. En esternón se palpa una masa de 2x3 cm de consistencia dura y dolorosa. Hb 8g/dl, creatinina sérica de 4mg/dl, calcio sérico 14 mg/dl, proteínas totales 11g/dl. ¿Cuál es el diagnóstico probable?
+A. Insuficiencia renal crónica.
+B. Mieloma múltiple
+C. Metástasis ósea de cáncer de próstata
+D. Hiperparatiroidismo primario
+E. Linfoma óseo
+Rpta: B
+
+
+# año: 2012
+
+32. En el escolar, el tratamiento de anemia ferropénica además de normalizar los niveles de hemoglobina debe normalizarse los depósitos. ¿Cuántos meses debe recibir suplemento de hierro?
+A. Cinco
+B. Uno
+C. Nueve
+D. Tres
+E. Siete
+Rpta: D
+
+33. El infarto de bazo en la altura está asociado a:
+A. Esferocitosis
+B. Hemoglobina S
+C. Talasemia
+D. Hemoglobina C
+E. Hiperesplenismo
+Rpta: D
+
+
+# año: 2013
+
+34. Los cambios que se presentan en la anemia ferropénica son: volumen corpuscular…
+A. Disminuido y ferritina aumentada
+B. Aumentado y ferritina aumentada
+C. Aumentado y reticulocitos normales
+D. Disminuido y reticulocitos disminuidos
+E. Normal y transferrina disminuida
+Rpta: D
+
+35. Varón de 13 años que hace 2 semanas presentó proceso viral. Ingresa a emergencia por presentar petequias en abdomen. Al examen no se encuentra visceromegalia ni adenopatías. Examen de laboratorio: plaquetas 90,000/mm3 ¿Cuál será la conducta inicial a seguir?
+A. Corticoides
+B. Observación
+C. Antibióticos
+D. Hidratación
+E. Transfusión de plaquetas
+Rpta: B
+
+36. ¿Cuál es el factor que se encuentra deficiente en la Hemofilia B?
+A. IX
+B. VIII
+C. XI
+D. V
+E. VII
+Rpta: A
+
+37. ¿Cuál es la localización más frecuente de linfoma primario no Hodgkin?
+A. Estomago
+B. Duodeno
+C. Íleon
+D. Yeyuno
+E. Esófago abdominal
+Rpta: A
+
+
+# año: 2014
+
+38. ¿Cuál es la prueba más fiable para diagnosticar ferropenia?
+A. Hemograma completo
+B. Fierro sérico
+C. Estudio de médula ósea
+D. Constantes corpusculares
+E. Frotis de sangre periférica
+Rpta: C
+
+39. En varones adultos con anemia ferropénica. ¿Cuál es la dosis (mg/día) de hierro elemental?
+A. 100
+B. 400
+C. 150
+D. 300
+E. 50
+Rpta: C
+
+40. Alcohólico crónico, desnutrido, es hospitalizado por presentar parestesias y debilidad muscular. Hemograma: anemia con megaloblastosis. Se inicio tratamiento con ácido fólico vía oral durante una semana, con evolución desfavorable. Mientras continua el estudio. ¿Cuál es la mejor conducta terapéutica?
+A. Agregar fierro VO
+B. Agregar vitamina B6 VO
+C. Aumentar la dosis de ácido fólico VO
+D. Agregar vitamina B12 IM
+E. Iniciar ácido fólico EV
+Rpta: D
+
+41. Varón de 60 años que desde hace 1 año presenta dolor lumbar y en extremidades que aumenta con los movimientos. Desde hace 1 mes refiere cansancio y fatiga progresiva. Examen físico: pálido y adelgazado. Examen de laboratorio: IgG: 4200mg/dL, IgM 60mg/dL. Examen radiológico: lesiones líticas en cráneo y aplastamiento en columna vertebral lumbar. Si se sospecha de Mieloma múltiple. ¿Cuál de las siguientes alternativas se considera de mal pronóstico?
+A. Parathormona aumentada.
+B. Disminución de células plasmáticas circulantes
+C. Proteínas C reactiva baja
+D. DHL disminuido
+E. Morfología plasmoblástica
+Rpta: E
+
+
+# año: 2015
+
+42. La anemia microcítica e hipocrómica, con niveles bajos de ferritina se caracteriza por déficit de:
+A. Factor intrínseco
+B. Vitamina B12
+C. Folatos
+D. Piridoxina
+E. Hierro
+Rpta: E
+
+43. Varón de 81 años con antecedente de síndrome mielodisplásico. Acude a emergencia en mal estado general, fiebre y tumoración submandibular derecha. El hemograma: leucocitos: 200,000 (N52%, L25%, M9%), Hb 8.9 gr/dL y plaquetas 26,000. Se le realiza biopsia de tumoración compatible con celulitis más absceso. Tanto en el frotis como en el inmunofenotipo se observó 50% de blastos. ¿Cuál sería el probable diagnóstico?
+A. Leucemia mieloide crónica
+B. Reacción leucemoide
+C. Leucemia linfoblástica aguda
+D. Leucemia mieloblástica aguda
+E. Leucemia neutrofílica crónica
+Rpta: D
+
+44. Varón de 74 años con historia de infecciones respiratorias a repetición, consulta por astenia y baja de peso. Examen físico: adelgazado, pálido, con adenopatías generalizadas, abdomen: esplenomegalia. Examen de laboratorio: leucocitos 30,000 con linfocitos de 80%. Frotis de sangre periférica: se hallan "sombras nucleares de Gumprecht". ¿Cuál es el diagnóstico más probable?
+A. Leucemia a células peludas
+B. Linfoma
+C. Mononucleosis infecciosa
+D. Leucemia linfática crónica
+E. Leucemia linfática aguda
+Rpta: D
+
+45. ¿En cuál de las siguientes patologías se encuentra esplenomegalia masiva?
+A. Sepsis
+B. Mielodisplasia
+C. Tuberculosis esplénica
+D. Linfomas
+E. Insuficiencia cardíaca congestiva
+Rpta: D
+
+
+# año: 2016
+
+46. Para el diagnóstico de anemia ferropénica. ¿Cuál es el marcador de laboratorio más sensible?
+A. Transferrina
+B. Ferritina sérica
+C. Hierro sérico
+D. Hemosiderina
+E. Saturación de Hierro
+Rpta: B
+
+47. Mujer de 65 años, consulta por pérdida de peso, astenia y parestesias en manos y pies desde hace un año. En los últimos dos meses se añade palpitaciones y ageusia. Antecedente de gastritis crónica. Examen: palidez con ictericia leve, mucosa oral pálida, lengua roja y depapilada. Hemoglobina 6g/dL, leucocitos: 4200 x mm3, plaquetas: 120 000 x mm3, aumento de LDH y de bilirrubina indirecta. ¿Qué examen solicita para determinar el tipo de anemia?
+A. Ferritina sérica
+B. Vitamina B 12
+C. Ácido fólico
+D. Test de Coombs
+E. Reticulocitos
+Rpta: B
+
+48. ¿Cuál es la localización más frecuente de los linfomas en el aparato digestivo?
+A. Duodeno
+B. Apéndice cecal
+C. Estomago
+D. Colon derecho
+E. Colon izquierdo
+Rpta: C
+
+
+# año: 2017
+
+49. El aumento de haptoglobina, lactato deshidrogenasa, bilirrubina indirecta y reticulocitos, indican una anemia por …
+A. Insuficiencia renal crónica.
+B. Hemólisis
+C. Trastorno medular primario
+D. Deficiencia nutricional
+E. Hepatopatía crónica
+Rpta: B
+
+50. Mujer de 16 años, consulta por gingivorragia, hematuria y sangrado nasal. Examen: petequias y equimosis en extremidades. Tiempo de protrombina y tiempo parcial de tromboplastina: normales, plaquetas: 20,000 x dl. ¿Cuál es el diagnóstico?
+A. Púrpura trombocitopénica autoinmune
+B. Coagulación intravascular diseminada
+C. Hepatopatía crónica
+D. Hemofilia A
+E. Enfermedad de Von Willebrand
+Rpta: A
+
+
+# año: 2018
+
+51. Mujer de 28 años, hace 15 días presenta cansancio, disnea a medianos esfuerzos y artralgias. Examen: palidez de piel y mucosas, ictericia, no adenopatías periféricas, abdomen: hígado y bazo palpables. Laboratorio: Hb: 8.5 g/dl, BT: 4.5 mg/dl, BI: 3.8 mg/dl, reticulocitos: 3 %, DHL: 1200 mg/dl. ¿Cuál es el tipo de anemia?
+A. Deficiencia de ácido fólico
+B. Deficiencia de B12
+C. Mielodisplásica
+D. Ferropénica
+E. Hemolítica
+Rpta: E
+
+52. Escolar de 6 años procedente de Ica, es traído a emergencia por presentar dolor óseo generalizado, ictericia y palidez marcada. Examen: hepatoesplenomegalia, extremidades normales. Laboratorio: hemoglobina 6 g/dl, BT: 12 mg/dl, BD: 2 mg/dl, eritrocitos en semiluna. ¿Cuál es el diagnóstico?
+A. Brucelosis
+B. Dengue
+C. Anemia falciforme
+D. Paludismo
+E. Leptospirosis
+Rpta: C
+
+53. Varón de 25 años, consulta por hematuria y hematomas en codos, posterior a una caída leve, que remiten con el reposo; hermano con cuadro similar. Examen: presencia de hematomas múltiples y hemartrosis. Laboratorio: Hb: 10 g/dl, plaquetas: 150,000/μl, TP: normal, TTP: prolongado, fibrinógeno: normal. ¿Cuál es el diagnóstico más probable?
+A. Hemofilia B
+B. Deficiencia de vitamina K
+C. Hemofilia A
+D. Tromboastenia de Glanzmann
+E. Enfermedad de Von Willebrand
+Rpta: C
+
+
+# año: 2019
+
+54. Escolar con anemia hipocrómica, microcítica, en tratamiento con suplemento de hierro. Se desea evaluar en forma precoz si hay respuesta a la terapia. ¿A cuántos días de iniciado el tratamiento solicitaría recuento de reticulocitos?
+A. 10
+B. 3
+C. 6
+D. 8
+E. 12
+Rpta: B
+
+55. Escolar de 6 años, procede de Chincha, al día siguiente de participar en una maratón es traído a emergencia por fiebre, ictericia, dolor en los huesos y dolor abdominal agudo. Examen: ictérico, fascies de dolor, pulmones normales, abdomen blando, dolor difuso, hígado a 4cm DRCD, bazo palpable, no adenopatías, extremidades normales. Laboratorio: bilirrubina total: 20mg/dl, BI: 18mg/dl, Hb: 8g/dl, abundantes normoblastos. ¿Cuál es el diagnóstico?
+A. Crisis blástica
+B. Miólisis aguda
+C. Vasculitis
+D. Síndrome antifosfolipídico
+E. Crisis hemolítica
+Rpta: E
+
+56. ¿Qué hallazgo en la biometría hemática es posible encontrar en un paciente con anemia perniciosa?
+A. Plaquetas pequeñas
+B. Microcitosis
+C. Leucopenia
+D. Trombocitosis
+E. Granulocitos pequeños
+Rpta: C
+
+57. Varón de 60 años, hace un año presenta astenia progresiva, irritabilidad, falta de concentración y de memoria, insomnio, palpitaciones, acúfeno, cefalea, parestesia en pies y manos, falta de fuerza muscular. Al examen: PA: 100/60 mmHg, FC:110X', FR:20X'. Afebril, piel pálida amarillenta con manchas hipocrómicas, lengua depapilada. Neurológico: paraparesia, mancha atáxica. Laboratorio: Hb:5g/dl, Hto: 18%, Leucocitos:2500/µl, Plaquetas: 60,000/µl, VCM: 102fl, Lámina periférica, macrocitos ovalados, anisocitosis, poiquilocitosis. ¿Cuál es el tipo de anemia?
+A. Megaloblástica
+B. Autoanticuerpos
+C. Talasémica
+D. Ferropénica
+E. Aplásica
+Rpta: A
+
+58. Varón de 30 años, con tiempo de enfermedad de 30 días caracterizado por petequias, equimosis y gingivorragia, sin antecedentes de importancia, no uso de fármacos. Al examen: PA 110/60 mmHg, FC 80X', afebril, no esplenomegalia. Hemograma: plaquetas 10,000 cel/µl, hemoglobina 10 g/dl, leucocitos normales, perfil hepático normal. ¿Cuál es el diagnóstico más probable?
+A. Trombocitopenia por fármacos
+B. Púrpura inmunitaria idiopática
+C. Síndrome mielodisplásico
+D. Trombocitopenia infecciosa
+E. Síndrome de Evans
+Rpta: B
+
+59. Preescolar de 4 años, va a emergencia por epistaxis desde hace 3 días. Hace dos semanas presentó resfrío común. Examen: petequias diseminadas en cuello, tronco y extremidades, algunas equimosis en piernas, no adenopatías ni visceromegalia. Laboratorio: leucocitos normales, plaquetas 20,000/μl, Hb: 9g/dl. ¿Cuál es el diagnóstico probable?
+A. Aplasia medular
+B. Leucemia linfoblástica aguda
+C. Lupus eritematoso sistémico
+D. Vasculitis de Henoch Schönbein
+E. Trombocitopenia inmune primaria
+Rpta: E
+
+60. Escolar de 6 años, desde hace dos meses presenta hiporexia, dolor en extremidades inferiores, fiebre intermitente y cansancio. Hace una semana se agrega palidez, equimosis y adenopatías. Laboratorio: Hb 6.8g/dl, plaquetas 60,000/µl, leucocitos 5.500/µl, 10% de neutrófilos y algunas células atípicas. ¿Cuál es el diagnóstico?
+A. Mononucleosis infecciosa
+B. Artritis reumatoidea juvenil
+C. Leucemia linfoblástica aguda
+D. Enfermedad de Hodgkin
+E. Anemia aplásica
+Rpta: C
+
+
+# año: 2020
+
+61. Preescolar de 4 años, ingresa a emergencia por presentar hace 2 horas epistaxis, desde hace 2 días le aparecen petequias a nivel de cara, que se generalizan el día de su ingreso. Hace 2 semanas tuvo resfrío común. Examen en fosa nasal izquierda. Laboratorio: hemograma: leucocitos: 10,500 por mm3, Hb: 11 g/dl, plaquetas: 8000 por mm3. ¿Cuál es el diagnóstico más probable?
+A. Aplasia medular
+B. Púrpura trombocitopénica idiopática
+C. Hemofilia B
+D. Púrpura de Henoch Shonlein
+E. Leucemia linfoblástica
+Rpta: B
+

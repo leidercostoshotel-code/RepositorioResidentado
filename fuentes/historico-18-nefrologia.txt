@@ -1,0 +1,825 @@
+// Banco histórico Nefrología — solo preguntas con etiqueta
+// de examen oficial RM; origen: compilados QxMedic 2022 (Drive del usuario).
+// Clave extraída de la burbuja marcada del PDF (tools de esta rama).
+
+@ Clínicas / Nefrología
+
+# año: 2000
+
+1. En el tratamiento de la hiperkalemia, ¿cuál de los siguientes medicamentos actúa revirtiendo los fenómenos de membrana?
+A. Resina Keyexalate
+B. Insulinoterapia
+C. Dextrosa hipertónica
+D. Bicarbonato de sodio
+E. Gluconato de calcio
+Rpta: E
+
+
+# año: 2001
+
+2. Varón de 38 años de edad, alcohólico, en coma, con herida craneal, RX, de cráneo: trazo de fractura, diuresis: 170 ml/h; Na: 170 mEq/L; K: 4meq/L; bicarbonato: 18meq/L; osmolaridad en plasma 360 mOsm/kg; H2O en orina: 70 mOsm/kg; urea: 45 mg%; Creatinina: 1.8 mg%. El diagnóstico probable es...
+A. Secreción inapropiada de hormona antidiurética
+B. Polidipsia compulsiva
+C. Diabetes insípida hipotalámica
+D. Pan hipopituitarismo con insuficiencia suprarrenal
+E. Diabetes insípida nefrogénica
+Rpta: C
+
+3. ¿Cuál es la alteración inicial de la nefropatía diabética?
+A. Hiperfiltración glomerular
+B. Micro albuminuria
+C. Creatinina elevada
+D. Edemas maleolares
+E. Uremia
+Rpta: A
+
+
+# año: 2002
+
+4. Varón de 30 años de edad, se presenta a emergencia con anuria desde hace 3 días, marcada debilidad y bradicardia de 39 por minuto. Se realiza EKG, urea 240, creatina 9 mg%. ¿Cuál es el primer paso más apropiado en el manejo de este paciente?
+A. Gluconato de calcio, 20 a 30 ml EV
+B. Bicarbonato de Na 100 mEq/L EV
+C. Glucosa al 50% 50 ml por minuto
+D. Hemodiálisis
+E. Cloruro de Na al 3% 1 litro EV
+Rpta: A
+
+5. La manifestación clínica inicial del síndrome nefrótico es…
+A. Hipertensión arterial
+B. Hipoproteinemia
+C. Edema
+D. Hiperlipidemia
+E. Proteinuria
+Rpta: E
+
+6. La alteración del sedimento urinario en la Pielonefritis aguda se manifiesta por…
+A. Cilindros hemáticos y Leucocituria
+B. Cilindros granulosos y proteinuria
+C. Cilindros hialinos y Leucocituria
+D. Cilindros leucocitarios y piuria
+E. Cilindros hemáticos y proteinuria
+Rpta: D
+
+
+# año: 2003
+
+7. La causa más común de hiponatremia hipotónica con líquido extracelular normal es:
+A. Cirrosis hepática descompensada
+B. Insuficiencia cardíaca congestiva
+C. Síndrome de secreción inapropiada de hormona antidiurética
+D. Nefropatía perdedora de sodio
+E. Uso de diuréticos
+Rpta: C
+
+8. ¿Cuál de los siguientes medicamentos no requiere modificación en su dosis para pacientes con insuficiencia renal terminal?
+A. Ciprofloxacino
+B. Cefazolina
+C. Nitrofurantoina
+D. Doxiciclina
+E. Amikacina
+Rpta: D
+
+
+# año: 2004
+
+9. El método tópico para reducir los niveles de potasio orgánicos en los estados de Hiperpotasemia es…
+A. Infusión de glucosa e insulina
+B. Aerosoles de Albuterol
+C. Infusión de bicarbonato sódico
+D. Enema de Keyexalate
+E. Infusión de calcio
+Rpta: D
+
+
+# año: 2005
+
+10. Varón de 17 años, consulta por hematuria total o repetición desde hace unos años, a veces se desencadena por la ocurrencia de faringoamigdalitis. PA 100/70. Examen de orina: abundantes hematíes, algunos dismórficos. Creatinemia: 0.8 mg%. Antiestreptolisina: 200 UT Hb: 12% Urograma excretorio: norma. Complemento C3: 95 mg/dL. ¿Cuál es su posibilidad diagnóstica?
+A. Nefropatía por IgA
+B. Glomerulonefritis por vasculitis
+C. Glomerulonefritis post-infecciosa
+D. Glomerulonefritis membranoproliferativa tipo 2
+E. Glomerulonefritis rápidamente progresiva
+Rpta: A
+
+
+# año: 2006
+
+11. Mujer de 70 años de edad que a la semana de tratamiento con tiazidas es traída a Emergencia por confusión y convulsiones. Examen físico: PA: 135/75 mmHg. FC: 80 x'. Confusa, sin signos de focalización. Laboratorio: Na: 108 mEq/L, K: 3,8 mEq/L, Cl: 75 mEq/L, ácido úrico: 2 mg/dL. El tratamiento más adecuado es:
+A. Solución salina al 0,45%
+B. Dextrosa al 5% en solución salina al 0,9%
+C. Solución salina hipertónica al 3%
+D. Solución salina al 0,45% más furosemida
+E. Solución salina al 0,9% más furosemida
+Rpta: C
+
+12. Señale la alteración bioquímica más frecuente en la necrosis tubular aguda de varios días de evolución (seleccione la celda que corresponde):
+A. A
+B. B
+C. C
+D. D
+E. E
+Rpta: A
+
+
+# año: 2007
+
+13. En la terapia de la hiponatremia severa sintomática se utiliza ClNa al 3%. ¿Qué cantidad de mEq de sodio contiene dicha solución?
+A. 0,5 mEq/mL
+B. 0,3 mEq/mL
+C. 0,9 mEq/mL
+D. 1,1 mEq/mL
+E. 0,75 mEq/mL
+Rpta: A
+
+14. Mujer de 24 años de edad, ingresa a Emergencia con un cuadro de disnea severa, agitación psicomotriz y signos de tetania. Antecedentes no significativos. Análisis de gases arteriales: pH: 7,65; PCO2: 28, Bicarbonato: 24. ¿Cuál es el disturbio ácido básico?
+A. Alcalosis respiratoria
+B. Acidosis metabólica
+C. Acidosis respiratoria
+D. Alcalosis metabólica
+E. Alcalosis respiratoria + alcalosis metabólica
+Rpta: A
+
+15. La alteración del equilibrio ácido-básico producida por los vómitos repetidos en el síndrome pilórico es:
+A. Acidosis hipoclorémica
+B. Acidosis hiperclorémica
+C. Acidosis hipernatrémica
+D. Alcalosis hipoclorémica
+E. Alcalosis hiperpotasémica
+Rpta: D
+
+16. Paciente de 15 años de edad que presenta desde hace dos días vómitos y diarrea, deshidratación severa, oliguria y acidosis metabólica. Se presume insuficiencia renal aguda. ¿Cuál de los siguientes exámenes es más útil para confirmar el diagnóstico y hacer seguimiento?
+A. Fracción excretada de sodio filtrado
+B. Determinación de la brecha iónica (anión gap)
+C. U/P creatinina
+D. U/P osmolaridad
+E. U/P urea
+Rpta: A
+
+17. Niño pálido con párpados hinchados y "orinas cargadas". Padres refieren antecedentes de cuadro faringoamigdaliano quince días antes, tratado medicamente. ¿Cuál es el diagnóstico más probable?
+A. Glomerulonefritis
+B. Infección del tracto urinario
+C. Litiasis renal
+D. Nefritis intersticial
+E. Síndrome nefrótico
+Rpta: A
+
+18. Paciente de 6 años con síndrome nefrótico que inicia cuadro con fiebre y dolor abdominal. Al examen Mc Burney positivo. ¿Cuál el diagnóstico probable?
+A. Peritonitis primaria
+B. Apendicitis aguda
+C. Linfadenitis mesentérica
+D. Perforación intestinal
+E. Peritonitis secundaria
+Rpta: A
+
+19. El mecanismo que permite que en una infección urinaria baja los uropatógenos migren hacia la pelvis renal depende de la:
+A. Elaboración de adhesinas del germen
+B. Cistitis irritativa constante
+C. Concentración de urea y de ácidos orgánicos
+D. Existencia de citoquinas en el urotelio
+E. Existencia de mucina en la mucosa vesical
+Rpta: A
+
+
+# año: 2009
+
+20. La mielinolisis pontina central es una rara alteración neurológica cuya causa más frecuente:
+A. Rápida corrección de hipokalemia
+B. Rápida corrección de Hipernatremia
+C. Rápida corrección de hipokalemia
+D. Rápida corrección de hiponatremia
+E. Rápida corrección de hipercalcemia
+Rpta: D
+
+21. En la Hiperpotasemia severa, el tratamiento que actúa más rápido es…
+A. Gluconato de calcio. EV
+B. Nebulización con beta miméticos
+C. Administración de solución despolarizante
+D. Forzar diuresis
+E. Administrar glucosa intravenosa
+Rpta: A
+
+22. Signos semiológicos permiten determinar HIPOCALCEMIA:
+A. Romberg y Migazzini
+B. Dandy y Trendelemburg
+C. Bostezo y témpano
+D. Chvostek y Trousseau
+E. Me Roberts y Tinel
+Rpta: D
+
+23. Paciente de 60 años, con diagnóstico de linfoma de Hodgkin, en tratamiento con quimioterapia. Súbitamente presenta oliguria. Esta complicación se debe al depósito renal de:
+A. Ácido úrico
+B. Hierro
+C. Metales pesados
+D. Hierro
+E. Mercurio
+Rpta: A
+
+24. ¿En dónde se sintetiza principalmente la eritropoyetina?
+A. En el Asia de Henle
+B. En el túbulo contorneado distal
+C. En el túbulo contorneado proximal
+D. Células intersticiales peri- vasculares de la corteza renal
+E. En la nefrona
+Rpta: D
+
+25. ¿Cuál es la causa de anemia en insuficiencia renal crónica?
+A. Déficit de eritropoyetina
+B. Pérdidas insensibles
+C. Falta de absorción de hierro
+D. Hemorragias repetitivas
+E. Hemólisis
+Rpta: A
+
+26. El síndrome manifestado por hematuria, proteinuria, hipertensión, edema y oliguria es:
+A. Síndrome nefrótico
+B. Síndrome constitucional
+C. Síndrome Hepato-renal
+D. Síndrome neoplásico
+E. Síndrome nefrítico
+Rpta: E
+
+27. ¿Cuál es la primera alteración de la nefropatía diabética?
+A. Oligoanuria
+B. Hiperfiltración glomerular
+C. Falla renal
+D. Proteinuria
+E. Uremia
+Rpta: B
+
+
+# año: 2010
+
+28. Varón de 70 años, es llevado a emergencia por diarrea acuosa abundante y oliguria de 3 días de evolución. Antecedente de hipertensión arterial. Examen: soporoso, deshidratado. PA 80/50 mmHg. FC: 120X’. FR: 32X’. Urea sérica: 150 mg/dl; creatinina sérica: 7 mg/dl. ¿Cuál es el diagnóstico más probable?
+A. D. Uremia prerrenal
+B. Necrosis cortical
+C. Vasculitis renal
+D. Necrosis tubular aguda
+E. E. Nefritis intersticial
+Rpta: D
+
+29. En la mujer adulta, ¿Cuál es el agente patógeno más frecuente causante de infección urinaria esporádica no complicada adquirida en comunidad?
+A. Enterobacter spp
+B. Proteus spp
+C. Escherichia coli
+D. Klebsiella pneumoniae
+E. Pseudomona aeruginosa
+Rpta: C
+
+
+# año: 2011
+
+30. Se considera Hiponatremia crónica, cuando los síntomas persiste por más de:
+A. 6 horas
+B. 36 horas
+C. 24 horas
+D. 48 horas
+E. 12 horas
+Rpta: D
+
+31. Varón de 50 años, con antecedente de bronquiectasia de larga data, síndrome nefrótico hace un año, que presenta disfagia con reflujo gastroesofágico. Estudio por imágenes: cambio en la motilidad, rigidez esofágica difusa y pérdida de la distensibilidad. ¿Cuál es el diagnóstico más probable?
+A. Dermatomiositis
+B. Esofagitis inducida por fármacos
+C. Esclerodermia
+D. Amiloidosis
+E. Candidiasis
+Rpta: D
+
+32. Paciente con diagnóstico de ITU por Pseudomona aeruginosa, ¿Cuál será el tratamiento de elección?
+A. Ceftazidima
+B. Ampicilina
+C. Cloranfenicol
+D. Amoxicilina
+E. Nitrofurantoina
+Rpta: A
+
+
+# año: 2012
+
+33. ¿Cuál es el pH normal en sangre venosa?
+A. 7.45
+B. 7.4
+C. 7.35
+D. 7.28
+E. 7.42
+Rpta: C
+
+34. Lactante de 9 meses, con deshidratación hiponatrémica, recibe tratamiento de reposición de Na > 12 mEq/L en las primeras 24 horas. Dos días después presenta confusión, agitación y tetraparesia flácida. ¿Cuál es el diagnóstico probable?
+A. Disgenesia cerebral
+B. Trombosis venosa central
+C. Infarto cerebral
+D. Hemorragia intracerebral
+E. Mielinolisis pontina central
+Rpta: E
+
+35. Mujer de 34 años que luego de ingesta alimenticia presenta deposiciones diarreicas persistentes. Al examen: Lúcida, deshidratada y leve dolor a la palpación profunda en todo el abdomen. ¿Cuál es el trastorno del equilibrio ácido-base más probable?
+A. Alcalosis mixta
+B. Acidosis respiratoria
+C. Alcalosis respiratoria
+D. Alcalosis metabólica
+E. Acidosis metabólica
+Rpta: E
+
+36. Mujer de 40 años, consulta por presentar edema de miembros inferiores y orinas espumosas desde hace 4 meses. Antecedente: LES hace 5 años. Examen: palidez de piel, facies abotagada, edema en miembros inferiores y Signo de Godet (++). Examen de orina: proteínas (++), leucocitos: 6-8 por campo, Hematíes: 1 por campo. ¿Cuál de los siguientes exámenes solicitaría para confirmar el diagnóstico de la alteración renal?
+A. Disminución de inmunoglobulinas séricas
+B. Cilindros hemáticos en orina
+C. Depuración de creatinina
+D. Retención nitrogenada
+E. Proteinuria en orina de 24 horas
+Rpta: E
+
+37. Mujer con artritis reumatoide de larga evolución, presenta proteinuria. El mejor parámetro para evaluar la función renal es:
+A. Ácido úrico
+B. Proteinuria en 24 horas
+C. Biopsia renal
+D. Urea y creatinina
+E. Ecografía renal
+Rpta: D
+
+38. ¿Cuál es el agente causal más frecuente de peritonitis en pacientes sometidos a diálisis peritoneal?
+A. Staphylococcus coagulasa negativa
+B. Cándida albicans
+C. Escherichia coli
+D. Streptococcus B hemolítico
+E. Klebsiella spp
+Rpta: A
+
+39. ¿Cuál de los siguientes gérmenes es responsable del 80% de las infecciones urinarias en adultos?
+A. Proteus mirabilis
+B. Enterobacter cloacae
+C. Escherichia coli
+D. Pseudomona aeruginosa
+E. Klebsiella pneumoniae
+Rpta: C
+
+
+# año: 2013
+
+40. ¿Cuál de las siguientes alteraciones produce con más frecuencia Hipernatremia?
+A. Diuresis osmótica
+B. Hiperlipidemia
+C. Hipoadrenalismo
+D. Liberación de vasopresina
+E. Hipotiroidismo
+Rpta: A
+
+41. En una paciente de 55 años con anasarca, hiponatremia hipervolémica con concentración urinaria de sodio menor de 20 mmol/L. ¿Cuál es el diagnóstico más probable?
+A. Insuficiencia cardiaca
+B. Nefropatía perdedora de sal
+C. Hipotiroidismo
+D. Secreción inapropiada de HAD
+E. Falla renal aguda
+Rpta: A
+
+42. Varón de 35 años que viaja a un lugar con una altitud de 3,500 metros y comienza a presentar cefalea, irritabilidad, insomnio, náuseas, vómitos e hiperventilación. ¿Cuál es el estado ácido-básico que presenta?
+A. Acidosis metabólica
+B. Acidosis respiratoria
+C. Alcalosis metabólica
+D. Alcalosis respiratoria
+E. Acidosis mixta
+Rpta: D
+
+43. ¿Cuál de los siguientes antibióticos no requiere ajuste de dosis en pacientes con insuficiencia renal severa?
+A. Tetraciclina
+B. Azitromicina
+C. Levofloxacina
+D. Amikacina
+E. Ceftazidima
+Rpta: B
+
+44. Niño de 6 años de edad con antecedentes de faringitis a repetición, acude por presentar cefalea, PA: 120/90 mmHg, edema palpebral y escaso volumen urinario. ¿Cuál es el diagnóstico más probable?
+A. síndrome nefrítico
+B. Síndrome Nefrótico
+C. hipertensión arterial
+D. nefritis intersticial
+E. enfermedad renal quística
+Rpta: A
+
+45. Niño con síndrome nefrótico, la complicación infecciosa más severa es:
+A. gastroenteritis
+B. Neumonía
+C. Peritonitis bacteriana espontánea
+D. Shock
+E. Micosis profunda
+Rpta: C
+
+46. ¿Cuál es el factor predictor más importante de nefropatía diabética incipiente?
+A. Mioglobinuria
+B. Aminoaciduria
+C. Glucosuria
+D. Microalbuminuria
+E. Cilindruria
+Rpta: D
+
+47. Para el diagnóstico de infección urinaria en escolares. ¿Cuál es el método más adecuado de recolección de la muestra?
+A. Sondaje permanente
+B. Bolsa colectora
+C. Cateterización
+D. Chorro medio de la primera micción
+E. Punción supra púbica
+Rpta: D
+
+48. Niña de 13 años con clínica compatible a infección del tracto urinario. La mejor prueba para obtención una muestra de orina para exámenes es:
+A. Sonda Foley
+B. Punción supra púbica
+C. Colector urinario
+D. Chorro medio
+E. Sonda Nelaton
+Rpta: D
+
+
+# año: 2014
+
+49. La diuresis mínima diaria en el adulto, sin aporte de líquidos es:
+A. 500 a 800 ml
+B. 200 ml
+C. 1000 a 15000 ml
+D. 100 a 300 ml
+E. No hay diuresis mínima
+Rpta: A
+
+50. ¿Qué tipo de cilindros están constituidos por las proteínas de Tamm-Horsfall y se ven en gran cantidad después del ejercicio?
+A. Hialinos
+B. Grasos
+C. Granulosos
+D. Leucocitarios
+E. De células tubulares
+Rpta: A
+
+51. Varón de 55 años, con 5 días de vómitos y diarreas abundantes. Examen: mucosa oral seca, parcialmente orientado. PA 110/70 mmHg, FC 110 x. Laboratorio: urea 120mg/dl, creatinina 4.5 mg, sodio 153 mEq/dL, potasio 6.8 mEq/dL. EKG: QRS ensanchado y ondas T picudas. ¿Cuál es la primera medida terapéutica de emergencia?
+A. Administrar Gluconato de calcio endovenoso
+B. Administrar agua libre de sodio por vía oral
+C. Indicar solución isotónica EV a goteo rápido
+D. Prescribir hemodiálisis
+E. Prescribir cloruro de sodio 0.9% por vía central
+Rpta: A
+
+52. Mujer de 40 años, con diarrea y vómitos persistentes hace 2 días, posteriormente oligoanuria y elevación de creatinina de 3 mg/dL. La excreción fraccionada de sodio es menor de 1% y la relación BUN/creatinina sérica es mayor de 20. ¿Cuál es la causa de la lesión renal aguda?
+A. Prerrenal
+B. Necrosis tubular
+C. Nefritis intersticial
+D. Glomerulonefritis
+E. Uropatía obstructiva
+Rpta: A
+
+53. ¿Cuál de las siguientes patologías es causa de insuficiencia renal crónica de origen glomerular?
+A. Infección urinaria crónica
+B. Toxicidad por fármacos
+C. Diabetes mellitus
+D. Tuberculosis renal
+E. Nefrolitiasis obstructiva
+Rpta: C
+
+54. Mujer de 40 años, con 72 kg de peso, con Dosaje de creatinina de 2.5 mg/dL. Según la ecuación de Cockcroft-Gault su depuración de creatinina en ml/min, es:
+A. 34
+B. 40
+C. 17
+D. 80
+E. 60
+Rpta: A
+
+55. En pacientes con insuficiencia renal crónica. ¿Cuál de los siguientes hallazgos es indicación de diálisis de emergencia?
+A. Hiponatremia severa
+B. Derrame pleural
+C. Alcalosis metabólica
+D. Hiperkalemia severa
+E. Hipoxemia severa
+Rpta: D
+
+56. En un paciente con nefropatía crónica o trasplante renal, la diálisis está indicada cuando la filtración glomerular en ml/min / 1.73 m2 es menor a:
+A. 50
+B. 30
+C. 15
+D. 75
+E. 90
+Rpta: C
+
+57. Según la clasificación histológica de la nefritis lúpica. ¿En qué clase se ubica la nefritis membranosa?
+A. IV
+B. III
+C. V
+D. VI
+E. II
+Rpta: C
+
+58. Mujer de 28 años presenta hace cuatro días, dolor lumbar bilateral, aumento de temperatura, disuria, polaquiuria y vómitos. Examen: PPL (+). ¿Cuál es el diagnóstico más probable?
+A. Uretritis aguda
+B. Cistitis aguda
+C. Pielonefritis aguda
+D. Lumbalgia mecánica
+E. Salpingitis aguda
+Rpta: C
+
+59. Mujer de 28 años, vida sexual activa, presenta hiporexia, escalofríos, disuria, polaquiuria y dolor lumbar. Examen: febril, puño percusión lumbar bilateral positivo. ¿Cuál es el diagnóstico probable?
+A. Cistitis
+B. Pielonefritis
+C. EPI
+D. Anexitis
+E. Endometritis
+Rpta: B
+
+60. ¿Cuál es la manera más adecuada para obtener la muestra de orina en una gestante?
+A. Punción supra púbica
+B. Orina de chorro inicial
+C. Cateterismo
+D. Chorro medio de la primera micción
+E. Orina de 24 horas
+Rpta: D
+
+61. La Pielonefritis Enfisematosa se presenta con mayor frecuencia en pacientes con:
+A. Desnutrición crónica
+B. Litiasis renal
+C. Diabetes mellitus II
+D. Insuficiencia renal crónica
+E. Síndrome metabólico
+Rpta: C
+
+
+# año: 2015
+
+62. Mujer de 52 años con diagnóstico de úlcera pilórica, presenta vómitos a repetición de una semana de evolución. Ingresa a emergencia deshidratada, PA 100/58 mmHg. Laboratorio: Na: 140 mmol/L, K: 2.8 mmol/L, Cl: 86 mmol/L, Bicarbonato: 42 mmol/L, pH: 7.53, pC02: 53 mmHg y creatinina: 2,9 mg/dL. En orina: Na: 2 mmol/L, Cl: 21 mmol/L. ¿Cuál es el diagnóstico más probable?
+A. Acidosis metabólica con Anión-Gap normal
+B. Acidosis hipoclorémica
+C. Alcalosis mixta
+D. Alcalosis metabólica
+E. Bicarbonaturia paradójica
+Rpta: D
+
+63. Adolescente de 13 años con IMC de 15, hospitalizada por deshidratación y desnutrición. La madre refiere que su hija con frecuencia se provoca vómitos. ¿Cuál es el trastorno del medio interno?
+A. Alcalosis hipoclorémica
+B. Acidosis metabólica
+C. Alcalosis hiperclorémica
+D. Acidosis hiperpotasémica
+E. Acidosis hipoclorémica
+Rpta: A
+
+64. ¿Cuál es el trastorno hidroelectrolítico y ácido base más frecuente en la obstrucción intestinal proximal?
+A. Hipopotasemia y alcalosis metabólica
+B. Hiponatremia y alcalosis metabólica
+C. Hipopotasemia y acidosis metabólica
+D. Hipernatremia y alcalosis respiratoria
+E. Hipocalcemia y acidosis metabólica
+Rpta: A
+
+65. ¿Qué es lo más probable encontrar en un sedimento urinario de IRA PRE RENAL?
+A. Hematíes
+B. Cilindros granulosos
+C. Cilindros hialinos
+D. Leucocitos
+E. Trombocitos
+Rpta: C
+
+66. De las enfermedades renales intrínsecas. ¿Cuál es la causa más frecuente de insuficiencia renal aguda?
+A. Necrosis tubular aguda
+B. Nefritis intersticial
+C. Pielonefritis
+D. Glomerulonefritis.
+E. Vasculitis
+Rpta: A
+
+67. El Síndrome de lisis tumoral, NO se caracteriza por:
+A. Hiperkalemia
+B. Hiperuricemia
+C. Hipercloremia
+D. Hiperfosfatemia
+E. Hipocalcemia
+Rpta: C
+
+
+# año: 2016
+
+68. Niño de 5 años presenta: poliuria, avidez por el agua, estreñimiento. Examen: mal estado nutricional, deshidratado, fuerza muscular disminuida. Laboratorio: Hipocloremia, hipokalemia e hipocalcemia. Glucosa en orina: (-). Proteinuria (-). ¿Cuál es el segmento del túbulo renal afectado?
+A. Asa ascendente de Henle
+B. Túbulo contorneado proximal
+C. Túbulo contorneado distal
+D. Túbulo colector medular
+E. Túbulo colector cortical
+Rpta: A
+
+69. Niño de 7 años, presenta hace 2 días edema de miembros inferiores. Hoy amanece con edema bipalpebral, orina de color rojiza. Como antecedente hace 2 semanas fue diagnosticado de faringitis aguda. ¿Cuál es el diagnóstico más probable?
+A. Glomerulonefritis membranosa
+B. Síndrome Nefrótico
+C. Nefropatía por Ig A
+D. Glomerulonefritis post-infecciosa
+E. Síndrome Urémico hemolítico
+Rpta: D
+
+70. ¿Cuál de los siguientes hallazgos es compatible con síndrome nefrótico?
+A. Orinas espumosas, hipertensión arterial y cilindros granulosos en orina
+B. Hipertensión arterial, hematuria y cilindros hemáticos en orina
+C. Edema bipalpebral, hipoalbuminemia y cilindros hialinos en orina
+D. Edema, hipoalbuminemia y proteinuria mayor de 3 gramos en orina de 24 horas
+E. Dislipidemia, proteinuria de 1.5 gramos en orina de 12 horas y albuminemia
+Rpta: D
+
+71. Paciente con diagnóstico de Pielonefritis Aguda. ¿Cuáles son los hallazgos en el examen de orina?
+A. Leucocituria y hematuria
+B. Lipiduria y bacteriuria
+C. Proteinuria y hematuria
+D. Cilindros granulosos y hematuria
+E. Cilindros leucocitarios y hemáticos
+Rpta: A
+
+
+# año: 2017
+
+72. Ante un paciente que presenta convulsiones y coma con pérdidas extrarrenales de sodio. ¿Cuál es el valor de sodio que esperaría encontrar?
+A. 125 mEq/l.
+B. 128 mEq/l.
+C. 114 mEq/l.
+D. 130 mEq/l.
+E. 135 mEq/l.
+Rpta: C
+
+73. En el niño deshidratado. ¿Cuál es el trastorno electrolítico que produce más frecuentemente daño neurológico grave?
+A. Hipocalcemia
+B. Hiponatremia
+C. Hiperpotasemia
+D. Hipopotasemia
+E. Hipernatremia
+Rpta: E
+
+74. ¿Cuál es la consecuencia de corregir rápidamente la hiponatremia?
+A. Accidente cerebrovascular
+B. Edema cerebral
+C. Mielinosis central pontina
+D. Meningismo
+E. Herniación cerebral
+Rpta: C
+
+75. ¿Cuál de los siguientes, es un criterio que define el síndrome nefrótico?
+A. Proteinuria mayor de 3.5 g / 24 horas
+B. Disminución de las globulinas séricas
+C. Presencia de cilindros hemáticos en orina.
+D. Disminución de los triglicéridos
+E. Disminución de eritropoyetina
+Rpta: A
+
+
+# año: 2018
+
+76. Varón de 60 años, acude a consulta por presentar dolor óseo, debilidad muscular y fatiga. Bioquímica sanguínea: hipofosfatemia, normocalcemia, acidosis metabólica hiperclorémica, hipouricemia e hipokalemia. Dipstick urinario: glucosa (+), proteinuria (+). ¿En qué zona de la nefrona se encuentra el defecto?
+A. Túbulo colector
+B. Túbulo contorneado proximal
+C. Túbulo distal
+D. Asa descendente de Henle
+E. Asa ascendente de Henle
+Rpta: B
+
+77. ¿Cuál es la causa de la hiponatremia hipovolémica con sodio urinario mayor de 20 mEq/L?
+A. Deficiencia de glucocorticoides
+B. Insuficiencia renal crónica
+C. Insuficiencia renal aguda
+D. Diuresis osmótica
+E. Pancreatitis aguda
+Rpta: A
+
+78. ¿Qué disturbio hidroelectrolítico en un lactante deshidratado explica la distensión abdominal, con ausencia de ruidos hidroaéreos?
+A. Hiponatremia
+B. Hipercalcemia
+C. Hipocalcemia
+D. Hipokalemia
+E. Hiperkalemia
+Rpta: D
+
+79. Mujer de 27 años acude a la emergencia por presentar súbitamente paresia en miembros inferiores que llegan a dificultar la marcha. Antecedente: ha presentado episodios similares desde hace 3 meses que remiten luego de tratamiento. ¿Qué electrolito está asociado a esta condición?
+A. Potasio
+B. Magnesio
+C. Sodio
+D. Fósforo
+E. Cloro
+Rpta: A
+
+80. Lactante con diagnóstico de páncreas anular y vomitador. ¿Qué disturbio ácido-básico se produce?
+A. Acidosis metabólica
+B. Alcalosis respiratoria
+C. Alcalosis mixta
+D. Acidosis respiratoria
+E. Alcalosis metabólica
+Rpta: E
+
+81. ¿Cuál es el parámetro urinario en el diagnóstico de insuficiencia pre renal?
+A. Osmolaridad urinaria < 250 mOsm/Kg de agua
+B. Cociente BUN orina/plasma < 3
+C. NA + en orina reciente < 10 mEq/l
+D. Índice de falla renal > 1
+E. Densidad urinaria < 1012
+Rpta: C
+
+82. Mujer de 28 años, desde hace 3 meses presenta malestar general, astenia, hiporexia, vómitos, edema progresivo. Examen: PA: 180/110 mmHg, FC: 100X', FR: 16X', pálida en anasarca, derrame pleural derecho. Laboratorio: Hb: 8 g/dl, plaquetas: 40,000/µl, Cr: 6mg/dl, urea: 130 mg/dl, orina: sedimento telescopado proteinuria: 3.8 g/24 horas. ¿Cuál es el diagnóstico más probable?
+A. Nefropatía no filiada
+B. Nefropatía hipertensiva
+C. Nefropatía lúpica
+D. Amiloidosis
+E. Nefropatía diabética
+Rpta: C
+
+83. Mujer de 50 años hipertensa, hipotiroidea con enfermedad renal crónica estadio III y con antecedente de infecciones urinarias a repetición, desarrolla neuropatía periférica. ¿Cuál es el fármaco más asociado a este efecto adverso?
+A. Enalapril
+B. Furosemida
+C. Nitrofurantoina
+D. Levotiroxina
+E. Tiamazol
+Rpta: C
+
+
+# año: 2019
+
+84. ¿En dónde se ubican las células intercaladas o intercalares renales?
+A. Túbulo distal
+B. Asa de Henle
+C. Túbulo proximal
+D. Túbulo colector
+E. Túbulo conector
+Rpta: D
+
+85. ¿Cuál de las siguientes alternativas es causa de hipopotasemia asociada a hipertensión arterial?
+A. Aldosteronismo primario
+B. Tratamiento con Anfotericina B
+C. Acidosis tubular renal
+D. Uso de glucocorticoides
+E. Uso de insulina
+Rpta: A
+
+86. En la insuficiencia renal aguda. ¿Cuál es el trastorno electrolítico que se encuentra?
+A. Hiponatremia
+B. Hipomagnesemia
+C. Hipopotasemia
+D. hipocalcemia
+E. Hipofosfatemia
+Rpta: A
+
+87. El diagnóstico de enfermedad renal crónica se establece en base a…
+A. Hipertensión arterial refractaria
+B. Alteración ecográfica que solo incluye disminución de tamaño renal
+C. Tasa de filtración glomerular menor de 30 ml/min/1.73m²
+D. La presencia de albumina masiva
+E. Disminución persistente de la tasa de filtración glomerular más de 3 meses
+Rpta: E
+
+88. Varón de 45 años, asintomático, acude para evaluación de función renal. Antecedentes: HTA hace 2 meses sin tratamiento, DM 2 hace 5 años. Examen: PA: 160/100mmHg, resto no contributario. Laboratorio: depuración de creatinina: 100ml/min. Proteinuria de 24hs: 500 mg en dos oportunidades. ¿Cuál es el fármaco de elección?
+A. Furosemida
+B. Amlodipino
+C. Enalapril
+D. Hidroclorotiazida
+E. Metildopa
+Rpta: C
+
+89. Mujer de 50 años, obesa, diabética hace 10 años, hace 3 días presenta malestar general, astenia, hiporexia, fiebre precedida de escalofríos y desde ayer náuseas, vómitos en 8 oportunidades, dolor tipo cólico intenso. Examen de orina: leucocitos más de 100/c, hematíes incontables y nitritos (+). ¿Cuál es la complicación más probable?
+A. Cistitis hemorrágica
+B. Necrosis papilar
+C. Tromboembolismo venoso renal
+D. Cistitis aguda
+E. Litiasis renal
+Rpta: B
+
+
+# año: 2020
+
+90. ¿En qué circunstancia se incrementa la filtración del fluido de los capilares hacia el intersticio?
+A. Aumento de la presión hidrostática del espacio intersticial
+B. Aumento de la presión hidrostática del capilar
+C. Disminución de la presión oncótica del espacio intersticial
+D. Disminución del coeficiente de filtración
+E. Aumento de la presión oncótica del capilar
+Rpta: B
+
+91. Paciente con diagnóstico de mieloma múltiple, que presenta acidosis metabólica hiperclorémica, glucosuria renal, aminoaciduria, uricosúrica e hipofosfatemia. ¿Qué segmento de la nefrona está siendo dañado por las cadenas ligeras del mieloma?
+A. Túbulo contorneado distal
+B. Rama gruesa ascendente de Henle
+C. Túbulo contorneado proximal
+D. Conductos colectores
+E. Capilares glomerulares
+Rpta: C
+
+92. Mujer de 82 años, que ingresa a UCI después de una colectomía parcial con colostomía, la cual se realizó por obstrucción aguda de colon; al día siguiente de la operación, la enfermera registra 100 ml de diuresis en las últimas 6h. ¿Cuál de los siguientes criterios sugiere insuficiencia renal prerrenal?
+A. Presión venosa central >15 cm de H20
+B. Concentración de sodio en orina de 50 mEq/l
+C. Razón de creatinina en orina/plasma de 15
+D. Fracción excretada de sodio <1%
+E. Osmolalidad urinaria de 300 mmol/kg
+Rpta: D
+
+93. Varón de 72 años, es recibido por usted en la emergencia con un puntaje de Glasgow 6 y presenta respiración de Kussmaul. ¿Cuál es el diagnóstico más probable?
+A. Estado hiperosmolar
+B. Accidente cerebrovascular
+C. Traumatismo encefalocraneano
+D. Hiponatremia
+E. Insuficiencia Renal
+Rpta: E
+
+94. Mujer de 42 años con antecedentes de ACV hemorrágico a los 21 años de edad, consulta por dolor lumbar; ha tenido pielonefritis aguda hace 6 meses y ha eliminado espontáneamente cálculos urinarios en dos oportunidades; una de sus hermanas mayores está siendo dializada por ERC terminal. Examen: PA: 150/90 mmHg, se palpan ambos riñones. ¿Qué prueba debe indicarse para confirmar el diagnóstico?
+A. Dosaje de albúmina en orina
+B. Eco Doppler de arterias renales
+C. Ecografía renal
+D. Dosaje de metanefrinas en orina
+E. Depuración de creatinina
+Rpta: C
+
+95. Varón de 60 años, 72 kg de peso, con diagnóstico de diabetes mellitus e HTA hace 20 años, tiene una creatina plasmática de 2.0 mg/dl. De acuerdo a la depuración de creatinina estimada. ¿Cuál es el estadío de su enfermedad renal crónica?
+A. IIIb
+B. V
+C. IIIa
+D. IV
+E. II
+Rpta: A
+

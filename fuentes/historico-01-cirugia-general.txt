@@ -1,0 +1,2673 @@
+// Banco histórico Cirugia General — solo preguntas con etiqueta
+// de examen oficial RM; origen: compilados QxMedic 2022 (Drive del usuario).
+// Clave extraída de la burbuja marcada del PDF (tools de esta rama).
+
+@ Cirugía / Cirugía General
+
+# año: 2000
+
+1. El germen patógeno más frecuentemente encontrado en la gangrena apendicular es:
+A. Aerobacter cloacae
+B. E. Coli
+C. Clostridium perfringes
+D. Streptococcus faecalis
+E. Bacteroides fragilis
+Rpta: E
+
+2. La causa más común de ictericia que acompaña a la colecistitis aguda es…
+A. Compresión extra luminal inflamatoria del colédoco
+B. Coexistencia de colangitis aguda
+C. odditis escleroretráctil
+D. Hepatitis inflamatoria reactiva
+E. Presencia de cálculos en el colédoco
+Rpta: A
+
+3. La diferencia fundamental entre una hernia y una eventración abdominal es…
+A. El contenido
+B. El saco peritoneal
+C. El tiempo de permanencia de contenido en el saco
+D. La sintomatología
+E. El orificio de salida
+Rpta: E
+
+4. En un paciente portador de síndrome pilórico. ¿Cuál es la alteración ácido-base más probable de hallar…
+A. Acidosis metabólica hipokalémica e hipoclorémica
+B. Acidosis metabólica hiperkalémica e hipoclorémica
+C. Acidosis metabólica hiperkalémica
+D. Acidosis metabólica hiperkalémica e hiperclorémica
+E. Alcalosis metabólica hipokalémica e hipoclorémica
+Rpta: E
+
+5. Según el uso de la guía de procedimientos (ATLS). ¿Cuál es la prioridad que se debe tener en cuenta en un paciente politraumatizado?
+A. Vía aérea
+B. Inmovilización
+C. Reanimación
+D. Hidratación
+E. Hemostasia https://www.proprofs.com/quiz-school/user.php?login=christiam 39/53
+Rpta: A
+
+
+# año: 2001
+
+6. El mecanismo patogénico inicial de la apendicitis aguda es…
+A. Necrosis
+B. Isquemia
+C. Congestión
+D. Infección bacteriana
+E. Obstrucción del lumen
+Rpta: E
+
+7. La hernia de Littré se caracteriza por la presencia de un saco herniario con:
+A. Apéndice cecal
+B. Colon sigmoides
+C. Ovario
+D. Protrusión por el conducto crural
+E. Divertículo de Meckel
+Rpta: E
+
+8. El lugar de la obstrucción intestinal más frecuente en el íleo biliar se produce en…
+A. El duodeno fistulizado
+B. El ángulo duodeno yeyunal
+C. El hemicolon derecho
+D. La unión yeyunoileal
+E. La válvula íleocecal https://www.proprofs.com/quiz-school/user.php?login=christiam 15/53
+Rpta: E
+
+9. Varón de 23 años operado hace un año de peritonitis por apendicitis aguda, presenta dolor cólico en mesogastrio, distensión abdominal progresiva, ausencia de flatos y heces, vómitos biliosos y alimentarios 06 horas después del cuadro. Al examen, ruidos hidroaéreos aumentados en intensidad y frecuencia, la impresión diagnóstica más probable es...
+A. Vólvulo de sigmoides
+B. Obstrucción intestinal alta
+C. Obstrucción intestinal baja
+D. Obstrucción pilórica
+E. Obstrucción intestinal media
+Rpta: E
+
+10. En una obstrucción intestinal. ¿Cuáles serán las primeras medidas a tomar?
+A. Enema evacuante. Radiografía simple de abdomen
+B. Sonda nasogástrica. Radiografía de tránsito intestinal
+C. Sonda rectal. Radiografía simple de abdomen
+D. Sonda nasogástrica. Radiografía de estómago y duodeno
+E. Sonda nasogástrica, radiografía simple de abdomen
+Rpta: E
+
+11. Con respecto al riesgo de infección en traumatizados. ¿Cuál es la opción correcta?
+A. Los traumatismos producen deficiencia inmunitaria
+B. Los coágulos que cierran las heridas defienden de la infección.
+C. Los traumatismos aumentan el estado inmunitario.
+D. La virulencia de los gérmenes es igual con o sin traumatismo
+E. Los catéteres y drenes defienden la entrada de gérmenes
+Rpta: A
+
+12. En el traumatismo abdominal cerrado ¿Cuál es el signo más importante para determinar una exploración quirúrgica inmediata?
+A. Rigidez abdominal
+B. Ruidos hidroaéreos disminuidos
+C. Ruidos hidroaéreos aumentados
+D. Timpanismo
+E. Equimosis de la pared abdominal
+Rpta: A
+
+13. ¿Cuál de las siguientes características no corresponde al adenoma velloso del recto?
+A. Hipocloremia
+B. Pérdida de peso
+C. Debilidad muscular
+D. Heces líquidas mucosas y sanguinolentas
+E. Hiperpotasemia
+Rpta: E
+
+
+# año: 2002
+
+14. La mayoría de las pacientes con diverticulosis colónica son asintomáticas, pero en aquellos que presentan síntomas el más frecuente es…
+A. Flatulencia
+B. Constipación
+C. Dolor
+D. Diarrea
+E. Sangrado rectal
+Rpta: E
+
+15. En relación a la colecistitis aguda todo lo mencionado es cierto, excepto…
+A. En 95% está relacionado con litiasis biliar
+B. La ecografía es el estudio diagnóstico más usado
+C. Se puede presentar ictericia sin Coledocolitiasis
+D. La forma gangrenosa es más frecuente en diabéticos
+E. La colecistectomía de urgencia es el tratamiento de elección.
+Rpta: E
+
+16. La causa más frecuente de ictericia obstructiva extrahepática en el adulto es…
+A. Litiasis residual
+B. Cáncer de la vía biliar principal
+C. Parásitos
+D. Tumores periampulares
+E. Litiasis primaria de la vía biliar principal
+Rpta: A
+
+17. En un paciente con diagnóstico de colangitis aguda por cálculo coledociano, la mejor opción de tratamiento es…
+A. Colecistectomía más coledocotomía
+B. Coledocotomía convencional
+C. Drenaje biliar transhepático
+D. Tratamiento médico
+E. Esfinterotomía endoscópica
+Rpta: E
+
+18. ¿En cuál de las siguientes hernias el dolor es el síntoma más característico?
+A. Umbilical
+B. De Spiegel
+C. Inguino escrotal
+D. Inguinal directa
+E. Epigástrica
+Rpta: E
+
+19. Indicar la primera posibilidad diagnóstico en un paciente con sangrado rutilante y dolor anal relacionado con la defecación…
+A. Pólipo anorrectal
+B. Hemorroides externas
+C. Hemorroides internas
+D. Fístula anal
+E. Fisura anal
+Rpta: E
+
+20. La fístula anorrectal más frecuente es…
+A. Transesfinterianas
+B. Supraesfinteriana
+C. Extraexfinteriana alta
+D. Extraexfinteriana baja
+E. Interesfinteriana
+Rpta: E
+
+21. ¿Cuál de los siguientes tumores gástricos benignos se presenta más frecuentemente?
+A. Osteoma y osteocondroma
+B. Neoplasias mesenquimatosas
+C. Páncreas aberrante
+D. Hamartoma
+E. Pólipos epiteliales
+Rpta: E
+
+22. El tratamiento paliativo más adecuado en cáncer de cabeza de páncreas es…
+A. Quimioterapia
+B. Operación de Whipple
+C. Derivación Biliodigestiva sola
+D. Radioterapia
+E. Derivación biliodigestiva más gastro yeyuno anastomosis
+Rpta: E
+
+
+# año: 2003
+
+23. El esquema representa la división funcional del hígado y los segmentos según la nomenclatura de COINAUD. Señale a que segmento corresponde el área sombreada:
+A. II
+B. VII
+C. V
+D. VI
+E. IV
+Rpta: E
+
+24. ¿Cuál de las siguientes fases no pertenece a la secuencia evolutiva de apendicitis aguda?
+A. Perforada
+B. Necrótica
+C. Flemonosa
+D. Congestiva
+E. Hemorrágica
+Rpta: E
+
+25. La localización más frecuente de la enfermedad diverticular de colon es…
+A. Colon ascendente
+B. Transverso
+C. Ciego
+D. Hemicolon derecho
+E. Sigmoides
+Rpta: E
+
+26. Referente a las hernias inguinales, señale lo correcto…
+A. La persistencia de conducto peritoneo vaginal es causa de las directas
+B. Las indirectas protruyen por dentro de los vasos epigástricos
+C. Las directas protruyen por fuera del triángulo de Hesselbach
+D. Son más frecuentes en mujeres
+E. Las indirectas protruyen por fuera de los vasos epigástricos https://www.proprofs.com/quiz-school/user.php?login=christiam 2/53
+Rpta: E
+
+27. Referente a la hernia de Spiegel…
+A. Es una hernia mixta en pantalón
+B. Es una hernia directa que atraviesa el anillo inguinal
+C. Es una hernia deslizada cuyo contenido es colon
+D. Su presentación por lo general es supraumbilical
+E. Se produce en el borde lateral de la vaina de los rectos.
+Rpta: E
+
+28. El cuadro denominado íleo biliar produce…
+A. Peritonitis biliar
+B. Colangitis ascendente
+C. Fístula biliar
+D. Ictericia obstructiva
+E. Obstrucción intestinal
+Rpta: E
+
+29. El tratamiento de elección de la fisura anal crónica es…
+A. Esfinterotomía lateral externa
+B. Fisurectomía
+C. Fisurotomía
+D. Esfinterotomía bilateral
+E. Esfinterotomía lateral interna
+Rpta: E
+
+30. La escuela japonesa, ha dividido la diseminación ganglionar del cáncer gástrico en 4 niveles. En el 2º nivel se encuentran comprendidos los grupos ganglionares…
+A. 12-13-14
+B. 6-7-8-9-10-11
+C. 8-9-10-11-12
+D. 5-6-7-8-9
+E. 7-8-9-10-11 https://www.proprofs.com/quiz-school/build/?id=3395548&qid=70864849 3/29
+Rpta: E
+
+31. La forma más adecuada de efectuar el seguimiento postoperatorio, para detectar la recurrencia del cáncer de colon, es…
+A. Tomografía axial computarizada
+B. Colonoscopia
+C. Estudio de función hepática
+D. Ecografía abdominal
+E. Antígeno carcinoembrionario https://www.proprofs.com/quiz-school/build/?id=3395548&qid=70864849 12/29
+Rpta: E
+
+32. El agente implicado en la patogenia del cáncer anal en varones homosexuales es…
+A. Neisseria gonorrhoeae
+B. Clamidia trachomatis
+C. Virus herpes simple
+D. Citomegalovirus
+E. Virus del papiloma humano
+Rpta: E
+
+33. El tratamiento actual de carcinoma epidermoide del conducto anal es…
+A. Amputación abdominoperineal
+B. Radioterapia
+C. Quimioterapia
+D. Resección local
+E. Radio-quimioterapia
+Rpta: E
+
+34. La localización más frecuente del tumor carcinoide es en el:
+A. Recto
+B. Apéndice
+C. Duodeno
+D. Yeyuno
+E. Íleon
+Rpta: E
+
+35. ¿Qué tipo de colección contiene un seroma?
+A. Serosa
+B. Intestinal
+C. Purulenta
+D. Hemática
+E. Linfática https://www.proprofs.com/quiz-school/build/?id=3395548&qid=70864849 21/29
+Rpta: E
+
+
+# año: 2004
+
+36. En la colangitis supurativa aguda, la diferencia entre la descripción realizada por Charcot y la realizada por Reynolds es…
+A. Ictericia y dolor
+B. Fiebre y escalofríos
+C. Fiebre y depresión del SNC
+D. Ictericia y shock
+E. Shock y depresión del SNC
+Rpta: E
+
+37. En nuestro medio, la obstrucción del intestino grueso tiene como primera causa etológica…
+A. Neoplasia del color izquierdo
+B. Diverticulitis
+C. Vólvulo del transverso
+D. Tuberculosis intestinal
+E. Vólvulo del sigmoides
+Rpta: E
+
+38. El síndrome de Peutz-Jeghers, se caracteriza por…
+A. Adenomas vellosos
+B. Adenomas tubulares
+C. Pólipos Hiperplásicos
+D. Pólipos malignos
+E. Pólipos Hamartomatoso
+Rpta: E
+
+39. El tumor maligno más frecuente del intestino delgado es…
+A. Linfoma
+B. Leiomiosarcoma
+C. Melanoma
+D. Sarcoma
+E. Adenocarcinoma
+Rpta: E
+
+40. Paciente de 68 años ingresa a emergencia con cuadro de hemorragia digestiva baja masiva, además de sospechar enfermedad diverticular, por frecuencia debe considerarse…
+A. Fístula aorto-duodenal
+B. Amebona complicado
+C. Cáncer de colon
+D. Vólvulo de sigmoides
+E. Malformación arterio venosa
+Rpta: E
+
+41. El tumor maligno más frecuente en el hígado es…
+A. Colangiocarcinoma
+B. Hepatoblastoma
+C. Cistoadenocarcinoma
+D. Hepatocarcinoma
+E. Metastásico
+Rpta: E
+
+42. El tumor de Klatskin se localiza…
+A. En la ampolla de váter
+B. Debajo del conducto cístico
+C. En la vía distal
+D. En el colédoco
+E. En la confluencia de los conductos hepáticos
+Rpta: E
+
+43. El síndrome de asa aferente se presenta como complicaciones de la…
+A. Gastrectomía tipo Billroth I
+B. Gastrectomía total
+C. Vagotomía troncular con piloroplastía
+D. Vagotomía troncular con antrectomía tipo Billroth I
+E. Gastrectomía tipo Billroth II
+Rpta: E
+
+
+# año: 2005
+
+44. En apendicitis aguda perforada, los gérmenes más frecuentemente aislados en el cultivo bacteriológico de líquido peritoneal son…
+A. Pseudomonas y Bacteroides fragilis
+B. Peptostreptococcus y Bacteroides esplanchnicus
+C. Lactobacillus y Escherichia coli
+D. Pseudomonas y Escherichia coli
+E. Bacteroides fragilis y Escherichia coli
+Rpta: E
+
+45. El dolor periumbilical o epigástrico en el inicio una apendicitis aguda se debe a:
+A. Deshidratación moderada
+B. Irritación del peritoneo parietal
+C. Íleo secundario
+D. Estímulo del nervio vago
+E. Estímulo del sistema simpático
+Rpta: E
+
+46. Paciente de 35 años de edad se encuentra en el tercer día de posoperatorio de colecistectomía sin colangiografía intraoperatoria, cursa con ictericia progresiva. El estudio ecográfico muestra dilatación de la vía biliar principal con cálculo de 1.2 cm de diámetro. El procedimiento más recomendable es:
+A. Exploración quirúrgica del colédoco y extracción del cálculo
+B. Drenaje percutáneo
+C. Solo drenaje con sonda de Kher
+D. Derivación biliodigestiva
+E. CPRE
+Rpta: E
+
+47. ¿Cuál es la vía de infección más común en los abscesos hepáticos?
+A. A través de la vena porta
+B. Por extensión directa
+C. Mediante la arteria hepática
+D. La linfática
+E. Por los conductos biliares
+Rpta: E
+
+48. La hernioplastía de tipo Liechtenstein se caracteriza por el uso de…
+A. Incisiones relajantes
+B. Tapón de polipropileno en anillo inguinal
+C. Doble sutura a Surget en la fascia transversalis
+D. Técnica laparoscópica
+E. Malla de polipropileno
+Rpta: E
+
+49. Las adherencias post operatorias son complicaciones que se observan con mayor frecuencia luego de…
+A. Yeyunostomías
+B. Colecistectomías
+C. Gastrectomías
+D. Colostomías
+E. Operaciones pélvicas
+Rpta: E
+
+50. Paciente adulto de 45 años de edad, quien se está realizando una intervención quirúrgica por fístula anorrectal que intraoperativamente se clasifica como MEDIA. El trayecto fistuloso posiblemente…
+A. Va por la cara interna del esfínter interno
+B. Incluye el anillo anorrectal
+C. Va por la cara externa del esfínter externo
+D. Incluye los esfínteres
+E. No incluye el anillo anorrectal
+Rpta: E
+
+51. En el cáncer gástrico, la extensión regional de la lesión guarda relación con…
+A. La edad del paciente
+B. El tamaño del tumor
+C. La variedad histológica
+D. Su tiempo de evolución
+E. Su penetración en capa muscular y serosa
+Rpta: E
+
+52. En un paciente con cáncer gástrico. ¿Cuál de los siguientes estadios es de peor pronóstico?
+A. T2 N2 M0
+B. T2 N1 MO
+C. T3 N1 MO
+D. T3 N2 MO
+E. T1 N1 M1
+Rpta: E
+
+53. Histológicamente, los pólipos adenomatosos colorrectales pueden ser…
+A. Tubulares, túbulo-vellosos y juveniles
+B. Túbulo-vellosos, juveniles y vellosos
+C. Hiperplásicos, tubulares y túbulo-vellosos
+D. Hiperplásicos, túbulo-vellosos y juveniles
+E. Tubulares, túbulo-vellosos y vellosos https://www.proprofs.com/quiz-school/build/?id=3395548&qid=70864849 9/29
+Rpta: E
+
+54. Para confirmar el diagnóstico de tumor carcinoide se debe solicitar dosaje en orina de:
+A. Anticuerpo monoclonal Ca 19-9
+B. Antígeno carcinoembrionario
+C. Alfa-fetoproteína
+D. Ácido vanililmandélico
+E. 5-hidroxindolacético
+Rpta: E
+
+55. Paciente en el sexto día postoperatorio por peritonitis debida a perforación traumática de colon. La herida operatoria presenta vesícula hemorrágica en la superficie de la piel. Al explorar la herida se encuentra aponeurosis edematosa de color gris pizarra y tejido celular subcutáneo esfacelado. El probable diagnóstico es:
+A. Gangrena gaseosa
+B. Absceso de herida por gramnegativos
+C. Celulitis por estreptococo
+D. Flemón
+E. Fasceítis necrotizante
+Rpta: E
+
+
+# año: 2006
+
+56. Varón de 10 años de edad, que inicia su enfermedad hace 12 horas aproximadamente, caracterizada por dolor abdominal intenso y progresivo, náuseas y anorexia. Al examen clínico: Tº 38ºC, funciones vitales dentro de límites normales abdomen ligeramente distendido con disminución de RHA, hay mayor resistencia en hemiabdomen derecho, dolor localizado en FID, con signo de Mc Burney (+) y Blumberg (-). El diagnóstico probable es:
+A. Gastroenterocolitis
+B. Diverticulitis
+C. Apendicitis aguda
+D. Obstrucción intestinal
+E. Pancreatitis aguda
+Rpta: C
+
+57. Mujer de 50 años, presenta dolor abdominal intenso en epigastrio de más de 24 horas de duración. Al examen se encuentra hipersensibilidad y dolor por debajo del reborde costal derecho, leucocitosis 12.000 x mm3, aumento discreto de bilirrubinas, fosfatasa alcalina, transaminasas y amilasa sérica. ¿Cuál es el diagnóstico más probable?
+A. Apendicitis aguda
+B. Amebiasis hepática
+C. Colecistitis aguda
+D. Gastroenterocolitis aguda
+E. Pancreatitis aguda
+Rpta: C
+
+58. Varón de 65 años, Colecistectomizado hace 5 años, con sospecha de cálculo en el colédoco. Presenta ictericia obstructiva, cólico biliar, náuseas y vómitos. Examen clínico: afebril, FC 90 x', FR 20 x', lúcido, orientado, resto del examen normal. El paciente debe ser sometido preferentemente a.…
+A. Exploración abierta de colédoco con drenaje de Kehr
+B. Colangio transparietal hepática con drenaje
+C. transparietal retrógrada endoscópica con esfinterotomía
+D. Exploración laparoscópica de colédoco
+E. Gammagrafía de vías biliares
+Rpta: C
+
+59. El procedimiento de apertura y drenaje de la vesícula biliar se denomina…
+A. Colecistectomía
+B. Colangiografía
+C. Colecistostomía
+D. Colecistectomía parcial
+E. Colecistendesis
+Rpta: C
+
+60. Paciente con dolor abdominal agudo y sospecha de neumoperitoneo. De los siguientes exámenes. ¿Cuál es de elección para confirmar el diagnóstico?
+A. Radiografía de abdomen contrastada
+B. Ecografía abdominal
+C. Radiografía de tórax con paciente de pie.
+D. Radiografía de abdomen simple en decúbito
+E. Tomografía abdominal
+Rpta: C
+
+61. Paciente de 50 años, acude a Emergencia por dolor abdominal tipo cólico, de aparición brusca, que en la última hora se acompaña de náuseas y vómitos. Examen físico: cicatriz de laparotomía media infraumbilical (realizada hace 10 años por apendicitis perforada), distensión abdominal, signo de Blumberg negativo y a la auscultación presencia de ruidos metálicos. ¿Qué examen auxiliar debe realizar en primer lugar?
+A. Radiografía simple de abdomen en bipedestación
+B. Ecografía abdominal
+C. Radiografía intestinal con enema opaco
+D. TAC abdominal
+E. Tránsito intestinal con bario
+Rpta: A
+
+62. Mujer de 33 años, que presenta saciedad temprana, náuseas, vómitos y dolor epigástrico, no pérdida de peso, astenia ni anemia. Al examen masa palpable en epigastrio. La sospecha diagnóstica probable es…
+A. Linfoma gástrico
+B. Adenocarcinoma gástrico avanzado
+C. Bezoar gástrico
+D. Lipoma gástrico
+E. Síndrome de Peutz-Jeghers https://www.proprofs.com/quiz-school/user.php?login=christiam 25/53
+Rpta: C
+
+63. En un paciente joven eufórico, con paquetes hemorroidales prolapsados de tipo IV y otros de tipo III. ¿Cuál es el tratamiento de elección?
+A. Hemorroidectomía de todos los paquetes (técnica de Parks)
+B. Hemorroidectomía de todos los paquetes (técnica de Milligans - Morgan).
+C. Hemorroidectomía máximo 3 paquetes
+D. Ligadura con banda de todos los paquetes (técnica de Barrón).
+E. Solamente manejo médico.
+Rpta: C
+
+64. La secuencia ABC en la evaluación inicial del paciente politraumatizado es: atención de las vías aéreas y control de la columna cervical, ventilación, circulación y control de la hemorragia, definición del daño neurológico y
+A. Referencia
+B. Inmovilización de fracturas
+C. Examen físico inicial
+D. Sutura de heridas
+E. Triaje https://www.proprofs.com/quiz-school/user.php?login=christiam 37/53
+Rpta: C
+
+65. Politraumatizado que ingresa a emergencia en shock, estado inconsciente sin lesiones sangrantes. ¿Cuál debería ser la prioridad en el manejo?
+A. Control de la vía aérea
+B. Colocación de vía central
+C. Radiografía simple de abdomen
+D. Resonancia magnética
+E. Ecografía FAST
+Rpta: A
+
+66. Los criterios para decidir la observación de un paciente con trauma abdominal son…
+A. Hemodinámicamente estable con lesión digestiva
+B. Lesión digestiva sin signos peritoneales
+C. Ausencia de signos peritoneales con transfusiones múltiples
+D. Lesión digestiva con transfusiones múltiples
+E. Hemodinámicamente estable sin signos peritoneales https://www.proprofs.com/quiz-school/user.php?login=christiam 46/53
+Rpta: E
+
+67. Paciente con reflujo gastroesofágico, pirosis y discreto dolor retroesternal. En relación con frecuencia, ¿Qué tipo de hernia hiatal espera encontrar?
+A. Tipo I por deslizamiento
+B. Tipo I asociada a úlcera péptica
+C. Tipo II asociada a esofagitis
+D. Tipo II por arrollamiento o paraesofágica
+E. Tipo III combinación de las anteriores
+Rpta: A
+
+68. De las siguientes características, ¿Cuál no corresponde al síndrome de Peutz-Jeghers? 1. Hamartomas intestinales. 2. Tumores primarios del SNC. 3. Pigmentación en áreas mucocutáneas. 4. Pólipos hiperplásicos en el colon. 5. Riesgo de cáncer de mama.
+A. 2;3;4
+B. 1;3;4
+C. 1;3;5
+D. 2;4;5
+E. 3;4;5
+Rpta: C
+
+69. De los siguientes trastornos, ¿Cuáles son los que tienen alto riesgo de desarrollar cáncer colorrectal? 1. Colitis ulcerativa por más de 10 años. 2. Enfermedad diverticular aguda de colon. 3. Malformación arteriovenosa del colon. 4. Poliposis adenomatosa familiar. 5. Síndrome de cáncer de colon no polipósico hereditario.
+A. 1;2;4
+B. 1;2;5
+C. 1;4;5
+D. 2;3;5
+E. 2;4;5
+Rpta: C
+
+70. Actualmente, el tratamiento de elección del carcinoma epidermoide del canal anal es…
+A. Radioterapia sola
+B. Ablación local
+C. Radioterapia y quimioterapia combinadas
+D. Resección abdomino-perineal
+E. Resección anterior baja https://www.proprofs.com/quiz-school/build/?id=3395548&qid=70864849 14/29
+Rpta: C
+
+71. La localización más frecuente de los tumores carcinoides en el tubo digestivo es…
+A. Estómago
+B. Colon
+C. Apéndice cecal
+D. Recto
+E. Yeyuno íleon https://www.proprofs.com/quiz-school/build/?id=3395548&qid=70864849 15/29
+Rpta: E
+
+72. Entre los tumores malignos localizado en el hígado. ¿Cuál es el mayor de frecuencia?
+A. Cistoadenocarcinoma hepático
+B. Carcinoma hepatocelular
+C. Cáncer metastásico
+D. Colangiocarcinoma
+E. Hepatoblastoma https://www.proprofs.com/quiz-school/build/?id=3395548&qid=70864849 17/29
+Rpta: C
+
+73. Entre los tumores periampulares. ¿Cuál tiene mejor pronóstico por su localización?
+A. Colédoco distal
+B. Cabeza de páncreas
+C. Ampolla de Vater
+D. Duodeno
+E. Esfínter de Oddi
+Rpta: C
+
+74. El principal factor de riesgo para la aparición de infecciones intrahospitalarias es…
+A. La ausencia de un comité de infecciones intrahospitalarias en el establecimiento.
+B. El uso irracional de antibióticos durante la estancia del paciente.
+C. El grado de cumplimiento del lavado de manos por el personal asistencial.
+D. La inadecuada infraestructura de los establecimientos hospitalarios.
+E. La reutilización de dispositivos descartables esterilizados.
+Rpta: C
+
+
+# año: 2007
+
+75. El divertículo duodenal se encuentra más frecuentemente en el borde mesentérico de las porciones:
+A. Primera y tercera
+B. Primera y segunda
+C. Segunda y tercera
+D. Segunda y cuarta
+E. Tercera y cuarta
+Rpta: C
+
+76. La fístula biliodigestiva más frecuente es:
+A. Colecisto - colónica
+B. Bilio - biliar
+C. Colecisto - duodenal
+D. Colecisto - gástrica
+E. Colecisto - yeyunal
+Rpta: C
+
+77. Paciente de 65 años, con cuadro de ictericia progresiva, coluria y dolor abdominal. En las últimas 48 horas se agregan fiebre y escalofríos. ¿Cuál es el diagnóstico más probable?
+A. Colecistitis aguda
+B. Absceso hepático
+C. Colangitis aguda
+D. Hepatitis aguda
+E. Neoplasia de vesícula biliar
+Rpta: C
+
+78. La técnica de reparación de la hernia inguinal directa que utiliza el ligamento de Cooper se denomina:
+A. Ferguson
+B. Bassini
+C. Mc Vay
+D. Lichtenstein
+E. Shouldice
+Rpta: C
+
+79. Paciente con diagnóstico presuntivo de obstrucción intestinal por íleo biliar. ¿Qué información es válida para confirmar el diagnóstico?
+A. Imagen en pila de monedas en la radiografía de abdomen
+B. Antecedentes de colecistectomía hace diez días
+C. Presencia de aire en las vías biliares intrahepáticas en la radiografía de abdomen
+D. Peritonitis biliar por bilirragia post colecistectomía
+E. Presencia de aire subfrénico en la radiografía de abdomen
+Rpta: C
+
+80. El síntoma principal y característico de la fisura anal es…
+A. Sangrado anal espontáneo
+B. Prurito al realizar ejercicios
+C. Dolor al defecar
+D. Secreción purulenta
+E. Sensación de humedad constante
+Rpta: C
+
+81. Cuando en el examen del margen anal aparecen hemorroides al pujar que se mantienen en posición externa, siendo necesario reducirla manualmente, se consideran de grado:
+A. II.
+B. I.
+C. III.
+D. IV.
+E. V.
+Rpta: C
+
+82. La clasificación TNM en las neoplasias gástricas se emplea para determinar:
+A. El tipo histológico del tumor
+B. El grado de penetración capilar
+C. El grado de extensión de la enfermedad
+D. La indicación de radioterapia
+E. La sensibilidad a la quimioterapia
+Rpta: C
+
+83. La cirugía moderna del cáncer gástrico tiene fundamento en la disección de las diferentes estaciones ganglionares. La extirpación del grupo N.º 9, corresponde a:
+A. Arteria esplénica
+B. Arteria coronaria estomáquica
+C. Tronco celíaco
+D. Arteria hepática
+E. Pedículo hepático https://www.proprofs.com/quiz-school/build/?id=3395548&qid=70864849 7/29
+Rpta: C
+
+84. Una de las características clínicas del cáncer de colon derecho, que sirve como elemento clínico de sospecha de enfermedad es:
+A. Obstrucción intestinal recurrente
+B. Estreñimiento
+C. Anemia crónica
+D. Heces líquidas y mucosidad
+E. Sangrado masivo
+Rpta: C
+
+85. Paciente con diagnóstico de síndrome carcinoide que presenta rubor facial, espasmo bronquial y diarrea. ¿Cuál es la condición necesaria para la aparición de estos síntomas?
+A. Disminución sérica del ácido 5 hidroxi-indolacético
+B. Disminución brusca del triptófano
+C. Metástasis hepáticas activas
+D. Infiltración a la pared intestinal
+E. Serotonina neutralizada en el hígado.
+Rpta: C
+
+86. Una de las complicaciones inmediatas en la cirugía gástrica es:
+A. Dumping
+B. Diarrea coleriforme
+C. Infección broncopulmonar
+D. Gastritis alcalina
+E. Hernia diafragmática
+Rpta: C
+
+87. La infección postoperatoria más frecuente en casos de apendicitis aguda complicada es…
+A. Absceso retrocólico
+B. Absceso pélvico
+C. Del tejido subcutáneo
+D. Absceso subfrénico
+E. Peritonitis residual
+Rpta: C
+
+88. En la enfermedad úlcero-péptica, es indicación para realizar una vagotomía ultra selectiva:
+A. Estenosis pilórica
+B. Atonía gástrica
+C. Sangrado persistente
+D. Perforación de 48 horas de evolución
+E. Recidiva de Billroth I
+Rpta: C
+
+89. ¿En qué órgano se presentan infartos blancos o anémicos, debido a una oclusión arterial?
+A. Intestino grueso
+B. Intestino delgado
+C. Bazo
+D. Ovario
+E. Pulmón https://www.proprofs.com/quiz-school/build/?id=3395548&qid=70864849 28/29
+Rpta: C
+
+
+# año: 2009
+
+90. Mujer de 75 años con dolor en fosa ilíaca izquierda, alteración del hábito defecatorio, fiebre, escalofríos y micción frecuente. Al examen: hipersensibilidad y rebote en fosa ilíaca izquierda; impresiona palparse una masa en esa zona. ¿Cuál es el diagnóstico más probable?
+A. Quiste anexial complicado
+B. Cáncer de ovario
+C. Diverticulitis complicada
+D. Enfermedad inflamatoria pélvica
+E. Cáncer de endometrio
+Rpta: C
+
+91. La denominada "Triada de Charcot" está compuesta por:
+A. Shock, fiebre y diaforesis
+B. Fiebre, escalofríos y esplenomegalia
+C. Fiebre, dolor, ictericia
+D. Ictericia, fiebre y sangrado
+E. Dolor, sangrado y escalofríos
+Rpta: C
+
+92. La hernia que protruye a través de la aponeurosis situada en el borde externo del músculo recto abdominal se denomina:
+A. Hernia inguinal indirecta
+B. Hernia inguinal directa
+C. Hernia de Spiegel
+D. Hernia crural
+E. Hernia umbilical
+Rpta: C
+
+93. Mujer multípara de 42 años, que presenta vómitos y distensión abdominal al examen físico se encuentra una tumoración dolorosa en la región inguinocrural, por debajo del ligamento iliopubiana. ¿Cuál es el diagnóstico más probable?
+A. Hernia epigástrica
+B. Hernia inguinal directa
+C. Hernia crural
+D. Hernia umbilical
+E. Hernia inguinal indirecta
+Rpta: C
+
+94. La causa más frecuente de obstrucción de intestino delgado en adultos es…
+A. Hernias
+B. Idiopática
+C. Bridas
+D. Malrotación intestinal
+E. Parasitosis https://www.proprofs.com/quiz-school/user.php?login=christiam 13/53
+Rpta: C
+
+95. Paciente procedente de Puno presenta dolor abdominal de varias horas de evolución con marcada distención abdominal e incapacidad para eliminar flatos. Luce tóxico y en mal estado general. ¿Cuál es el diagnóstico más probable?
+A. Colecistitis aguda
+B. Apendicitis aguda
+C. Vólvulo sigmoides
+D. Pancreatitis aguda
+E. Perforación Intestinal
+Rpta: C
+
+96. El Síntoma típico de la fisura anal, es:
+A. Sangrado rectal
+B. Prurito anal
+C. Dolor lancinante al defecar
+D. Constipación
+E. Diarreas
+Rpta: C
+
+97. Características principales de la fístula perianal…
+A. Recta, externa, única
+B. Recta, corta, múltiple
+C. Recta, Corta, única
+D. Tortuosa, corta, única
+E. Tortuosa, extensa única
+Rpta: C
+
+98. Localización más frecuente del Cáncer de estómago:
+A. Curvatura mayor
+B. Región fúndica
+C. Región antral
+D. Curvatura menor
+E. Región pilórica https://www.proprofs.com/quiz-school/build/?id=3395548&qid=70864849 4/29
+Rpta: C
+
+99. Cáncer maligno más frecuente de hígado:
+A. Rabdomiosarcoma
+B. Hepatocarcinoma
+C. Metástasis
+D. Leiomioma
+E. Leiomiosarcoma
+Rpta: C
+
+100. Tumor maligno primario más frecuente de hígado:
+A. Leiomiosarcoma
+B. Hamartomas
+C. Hepatocarcinoma
+D. Leiomioma
+E. Adenocarcinoma
+Rpta: C
+
+101. Triada de síntomas típicos del cáncer de páncreas…
+A. Dolor en mesogastrio e ictericia sin pérdida de peso
+B. Dolor en hipocondrio derecho, rubicundez y pérdida de peso
+C. Dolor epigástrico, ictericia y pérdida de peso
+D. Dolor epigástrico, palidez y pérdida de peso
+E. Dolor en mesogastrio, palidez y pérdida de peso
+Rpta: C
+
+102. Es una contraindicación para el desarrollo de laparoscopia:
+A. Plaquetas en 100 000/mm3
+B. Hemoglobina menor a 12g/dl
+C. Coagulopatía
+D. Obesidad
+E. Abdomen agudo
+Rpta: C
+
+
+# año: 2010
+
+103. Varón de 65 años, quien desde hace 1 año presenta dolor en flanco izquierdo, estreñimiento crónico y flatulencia, ingresa por emergencia debido al aumento del dolor en flanco y fosa iliaca izquierda, malestar general, fiebre y vómitos. ¿Cuál es el diagnóstico más probable?
+A. Fístula anorrectal
+B. Fisura anal
+C. Diverticulitis
+D. Apendicitis
+E. Adenitis mesentérica
+Rpta: C
+
+104. Mujer de 42 años, obesa, quien después de acudir hace 7 días a una reunión familiar presenta dolor abdominal tipo cólico, en epigastrio e hipocondrio derecho con náuseas y vómitos. Al examen: paciente en regular estado general, facies dolorosa, pálida, diaforética, con dolor en hipocondrio derecho y Murphy positivo. ¿Cuál es el diagnóstico más probable?
+A. Colangitis
+B. Coledocolitiasis
+C. Colecistitis calculosa aguda
+D. Colangiocarcinoma
+E. Colecistitis enfisematosa
+Rpta: C
+
+105. Paciente mujer de 40 años, con bilirrubina y fosfatasa alcalina elevadas. ¿Cuál es la prueba de confirmación de Coledocolitiasis?
+A. Ecografía
+B. Tomografía
+C. Colangiografía retrógrada endoscópica
+D. Radiografía
+E. Marcadores tumorales
+Rpta: C
+
+106. La etiología más frecuente del absceso hepático piógeno es…
+A. Peritonitis
+B. Traumatismo previo
+C. Colangitis secundaria
+D. Septicemia
+E. Quiste de colédoco infectado
+Rpta: C
+
+107. Elementos de la triada de Charcot:
+A. Dolor en hipocondrio, malestar, coluria
+B. Dolor en epigastrio, fiebre, coluria
+C. Dolor en hipocondrio derecho, fiebre, ictericia
+D. Dolor retroesternal, fiebre, ictericia
+E. Fiebre, ictericia, acolia
+Rpta: C
+
+108. ¿Cuál es la Hernia más frecuente de la pared abdominal?
+A. Umbilical
+B. Crural
+C. Inguinal
+D. Epigástrica
+E. Lumbar
+Rpta: C
+
+109. ¿Cómo se denomina la hernia que compromete el borde anti mesentérico de una víscera, sin comprometer su irrigación?
+A. Hernia de Barth
+B. Hernia de Amyand
+C. Hernia de Richter
+D. Hernia de Bochdalek
+E. Hernia de Gibbon https://www.proprofs.com/quiz-school/user.php?login=christiam 5/53
+Rpta: C
+
+110. ¿En qué técnica de hernioplastía se sutura el tendón conjunto con el ligamento inguinal?
+A. Shouldice
+B. Lichtenstein
+C. Bassini
+D. Guarnieri
+E. Desarda https://www.proprofs.com/quiz-school/user.php?login=christiam 9/53
+Rpta: C
+
+111. Paciente varón de 30 años, con tiempo de enfermedad de 03 días diagnóstico de vólvulo de sigmoides, con compromiso vascular. El tratamiento quirúrgico realizado fue de resección del segmento necrosado y colostomía tipo Hartman, que consiste en:
+A. Exteriorización de boca distal y cierre del muñón distal
+B. Interiorización de boca proximal y cierre del muñón distal
+C. Exteriorización de boca proximal y cierre del muñón distal
+D. Exteriorización de boca distal y cierre del muñón proximal
+E. Interiorización de boca distal y cierre del muñón distal
+Rpta: C
+
+112. ¿Cuál es el síntoma más común en vólvulo del ciego?
+A. Balonamiento abdominal
+B. Constipación
+C. Dolor
+D. Flatulencia
+E. Deposiciones diarreicas https://www.proprofs.com/quiz-school/user.php?login=christiam 23/53
+Rpta: C
+
+113. El síntoma más característico de la fisura anal es…
+A. Hematoquecia
+B. Estreñimiento
+C. Dolor al defecar
+D. Hemorragia
+E. Hemorroides
+Rpta: C
+
+114. Grado de las hemorroides que se reducen espontáneamente:
+A. Grado III
+B. Grado I
+C. Grado II
+D. Grado IV
+E. Grado III-B
+Rpta: C
+
+115. Varón de 20 años que tuvo traumatismo abdominal contuso (rodillazo en el abdomen). 48 horas después temperatura de 39°C, dolor abdominal. Examen: reacción peritoneal, leucocitosis 21,000 x dl. ¿Cuál es el órgano lesionado?
+A. Hígado
+B. Páncreas
+C. Bazo
+D. Riñón
+E. Mesenterio
+Rpta: B
+
+116. ¿Cuál es la incisión de elección en un paciente que presenta una herida de bala en el abdomen?
+A. Paramediana
+B. Mediana
+C. Sub costal
+D. Transversa
+E. Boca de horno
+Rpta: B
+
+117. Paciente varón con traumatismo abdominal pélvico, globo vesical y sangre en el meato uretral. ¿Cuál es la conducta más apropiada?
+A. Talla vesical
+B. Colocación de sonda Foley
+C. Observación
+D. Diuréticos
+E. Inmovilización de la pelvis
+Rpta: A
+
+118. ¿De qué tipo de histológico son la mayoría de las neoplasias gástricas malignas?
+A. Leiomiosarcoma
+B. Leiomioma
+C. Adenocarcinomas
+D. Lipoma
+E. Adenoma
+Rpta: C
+
+119. Paciente con gastritis crónica atrófica, anemia perniciosa y pólipo gástrico adenomatoso. Este cuadro está relacionado con:
+A. Cáncer metastásico
+B. Anemia Megaloblástica
+C. Adenocarcinoma gástrico
+D. Infección por Helicobacter pilory
+E. Parasitación por Giardia
+Rpta: C
+
+120. Paciente pos operado de apendicetomía, en su primer hace fiebre: ¿Cuál puede ser la causa de la fiebre?
+A. Neumonía aspirativa
+B. Infección de herida operatoria
+C. Atelectasia
+D. Infección respiratoria
+E. Fiebre por anestésicos
+Rpta: C
+
+
+# año: 2011
+
+121. El punto de Mc Burney es positivo en:
+A. Colecistitis aguda
+B. Vólvulo de sigmoides
+C. Apendicitis aguda
+D. Pancreatitis aguda
+E. Obstrucción intestinal
+Rpta: C
+
+122. ¿Cuál es la característica anatómica de los divertículos adquiridos? Señale lo CORRECTO:
+A. Desarrollan en la parte inferior de las tenías anti mesentéricas
+B. Mayor localización en el colon derecho
+C. Formados por todas las capas de la pared intestinal
+D. Se desarrollan en cualquier parte de la pared del colon
+E. Un defecto congénito en el colon es causal de su formación
+Rpta: A
+
+123. ¿Cuál es la característica clínica en la enfermedad diverticular aguda?, indique lo correcto:
+A. En caso de diverticulitis aguda, el dolor y fiebre es lo más frecuente de presentar
+B. Incidencia aumenta a partir de los 30 años
+C. Siempre debutan con un cuadro de peritonitis difusa aguda
+D. La obstrucción intestinal es el cuadro predominante en la enfermedad diverticular
+E. Las fístulas colovesicales, tienen muy alta incidencia, más del 50% de las Diverticulitis
+Rpta: A
+
+124. Mujer de 42 años, después de reunión familiar hace 7 días presenta dolor abdominal tipo cólico, en epigastrio e hipocondrio derecho con náuseas y vómitos; al examen REG, facies dolorosa, pálida, diaforética, con dolor en HCD. Cuál es el diagnóstico.
+A. Colecistitis aguda
+B. Coledocolitiasis
+C. Úlcera perforada
+D. Pancreatitis aguda
+E. Neumonitis de lóbulo inferior derecho
+Rpta: A
+
+125. Paciente post colecistectomía hace un mes, presenta bruscamente dolor en hipocondrio derecho e ictericia. ¿Cuál sería la aproximación diagnóstica más probable?
+A. Hepatitis Aguda
+B. Pancreatitis aguda
+C. Cálculo residual
+D. Colangitis Aguda
+E. Perforación Intestinal
+Rpta: C
+
+126. De los siguientes gérmenes. ¿Cuál es el más frecuentemente encontrado en absceso hepático piógeno?
+A. Proteus mirabilis
+B. Bacteroides frágiles
+C. Escherichia coli
+D. Peptoestreptococus
+E. Clostridium difficile
+Rpta: C
+
+127. ¿Qué tipo Hernia es la más frecuente en la mujer?
+A. Umbilical
+B. Spiegel
+C. Epigástrica
+D. Lumbar
+E. Inguinal
+Rpta: A
+
+128. ¿Qué contiene la hernia de Littré?
+A. Divertículo de Meckel
+B. Apéndice
+C. Ciego
+D. Colon
+E. Duodeno
+Rpta: A
+
+129. En la actualidad ¿cuál es la técnica quirúrgica más recomendada para reparar hernias inguinales directas?
+A. Lichtenstein
+B. Potensky
+C. Bassini
+D. Halsted
+E. Mac Vay
+Rpta: A
+
+130. ¿Cuál es la característica tardía de los vómitos en una obstrucción intestinal baja?
+A. Acuosos
+B. Alimentarios
+C. Fecaloideos
+D. Porráceos
+E. Biliosos
+Rpta: C
+
+131. Paciente varón de 26 años con antecedentes de apendicetomía hace 5 años, acude a emergencia por dolor abdominal difuso, vómitos verdes. Rx abdomen: se observan niveles hidroaéreos, el cuadro de obstrucción intestinal se debe a:
+A. Vólvulo de ciego
+B. Íleo biliar
+C. Síndrome adherencial
+D. Vólvulo de colon sigmoides
+E. Obstrucción el tubo digestivo
+Rpta: C
+
+132. Joven de 17 años que cursa obstrucción intestinal alta, el manejo inicial seria:
+A. 02 con cánula binasal
+B. Dar antiespasmódicos
+C. Hidratación parenteral
+D. Sonda rectal
+E. Dar antibióticos
+Rpta: C
+
+133. Tratamiento quirúrgico más común de fisura perianal es:
+A. Esfinterotomía interna lateral
+B. Esfinterotomía lateral externa
+C. Médico
+D. Baños de asiento
+E. Mixta https://www.proprofs.com/quiz-school/user.php?login=christiam 28/53
+Rpta: A
+
+134. Paciente mujer de 45 años de edad, con sangrado rectal. ¿Cuál sería el diagnóstico más frecuente?
+A. Neoplasia de Colon
+B. Diverticulitis complicada
+C. Hemorroides complicadas
+D. Fisura anal
+E. Pólipo Colónico
+Rpta: C
+
+135. El signo o síntoma más frecuente en hemorroides internas de primer grado es…
+A. Prurito
+B. Dolor
+C. Hemorragia
+D. Tumefacción
+E. Fiebre https://www.proprofs.com/quiz-school/user.php?login=christiam 30/53
+Rpta: C
+
+136. ¿Cuál es el tratamiento de emergencia en un paciente con hemorroides trombosada?
+A. Incisión y drenaje
+B. Antibióticos
+C. Hemorroidectomía
+D. Conservador
+E. Analgésicos
+Rpta: A
+
+137. Paciente con dolor intenso en región anal, que aumenta al caminar y a los esfuerzos, al tacto: se palpa una masa. ¿Cuál es el diagnóstico?
+A. Hemorroides
+B. Absceso perianal
+C. Fisura anal
+D. Divertículos
+E. Fístula
+Rpta: B
+
+138. Varón de 24 años, que hace 3 horas sufre accidente de tránsito. Hemodinámicamente estable. Refiere dolor abdominal y nauseas. Examen: dolor abdominal en epigastrio contractura y reacción peritoneal generalizada. Leucocitos. 18.000 x mm3. ¿Cuál es el órgano lesionado?
+A. Hígado
+B. Intestino delgado
+C. Bazo
+D. Riñón
+E. Páncreas
+Rpta: B
+
+139. Mujer de 60 años politraumatizada, con diagnóstico de fractura de pelvis estable. Examen: PA: 90/60 mmHg, abdomen ligeramente doloroso sin reacción peritoneal. Ecografía FAST negativa. ¿Cuál es el manejo inicial?
+A. Tomografía abdominal
+B. Reposición de volumen.
+C. Laparoscopía diagnóstica
+D. Laparotomía exploradora
+E. Lavado peritoneal diagnóstico
+Rpta: B
+
+140. ¿Cuál es la lesión del estómago calificada como pre cancerígena?
+A. Pólipo hiperplásico
+B. Gastritis crónica hipertrófica
+C. Pólipo adenomatoso
+D. Hamartoma
+E. Pólipo glandular
+Rpta: C
+
+141. Marque lo CORRECTO en los siguientes conceptos sobre cáncer de colon y recto.
+A. El antígeno carcino embrionario tiene mayor utilidad en el control posoperatorio
+B. El tumor sincrónico del colon aparece después de la cirugía
+C. La fibrocolonoscopía tiene valor limitado en el diagnóstico
+D. El antígeno carcino embrionario es 100% específico para CA de colon
+E. La obstrucción del colon derecho por el tumor es muy frecuente https://www.proprofs.com/quiz-school/build/?id=3395548&qid=70864849 8/29
+Rpta: A
+
+142. Indique cuál de los siguientes criterios sobre cáncer de colon y recto es falso:
+A. En el ciego y colon derecho tiene un 20% de incidencia
+B. El síndrome de Gardner está asociado a poliposis colónica familiar
+C. Ocupa uno de los primeros lugares en incidencia de neoplasias
+D. Su localización de las metástasis hepáticas es por vía de la vena cava
+E. En el sigmoides los tumores son de tipo anulares estenosantes
+Rpta: D
+
+143. El tumor carcinoide del tubo Digestivo es más frecuente en:
+A. Yeyuno
+B. Duodeno
+C. Íleon
+D. Apéndice
+E. Colon
+Rpta: C
+
+
+# año: 2012
+
+144. El dolor periumbilical o epigástrico al inicio una apendicitis aguda se debe a:
+A. Estímulo del sistema simpático
+B. Distensión abdominal
+C. Estímulo del sistema para simpático
+D. Irritación del peritoneo parietal
+E. Íleo secundario
+Rpta: A
+
+145. En los niños, ¿cuáles de las siguientes patologías se confunde con mayor frecuencia con apendicitis aguda?
+A. Adenitis mesentérica
+B. Diverticulitis de Meckel
+C. Gastroenteritis aguda
+D. Neumonía basal izquierda
+E. Parasitosis intestinal
+Rpta: A
+
+146. ¿Cuál es el manejo más conveniente de la herida operatoria en apendicitis aguda con peritonitis generalizada?
+A. Abierta con cierre diferido
+B. Cerrada
+C. Cerrada con dren laminar
+D. Semi abierta cerrada con dren tubular
+E. Cerrada con infiltración de antibióticos
+Rpta: A
+
+147. Una de las principales características de la apendicectomía laparoscópica es:
+A. Menor dolor postoperatorio
+B. Menor tiempo operatorio
+C. Menor costo de la operación
+D. Mayor probabilidad de abscesos residuales
+E. No es beneficioso para pacientes obesos
+Rpta: A
+
+148. ¿En cuál de los siguientes segmentos digestivos se localiza con mayor frecuencia la angiodisplasia vascular?
+A. Colon ascendente
+B. Colon descendente
+C. Íleon terminal
+D. Sigmoides
+E. Recto
+Rpta: A
+
+149. ¿Cuál es el procedimiento diagnóstico inicial en sospecha clínica de colelitiasis?
+A. Ecografía abdominal
+B. Colangiografía abdominal
+C. Tomografía abdominal
+D. Colangiografía retrógrada endoscópica
+E. Radiografía de abdomen simple
+Rpta: A
+
+150. Mujer de 53 años con dolor en hipocondrio derecho, ictericia y fiebre en picos. ¿Cuál es el diagnóstico?
+A. Colangitis aguda
+B. Coledocolitiasis
+C. Empiema vesicular
+D. Íleo biliar
+E. Colecistitis enfisematosa
+Rpta: A
+
+151. La vía frecuente de ingreso de gérmenes para la producción de absceso hepático piógeno es:
+A. Árbol biliar
+B. Sistema portal
+C. Hematógena
+D. Por contigüidad
+E. Criptogénica
+Rpta: A
+
+152. ¿Dónde se localiza la tumoración de una hernia crural?
+A. Debajo del ligamento inguinal
+B. Encima del ligamento Cooper
+C. Por el anillo inguinal profundo
+D. Triángulo de Hesselbach
+E. Por el anillo inguinal superficial https://www.proprofs.com/quiz-school/user.php?login=christiam 3/53
+Rpta: A
+
+153. ¿Cuál es la conducta a seguir en un paciente con hernia inguinal incarcerada de varias horas de evolución?
+A. Tratamiento quirúrgico
+B. Posición Trendelemburg
+C. Relajantes musculares
+D. Reducción manual
+E. Analgésicos https://www.proprofs.com/quiz-school/user.php?login=christiam 11/53
+Rpta: A
+
+154. ¿Cuál es el tratamiento quirúrgico de emergencia de la ruptura completa de uretra posterior?
+A. Nefrostomía percutánea
+B. Talla vesical
+C. Uretroplastía término-terminal
+D. Exploración quirúrgica directa
+E. Uretrotomía
+Rpta: B
+
+155. ¿Cuáles son las manifestaciones más frecuentes en el cáncer de cabeza de páncreas?
+A. Dolor, ictericia y disminución de peso
+B. Tumor, diarrea y disminución de peso
+C. Hipoglicemia, "ictericia indolora" y fiebre
+D. Anorexia, diarrea y disminución de peso
+E. Hipoglicemia, dolor abdominal e ictericia
+Rpta: A
+
+156. En cirugía abdominal. ¿Cuál es la causa más frecuente de fiebre a partir del cuarto día postoperatorio?
+A. Infección de la herida operatoria
+B. Atelectasia
+C. Absceso residual
+D. Infección urinaria
+E. Flebitis https://www.proprofs.com/quiz-school/build/?id=3395548&qid=70864849 23/29
+Rpta: A
+
+
+# año: 2013
+
+157. ¿Cuál es la conducta quirúrgica más recomendable a seguir en una apendicitis aguda con compromiso de la base apendicular?
+A. Jareta Invaginante
+B. Colostomía
+C. Muñón libre
+D. Hemicolectomía
+E. Drenaje laminar
+Rpta: A
+
+158. ¿Cuál es el principal beneficio de la apendicectomía laparoscópica?
+A. Disminución del dolor postoperatorio
+B. Menor duración de la operación
+C. Menor costo de la operación
+D. Menor cantidad de abscesos intraabdominales
+E. Evitar la infección de la herida operatoria
+Rpta: A
+
+159. Paciente con dolor en fosa iliaca izquierda y masa palpable, con diagnóstico probable de Diverticulitis aguda. ¿Qué examen está contraindicado?
+A. Rx de colon con enema
+B. Tomografía computarizada
+C. Ecografía transvaginal
+D. Radiografía abdomen simple
+E. Resonancia magnética
+Rpta: A
+
+160. ¿Cuál es el procedimiento inicial más utilizado para el diagnóstico de la enfermedad litiásica biliar por su alta sensibilidad?
+A. Ultrasonografía
+B. Colecistografía oral
+C. Tomografía axial computarizada
+D. Colangiopancreatografía retrógrada endoscópica
+E. Colangiografía transparietohepática
+Rpta: A
+
+161. ¿Cuál de los siguientes exámenes de laboratorio, al incrementarse indica obstrucción de las vías biliares?
+A. Fosfatasa alcalina y gamma glutamil transferasa
+B. Fosfatasa alcalina y aminotransferasa
+C. Amilasa sérica y gamma glutamil transferasa
+D. Gamma glutamil transferasa y transaminasa glutámico pirúvica
+E. Aminotransferasa y transaminasa glutámico pirúvica
+Rpta: A
+
+162. ¿Cuál es el factor asociado más común de la eventración abdominal?
+A. Obesidad
+B. Sobreesfuerzo
+C. Tosedor crónico
+D. Cirugía electiva
+E. Cirugía laparoscópica
+Rpta: A
+
+163. ¿Cuál es el material protésico más utilizado en el tratamiento quirúrgico de las hernias?
+A. Polipropileno
+B. Nylon
+C. Seda
+D. Catgut crómico
+E. Poliglactina
+Rpta: A
+
+164. ¿Cuál es la patología quirúrgica más frecuente del intestino delgado?
+A. Obstrucción mecánica
+B. Tumor carcinoide
+C. Perforación ileal
+D. Intususcepción
+E. Perforación duodenal https://www.proprofs.com/quiz-school/user.php?login=christiam 14/53
+Rpta: A
+
+165. Varón de 25 años procedente de asentamiento humano, con antecedente de dolor abdominal. Presenta náuseas, vómitos de una semana de evolución, sin alza térmica y con escasa eliminación de flatos y heces. Examen clínico: pálido, adelgazado, moderada distensión abdominal, ruidos peristálticos incrementados. Rx abdomen: niveles hidroaéreos. Leucocitos: 5,500 x mm3, velocidad de sedimentación incrementada. ¿Cuál es el diagnóstico más probable?
+A. Obstrucción intestinal por TBC
+B. Vólvulo de sigmoides
+C. Ileoparalítico por trastorno hidroelectrolítico
+D. Peritonitis por apendicitis complicada
+E. Peritonitis por perforación tífica
+Rpta: A
+
+166. ¿Cuál es el síntoma más frecuente de la fisura anal?
+A. Dolor
+B. Pujo
+C. Estreñimiento
+D. Prurito
+E. Tenesmo https://www.proprofs.com/quiz-school/user.php?login=christiam 26/53
+Rpta: A
+
+167. Mujer de 32 años con dolor anal intenso que se exacerba con la defecación; sangrado rutilante escaso. Proctoscopia: lesión ulcerada con bordes elevados. ¿Cuál es el tratamiento de elección?
+A. Esfinterotomía lateral interna
+B. Esfinterotomía lateral externa
+C. Fistulectomía
+D. Fistulectomía externa
+E. Fistulectomía y cierre primario
+Rpta: A
+
+168. El objetivo principal de la ecografía en pacientes con traumatismo abdominal cerrado o no penetrante, es detectar…
+A. líquido libre intraperitoneal
+B. hematoma subcapsular hepático
+C. neumoperitoneo
+D. laceración esplénica
+E. perforación del duodeno https://www.proprofs.com/quiz-school/user.php?login=christiam 41/53
+Rpta: A
+
+169. Varón de 20 años sufre atropello, al examen: deformación de la pelvis, uretrorragia, globo vesical, deseo de miccionar. ¿Qué medida está contraindicada?
+A. Antibióticos
+B. Enema
+C. Hidratación
+D. Colocar sonda vesical
+E. Ecografía vesical
+Rpta: D
+
+170. Varón de 78 años, ingresa a Emergencia con cuadro de hemorragia digestiva baja. Además de sospechar enfermedad diverticular por su importancia. ¿Cuál es la otra posibilidad diagnóstica?
+A. Cáncer de colon
+B. Diverticulitis
+C. Vólvulo de ciego
+D. Apendicitis
+E. Colecistitis
+Rpta: A
+
+171. ¿Cuál de las siguientes alternativas es factor de riesgo para Colangiocarcinoma?
+A. Fascioliasis hepática
+B. Hepatitis B
+C. Litiasis vesicular
+D. Hepatitis C
+E. Vesícula escleroatrófica
+Rpta: A
+
+
+# año: 2014
+
+172. ¿Cuál es la bacteria que se encuentra con mayor frecuencia en la apendicitis perforada?
+A. Bacteroides fragilis
+B. Peptostreptococcus
+C. Streptococcus viridans
+D. Streptococcus del grupo D
+E. Pseudomona aeruginosa
+Rpta: A
+
+173. Varón de 20 años, con dolor abdominal de inicio súbito, que luego se localiza en fosa iliaca derecha. Examen: Blumberg (+), dolor al traccionar suavemente el testículo derecho. No leucocitosis. ¿Cuál es el diagnóstico?
+A. Torsión testicular
+B. Orcoepididimitis
+C. Litiasis renal
+D. Infección urinaria
+E. Apendicitis aguda
+Rpta: E
+
+174. ¿Cuál de los siguientes síntomas que al estar ausente pone en duda el diagnóstico de apendicitis aguda?
+A. Anorexia
+B. Fiebre
+C. Malestar general
+D. Náuseas y vómitos
+E. Constipación
+Rpta: A
+
+175. ¿Cuál es el examen más importante para el diagnóstico de apendicitis aguda en niños?
+A. Exploración física
+B. Ecografía
+C. Hemograma completo
+D. Proteína C reactiva
+E. Placa simple de abdomen
+Rpta: A
+
+176. Varón de 37 años con dolor en mesogastrio hace 6 horas que se acompaña de náuseas e hiporexia. Examen físico: abdomen doloroso en cuadrante inferior derecho, signo de rebote negativo. Examen de laboratorio: Leucocitos 15000/ml. Abastonados 5%. ¿Cuál es la conducta a seguir?
+A. Apendicectomía
+B. Colecistectomía
+C. Necrosectomía
+D. Analgesia
+E. Antibioticoterapia
+Rpta: A
+
+177. ¿Cuál es la causa más frecuente de colecistitis aguda?
+A. Obstrucción del conducto cístico
+B. Infección por Salmonella
+C. Infección por Escherichia coli
+D. Litiasis múltiple
+E. Fístula biliodigestiva
+Rpta: A
+
+178. Varón de 50 años con tumoración en región inguinal derecha desde hace 5 años. Es sometido a cirugía en la que se encuentra que parte del saco herniario está formado por la vejiga urinaria.
+A. Deslizada
+B. Inguino escrotal
+C. Richter
+D. Littré
+E. Amyand
+Rpta: A
+
+179. Mujer de 55 años presenta tumoración dolorosa en región inguinocrural derecha, hace una semana se exacerba con los esfuerzos, limitación a la flexión de la cadera. Examen físico: quejumbrosa, signos vitales estables, tumoración inferior al ligamento inguinal, parcialmente reductible. Examen de laboratorio: Leucocitos: 8,600, Hto: 42%. ¿Cuál es el diagnóstico más probable?
+A. Hernia crural incarcerada
+B. Lipoma inguinal incarcerada
+C. Hernia inguinal incarcerada
+D. Adenomegalia inguinal infartada
+E. Hernia crural estrangulada
+Rpta: A
+
+180. ¿Cuál de las siguientes técnicas operatorias para hernia inguinal se asocia a la baja recidiva?
+A. Lichtenstein
+B. Nyhus
+C. Bassini
+D. Mac Vay
+E. Marcy https://www.proprofs.com/quiz-school/user.php?login=christiam 10/53
+Rpta: A
+
+181. ¿Cuál de las siguientes cirugías se asocia a obstrucción post operatoria temprana en adultos?
+A. Intestino delgado
+B. Gástrica
+C. Hepática
+D. Pancreática
+E. Colorrectal
+Rpta: A
+
+182. ¿Cuál es la causa más frecuente de obstrucción intestinal en un paciente con antecedentes de cirugía abdominal?
+A. Bridas y adherencias
+B. Vólvulo yeyunal
+C. Hernia crural estrangulada
+D. Hernia inguinal incarcerada
+E. Intususcepción
+Rpta: A
+
+183. ¿Cuál de las siguientes causas de obstrucción intestinal es intraluminal?
+A. Cálculo biliar
+B. Enfermedad de Crohn
+C. Brida
+D. Hernia estrangulada
+E. Vólvulo
+Rpta: A
+
+184. ¿Cuál de las siguientes causas, de lesiones intrínsecas de tipo inflamatorio de la pared intestinal puede causar obstrucción?
+A. Diverticulitis
+B. Invaginación
+C. Malrotación
+D. Bridas y adherencias
+E. Absceso intraabdominal
+Rpta: A
+
+185. Mujer de 82 años, con vómitos verdosos, distensión abdominal, ausencia de flatos y deposiciones, sensación de alza térmica. Examen: abdomen con ruidos intestinales de timbre metálico, distendido, doloroso a la palpación superficial y profunda. En la región inguinal derecha se palpa tumoración inguinal no reductible y muy dolorosa a la palpación. ¿Cuál es su diagnóstico?
+A. Obstrucción intestinal por hernia complicada
+B. Adenomegalia inguinal
+C. Hernia inguinal encarcelada
+D. Hernia inguinal estrangulada
+E. Impactación fecal
+Rpta: A
+
+186. Varón de 24 años, acude a Emergencia por presentar desde hace una semana dolor abdominal tipo cólico que se asocia a distensión abdominal. Cuatro días antes presentó vómitos de aspecto bilioso, malestar general y estreñimiento. Al examen de abdomen: cicatriz de cirugía anterior en mesogastrio. ¿Qué exámenes solicita para confirmar el diagnóstico?
+A. Radiografía de abdomen simple y hemograma
+B. Ecografía de abdomen y hemocultivo
+C. TAC abdominal y marcadores tumorales
+D. Tránsito intestinal y hemograma
+E. Colon con enema y electrolitos https://www.proprofs.com/quiz-school/user.php?login=christiam 19/53
+Rpta: A
+
+187. ¿Cuál es una condición importante para el tratamiento laparoscópico de una obstrucción intestinal?
+A. Distensión abdominal leve
+B. Obstrucción por íleo biliar
+C. Obstrucción intestinal distal
+D. Radiografía con distensión marcada de asas
+E. Sospecha de neoplasia obstructiva https://www.proprofs.com/quiz-school/user.php?login=christiam 20/53
+Rpta: A
+
+188. Paciente de 85 años con tiempo de enfermedad de 12 horas con tumoración dolorosa en región inguinal derecha asociado a distensión abdominal, vómitos fecaloideo, T: 39º C. Examen: mal estado general, tumor inguinal de 8 cm de diámetro, muy doloroso a la palpación, de coloración violácea y no reductible. Radiografía abdominal: niveles hidroaéreos y asas delgadas distendidas. ¿Cuál es la conducta a seguir?
+A. Intervención quirúrgica
+B. Solicitar estudios tomográficos
+C. Evaluación por oncología
+D. Observación con hidratación
+E. Chorro medio de la primera micción https://www.proprofs.com/quiz-school/user.php?login=christiam 21/53
+Rpta: A
+
+189. ¿Cuál de los siguientes factores, está más asociada a la producción del vólvulo cecal?
+A. Malrotación
+B. Parasitosis crónica
+C. Estreñimiento
+D. Uso de psicotrópicos
+E. Mesenterio largo
+Rpta: A
+
+190. La pseudo obstrucción del colon, con dilatación masiva y sin una obstrucción mecánica se observa con mayor frecuencia en pacientes hospitalizados y se relaciona con el uso sostenido de:
+A. Narcóticos
+B. Hipotensores
+C. Antipiréticos
+D. Diuréticos
+E. Hipoglicemiantes
+Rpta: A
+
+191. ¿Cuál es el grado de las hemorroides internas que se prolapsan y requieren de reducción manual?
+A. III
+B. I
+C. II
+D. IV
+E. V https://www.proprofs.com/quiz-school/user.php?login=christiam 29/53
+Rpta: A
+
+192. Mujer de 45 años, acude a emergencia luego de haber sufrido accidente de tránsito, presenta Hto: 24% y Hb: 8 gr/dL, sufriendo trauma de abdomen. ¿Cuál es el órgano más frecuentemente comprometido?
+A. Bazo
+B. Páncreas
+C. Hígado
+D. Vesícula biliar
+E. Vejiga
+Rpta: C
+
+193. Varón de 50 años que sufre traumatismo abdominal cerrado teniendo como hallazgo operatorio hematoma retroperitoneal en la zona II. ¿Cuál es el manejo más adecuado?
+A. Observación
+B. Exploración
+C. Drenaje
+D. Empaquetamiento
+E. Laparostomía https://www.proprofs.com/quiz-school/user.php?login=christiam 44/53
+Rpta: A
+
+194. Varón de 20 años que sufre trauma abdominal cerrado tras accidente de tránsito con hemorragia significativa. ¿Qué reacciones compensatorias rápidas se activan para conservar su volemia?
+A. Vasoconstricción y aumento de secreción de adrenalina
+B. Vasodilatación y aumento de secreción de vasopresina
+C. Taquicardia y disminución de secreción de renina
+D. Taquicardia y disminución de síntesis de vasopresina
+E. Vasoconstricción y liberación de péptido natriurético auricular
+Rpta: A
+
+195. Mujer de 25 años, que luego de accidente de tránsito ingresa a Emergencia por dolor abdominal difuso y progresivo. FV: PA: 100/50 P: 95 x min., abdomen doloroso a la palpación en mesogastrio. Ecografía: normal. Se decide realizar lavado peritoneal diagnóstico, resultado: leucocito mayor de 500/cc y Eritrocitos mayor de 100,000/cc. ¿Cuál es la conducta inmediata a seguir?
+A. Laparotomía Exploradora
+B. Laparoscopia diagnóstica
+C. Catéter venoso central
+D. TAC abdominal
+E. Resonancia magnética https://www.proprofs.com/quiz-school/user.php?login=christiam 45/53
+Rpta: A
+
+196. Varón de 30 años, sufre agresión con objeto contundente en el estómago, refiere dolor difuso en mesogastrio y flanco derecho. Examen: palidez, extremidades frías y sudoraciones peri orbitales, hipotenso y ruidos hidroaéreos ausentes. Hto: 15%. Ecografía: líquido libre aproximadamente 500 cc en flanco derecho. ¿Qué medida se debe seguir?
+A. Laparotomía exploratoria
+B. Transfusión de coloides
+C. Tomografía abdominal
+D. Observación controlada
+E. Lavado peritoneal
+Rpta: A
+
+197. En las lesiones traumáticas graves del recto, el tratamiento de elección es…
+A. Resección y cierre primario
+B. Sutura de lesiones y drenaje pre sacro
+C. Drenajes para irrigación
+D. Tratamiento médico
+E. Colostomía, reparación de lesiones y drenaje pre sacro.
+Rpta: E
+
+198. ¿Cuál es la localización más frecuente de pólipos en el aparato digestivo?
+A. Colon
+B. Vesícula
+C. Yeyuno
+D. Duodeno
+E. Íleon
+Rpta: A
+
+199. Mujer de 65 años con dolor epigástrico de 1 mes de evolución, con pérdida de peso, sin ictericia. Tomografía: tumor en unión de cuerpo y cola de páncreas de 6 cm. de diámetro. ¿Cuál es el marcador tumoral más indicado a solicitar?
+A. Ca 125
+B. Ca 27
+C. CEA
+D. Ca 379
+E. Ca 19.9 https://www.proprofs.com/quiz-school/build/?id=3395548&qid=70864849 19/29
+Rpta: E
+
+200. ¿Cuál de las siguientes sustancias presenta un incremento en su concentración sanguínea después de una hepatectomía total?
+A. Estrógenos
+B. Fibrinógeno
+C. 25 hidroxicolicalciferol
+D. Bilirrubina conjugada
+E. Glucosa
+Rpta: A
+
+201. ¿Cuál es el tratamiento quirúrgico indicado para el reflujo gastroesofágico grave?
+A. Funduplicatura
+B. Vagotomía troncular
+C. Gastrectomía en manga
+D. Banda gástrica
+E. Gastrectomía subtotal
+Rpta: A
+
+
+# año: 2015
+
+202. Varón de 25 años, acude a Emergencia por dolor desde hace 12 horas en mesogastrio de tipo cólico e irradiado a la FID. Examen: T. axilar: 40º C, PA: 100/60 FC y CV: RC normales. Abdomen: Mc Burney positivo, Blumberg positivo, RHA disminuidos. Laboratorio: leucocitosis: 12,000, abastonados: 10. Tacto rectal: doloroso. ¿Cuál es el diagnóstico más probable?
+A. Adenitis Mesentérica
+B. Apendicitis aguda
+C. Ileitis
+D. Diverticulitis
+E. Litiasis renal
+Rpta: B
+
+203. ¿Cuál es lo más importante para el diagnóstico de apendicitis aguda en niños?
+A. Hemograma completo
+B. Examen físico
+C. Proteína C reactiva
+D. Placa simple de abdomen
+E. Ecografía
+Rpta: B
+
+204. Escolar con antecedente de resfriado común, con dolor en hemiabdomen inferior a predominio de FID y 48 horas de evolución, presenta fiebre de 39. 8º, malestar general. Al examen físico: garganta congestiva, Mac Burney positivo, signo de rebote positivo. Exámenes de laboratorio: leucocitosis con linfocitosis relativa, sin desviación izquierda. ¿Cuál es el diagnóstico más probable?
+A. Adenitis mesentérica
+B. Infección urinaria
+C. Divertículo de Meckel
+D. Litiasis renal
+E. Apendicitis aguda
+Rpta: A
+
+205. En los pacientes ancianos que presentan cuadro de apendicitis aguda. ¿Cuál de las siguientes alternativas se presenta con más frecuencia?
+A. Mayor incidencia de complicaciones postoperatoria
+B. Leucocitosis con desviación izquierda
+C. Sufren un menor porcentaje de perforaciones
+D. La cirugía laparoscópica no es beneficiosa
+E. Manifiestan signos y síntomas típicos
+Rpta: A
+
+206. Mujer de 65 años que presenta dolor abdominal en fosa iliaca izquierda y alza térmica. Examen: Dolor a la palpación, resistencia y masa palpable en hemiabdomen izquierdo. TAC: absceso retroperitoneal. Según la clasificación de Hinchey. ¿A qué tipo de Diverticulitis corresponde?
+A. II
+B. V
+C. IV
+D. I
+E. III
+Rpta: A
+
+207. Mujer de 50 años acude de emergencia por dolor en el cuadrante inferior izquierdo, febril, tumoración en el mismo lado desde hace 48 horas. Tuvo episodios de estreñimiento y diarrea. Examen: T: 39ºC, PA: 130/80 mmHg, FC: 100 x min, FR: 24xmin. Abdomen: blando, presencia de masa dolorosa en cuadrante inferior izquierdo y región suprapúbica. Hemograma: leucocitos 18,000 abastonados: 8%. TAC de abdomen: tumoración en fosa iliaca izquierda y presencia de aire alrededor. ¿Cuál es el diagnóstico más probable?
+A. Quiste de ovario a pedículo torcido
+B. Diverticulitis
+C. Absceso tubo-ovárico
+D. Neoplasia de colon izquierdo
+E. Enfermedad inflamatoria intestinal
+Rpta: B
+
+208. ¿Cuál es el examen auxiliar más importante para el diagnóstico de diverticulitis colónica?
+A. Colonoscopía
+B. TAC de abdomen
+C. Rx de colon con contraste
+D. Rx simple de abdomen
+E. Proctosigmoidoscopía
+Rpta: B
+
+209. ¿Cuál es la operación de elección en una diverticulitis sigmoidea complicada con peritonitis generalizada (Hinchey IV)?
+A. Whipple
+B. Hartmann
+C. Devine
+D. Miles
+E. Kock
+Rpta: B
+
+210. Varón de 60 años con dolor abdominal cólico y desde hace tres días se localiza en fosa iliaca y flanco izquierdo, estreñimiento y malestar general. Al examen físico: abdomen no distendido, dolor a la palpación superficial, ruidos hidroaéreos alejados y se esbozan signos peritoneales. Diagnóstico diverticulitis no complicada. ¿Cuál es el tratamiento quirúrgico de elección?
+A. Sigmoidectomía
+B. Colostomía en asa
+C. Colostomía Hartmann
+D. Colectomía total
+E. Hemicolectomía izquierda
+Rpta: A
+
+211. Gestante de 35 años con antecedentes de dispepsias a los alimentos grasos. Acude a Emergencia por presentar dolor abdominal tipo cólico en hipocondrio derecho. ¿Cuál es el diagnóstico más probable?
+A. Colelitiasis
+B. Quiste de colédoco
+C. Coledocolitiasis
+D. Colecistitis aguda
+E. Disquinesia vesicular
+Rpta: A
+
+212. ¿Cuál es la causa más frecuente de la colecistitis aguda?
+A. Isquemia de la pared vesicular
+B. Obstrucción del cístico
+C. Embolia de la arteria cística
+D. Infección bacteriana
+E. Inflamación de la mucosa
+Rpta: B
+
+213. El signo de Murphy es característico de:
+A. Apendicitis aguda
+B. Colecistitis aguda
+C. Pancreatitis aguda
+D. Úlcera perforada
+E. Diverticulitis
+Rpta: B
+
+214. Mujer de 40 años, con antecedente de dispepsia a grasas, que hace 12 horas presenta dolor tipo cólico continuo en hemiabdomen superior y sensación de alza térmica. Al Examen físico: ictericia de escleras. Abdomen: Dolor a la palpación en hipocondrio derecho, Murphy positivo, RHA escasos, leucocitos: 18,000 con 9 abastonados. Ecografía: vesícula biliar distendida y pared engrosada e imagen de cálculo en bacinete. ¿Cuál es la conducta a seguir?
+A. Cirugía urgente
+B. Hidratación
+C. Antibiótico terapia
+D. Antiespasmódico
+E. Cirugía electiva
+Rpta: A
+
+215. ¿Cuál es el tratamiento de elección en una Coledocolitiasis?
+A. Colangiografía transparietohepática
+B. Papiloesfinterotomía endoscópica
+C. Coledocotomía + dren de Kehr
+D. Esfinteroplastía transduodenal
+E. Coledocotomía convencional
+Rpta: B
+
+216. ¿Cuáles son las bacterias más frecuentes que causan colangitis aguda en litiasis coledociana?
+A. Proteus, E. coli, salmonella
+B. Klebsiella, E. coli, Enterobacter
+C. Salmonella, Klebsiella, Enterobacter
+D. E. coli, Pseudomona, salmonella
+E. Citrobacter, salmonella, E. coli
+Rpta: B
+
+217. Varón de 45 años que concurre a emergencia por dolor abdominal en hipocondrio derecho, fiebre, ictericia y coluria de inicio brusco y de tres días de evolución. Colecistectomizado hace 6 meses. Examen físico: T:38. 5º C, ictérico, Signo de Murphy+++. Leucocitos: 20,000. Bilirrubinas directas: 6mg/dL. ¿Cuál es el diagnóstico probable?
+A. Pancreatitis
+B. Colangitis
+C. Diverticulitis
+D. Pseudoquiste pancreático
+E. Hematoma hepático
+Rpta: B
+
+218. ¿Cuál es la causa más frecuente de absceso hepático piógeno?
+A. Diseminación hematógena por la porta
+B. Infección biliar ascendente
+C. Septicemia
+D. Diverticulitis
+E. Trauma hepático
+Rpta: B
+
+219. Varón de 65 años que acude a Emergencia, porque hace 6 horas presenta alza térmica, escalofríos, ictericia y dolor espontáneo en cuadrante superior derecho del abdomen. Posteriormente tos seca. Antecedente de Diabetes y colelitiasis. RX abdomen: hemidiafragma derecho elevado. Examen físico: dolor a la palpación en el hipocondrio derecho, no se palpan masas. ¿Cuál es el diagnóstico más probable?
+A. Absceso piógeno
+B. Quiste hidatídico complicado
+C. Absceso amebiano
+D. Hepatocarcinoma complicado
+E. Hematoma subcapsular hepático
+Rpta: A
+
+220. ¿Cómo se llama la hernia que protruye a través de la línea semilunar (¿borde externo de los rectos?
+A. Ritcher
+B. Spiegel
+C. Littré
+D. Amyan
+E. Want
+Rpta: B
+
+221. Estibador de 48 años, presenta hace 6 meses tumoración blanda en región inguinal derecha, reductible, es intervenido quirúrgicamente por hernioplastía. El cirujano encuentra un saco herniario directo. ¿Cuál es el manejo quirúrgico más recomendado?
+A. Invaginación
+B. Resección
+C. Refuerzo
+D. Sin tratamiento
+E. Ligadura
+Rpta: A
+
+222. ¿Cuál es la técnica quirúrgica de reparación herniaria sin tensión?
+A. Mayo
+B. Lichtenstein
+C. Bassini
+D. Mac Vay
+E. Shouldice
+Rpta: B
+
+223. ¿Cuál es la causa más frecuente de obstrucción intestinal en el adulto no operado?
+A. Adherencias
+B. Hernias
+C. Vólvulo
+D. Cáncer de sigmoides
+E. Diverticulosis
+Rpta: B
+
+224. Mujer de 45 años, con antecedentes de dispepsia a las grasas de varios años, presenta dolor tipo cólico en hipocondrio derecho que cede con antiespasmódicos. Acude a Emergencia por persistencia del dolor y distensión abdominal, náuseas, vómitos y flatulencias. Rx simple de abdomen: aerobilia, asas delgadas dilatadas y niveles hidroaéreos. ¿Cuál es el diagnóstico más probable?
+A. Íleo biliar
+B. Íleo funcional
+C. Colecistitis aguda
+D. Bridas y adherencias
+E. Pancreatitis aguda
+Rpta: A
+
+225. Mujer de 40 años Cesareada en 3 oportunidades con tumoración parcialmente reductible a nivel de cicatriz operatoria mediana infraumbilical, hace 6 horas presenta dolor intenso tipo cólico y nota que la tumoración ha aumentado y no se reduce, concomitantemente náuseas y vómitos. Examen: T: 37º C, PA: 120/80 mmHg, FC: 90xmin. FR: 20xmin.Abdomen distendido, doloroso con tumoración infraumbilical de 15x10 cm no reductibles a la palpación, RHA incrementados. ¿Cuál es el diagnóstico probable?
+A. Síndrome adherencial
+B. Eventración complicada
+C. Íleo adinámico
+D. Hernia de Spiegel
+E. Absceso de pared https://www.proprofs.com/quiz-school/user.php?login=christiam 17/53
+Rpta: B
+
+226. Mujer de 25 años, con dolor tipo cólico en mesogastrio desde hace 12 horas, que luego se hace difuso, náuseas y vómitos, ausencia de deposiciones y no elimina flatos. Fue operada hace 5 años de peritonitis generalizada por apendicitis aguda. Examen: T: 37. 5º C, P.A.: 100/70 mmHg, FC: 120xmin, FR: 24 min. Abdomen: distendido, poco depresible, doloroso, timpánico, RHA incrementados. Rx de abdomen simple de pie: niveles hidroaéreos y edema de asas. Hemograma: Hto: 40% de leucocitos: 15,000 Ab: 6%. ¿Cuál es el diagnóstico probable?
+A. Hernia estrangulada
+B. Obstrucción intestinal por adherencias
+C. Intususcepción
+D. Neoplasia de intestino delgado
+E. Diverticulitis
+Rpta: B
+
+227. Varón de 65 años presenta dolor y distensión abdominal aguda, no elimina flatos desde hace 18 horas. Antecedentes: estreñimiento crónico y en tratamiento con psicotrópicos. Examen físico: BEG, BEH, afebril, no taquicardia. Abdomen muy distendido y timpánico, contractura abdominal, signo de rebote negativo. Leucocitos normales. Radiología: signo de "grano de café". Laparotomía explorativa: vólvulo de sigmoides no complicado. ¿Cuál es la operación indicada?
+A. Resección del sigmoides + colostomía
+B. Resección del Sigmoides + anastomosis
+C. Hemicolectomía izquierda
+D. Colostomía transversa
+E. Ileostomía
+Rpta: B
+
+228. Varón de 40 años que hace 48 horas presenta tumoración evidente en región perianal, progresiva e invalidante. El dolor se intensifica al sentarse, caminar y defecar. Al Examen físico: tumoración flogótica y dolorosa a la palpación en región perianal. ¿Cuál es la conducta a seguir?
+A. Drenaje quirúrgico
+B. Ecografía partes blandas
+C. Proctoscopia urgente
+D. Anoscopía
+E. Antibióticoterapia
+Rpta: A
+
+229. Chofer de 45 años, que periódicamente presenta salida de secreción fétida por orificio a un centímetro del ano. ¿Cuál es el diagnóstico más probable?
+A. Fístula
+B. Forúnculo
+C. Hemorroides
+D. Fisura
+E. Absceso
+Rpta: A
+
+230. Varón de 20 años que presenta episodios recurrentes de tumoración roja, dolorosa y caliente en la región sacra al inicio del pliegue Inter glúteo, con secreción purulenta, que se diagnostica como Quiste Pilonidal. ¿Cuál es el tratamiento más recomendado?
+A. Antinflamatorios
+B. Marsupialización
+C. Quistectomía
+D. Drenaje
+E. Antibioticoterapia
+Rpta: B
+
+231. ¿Cuál es la prioridad de atención en el manejo inicial de paciente politraumatizado?
+A. Estabilizar fracturas
+B. Administrar coloides
+C. Permeabilizar vía aérea
+D. Calmar el dolor
+E. Manejo de hemorragia
+Rpta: C
+
+232. Varón de 35 años que sufre accidente de tránsito y es llevado a Emergencia politraumatizado. Al Examen físico: FC: 120', PA: 90/60 mm Hg, FR: 26. En coma. ¿Cuál es el manejo inicial?
+A. Asegurar vía aérea
+B. TAC cerebral urgente
+C. Toracotomía de emergencia
+D. Ecografía FAST
+E. Vía central
+Rpta: A
+
+233. Durante la intervención quirúrgica de un paciente con traumatismo abdominal por arma de fuego, se evidencia lesión hepática grado II, para controlar el sangrado se decide realizar la maniobra de Pringle. ¿En qué consiste?
+A. Oclusión transitoria del ligamento hepatoduodenal
+B. Ligadura de arteria hepática común
+C. Oclusión de la Vena porta
+D. Ligadura de ligamento redondo
+E. Taponamiento hepático
+Rpta: A
+
+234. Paciente que sufre trauma abdominal contuso con inestabilidad hemodinámica y que no responde con cristaloides. ¿Cuál es el procedimiento diagnóstico más indicado?
+A. Ventilación mecánica
+B. Ecografía
+C. Laparotomía
+D. Resonancia magnética.
+E. Tomografía
+Rpta: C
+
+235. Politraumatizado que ingresa a emergencia, con dolor abdominal difuso, palidez marcada, taquicardia e hipotensión. Hematocrito: 20%. ¿Cuál es el procedimiento inicial de elección para el diagnóstico?
+A. Lavado peritoneal diagnóstico
+B. Ecografía abdominal
+C. Tomografía abdominal
+D. Paracentesis abdominal
+E. Radiografía simple de abdomen
+Rpta: B
+
+236. Paciente con trauma abdominal abierto por arma de fuego, con lesión de colon izquierdo, se realiza colostomía tipo Hartmann. Este procedimiento se caracteriza por…
+A. Doble boca en cañón de escopeta
+B. Doble boca con puente de piel
+C. Una boca y cabo distal enterrada
+D. Doble jareta en ambas bocas
+E. Ser tunelizada a lo Witzel
+Rpta: C
+
+237. Politraumatizado, con lesión severa de hígado que requirió taponamiento hepático. El plazo de retiro a los apósitos se recomienda después…
+A. A partir de los 30 días
+B. A partir de los 15 días
+C. De 12 horas a 7 días
+D. De 6 a 11 horas
+E. De 8 a 14 días
+Rpta: C
+
+238. Mujer de 25 años sufre accidente de tránsito. En emergencia se constata: Funciones vitales estables y fractura de rama isquio púbica derecha que compromete vejiga en su porción extraperitoneal. ¿Cuál es el tratamiento inicial más adecuado?
+A. Talla vesical
+B. Laparotomía explorativa
+C. Colocación de sonda Foley
+D. Cistotomía supra púbica
+E. Reparación endoscópica
+Rpta: C
+
+239. Varón de 37 años, presenta: halitosis, ronquera, disfagia a sólidos y líquidos, regurgitaciones de alimentos sin digerir y mal olientes. Antecedentes de faringitis crónica, niega otra enfermedad. ¿Cuál es el diagnóstico más probable?
+A. Divertículo de Zenker
+B. Acalasia
+C. Candidiasis esofágica
+D. Cáncer de estómago
+E. Esclerodermia https://www.proprofs.com/quiz-school/build/?id=3395548&qid=70864849 1/29
+Rpta: A
+
+240. Varón de 67 años, refiere astenia, pérdida de ocho kilogramos, hematoquecia. Al examen físico: Palidez, en abdomen se palpa una masa no dolorosa en fosa iliaca derecha. El estudio de elección para confirmar el diagnóstico clínico es:
+A. Colonoscopía
+B. Rx colon con enema
+C. Tomografía computarizada
+D. Dosaje de antígeno carcinoembrionario
+E. Dosaje de alfa feto proteína
+Rpta: A
+
+241. ¿Qué porción de la vía biliar principal compromete el tumor de Klatskin?
+A. Hepático común
+B. Bifurcación hepática
+C. Colédoco
+D. Hepático derecho
+E. Hepático izquierdo
+Rpta: B
+
+242. ¿Cuál de los siguientes factores o condiciones que intervienen en las infecciones intrahospitalarias, está más asociado con una infección de sitio quirúrgico con estafilococo?
+A. Contaminación de superficies
+B. Inadecuado lavado de manos
+C. Contaminación aérea
+D. Agua contaminada
+E. Vehículo inanimado
+Rpta: B
+
+
+# año: 2016
+
+243. ¿Cuál es el estudio de imagen de elección en un anciano con sospecha de apendicitis aguda plastronada?
+A. Resonancia magnética nuclear
+B. Tomografía axial computarizada
+C. Ecografía abdominal
+D. Gammagrafía
+E. RX simple de abdomen de pie
+Rpta: B
+
+244. ¿Cuál es la causa más frecuente de recidiva de una hernia incisional mayor de 3 cm?
+A. Edad avanzada
+B. Reparación primaria con sutura
+C. Malnutrición
+D. Ascitis
+E. Embarazo
+Rpta: B
+
+245. Varón de 70 años, es operado con el diagnóstico de hernia inguinal izquierda, en el hallazgo operatorio se encuentra que la hernia es de tipo indirecto, con anillo interno dilatado, saco herniario que comprime medialmente la fascia transversal del triángulo de Hesselbach, con contenido deslizado de vísceras en forma de pantalón. ¿Cuál es el tipo de hernia dentro de la clasificación de Nyhus?
+A. I
+B. III-B
+C. II
+D. III-A
+E. IV https://www.proprofs.com/quiz-school/user.php?login=christiam 8/53
+Rpta: B
+
+246. ¿Cuál es la causa más frecuente de obstrucción intestinal en pacientes no operados en países no industrializados?
+A. Vólvulo
+B. Hernias
+C. Neoplasias
+D. Íleo biliar
+E. Malformación intestinal
+Rpta: B
+
+247. ¿Cuál es la medida inicial indicada en un paciente con obstrucción intestinal?
+A. Hidratación intensiva
+B. Sonda nasogástrica
+C. Antibióticos
+D. Observación
+E. Cirugía
+Rpta: B
+
+248. Mujer de 60 años con estreñimiento crónico, dolor y sangrado rojo rutilante a la defecación, acompañado de protrusión de un "bulto" por el ano que la reduce con la mano. ¿Cuál es el tipo de hemorroides que presenta?
+A. Interna de cuarto grado
+B. Interna de tercer grado
+C. Interna de primer grado
+D. Externa trombosada
+E. Interna de segundo grado
+Rpta: B
+
+249. ¿Cuál es el tratamiento de elección en un paciente con hemorroides grado IV?
+A. Esfinterotomía
+B. Hemorroidectomía
+C. Esfinteroplastía
+D. Esclerosis
+E. Dieta
+Rpta: B
+
+250. En un paciente politraumatizado, que ingresa con inestabilidad hemodinámica y sin dificultad respiratoria. ¿Cuál es el manejo terapéutico prioritario?
+A. Collarín cervical
+B. Control del sangrado
+C. Catéter venoso central
+D. Antibióticoterapia
+E. Intubación endotraqueal
+Rpta: B
+
+251. Varón de 20 años, con traumatismo abdominal por arma blanca, hemodinámicamente estable y sin signos peritoneales. ¿Cuál es la conducta a seguir para decidir el tratamiento?
+A. Exploración de la herida
+B. Tomografía computarizada
+C. Radiografía simple de abdomen
+D. Ecografía abdominal: F.A.S.T.
+E. Examen repetido de abdomen
+Rpta: A
+
+252. ¿Cómo se denomina al signo que sugiere rotura esplénica?
+A. Obturador
+B. Kehr
+C. Grey Turner
+D. Cullen
+E. Psoas
+Rpta: B
+
+253. Durante una colecistectomía laparoscópica a un hombre de 40 años por colelitiasis, antes de concluir la cirugía se percata la presencia de bilis en el campo operatorio. Al revisar se encuentra sección total del colédoco que mide 8 mm de diámetro, razón por la que se convierte la cirugía y se decide reparar la vía biliar. ¿Cuál de las siguientes alternativas quirúrgicas es la más apropiada?
+A. Colédoco-duodeno anastomosis término lateral
+B. Hepato-yeyuno anastomosis en Y de Roux término lateral
+C. Colédoco-duodeno anastomosis latero lateral
+D. Reparación del colédoco + dren de Kerth
+E. Colédoco - gastroanastomosis
+Rpta: B
+
+
+# año: 2017
+
+254. Mujer de 18 años, presenta desde hace cuatro días dolor tipo cólico en región epigástrica que luego de ocho horas se localiza en fosa iliaca derecha, además náuseas, vómitos, hiporexia. Examen: T: 38°C; P: 90 X´; PA: 120/70mmHg; FR: 20 X´. Abdomen: RHA presentes, en fosa iliaca derecha tumoración de 8x5cm de consistencia dura de bordes definidos, no dolorosa. ¿Cuál es su impresión diagnóstica?
+A. Cáncer de ciego
+B. Plastrón apendicular
+C. Cáncer de colon ascendente
+D. Quiste de ovario a pedículo torcido
+E. Absceso tubo ovárico derecho
+Rpta: B
+
+255. Mujer de 26 años, presenta hace 24hs. dolor abdominal en epigastrio que se irradia a las 3 hrs. a fosa iliaca derecha, acompañado de nauseas sin vómitos. Examen: PA: 100/60 mmHg. Pulso: 100X’. Tº: 38.5°C. Abdomen doloroso en fosa iliaca derecha Mc. Burney (+). Hemograma normal. Según la escala de Alvarado. ¿Cuál es la conducta a seguir?
+A. Observación y hemograma control
+B. Tomografía helicoidal multicorte
+C. Analgésicos y control ambulatorio
+D. Apendicectomía
+E. Laparotomía exploratoria
+Rpta: B
+
+256. ¿Cuál es la complicación más frecuente de la apendicectomía abierta por apendicitis aguda perforada más peritonitis generalizada?
+A. Atelectasia
+B. Infección del sitio quirúrgico
+C. Neumonía por aspiración
+D. Infección del tracto urinario
+E. Pileflebitis
+Rpta: B
+
+257. Siendo el íleo biliar la obstrucción mecánica del intestino delgado como consecuencia del pasaje de uno o más cálculos a través de una fístula colecistoentérica. ¿Cuál es la comunicación más frecuente?
+A. Colecistogástrica
+B. Colecisto duodenal
+C. Colecisto colónica
+D. Colecisto yeyunal
+E. Colecisto ileal
+Rpta: B
+
+258. ¿Cuál es el procedimiento en la actualidad más utilizado por su alta sensibilidad en el diagnóstico inicial de las enfermedades del tracto biliar?
+A. Colecistografía oral
+B. Ultrasonografía abdominal
+C. Tomografía axial computarizada
+D. Colangiopancreatografía retrógrada endoscópica
+E. Colangiografía transparietohepática
+Rpta: B
+
+259. Diabética de 45 años en tratamiento irregular, hace 4 días presenta dolor abdominal en cuadrante superior derecho, sensación de alza térmica y coloración amarillenta en piel y mucosas. Examen: ictericia de piel y mucosas. PA: 90/60mmHg. Pulso: 110 X´. T°: 39°C. Abdomen doloroso a la palpación en cuadrante superior derecho, signo de Blumberg (-) Murphy (+). Ecografía: colelitiasis y Coledocolitiasis. ¿Cuál es la conducta terapéutica a seguir?
+A. Colecistectomía abierta
+B. Colangiopancreatoretrógrada endoscópica
+C. Exploración de vías biliares
+D. Colecistostomía abierta
+E. Derivación biliodigestiva
+Rpta: B
+
+260. Paciente acude con dolor abdominal, náuseas y vómitos de contenido fecaloideo. Examen: masa inguinal derecha no reductible compatible con hernia por lo que paciente es operado. Ud. diagnostica hernia inguinal indirecta. ¿Qué caracteriza a este tipo de hernia?
+A. Protruye por pared posterior del conducto inguinal
+B. Se ubica lateral a los vasos epigástricos inferiores
+C. Pasa a través del conducto femoral
+D. Medial a los vasos epigástricos inferiores
+E. Es más frecuente en mujeres
+Rpta: B
+
+261. En un paciente con obstrucción intestinal. ¿Cuál es la medida inicial más adecuada?
+A. Hidratación parenteral
+B. Cirugía
+C. Sonda nasogástrica
+D. Antibióticos
+E. Observación
+Rpta: A
+
+262. ¿En qué línea del canal anal se ubica con más frecuencia la fisura anal crónica?
+A. Media anterior
+B. Media posterior
+C. Lateral izquierda
+D. Lateral derecha
+E. Dentada
+Rpta: B
+
+263. ¿Cuál es el tratamiento de elección en un paciente con hemorroides grado III?
+A. Esfinterotomía
+B. Hemorroidectomía
+C. Descenso de mucosa
+D. Dieta
+E. Antiinflamatorios https://www.proprofs.com/quiz-school/user.php?login=christiam 32/53
+Rpta: B
+
+264. ¿Qué lesión detecta la ecografía en pacientes con traumatismo abdominal cerrado?
+A. Duodenal retroperitoneal
+B. Hepática
+C. Ureteral
+D. Pancreática
+E. Renal
+Rpta: B
+
+265. Niño de 5 años tuvo caída con bicicleta. Examen: hematoma en hipocondrio izquierdo, no reacción peritoneal. ¿Cuál es el órgano probablemente lesionado?
+A. Hígado
+B. Bazo
+C. Riñón
+D. Intestino
+E. Mesenterio
+Rpta: B
+
+266. El signo de Cullen, color azulado periumbilical orienta al diagnóstico de:
+A. Hemoperitoneo
+B. Enfermedad inflamatoria pélvica
+C. Masa inflamatoria pélvica
+D. Peritonitis generalizada
+E. Hipertensión portal
+Rpta: A
+
+267. ¿Cuál es el examen de elección para detectar lesiones metastásicas en cáncer gástrico?
+A. Ultrasonografía
+B. Tomografía helicoidal
+C. Rx contrastada de estómago
+D. Tomografía por emisión de positrones
+E. Gammagrafía https://www.proprofs.com/quiz-school/build/?id=3395548&qid=70864849 6/29
+Rpta: B
+
+268. Varón de 63 años con pérdida de peso, y astenia. Examen: tumoración inguinal izquierda de 1.5x1.5 cm, dura, poco móvil, biopsia: carcinoma de células escamosas. ¿Cuál es el origen primario del tumor?
+A. Próstata
+B. Ano
+C. Testículo
+D. Recto
+E. Sigmoides
+Rpta: B
+
+269. Varón de 42 años intervenido por diagnóstico preoperatorio de apendicitis aguda. En el acto quirúrgico: apéndice cecal con tumoración amarillenta de 2 cm, dura, localizada en la punta que compromete el meso con el resto del apéndice aparentemente normal. ¿Cuál es la conducta terapéutica a seguir?
+A. Colectomía total
+B. Hemicolectomía derecha
+C. Cecostomía más apendicectomía
+D. Apendicectomía
+E. Ileostomía
+Rpta: B
+
+270. Varón de 40 años portador de una úlcera gástrica maligna en la región antral. Es sometido a una gastrectomía subtotal Billroth II. Hace aproximadamente dos semanas, luego de 2 horas de la ingesta de alimentos presenta: epigastralgia seguida de náuseas, vómitos y diarrea explosiva que se acompañan de palpitaciones, taquicardia y diaforesis. ¿Cuál sería la primera posibilidad diagnóstica?
+A. Gastritis alcalina
+B. Síndrome de vaciamiento rápido
+C. Ulcera gástrica de neoboca
+D. Obstrucción de asa eferente
+E. Hiperacidez gástrica
+Rpta: B
+
+
+# año: 2018
+
+271. La colección pélvica de secreción purulenta por un cuadro clínico de diverticulitis complicada. ¿A qué estadío corresponde según la Clasificación de Hinchey?
+A. II
+B. III
+C. IV
+D. I
+E. V
+Rpta: A
+
+272. Mujer de 65 años, post operada de 15 días de diverticulitis complicada Hinchey III, se realizó, Sigmoidectomía y colostomía Hartmann, actualmente con dolor en cuadrante superior derecho. Examen: PA: 100/50 mmHg, T°: 39.5 °C, FC: 110X', ictericia de escleras, abdomen: dolor a la palpación en hipocondrio derecho y hepatomegalia. Leucocitos: 15,000/µl, Rx tórax: elevación del hemidiafragma derecho, ecografía normal. ¿Cuál es el examen de elección para el diagnóstico?
+A. Tomografía helicoidal multicorte
+B. Rx simple de abdomen
+C. Resonancia magnética nuclear
+D. Gammagrafía hepática
+E. Colangiografía endoscópica
+Rpta: A
+
+273. Mujer de 40 años, desde hace tres días con ictericia leve, no fiebre, dolor tipo cólico en hipocondrio derecho. Antecedente de colecistitis crónica. Examen: ictericia de piel y escleras. Abdomen: distendido y dolor a la palpación profunda en hipocondrio derecho. ¿Cuál es el examen indicado para su diagnóstico?
+A. Colangiografía endoscópica
+B. Ecografía abdominal
+C. Ecografía endoscópica
+D. Tomografía abdominal
+E. Colecistografía endovenosa
+Rpta: A
+
+274. ¿Cuál es el examen de elección para el diagnóstico de colangitis aguda?
+A. Ecografía abdominal
+B. Colangiografía endoscópica
+C. Punción transparietohepática
+D. Colecistografía endovenosa
+E. Tomografía abdominal
+Rpta: B
+
+275. Multípara de 39 años, hace 8 horas presenta tumoración dolorosa en región inguinal derecha, náuseas, vómitos alimentarios y distensión abdominal. Examen: PA: 100/60mmHg FC: 110X', T°: 36.7 °C, abdomen: distendido y doloroso a la palpitación, RHA: ausentes, masa de 2x3 cm de color violáceo muy dolorosa por debajo de la espina iliaca anterosuperior. Leucocitosis: 14,000/µl con 10 abastonados. ¿A qué tipo de hernia corresponde?
+A. Femoral estrangulada
+B. Inguinal estrangulada
+C. Inguinal encarcelada
+D. Obturatriz
+E. Semilunar
+Rpta: A
+
+276. Mujer de 60 años con dolor tipo cólico, náuseas, vómitos y estreñimiento de tres días evolución, operada hace 5 años de peritonitis por apendicitis complicada. Examen: distensión y dolor difuso abdominal, ausencia de ruidos hidroaéreos. ¿Cuál es la causa más probable del cuadro obstructivo?
+A. Bridas y adherencias
+B. Perforación de víscera hueca
+C. Cáncer de colon
+D. Trombosis de la arteria mesentérica
+E. Vólvulo de sigmoides
+Rpta: A
+
+277. Varón de 40 años, con diagnóstico de obstrucción parcial del intestino delgado. ¿Cuál es el tratamiento inicial?
+A. SNG y rehidratación
+B. Resección intestinal con anastomosis
+C. Reposición hidroelectrolítica
+D. Administración de gastro cinéticos
+E. Laparotomía exploradora
+Rpta: A
+
+278. Varón de 26 años, desde hace 2 meses diagnosticado de fisura anal no complicada, con tratamiento de ablandadores de heces. La sintomatología dolorosa continua. ¿Qué tratamiento le recomendaría?
+A. Esfinterotomía lateral interna
+B. Fisurotomía
+C. Esfinterotomía lateral extrema
+D. Anestésicos locales
+E. Infiltración con toxina botulínica
+Rpta: A
+
+279. Mujer de 56 años, con estreñimiento crónico y tumoración sangrante que protruye por margen anal al defecar, que la reduce manualmente. Examen anal: tumoración blanda supra pectínea que protruye en el cuadrante anterior derecho. Se diagnostica hemorroides internas. ¿A qué grado corresponde?
+A. III
+B. II
+C. V
+D. I
+E. IV
+Rpta: A
+
+280. En el manejo inicial del paciente politraumatizado. ¿Cuál es la prioridad?
+A. Asegurar ventilación y oxigenación adecuada
+B. Despejar la vía aérea y proteger el cuello
+C. Detener hemorragias y proveer aporte de líquidos
+D. Evaluar compromiso de conciencia
+E. Transporte del paciente lesionado
+Rpta: B
+
+281. Niño que sufre traumatismo abdominal cerrado, que cursa con vómitos biliosos posterior a la ingesta de alimentos. Rx de abdomen: signo de resorte enrollado: ¿Cuál podría ser el diagnóstico?
+A. Aneurisma de aorta descendente
+B. Hematoma gástrico
+C. Hematoma retroperitoneal
+D. Hematoma duodenal
+E. Sangrado oculto
+Rpta: D
+
+282. Varón de 35 años que sufre caída de moto, Hemodinámicamente estable, hace 2 horas hematuria. ¿Que solicitaría para determinar la lesión?
+A. Tomografía
+B. Ecografía
+C. Rx simple
+D. Gammagrafía
+E. Lavado peritoneal https://www.proprofs.com/quiz-school/user.php?login=christiam 47/53
+Rpta: A
+
+283. En la estenosis del conducto colédoco como complicación post operatoria. ¿Cuál es la intervención quirúrgica indicada?
+A. Hepato- yeyunostomía en Y de Roux
+B. Dilatación del colédoco vía endoscópica
+C. Colédoco anastomosis término-terminal
+D. Colocación de dren de Kher
+E. Colédoco- duodenostomía https://www.proprofs.com/quiz-school/user.php?login=christiam 50/53
+Rpta: A
+
+284. Varón de 30 años, presenta caída a "horcajadas", llega a emergencia con hematuria franca, incapacidad para orinar. Examen: hematoma perineal y sangre en el meato urinario. ¿Cuál es la estructura lesionada?
+A. Vejiga
+B. Riñón
+C. Uréter
+D. Uretra
+E. Próstata
+Rpta: D
+
+285. ¿Cuál es el procedimiento que se le debe realizar a un paciente politraumatizado que presenta dificultad para orinar y sangre en el meato urinario?
+A. Uretrografía anterógrada
+B. Uretrografía retrograda
+C. Pielografía excretoria
+D. Cistoscopía
+E. Tomografía contrastada https://www.proprofs.com/quiz-school/user.php?login=christiam 51/53
+Rpta: B
+
+286. ¿Cuál es el estudio de imágenes que se recomienda en el traumatismo testicular cerrado?
+A. TAC
+B. Doppler
+C. Ecografía
+D. RMN
+E. Angiografía https://www.proprofs.com/quiz-school/user.php?login=christiam 53/53
+Rpta: C
+
+287. ¿Cuál es el factor de riesgo para cáncer gástrico?
+A. E. coli
+B. Helicobacter pylori
+C. Diarrea crónica
+D. Giardia lamblia
+E. Gastritis aguda
+Rpta: B
+
+288. Mujer de 40 años con molestias digestivas leves, se indica endoscopia gástrica. ¿Qué espera encontrar en relación a prevención del cáncer gástrico?
+A. E. coli
+B. Helicobacter pylori
+C. Pólipos adenomatosos
+D. Úlcera gástrica
+E. Gastritis
+Rpta: B
+
+289. Varón de 60 años, acude por dolor abdominal y signos de shock. Ingresa a sala de operaciones, evidenciándose necrosis de colon izquierdo. ¿Qué arteria se encuentra comprometida?
+A. Mesentérica inferior
+B. Cólica derecha
+C. Cólica superior
+D. Mesentérica superior
+E. Cólica inferior https://www.proprofs.com/quiz-school/build/?id=3395548&qid=70864849 29/29
+Rpta: A
+
+
+# año: 2019
+
+290. Varón de 86 años que hace 96 horas presenta dolor abdominal en cuadrante inferior derecho, asociado a náuseas sin vómito e hiporexia. Examen: PA: 120/60 mmHg. T°: 37.5°C, FC: 100 X'. Sat. O₂ 96%. Abdomen: dolor a la palpación en fosa iliaca derecha signo McBurney (-), signo de Blumberg (-). Hemograma: leucocitos 10,000/µl con 8% abastonados, ¿Cuál es la conducta a seguir?
+A. Resonancia magnética
+B. Tomografía abdominal
+C. Apendicetomía
+D. Antibioticoterapia y observación
+E. Ecografía abdominal
+Rpta: C
+
+291. Mujer de 30 años con diagnóstico de colecistitis litiásica hace tres años, presenta dolor en hipocondrio derecho en forma súbita desde hace 24 horas, con ictericia. ¿Cuál es la conducta a seguir?
+A. Colecistectomía abierta con exploración de vía biliar
+B. Colecistectomía laparoscópica y exploración de vía biliar
+C. Ecografía abdominal
+D. Tomografía computarizada abdominal
+E. CPRE con extracción endoscópica de cálculo en colédoco
+Rpta: E
+
+292. Varón de 45 años, con hernia inguinal derecha no complicada, durante la intervención quirúrgica el cirujano evidencia que el saco herniario protruye por fuera de los vasos epigástricos y como contenido el ciego. De acuerdo a la clasificación de Nyhus. ¿A qué tipo corresponde?
+A. IIIB
+B. IIIA
+C. IIIC
+D. II
+E. IV
+Rpta: A
+
+293. ¿Cuál es la causa más frecuente de obstrucción intestinal en adultos?
+A. Íleo biliar
+B. Bridas y adherencias
+C. Cáncer de colon
+D. Vólvulo de sigmoides
+E. Intususcepción https://www.proprofs.com/quiz-school/user.php?login=christiam 12/53
+Rpta: B
+
+294. Paciente de 60 años con dolor abdominal tipo cólico náuseas, vómito, estreñimiento desde hace cuatro días, apendicectomía hace 40 años. Examen: distensión abdominal, discreto dolor abdominal a la palpación, ruidos hidroaéreos disminuidos. Rx abdominal: niveles hidroaéreos. Laboratorio sin alteraciones. Impresión diagnóstica: obstrucción intestinal. ¿Cuál es la conducta a seguir?
+A. Tomografía computarizada abdominal
+B. Laparotomía explorada
+C. Nutrición parental total
+D. Observación, sonda nasogástrica e hidratación parental
+E. Laparotomía más liberación de adherencias
+Rpta: D
+
+295. Mujer de 38 años con estreñimiento crónico, desde hace 2 semanas presenta dolor intenso al defecar acompañado de pequeño sangrado. Examen: lesión ulcerada en cara posterior del canal anal, blanquecina de bordes tortuosos con fibrina en el techo de la herida. Se diagnostica fisura anal crónica. ¿Cuál es el tratamiento más recomendado?
+A. Fisurotomía
+B. Dieta rica en fibra y baños de asiento
+C. Esfinterotomía química
+D. Esfinterotomía lateral interna
+E. Esfinterotomía lateral externa
+Rpta: D
+
+296. Varón de 36 años que presenta hemorroides prolapsado y debe reducirse en forma manual. Según la clasificación de las hemorroides. ¿A qué grado corresponde?
+A. V
+B. II
+C. III
+D. I
+E. IV
+Rpta: C
+
+297. Varón de 34 años, presenta herida por arma de fuego en abdomen. Examen: PA: 110/60mmHg, FC: 100X', T°38°C, Sat. O2 96%. Orificio de entrada en flanco derecho sin orificio de salida. Abdomen distendido pero blando y no doloroso. Leucocitos 1200/μl con 6% abastonados Hb: 13g/dl. Ecografía: escaso líquido libre en cavidad. Luego de 8 horas de observación se evidencia signo de Blumberg (+) con dolor a la palpación. Se sospecha lesión duodenal. ¿Cuál es la conducta a seguir para llegar al diagnóstico?
+A. Rx Esófago-Estómago-Duodeno
+B. Tomografía abdominal contrastada
+C. Lavado peritoneal diagnóstico
+D. Ecografía control
+E. Gammagrafía abdominal https://www.proprofs.com/quiz-school/user.php?login=christiam 42/53
+Rpta: B
+
+298. Mujer de 36 años llega a emergencia por haber sufrido accidente de tránsito. Examen: PA: 130/70mmHg. FC: 98X'. Sat O₂ 97%, T°: 36.5°C. Glasgow:15, abdomen distendido y doloroso a predominio superior, signo de Blumberg (-), RHA: disminuido. Ecografía abdominal: líquido libre aprox. 50cc en Morrison. ¿Cuál es la conducta a seguir?
+A. Paracentesis abdominal
+B. Laparoscopia diagnóstica
+C. Tomografía abdominal
+D. Lavado peritoneal diagnóstico
+E. Laparotomía exploratoria
+Rpta: C
+
+299. Albañil sufre caída del segundo piso, presenta dolor en región perineal. Examen: PA: 140/70mmHg, FC: 100X', hematoma en región perineal que le impide la deambulación; se aprecia sangrado en el meato uretral. Rx pelvis: fractura de rama isquiopúbica. Se sospecha probable fractura de uretra posterior. ¿Cuál es la conducta inmediata a seguir?
+A. Tomografía pélvica
+B. Uretrografía retrógrada
+C. Exploración quirúrgica uretral
+D. Talla vesical
+E. Cistografía https://www.proprofs.com/quiz-school/user.php?login=christiam 52/53
+Rpta: A
+
+300. ¿Cuál de las siguientes alternativas es un factor de riesgo importante para el desarrollo de carcinoma escamoso de esófago?
+A. Gastritis
+B. Alcohol
+C. Diabetes
+D. Desnutrición
+E. Obesidad
+Rpta: B
+
+301. ¿Cuál es la ubicación más probable del cáncer colorrectal que evoluciona con metástasis ósea, pulmonar y/o cerebral, en ausencia de metástasis hepática?
+A. Mitad proximal de colon transverso
+B. Tercio superior de colon ascendente
+C. Tercio inferior del recto
+D. Mitad superior del recto
+E. Región ileocecal
+Rpta: C
+
+302. Paciente de 50 años que hace un mes presenta pérdida de peso, astenia, anorexia, estreñimiento y dolor abdominal inferior. Examen: dolor discreto en flanco izquierdo. Colonoscopia: lesión ulcerada en la flexura esplénica del colon. Biopsia: Adenocarcinoma. ¿Cuál es el tratamiento quirúrgico?
+A. Colectomía izquierda
+B. Colectomía sigmoide
+C. Colectomía izquierda extendida
+D. Colectomía subtotal
+E. Colectomía transversa https://www.proprofs.com/quiz-school/build/?id=3395548&qid=70864849 13/29
+Rpta: C
+
+
+# año: 2020
+
+303. ¿Cuáles son las localizaciones más comunes de la punta apendicular?
+A. Retrocecal, pélvica, intraperitoneal
+B. Pericólica derecha, infraovárica, pélvica
+C. Retrocecal, subcecal, supracecal
+D. Preileal, pericólica derecha, infraovárica
+E. Retrocecal, retroperitoneal, subcecal
+Rpta: A
+
+304. Mujer de 20 años con vida sexual activa, con tiempo de enfermedad de 25 horas, con dolor en fosa iliaca derecha, signo de Mc Burney dudoso. FUR: no determinado. Hemograma normal. ¿Cuál es el examen auxiliar inicial más apropiado?
+A. Colon contrastado
+B. TAC abdominopélvica
+C. Tránsito intestinal
+D. Ecografía abdominal
+E. Radiografía simple de abdomen
+Rpta: D
+
+305. Varón de 76 años, hace 3 días presenta dolor abdominal en hipogastrio, falta de apetito, deposiciones líquidas 2 cámaras/días y dificultad para caminar. Examen: PA:100/70 mmHg, T°: 37°C, FC:95X', FR:25X'; abdomen doloroso a la palpación profunda en hemiabdomen inferior, signo de McBurney dudoso, Blumberg (++). Laboratorio: leucocitos: 8500 por mm3 con 10 abastonados. Ecografía: líquido libre aprox. 300ml en Douglas. ¿Qué solicitaría para llegar al diagnóstico?
+A. Ecografía control
+B. Colonoscopía
+C. Rx. colon con enema
+D. Hemograma control
+E. TAC contrastada
+Rpta: E
+
+306. Niña de 6 años es atendida por presentar desde hace 24 horas un cuadro caracterizado por fiebre, dolor periumbilical; posteriormente se agregan náuseas, anorexia y el dolor que se ha reagudizado se localiza ahora en el cuadrante inferior derecho. Examen: abdomen blando, depresible y doloroso en dicho cuadrante, ruidos hidroaéreos presentes. ¿Cuál es el diagnóstico más probable?
+A. Apendicitis aguda
+B. Gastroenteritis vírica
+C. Estreñimiento
+D. Adenitis mesentérica
+E. Infección de vías urinarias
+Rpta: D
+
+307. Mujer de 18 años, presenta desde hace 4 días dolor tipo cólico en región epigástrica que luego de 6 horas se localiza en fosa iliaca derecha; además náuseas, vómito e hiporexia. Examen: T°:38 °C; pulso: 90X'; PA:120/70 mmHg; FR: 20X'. Abdomen: ruidos hidroaéreos presentes; tumoración de 4x4 cm de consistencia dura con bordes definidos y dolorosa en fosa iliaca derecha. ¿Cuál es el manejo terapéutico inicial?
+A. Apendicectomía abierta
+B. Apendicectomía laparoscópica
+C. Antibióticoterapia endovenosa
+D. Drenaje transvaginal
+E. Drenaje percutáneo
+Rpta: C
+
+308. Mujer de 60 años que desde hace 5 días presenta dolor abdominal acompañado de sensación de alza térmica y estreñimiento de 7 días de evolución. Examen: PA:100/60 mmHg; FC: 110X'; T°: 38.7°C; Sat.O2:95%. Abdomen doloroso a predominio de fosa iliaca izquierda, se palpa masa dolorosa de 5x4 cm; Signo de Blumberg (+). Leucocitosis: 16,000 por μL con 6% abastonados. TAC: absceso pélvico en FII de aprox 100cc. Se diagnostica diverticulosis de Hinchey II. ¿Cuál es el manejo terapéutico más adecuado?
+A. Colostomía de Hartmann
+B. Antibioticoterapia de amplio espectro
+C. Drenaje percutáneo
+D. Laparotomía con Drenaje
+E. Sigmoidoscopía
+Rpta: C
+
+309. Varón de 80 años, consulta por dolor abdominal tipo difuso hace 6 días en hipogastrio, se acompaña de un estreñimiento y anorexia. Examen: Ligero aumento de la resistencia muscular con dolor leve a la palpitación profunda en fosa iliaca derecha, no se palpan tumores. Laboratorio: Leucocitosis con desviación izquierda. ¿Cuál es el diagnostico más probable?
+A. Divertículo de Meckel complicado
+B. Hernia hiatal ulcerada
+C. Diverticulitis del colon derecho
+D. Apendicitis del adulto mayor
+E. Sigmoidectomía
+Rpta: D
+
+310. En el triángulo de solubilidad de la bilis que explica la formación de cálculos en la vesícula biliar, dos componentes son las sales biliares y la lecitina; el tercer componente es el más importante. ¿Cuál es este?
+A. Colesterol
+B. Calcio
+C. Ferritina
+D. Oxalato
+E. Fosfato
+Rpta: A
+
+311. ¿Cuál es el método, para no lesionar el colédoco, en una colecistectomía por colecistitis aguda calculosa con intensa inflamación de la zona colecisto-hepato-coledociano?
+A. Colecistectomía directa de fondo a infundíbulo
+B. Colecistectomía abierta más drenaje
+C. Colecistendesis extrayendo los cálculos
+D. Colecistectomía parcial con sección en infundíbulo
+E. Colecistectomía indirecta de infundíbulo a fondo
+Rpta: D
+
+312. ¿Cuál de los siguientes estudios no invasivos, solicitaría para detectar una coledocolitiasis en una paciente con colecistitis calculosa?
+A. Ecografía
+B. CPRE
+C. Ecoendoscopía
+D. Colangioresonancia
+E. RX de abdomen
+Rpta: D
+
+313. ¿Cuál es la complicación más frecuente después de una colangiopancreatografía retrógrada endoscópica (CPRE)?
+A. Pseudoquiste
+B. Duodenitis
+C. Pancreatitis
+D. Perforación
+E. Hemorragia
+Rpta: C
+
+314. Mujer de 45 años, presenta dolor abdominal, náuseas y vómitos. Antecedente de gastritis crónica, Examen: ictericia leve de piel y mucosas, sensibilidad dolorosa a la palpación y defensa muscular en hipocondrio derecho, signo de Murphy (+), Laboratorio: ligera elevación de fosfatasa alcalina, de bilirrubinas y de transaminasas; Hemograma: leucocitos: 12,000 μL, ¿Cuál es el diagnóstico más probable?
+A. Coledocolitiasis
+B. Colangitis aguda
+C. Colecistitis crónica reagudizada
+D. Colecistitis aguda
+E. Gastritis aguda
+Rpta: D
+
+315. Mujer de 45 años, inicia cuadro con fiebre de 39°C, dolor abdominal en cuadrante superior derecho, coloración amarilla en escaleras, coluria; después de 36 h presenta trastorno de sensorio. Examen: FV estables; Abdomen: doloroso a la palpación en hipocondrio derecho, Murphy (+). Laboratorio: leucocitosis de 15,000 por ul con 6% de abastonados, BT: 2.9 mg/dl a predominio directo. ¿Cuál es la prueba diagnóstica más adecuada?
+A. Tomografía abdominal con contraste
+B. Colangioresonancia
+C. Ecografía de hígado y vías biliares
+D. Colangiografía transhepática percutánea
+E. Colangiopancreatografía retrógrada endoscópica
+Rpta: E
+
+316. Varón de 60 años, presenta tumoración no reductible en región inguinal izquierda desde hace 10 años, asintomático. Examen: PA: 140/80 mmHg, FC: 86 X’, T°: 37.3 °C; Sat.02: 97%; abdomen: blando depresible, no doloroso, se palpa masa en región inguinocrural dé 10x10 cm no reductible, Laboratorio: Hb: 12 g/dl, Hemograma normal. Ecografía no concluyente. En el intraoperatorio se encuentra parte del colon sigmoides constituyendo la pared del saco herniario. ¿Cuál es el tipo de hernia encontrada?
+A. Crural
+B. Inguinal directa
+C. Por deslizamiento
+D. Inguinal indirecta
+E. De Richter https://www.proprofs.com/quiz-school/user.php?login=christiam 6/53
+Rpta: C
+
+317. Mujer de 57 años que desde hace 10 horas presenta tumoración dolorosa irreductible en la región inguinal derecha luego de realizar esfuerzo, se acompaña de náuseas y vómitos alimentarios. Examen: PA: 140/80 mmHg, FC: 92 X, ¿T?: 37.6°C, Sat; 02: 97%; abdomen distendido y doloroso a predominio de hemiabdomen inferior, tumoración violácea irreducible en región inguinocrural derecha que protruye por debajo del ligamento inguinal, ¿Cuál es el diagnostico más probable?
+A. Hernia seminar complicada
+B. Hernia inguinal encarcerada
+C. Hernia crural encarcerada
+D. Hernia obturatriz encarcerada
+E. Hernia crural estrangulada
+Rpta: E
+
+318. Varón de de 50 años, procedente de Puno ingresa a Emergencia por presentar dolor abdominal cólico intenso e hinchazón del abdomen, náuseas y vómitos. Examen: abdomen muy distendido, timpánico y doloroso a la palpación superficial y rebote difuso positivo. ¿Cuál es el diagnóstico más probable?
+A. Intuspección ileal
+B. Obstrucción yeyunal
+C. Apendicitis perforada
+D. Diverticulitis colónica
+E. Vólvulo sigmoideo https://www.proprofs.com/quiz-school/user.php?login=christiam 18/53
+Rpta: E
+
+319. Mujer de 64 años que hace 4 horas presenta rectorragia y dolor en región perianal luego de hacer la deposición. Examen: FV: estables; rectoscopía: presenta paquetes hemorroidales prolapsados irreductibles y con sangrado local. ¿A qué grado corresponde y cuál es el tratamiento quirúrgico más adecuado?
+A. II y ligadura de banda elástica
+B. IV y Hemorroidectomía
+C. III y escleroterapia
+D. IV y ablación por rayos infrarrojos
+E. III y crioterapia
+Rpta: B
+
+320. Mujer de 50 años, acude a consulta por presentar en forma recurrente secreción maloliente perianal que mancha la ropa interior. Antecedente: absceso perianal tratado quirúrgicamente hace 3 semanas. Examen: FV estables; en región perianal se evidencia orificio ubicado a 2 cm del margen anal que a la palpación drena secreción serosa fétida. Se sospecha de fistula anal y se desea ubicar el orificio interno fistuloso. ¿Cuál es el procedimiento a seguir?
+A. Ecografía endoanal
+B. RMN
+C. Fistulografía
+D. Regla de Goodsall
+E. TAC de pelvis
+Rpta: D
+
+321. Varón de 40 años, diabético, hace una semana le drenaron un absceso perianal y lo medicaron con antibióticos orales; refiere que desde hace dos días nota eritema e infección necrosante que avanza y que compromete el periné y la región genital. Concomitantemente presenta fiebre 39°C, escalofríos y malestar general. ¿Cuál es el tratamiento inicial?
+A. Cámara hiperbárica
+B. Antibióticos amplio espectro EV
+C. Antiinflamatorios no esteroideos
+D. Debridamiento y exploración cirugía
+E. Cremas antimicrobianas
+Rpta: D
+
+322. Paciente acude a emergencia por un traumatismo abdominal no penetrante y en su evaluación se encuentra hemodinamicamente estable. Examen: abdomen: no se evidencia imitación peritoneal. TEM con contraste: Hematoma subcapsular esplénico qué ocupa el 10% de la superficie. ¿Cuál es la decisión terapéutica indicada?
+A. Ácido tranexámico y alta
+B. Laparotomía exploratoria
+C. Embolización de la arteria esplénica
+D. Hospitalización y observación
+E. Transfusión de concentrado de plaquetas
+Rpta: D
+
+323. Varón de 60 años, presenta dolor tipo ardor en epigastrio; en endoscopía digestiva alta de hace 10 años se le encontró: atrofia gástrica y Helicobacter pylori (++); desde hace 4 meses baja 10 kilos de peso y viene presentando llenura precoz. Examen: PA:110/70 mmHg, FC: 95X', T°: 37.5°C; Sat. O2: 98%; se palpa adenopatía supraclavicular izquierda; grupo sanguíneo A. Endoscopía alta: lesión ulcerada bien localizada compatible con pólipo velloso. Se sospecha de cáncer gástrico, ¿Qué estudio se debe solicitar para el estadiaje de la enfermedad?
+A. Ecoendoscopía
+B. Ecografía abdominal
+C. Tomografía axial
+D. Eco Doppler
+E. Resonancia magnética
+Rpta: A
+
+324. La biopsia de un pólipo sésil de 4 cm tomada del ciego durante una colonoscopía revela que este es una adenoma velloso con atipia. Los intentos de polipectomía con asa a través del colonoscopio no tuvieron éxito. ¿Cuál es el tratamiento más apropiado?
+A. Colonoscopía con electrocoagulación del tumor
+B. Cirugía abierta con colostomía y extirpación del pólipo
+C. Colonoscopía con repetición de la biopsia en un año
+D. Hemicolectomía derecha
+E. Radiación con haz externo
+Rpta: D
+
+325. ¿Para qué daño es un factor de riesgo la "vesícula en porcelana"?
+A. Infección
+B. Cálculo
+C. Cáncer
+D. Pseudopólipos
+E. Pólipo
+Rpta: C
+
+326. Varón de 60 años, con antecedente de recambio valvular aórtico, consulta por dolor cólico abdominal difuso muy intenso localizado en mesogastrio, acompañado de náuseas, vómitos y diarreas. ¿Cuál es el diagnóstico más probable?
+A. Isquemia mesentérica aguda
+B. Neoplasia de intestino delgado
+C. Colitis ulcerosa aguda
+D. Obstrucción de intestino delgado
+E. Enfermedad inflamatoria de Crohn
+Rpta: A
+

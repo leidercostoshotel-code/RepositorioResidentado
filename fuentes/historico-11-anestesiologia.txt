@@ -1,0 +1,327 @@
+// Banco histórico Anestesiología — solo preguntas con etiqueta
+// de examen oficial RM; origen: compilados QxMedic 2022 (Drive del usuario).
+// Clave extraída de la burbuja marcada del PDF (tools de esta rama).
+
+@ Cirugía / Anestesiología
+
+# año: 2001
+
+1. Cuál es el fármaco que posee las siguientes características: "Bloqueo neuromuscular muy rápido e hidrólisis inmediata en plasma e hígado por la colino esterasa"
+A. Pancuronio
+B. Atracurio
+C. Succinilcolina
+D. Tubocurarina
+E. Rocuronio
+Rpta: C
+
+
+# año: 2004
+
+2. Paciente con insuficiencia respiratoria severa, se considera con riesgo quirúrgico (ASA) clase…
+A. 1
+B. 2
+C. 4
+D. 3
+E. 5
+Rpta: C
+
+
+# año: 2009
+
+3. Complicación más común de la traqueotomía:
+A. Colonización bacteriana
+B. Estenosis
+C. Infección
+D. Neumonía aspirativa
+E. Disfonía
+Rpta: B
+
+4. La traqueostomía se indica en…
+A. Atragantamiento
+B. Obstrucción vías respiratorias bajas.
+C. Obstrucción vías respiratorias altas.
+D. Ahogamiento
+E. Luxo fractura atlanto - occipital
+Rpta: C
+
+
+# año: 2010
+
+5. Paciente en estado de coma. ¿En qué situación clínica está indicada la intubación traqueal?
+A. Hipotensión arterial persistente
+B. Apnea persistente.
+C. Hipoxia hipercápnica
+D. Mioclonías localizadas
+E. Midriasis paralítica bilateral.
+Rpta: B
+
+6. Varón de 30 años en el post operatorio de colecistectomía refiere dolor intenso en la herida operatoria, recibiendo un analgésico. Dos horas después cursa con convulsiones tónico clónicas generalizadas. ¿Qué analgésico se relaciona con dicho efecto secundario?
+A. Celecoxib
+B. Ketorolaco
+C. Tramadol
+D. Meloxicam
+E. Paracetamol
+Rpta: C
+
+7. ¿Cuál de los siguientes anestésicos locales es del grupo ésteres?
+A. Procaína
+B. Lidocaína
+C. Bupivacaína
+D. Mepivacaina
+E. Prilocaína
+Rpta: A
+
+
+# año: 2011
+
+8. Varón de 25 años víctima de accidente de tránsito, presenta múltiples lesiones en cara y cuero cabelludo, hemorragia profusa a través de orificios nasales y cavidad oral, Glasgow 8, crujido a la movilización mandibular, múltiples piezas dentarias rotas, saturación de oxígeno 80%. La intubación orotraqueal es bastante difícil. ¿Cuál es la alternativa para iniciar su manejo?
+A. Intubación nasotraqueal
+B. Intubación traqueal por Cricotiroidotomía
+C. Máscara de reservorio
+D. Máscara laríngea
+E. Cánula binasal
+Rpta: B
+
+9. ¿Cuál es el rango en minutos de la duración de acción de la lidocaína?
+A. 60 a 90
+B. 10 a 50
+C. 20 a 40
+D. 180 a 240
+E. 180 a 420
+Rpta: A
+
+
+# año: 2012
+
+10. La traqueostomía se emplea fundamentalmente en…
+A. Pacientes para el manejo de secreciones
+B. Anestesia programada con intubación difícil
+C. Politraumatizados con insuficiencia respiratoria
+D. Trauma maxilofacial moderado
+E. Pacientes que requieren ventilación mecánica prolongada
+Rpta: E
+
+11. ¿Cuál es la complicación más frecuente de la anestesia raquídea, en pacientes que no están bien hidratados?
+A. Cefalea
+B. Bradicardia
+C. Hipotensión
+D. Parestesias
+E. Inconciencia
+Rpta: C
+
+12. ¿Cuál es la complicación más frecuente de la anestesia raquídea?
+A. Parestesias
+B. Vértigo
+C. Hipotensión
+D. Meningitis
+E. Urticaria
+Rpta: C
+
+13. ¿Cuál de los siguientes anestésicos locales tiene el grupo éster?
+A. Procaína
+B. Bupivacaína
+C. Lidocaína
+D. Mepivacaina
+E. Ropivacaína
+Rpta: A
+
+
+# año: 2013
+
+14. ¿En qué caso está indicada la traqueostomía?
+A. Reflujo esofágico
+B. Bronco aspiración
+C. Insuficiencia respiratoria
+D. Intubación prolongada
+E. Prevenir infecciones respiratorias
+Rpta: D
+
+15. ¿Qué factor influye en la altura del bloqueo en una anestesia raquídea?
+A. Posición del paciente
+B. Adición de un vasoconstrictor
+C. Bisel de la aguja
+D. Sexo y peso
+E. Tos o pujo
+Rpta: A
+
+16. La anestesia raquídea se logra mediante la inyección del anestésico a nivel:
+A. Subaracnoideo
+B. Epidural
+C. Local
+D. Sitio operatorio
+E. Plexo lumbar
+Rpta: A
+
+17. Varón de 40 años, que sufre un corte en el dedo meñique. ¿Qué anestésico le aplicaría para suturarlo?
+A. Lidocaína sin epinefrina
+B. Bupivacaína
+C. Lidocaína con epinefrina
+D. Halotano
+E. Isoflurano
+Rpta: A
+
+
+# año: 2014
+
+18. Mujer de 70 años con diagnóstico de colecistitis aguda. Antecedentes. Insuficiencia cardíaca congestiva. ¿Cuál es la escala ASA que le corresponde desde el punto de vista anestesiológico?
+A. III
+B. II
+C. IV
+D. V
+E. VI
+Rpta: C
+
+19. ¿En qué caso está contraindicada la traqueostomía?
+A. Intubación prolongada
+B. Bronco aspiración
+C. Insuficiencia respiratoria
+D. Prevenir infecciones respiratorias
+E. Reflujo esofágico
+Rpta: E
+
+20. En la anestesia epidural, ¿cuáles son los signos clínicos se presentan como complicación por punción e inyección inadvertida de la duramadre?
+A. Hipotensión grave, parálisis respiratoria
+B. Hipertensión arterial y endocraneana
+C. Hipertensión arterial, fiebre
+D. Fiebre, hipotensión
+E. Hipertensión, oliguria
+Rpta: A
+
+21. ¿Cuál es el sistema de puntuación más utilizado en la evaluación inicial de la gravedad del paciente crítico que valora la fisiología aguda y la salud crónica?
+A. Ranson
+B. Glasgow
+C. SAPS II
+D. MPM
+E. APACHE II
+Rpta: E
+
+
+# año: 2015
+
+22. ¿Cuál es el procedimiento más usado para el restablecimiento de una vía aérea en un paciente hospitalizado con distrés respiratorio severo?
+A. Oxígeno con máscara de Venturi
+B. Cricotiroidotomía
+C. Punción cricotiroidea
+D. Traqueostomía
+E. Intubación endotraqueal
+Rpta: E
+
+23. Se considera como complicación tardía de la traqueotomía:
+A. Aerofagia
+B. Parálisis del nervio recurrente
+C. Enfisema subcutáneo
+D. Neumotórax
+E. Fístula traqueo cutánea
+Rpta: E
+
+24. ¿A qué nivel se metabolizan los anestésicos locales tipo amida?
+A. Hígado
+B. Riñón
+C. Pulmón
+D. Piel
+E. Tejido celular subcutáneo
+Rpta: A
+
+25. ¿Cuál es el sistema de puntuación utilizado en la evaluación inicial de la gravedad del paciente crítico, que valora la fisiología aguda y la salud crónica?
+A. MPM
+B. Glasgow
+C. SAPS II
+D. Ranson
+E. APACHE II
+Rpta: E
+
+
+# año: 2016
+
+26. ¿Qué valora el test Mallampati?
+A. Distancia tiromentoniana mayor de 6.5 cm.
+B. Inmovilidad del cuello
+C. Cuerdas vocales
+D. Distancia entre incisivos menor de 4 cm.
+E. Visualización de pared posterior de la faringe
+Rpta: E
+
+27. ¿Cuál de las siguientes medidas terapéuticas disminuye el estado hipercatabólico en pacientes críticos?
+A. Antibióticoterapia
+B. Hidratación
+C. Soporte nutricional
+D. Oxigenación
+E. Uso de inotrópicos
+Rpta: C
+
+
+# año: 2017
+
+28. Varón de 30 años portador de una enfermedad sistémica severa, es programado para colecistectomía. ¿Cuál es su riesgo anestesiológico según el ASA?
+A. IV
+B. II
+C. III
+D. V
+E. VI
+Rpta: C
+
+29. Varón de 65 años, con accidente cerebrovascular que requiere ventilación asistida; con historia de reflujo gastroesofágico severo. ¿Cuál es la medida más apropiada para evitar el reflujo y la broncoaspiración?
+A. Nada por vía oral
+B. Nutrición parenteral total
+C. Antibióticoterapia prolongada
+D. Alimentación por sonda nasogástrica
+E. Alimentación por sonda nasoyeyunal
+Rpta: E
+
+
+# año: 2018
+
+30. Varón de 27 años, luego de aplicarse ampolla de penicilina, presenta dificultad respiratoria severa, motivo por el cual acude a emergencia. Examen: FR: 32X', Sat O2: 70%, pulso: 110 X', edema de cara y cuello, pulmones: murmullo vesicular, pasa con dificultad, estridor laríngeo. Se diagnostica shock anafiláctico. ¿Cuál es el procedimiento de elección para permeabilizar la vía aérea?
+A. Intubación nasotraqueal
+B. Traqueostomía
+C. Oxigenación oral con máscara
+D. Intubación orotraqueal
+E. Cricotiroidotomía
+Rpta: E
+
+31. Varón de 36 años, con quemadura de 2° grado en el 45% de la superficie corporal, 3er grado en miembros inferiores; se indica fasciotomía. En el preoperatorio se administra 2 L de solución salina EV. ¿Cuál es la complicación más frecuente de la anestesia epidural?
+A. Hipotensión arterial
+B. Cardiopatía isquémica
+C. Relajación muscular
+D. Parálisis respiratoria
+E. Cefalea intensa
+Rpta: A
+
+32. ¿Cómo se denomina el tipo de anestesia neuro axial de aplicación extradural en la periferia?
+A. Regional
+B. Sedación
+C. General
+D. Endovenosa
+E. Subdural
+Rpta: A
+
+
+# año: 2019
+
+33. Mujer de 48 años con hernia inguinal izquierda crónica a quien el anestesiólogo decide colocar anestesia epidural. ¿Qué anestésico de acción prolongada se recomienda?
+A. Cloroprocaína
+B. Articaína
+C. Bupivacaína
+D. Lidocaína
+E. Mepivacaína
+Rpta: C
+
+34. Mujer de 20 años con peritonitis difusa por apendicitis complicada que va a ser intervenida quirúrgicamente. ¿Cuál es el tipo de anestesia más adecuado?
+A. Espinal
+B. Con uso de óxido
+C. Con uso de máscara laríngea
+D. Epidural
+E. General
+Rpta: E
+
+
+# año: 2020
+
+35. Varón de 56 años, llega a consulta para evaluación preanestésica, hemodinámicamente estable, explica al anestesiólogo que será intervenido por una lesión de ruptura tendinosa de hombro derecho. Dentro de los tipos de anestesia ¿cuál es la más indicada para este caso?
+A. Bloqueo del plexo braquial
+B. Anestesia general
+C. Bloqueo del plexo cervical
+D. Anestesia raquídea
+E. Anestesia epidural
+Rpta: A
+
