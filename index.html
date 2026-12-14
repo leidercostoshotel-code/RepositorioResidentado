@@ -2893,7 +2893,7 @@ document.getElementById('vmEstudiar').onclick=async()=>{
         (prog.prev||(prog.prev={}))[i]=this.prev;
         vmGuarda();vmPinta();
       }};
-    bibMuestra(lec,'Villamemo · '+m.nombre,i+1,ls.length);
+    bibMuestra(lec,m.nombre,i+1,ls.length);
   }catch(e){
     lecStat('err',(e&&e.message)||'No se pudo cargar el módulo.');
   }finally{
