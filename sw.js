@@ -8,11 +8,12 @@
    página lo copia ahí cada vez que cambia. */
 'use strict';
 
-const CACHE = 'residentado-v1';
+const CACHE = 'residentado-v2';
 const CASCARON = [
   './',
   './index.html',
   './manifest.webmanifest',
+  './lecturas/indice.json',
   './assets/icon-192.png',
   './assets/icon-512.png',
   './assets/icon-512-maskable.png',
@@ -41,6 +42,19 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
+
+  /* Los modulos de lecturas tambien van por red primero (para recibir
+     modulos nuevos), con su propia clave de cache como respaldo offline. */
+  if (url.pathname.includes('/lecturas/')) {
+    e.respondWith(
+      fetch(req).then(res => {
+        const copia = res.clone();
+        caches.open(CACHE).then(c => c.put(req, copia)).catch(() => {});
+        return res;
+      }).catch(() => caches.match(req))
+    );
+    return;
+  }
 
   if (req.mode === 'navigate' || url.pathname.endsWith('/index.html')) {
     e.respondWith(
