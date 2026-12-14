@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#0a1626">
+<meta name="color-scheme" content="dark">
 <title>Residentado Médico · Banco de Preguntas</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='%230e1d31' stroke='%23d4af37' stroke-width='3'/%3E%3Cpath d='M26 15h12v11h11v12H38v11H26V38H15V26h11z' fill='%23d4af37'/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
@@ -65,6 +66,13 @@ button{font-family:inherit;cursor:pointer;color:inherit;border:none;background:n
    no hace nada y el elemento se queda a la vista. */
 [hidden]{display:none!important}
 select{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+/* Listas desplegables nativas: sin esto el menú del sistema se abre con fondo
+   blanco y hereda el texto claro de la app (blanco sobre blanco en celular). */
+:root{color-scheme:dark}
+select{color-scheme:dark}
+select option,select optgroup{background-color:#12253c;color:#e9eff7}
+select optgroup{color:#d4af37;font-style:normal;font-weight:700}
+select option:checked{background-color:#1d3a5c;color:#fff}
 ::selection{background:rgba(212,175,55,.28)}
 .screen{display:none;animation:fade .4s ease}
 .screen.on{display:block}
@@ -1698,6 +1706,19 @@ function pintaOficiales(){
     o.textContent='Examen '+e.y+(e.p?' · Prueba '+e.p:'')+' · '+e.n+' preguntas';
     s.appendChild(o);
   }
+  /* Simulacros de academia: mismo reloj y entrega, pero no tocan las
+     estadisticas del banco oficial. */
+  if(Array.isArray(SIMS)&&SIMS.length){
+    const og=document.createElement('optgroup');
+    og.label='Simulacros de academia';
+    for(const x of SIMS){
+      const o=document.createElement('option');
+      o.value='sim|'+x.id;
+      o.textContent=x.nombre+' · '+x.n+' preguntas';
+      og.appendChild(o);
+    }
+    s.appendChild(og);
+  }
   s.onchange=updateAvail;
   document.getElementById('oficialTime').onchange=updateAvail;
 }
@@ -1732,8 +1753,15 @@ document.querySelectorAll('#kindSeg button').forEach(b=>b.onclick=()=>setKind(b.
 function updateAvail(){
   const el=document.getElementById('availNum');
   if(cfg.kind==='oficial'){
-    const[ys,ps]=String(document.getElementById('oficialSelect').value).split('|');
-    const e=OFICIALES.find(x=>x.y===+ys&&(x.p||'')===(ps||'')),min=+document.getElementById('oficialTime').value;
+    const val=String(document.getElementById('oficialSelect').value);
+    const min=+document.getElementById('oficialTime').value;
+    if(val.startsWith('sim|')){
+      const x=(SIMS||[]).find(z=>'sim|'+z.id===val);
+      el.textContent=x?(x.n+' preguntas'+(min?' en '+fmtDur(min):', sin límite de tiempo')):'—';
+      return;
+    }
+    const[ys,ps]=val.split('|');
+    const e=OFICIALES.find(x=>x.y===+ys&&(x.p||'')===(ps||''));
     el.textContent=e?(e.n+' preguntas'+(min?' en '+fmtDur(min):', sin límite de tiempo')):'—';
     return;
   }
@@ -2255,10 +2283,11 @@ document.getElementById('resumeDrop').onclick=()=>{
    no debe reordenarse ni recortarse otra vez. */
 function startQuiz(pool,yaOrdenado,oficial){
   const esLectura=!!(oficial&&oficial.lectura);
+  const esSim=!!(oficial&&oficial.sim);
   /* Empezar uno nuevo descarta el que estuviera a medias: se avisa antes,
      porque perderlo sin querer es justo lo que este guardado viene a evitar.
      Las sesiones de lectura no se guardan ni descartan nada. */
-  const pend=esLectura?null:sesionLee();
+  const pend=(esLectura||esSim)?null:sesionLee();
   if(pend){
     const resp=pend.ans.filter(a=>a!==null).length;
     if(!confirm('Tienes un simulacro sin terminar ('+resp+' de '+pend.ids.length+' respondidas).\n\n'+
@@ -2276,7 +2305,9 @@ function startQuiz(pool,yaOrdenado,oficial){
   S={qs,i:0,ans:new Array(qs.length).fill(null),flag:new Array(qs.length).fill(false),
      ok:0,bad:0,streak:0,maxStreak:0,errStreak:0,xp:0,
      t0:Date.now(),elapsed:0,mode:esLectura?'practice':(oficial?'exam':cfg.mode),prev,smart:!!yaOrdenado,
-     limite:(oficial&&oficial.limite)||0,oficial:(oficial&&oficial.oficial)||0,lectura:esLectura};
+     /* los simulacros de academia usan modo examen pero comparten el
+        aislamiento de estadisticas de las lecturas: no son banco oficial */
+     limite:(oficial&&oficial.limite)||0,oficial:(oficial&&oficial.oficial)||0,lectura:esLectura||esSim};
   arrancaPantalla();
 }
 
@@ -2286,7 +2317,7 @@ function renderQ(){
   document.getElementById('pFill').style.width=((S.i)/(S.qs.length)*100)+'%';
   document.getElementById('tSp').textContent=q.sp;
   document.getElementById('tAr').textContent=q.area;
-  document.getElementById('tYr').textContent=q.y?('Examen '+q.y):(S.lectura?'Generada por IA':'Año no registrado');
+  document.getElementById('tYr').textContent=q.y?('Examen '+q.y):(S.lectura?(S.oficial?'Simulacro de academia':'Generada por IA'):'Año no registrado');
   const pv=S.prev&&S.prev[S.i],tag=document.getElementById('tSrs');
   if(!S.smart||S.lectura){tag.style.display='none';}
   else{
@@ -2497,9 +2528,21 @@ document.getElementById('homeBtn').onclick=()=>{renderLifetime();renderAreaGrid(
 
 document.getElementById('startBtn').onclick=()=>{
   if(cfg.kind==='oficial'){
-    const[ys,ps]=String(document.getElementById('oficialSelect').value).split('|');
-    const y=+ys,p=ps||'';
+    const val=String(document.getElementById('oficialSelect').value);
     const min=+document.getElementById('oficialTime').value;
+    if(val.startsWith('sim|')){
+      const id=val.slice(4);
+      const x=(SIMS||[]).find(z=>z.id===id);
+      if(!x){alert('Ese simulacro ya no está disponible.');return;}
+      simPool(id,x).then(pool=>{
+        if(!pool||!pool.length)return alert('No se pudo cargar el simulacro. Revisa tu conexión.');
+        startQuiz(pool,true,{limite:min*60,oficial:x.nombre,sim:true});
+        window.scrollTo(0,0);
+      });
+      return;
+    }
+    const[ys,ps]=val.split('|');
+    const y=+ys,p=ps||'';
     const pool=ALL.filter(q=>q.y===y&&(q.p||'')===p).sort((a,b)=>a.n-b.n);
     if(!pool.length){alert('Ese examen ya no está en el banco.');return;}
     startQuiz(pool,true,{limite:min*60,oficial:y+(p?' · Prueba '+p:'')});
@@ -3058,6 +3101,34 @@ document.getElementById('bibListo').onclick=async()=>{
     btn.disabled=false;btn.innerHTML='✅ Ya la leí — hazme preguntas →';
   }
 };
+
+/* ===================== SIMULACROS DE ACADEMIA =====================
+   Examenes de practica de las academias (extraidos del Drive del usuario
+   con sus claves verificadas). Se rinden con reloj como un examen completo,
+   pero no tocan las estadisticas del banco oficial. */
+let SIMS=null;const SIM_CACHE={};
+async function simCarga(){
+  try{
+    const r=await fetch('simulacros/indice.json');
+    if(!r.ok)return;
+    SIMS=await r.json();
+    if(Array.isArray(SIMS)&&SIMS.length)pintaOficiales();
+  }catch(e){/* sin red y sin cache: el grupo simplemente no aparece */}
+}
+async function simPool(id,meta){
+  try{
+    let d=SIM_CACHE[id];
+    if(!d){
+      const r=await fetch('simulacros/'+id+'.json');
+      if(!r.ok)return null;
+      d=SIM_CACHE[id]=await r.json();
+    }
+    const LET='ABCDE';
+    return d.map((p,i)=>({id:'sim-'+id+'-'+i,n:i+1,y:0,q:p.q,
+      o:p.o.map((t,j)=>[LET[j],t]),c:p.c,
+      area:'Simulacro de academia',sp:meta.nombre}));
+  }catch(e){return null;}
+}
 
 /* ===================== PLAN DE ESTUDIOS =====================
    Un plan semanal hasta la fecha del examen. No inventa contenido: ordena
@@ -3666,7 +3737,7 @@ function arrancaApp(){
   document.getElementById('totalCount').textContent=nf(TOTAL)+' preguntas verificadas';
   podarDias();renderAreaChips();renderSpSelect();pintaAnios();pintaOficiales();
   renderAreaGrid();renderLifetime();aiPaintCfg();setKind(cfg.kind);resumePinta();
-  planInicia();pwaInicia();bibPinta();vmCarga();vozPintaBtn();
+  planInicia();pwaInicia();bibPinta();vmCarga();simCarga();vozPintaBtn();
   show('home');
 }
 
