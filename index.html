@@ -336,6 +336,13 @@ textarea::placeholder{color:var(--ink-mut)}
 
 #vozBtn.on{border-color:var(--gold);color:var(--gold-soft)}
 
+/* ---- Divisores de grupo del menú ---- */
+.gdiv{display:flex;align-items:center;gap:14px;margin:46px 0 -22px}
+.gdiv span{font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.26em;
+  color:var(--gold);white-space:nowrap}
+.gdiv::before,.gdiv::after{content:"";height:1px;background:linear-gradient(90deg,transparent,var(--line2));flex:0 0 26px}
+.gdiv::after{flex:1;background:linear-gradient(90deg,var(--line2),transparent)}
+
 /* ---- Lectura guiada ---- */
 .leccuerpo{font-size:16.5px;line-height:1.8;color:#eef3fa;margin-bottom:26px}
 .leccuerpo p{margin:0 0 14px}
@@ -774,6 +781,7 @@ details.howto a{color:var(--gold-soft)}
       <span>Banco de preguntas de exámenes nacionales</span><span class="dot"></span>
       <span id="rangoAnios">&mdash;</span><span class="dot"></span>
       <span class="pillcount" id="totalCount">&mdash;</span>
+      <button class="xbtn" id="vozBtnHome" title="Leer en voz alta">&#128263;</button>
     </div>
   </div></div>
 
@@ -806,6 +814,7 @@ details.howto a{color:var(--gold-soft)}
       </div>
     </div>
 
+    <div class="gdiv"><span>&#128218; ESTUDIO DIARIO</span></div>
     <div class="shead"><span class="en">01</span><h2 class="serif">Tu día</h2><span class="rule"></span></div>
     <div class="dayrow">
       <div class="ring" id="metaRing">
@@ -934,46 +943,7 @@ details.howto a{color:var(--gold-soft)}
       <div class="availnote">Disponibles con esta selección: <b id="availNum">&mdash;</b></div>
     </div></div>
 
-    <div class="shead"><span class="en">04</span><h2 class="serif">Áreas del banco</h2><span class="rule"></span></div>
-    <div class="agrid" id="areaGrid"></div>
-
-    <div class="shead"><span class="en">05</span><h2 class="serif">Plan de estudios</h2><span class="rule"></span></div>
-    <div class="panel"><div class="cfg">
-      <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
-        Dime cuándo rindes y armo tu plan semanal hasta el examen: combina el peso real de cada
-        área en el banco, tus especialidades más flojas y la repetición espaciada. Se actualiza
-        cada vez que lo vuelvas a generar.
-      </div>
-      <div class="row2">
-        <div class="field">
-          <label class="flabel" for="planFecha">Fecha del examen</label>
-          <input type="date" id="planFecha">
-        </div>
-        <div class="field">
-          <label class="flabel" for="planHoras">Horas de estudio al día</label>
-          <select id="planHoras">
-            <option value="2">2 horas</option>
-            <option value="4" selected>4 horas</option>
-            <option value="6">6 horas</option>
-            <option value="8">8 horas o más</option>
-          </select>
-        </div>
-      </div>
-      <button class="start" id="planGen">Armar mi plan de estudios &rarr;</button>
-      <div id="planOut"></div>
-    </div></div>
-
-    <div class="shead"><span class="en">06</span><h2 class="serif">Fuentes confiables</h2><span class="rule"></span></div>
-    <div class="panel"><div class="cfg">
-      <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
-        Bibliografía de referencia y portales oficiales para estudiar cada área: los textos que
-        usan las facultades y las guías de los organismos sanitarios. Los enlaces van a los
-        portales oficiales; verifica siempre la edición o norma vigente.
-      </div>
-      <div id="fuentesBox"></div>
-    </div></div>
-
-    <div class="shead"><span class="en">07</span><h2 class="serif">Estudia tus lecturas con IA</h2><span class="rule"></span></div>
+    <div class="shead"><span class="en">04</span><h2 class="serif">Estudia tus lecturas con IA</h2><span class="rule"></span></div>
     <div class="panel"><div class="aicfg">
       <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
         Pega el texto que estés estudiando (una guía, un capítulo, tus apuntes de clase) y la IA
@@ -1033,11 +1003,53 @@ details.howto a{color:var(--gold-soft)}
       </div>
     </div></div>
 
+    <div class="gdiv"><span>&#128506;&#65039; PLANIFICACIÓN Y RECURSOS</span></div>
+    <div class="shead"><span class="en">05</span><h2 class="serif">Plan de estudios</h2><span class="rule"></span></div>
+    <div class="panel"><div class="cfg">
+      <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
+        Dime cuándo rindes y armo tu plan semanal hasta el examen: combina el peso real de cada
+        área en el banco, tus especialidades más flojas y la repetición espaciada. Se actualiza
+        cada vez que lo vuelvas a generar.
+      </div>
+      <div class="row2">
+        <div class="field">
+          <label class="flabel" for="planFecha">Fecha del examen</label>
+          <input type="date" id="planFecha">
+        </div>
+        <div class="field">
+          <label class="flabel" for="planHoras">Horas de estudio al día</label>
+          <select id="planHoras">
+            <option value="2">2 horas</option>
+            <option value="4" selected>4 horas</option>
+            <option value="6">6 horas</option>
+            <option value="8">8 horas o más</option>
+          </select>
+        </div>
+      </div>
+      <button class="start" id="planGen">Armar mi plan de estudios &rarr;</button>
+      <div id="planOut"></div>
+    </div></div>
+
+    <div class="shead"><span class="en">06</span><h2 class="serif">Áreas del banco</h2><span class="rule"></span></div>
+    <div class="agrid" id="areaGrid"></div>
+
+    <div class="shead"><span class="en">07</span><h2 class="serif">Fuentes confiables</h2><span class="rule"></span></div>
+    <div class="panel"><div class="cfg">
+      <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
+        Bibliografía de referencia y portales oficiales para estudiar cada área: los textos que
+        usan las facultades y las guías de los organismos sanitarios. Los enlaces van a los
+        portales oficiales; verifica siempre la edición o norma vigente.
+      </div>
+      <div id="fuentesBox"></div>
+    </div></div>
+
+    <div class="gdiv"><span>&#127942; TU PROGRESO</span></div>
     <div class="shead"><span class="en">08</span><h2 class="serif">Logros</h2><span class="rule"></span>
       <span class="mono" style="font-size:12px;color:var(--gold-soft)" id="badgeCount">0/12</span>
     </div>
     <div class="badges" id="badgeGrid"></div>
 
+    <div class="gdiv"><span>&#9881;&#65039; APP, CUENTA Y HERRAMIENTAS</span></div>
     <div class="shead"><span class="en">09</span><h2 class="serif">Lleva la app en tu celular</h2><span class="rule"></span></div>
     <div class="panel"><div class="aicfg">
       <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
@@ -2408,6 +2420,7 @@ function finish(porTiempo){
   STATS.xp+=bonus;S.bonus=bonus;
   saveStats();checkBadges();
   renderResults();show('results');window.scrollTo(0,0);
+  vozResultados(n,ok,Math.round(ok/n*100),document.getElementById('rVerd').textContent);
 }
 
 function renderResults(){
@@ -2805,19 +2818,28 @@ function vozVeredicto(q,marcada,correcto){
   voz(habla);
 }
 function vozPintaBtn(){
-  const b=document.getElementById('vozBtn');if(!b)return;
-  b.innerHTML=VOZ.on?'\u{1F50A}':'\u{1F507}';
-  b.classList.toggle('on',VOZ.on);
-  b.title=VOZ.on?'Lectura en voz alta: activada (toca para apagar)':'Activar lectura en voz alta';
+  for(const id of ['vozBtn','vozBtnHome']){
+    const b=document.getElementById(id);if(!b)continue;
+    b.innerHTML=VOZ.on?'\u{1F50A}':'\u{1F507}';
+    b.classList.toggle('on',VOZ.on);
+    b.title=VOZ.on?'Lectura en voz alta: activada (toca para apagar)':'Activar lectura en voz alta';
+  }
 }
-document.getElementById('vozBtn').onclick=()=>{
+function vozToggle(){
   if(!vozSoporta())return toast('\u{1F507}','Este navegador no soporta lectura en voz alta');
   VOZ.on=!VOZ.on;vozGuarda();vozPintaBtn();
   if(VOZ.on){
     if(S&&S.ans[S.i]===null)vozPregunta();
-    else voz('Lectura en voz alta activada.');
+    else voz('Lectura en voz alta activada. Te leeré las preguntas, las respuestas y las lecturas.');
   }else vozCalla();
-};
+}
+document.getElementById('vozBtn').onclick=vozToggle;
+document.getElementById('vozBtnHome').onclick=vozToggle;
+/* Resultados hablados al terminar un simulacro. */
+function vozResultados(n,ok,pct,frase){
+  if(!VOZ.on)return;
+  voz('Simulacro terminado. '+frase+'. Obtuviste '+ok+' de '+n+' correctas: '+pct+' por ciento.');
+}
 document.getElementById('bibOir').onclick=()=>{
   if(!vozSoporta())return toast('\u{1F507}','Este navegador no soporta lectura en voz alta');
   if(BIB_ACTUAL)voz(BIB_ACTUAL.t+'. '+BIB_ACTUAL.x.replace(/^## /gm,''),true);
@@ -2918,6 +2940,8 @@ function bibMuestra(lec,fuente,pos,total){
   const b=document.getElementById('bibListo');b.disabled=false;
   b.innerHTML='✅ Ya la leí — hazme preguntas →';
   show('lectura');window.scrollTo(0,0);
+  /* con el altavoz activado, la lectura se narra sola al abrirse */
+  if(VOZ.on)voz(lec.t+'. '+lec.x.replace(/^## /gm,''));
 }
 document.getElementById('bibEstudiar').onclick=()=>{
   if(!BIB.ls.length)return lecStat('err','Tu biblioteca está vacía: pega arriba un capítulo y guárdalo primero.');
@@ -3131,7 +3155,7 @@ function planArma(avisa){
         '<li>Diario: una sesión <b>Inteligente</b> (primero tus repasos vencidos) hasta llegar a ~<b>'+porDia+'</b> preguntas.</li>'+
         '<li>3 días: <b>práctica libre de '+esc(area)+'</b>, con foco en '+deb.map(esc).join(', ')+'.</li>'+
         '<li>1 día: <b>casos clínicos</b> del área, para armar el razonamiento diagnóstico.</li>'+
-        '<li>Fin de semana: revisa tus falladas y estudia la teoría con las <b>fuentes confiables</b> del área (sección 06).</li>'+
+        '<li>Fin de semana: revisa tus falladas y estudia la teoría con las <b>fuentes confiables</b> del área (sección 07).</li>'+
         (st.seen?'<li>Vas <b>'+st.pct+'%</b> de precisión en '+esc(area)+' ('+nf(st.seen)+' respondidas): el plan le dio '+(reparto.find(r=>r.a===area)||{n:1}).n+' semana(s) por eso.</li>':'')+
         '</ul>',
         '<button data-plan-practica="'+esc(area)+'">Practicar '+esc(area)+' →</button>'+
