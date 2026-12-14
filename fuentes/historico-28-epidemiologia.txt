@@ -1,0 +1,969 @@
+// Banco histórico Epidemiología — solo preguntas con etiqueta
+// de examen oficial RM; origen: compilados QxMedic 2022 (Drive del usuario).
+// Clave extraída de la burbuja marcada del PDF (tools de esta rama).
+
+@ Salud Pública / Epidemiología
+
+# año: 2000
+
+1. Un estudio observacional en el que se compara 110 individuos con cáncer de senos paranasales con 220 individuos sin la enfermedad corresponde a un estudio…
+A. Cohortes concurrentes
+B. Longitudinal
+C. Caso - control
+D. Transversal
+E. Cohortes no concurrentes
+Rpta: C
+
+2. En una investigación epidemiológica observacional en el que se estudió la asociación de ingesta de carne con la enteritis necrotizante, comparando individuos sanos y enfermos se obtuvieron los siguientes datos: … En este caso, el valor del estimado de riesgo de enfermar por ingerir carne, conocido como OR, es:
+A. 0.09%
+B. 51.70%
+C. 3.60%
+D. 75.80%
+E. 11.60%
+Rpta: E
+
+3. En el siguiente esquema, cada línea representa un caso de neumonía y su respectiva duración durante el mes de septiembre de 1999. … Con estos datos y considerando una población de 1200 personas en riesgo, la tasa de incidencia por mil en el mes de setiembre fue:
+A. 0.4
+B. 1.6
+C. 0.7
+D. 1
+E. 0.6
+Rpta: E
+
+
+# año: 2001
+
+4. Se conoce como factor de riesgo a…
+A. La característica asociada con la probabilidad incrementada de experimentar un daño.
+B. Una metodología para encontrar grupos poblaciones en peligro.
+C. El factor causal de las enfermedades.
+D. El factor asociado que tienen las personas para morir.
+E. El factor no causal de morir o enfermar.
+Rpta: A
+
+5. Respecto a los estudios de cohortes, señale su mayor ventaja…
+A. Se aplica en enfermedades raras
+B. Permiten estimar el riesgo absoluto
+C. Son útiles en enfermedades frecuentes
+D. El costo operativo es bajo
+E. Son útiles en enfermedades infrecuentes
+Rpta: C
+
+6. ¿Qué tasa se expresa de la siguiente manera?: N.º de Casos nuevos de enfermedad en un periodo de tiempo y lugar determinado/Población existente en el mismo lugar y periodo de tiempo determinado.
+A. Tasa poblacional
+B. Tasa de morbilidad
+C. Tasa de prevalencia instantánea
+D. Tasa de prevalencia o de periodo
+E. Tasa de incidencia
+Rpta: E
+
+7. La tasa de letalidad mide…
+A. Las defunciones en un grupo de riego definido.
+B. La razón estandarizada de mortalidad.
+C. Las defunciones en una población.
+D. La proporción específica de mortalidad estandarizada.
+E. Las defunciones que ocurren en una población que tiene una enfermedad dad
+Rpta: E
+
+
+# año: 2002
+
+8. ¿Cuál de las siguientes enfermedades pertenece al grupo de transmisibles metaxénica de notificación inmediata?
+A. Dengue
+B. Leishmaniasis
+C. Malaria vivax
+D. Tifus exantemático
+E. Tétanos
+Rpta: A
+
+9. De acuerdo con el siguiente esquema… El tipo de estudio corresponde a:
+A. Cuasi Experimental
+B. Descriptivo correlacional
+C. De cohortes
+D. De casos y controles
+E. Experimental
+Rpta: C
+
+10. El error sistemático o sesgo se refiere a la diferencia entre el valor…... y el valor ……. del parámetro que está intentando cuantificar.
+A. Observado / medido
+B. Del error beta/de p
+C. Real/Observado
+D. Del factor de exposición/asociado a la enfermedad
+E. Observado/real
+Rpta: E
+
+11. De la siguiente tabla: se determina la sensibilidad de la prueba a partir de la siguiente fórmula…
+A. a/a+c
+B. a/a+b
+C. b/b+d
+D. d/c+d
+E. c/a+c
+Rpta: A
+
+
+# año: 2003
+
+12. La presencia continua de una enfermedad causada por un agente infeccioso en una zona geográfica determinada se denominará…
+A. Endemia
+B. Holoendemia
+C. Epidemia
+D. Brote
+E. Hiperendemia
+Rpta: A
+
+13. ¿Cuál de los siguientes enunciados expresa mejor el concepto de problema en una investigación?
+A. Una afirmación referida a la realidad, que debe ser validada científicamente
+B. Es la extrapolación de un conocimiento reciente.
+C. Es una brecha entre la realidad observada y un valor o deseo de cómo debe ser la realidad.
+D. Es una suposición de un determinado observador.
+E. Es la mejor explicación ante un hecho o acontecimiento.
+Rpta: C
+
+14. En la exactitud de una prueba, la especificidad está dada por:
+A. Negativos verdaderos/negativos verdaderos + negativos falsos
+B. Negativos verdaderos/negativos verdaderos + positivos falsos
+C. Negativos verdaderos/positivos verdaderos + negativos falsos
+D. Negativos verdaderos/negativos verdaderos + negativos falsos
+E. Positivos verdaderos/Todos los que tienen la enfermedad
+Rpta: A
+
+15. De acuerdo al siguiente gráfico, sobre la ocurrencia de casos de una enfermedad. Durante el año, la prevalencia fue de.............casos y la incidencia fue de ..............casos.
+A. 8 y 6
+B. 7 y 4
+C. 7 y 6
+D. 8 y 4
+E. 6 y 2
+Rpta: B
+
+16. Según el cuadro siguiente, calcule los riesgos relativos (R.R.) e identifique los daños que presentan el mayor y menor (R.R.).
+A. ACV / Cardiopatías
+B. ACV / Diabetes
+C. Cardiopatía / Accidentes
+D. Accidentes / ACV
+E. Diabetes / Accidentes
+Rpta: E
+
+
+# año: 2004
+
+17. Las enfermedades de objeto de cuarentena sujetas al reglamento sanitario internacional y de notificación obligatoria, son:
+A. Peste, Cólera y Fiebre amarilla
+B. Poliomielitis, peste y tifus
+C. Difteria, tifus y fiebre amarilla
+D. Cólera, sarampión y poliomielitis
+E. Influenza, paludismo y tifus
+Rpta: A
+
+18. Los momentos de la investigación son…
+A. Prueba piloto, ejecución y artículo científico
+B. Planificación, programación y artículo científico
+C. Diseño metodológico, recolección de datos e informe final
+D. Planificación, ejecución e informe final
+E. Ejecución, evaluación e informe final
+Rpta: D
+
+19. La incidencia de infecciones respiratorias en niños desnutridos es de 8 mil y para niños normales de 2 mil. ¿Cuál es el riesgo relativo de los niños desnutridos de enfermar con infecciones respiratorias?
+A. 6
+B. 2
+C. 8
+D. 10
+E. 4
+Rpta: E
+
+20. La tasa de incidencia de leucemia en población expuesta a radiación ionizante es de 4 en mil y en población no expuesta es de 0,5 en mil. ¿Cuál es el riesgo atribuible al factor de exposición?
+A. 0.5
+B. 8
+C. 4.5
+D. 4
+E. 3.5
+Rpta: E
+
+
+# año: 2005
+
+21. Se desea realizar un estudio epidemiológico para identificar los factores de riesgo del recién nacido de bajo peso. De los siguientes diseños, el más adecuado es:
+A. Serie de casos
+B. Estudio de características operativas
+C. Estudio de un caso
+D. Casos y controles
+E. Estudio de correlación
+Rpta: D
+
+22. La siguiente afirmación "De todos los casos de fiebre tifoidea fallece el 5%", expresa una tasa de:
+A. Mortalidad tardía
+B. Mortalidad específica
+C. Mortalidad general
+D. Mortalidad por enfermedades transmisibles
+E. Letalidad
+Rpta: E
+
+
+# año: 2006
+
+23. En un distrito rural del país se notificaron durante la primera semana de octubre del 2005, dos casos locales o autóctonos de rabia humana, enfermedad que no se observó en las últimas tres décadas. Esta situación se define como una…
+A. Endemia
+B. Epidemia
+C. Epizootia
+D. Hiperendemia
+E. Holoendemia
+Rpta: B
+
+24. El cuadro muestra resultados de un estudio para determinar la asociación entre la exposición a un tóxico durante la gestación y la presencia de malformaciones congénitas. La exposición se determinó aplicando una encuesta a las madres luego del nacimiento de su hijo. ¿Cuál será el valor de la medida de asociación epidemiológica que corresponde?
+A. 0.2
+B. 0.1
+C. 2.8
+D. 7.5
+E. 3.2
+Rpta: D
+
+25. La IV fase de los estudios sobre el uso de un nuevo fármaco, corresponde a un estudio de tipo …… y tiene como finalidad evaluar la ……
+A. Ensayo clínico aleatorio / eficacia del fenómeno
+B. Ensayo clínico / farmacodinámica de la droga
+C. Prospectivo / efectividad de la dosis
+D. Longitudinal / seguridad terapéutica
+E. Serie de casos / condición de administración
+Rpta: D
+
+26. La medida de validez de una prueba diagnóstica que evalúa "La probabilidad de que el paciente tenga la enfermedad con un resultado positivo de la prueba evaluada" se denomina…
+A. Valor predictivo positivo
+B. Eficacia diagnóstica
+C. Especificidad
+D. Sensibilidad
+E. Valor predictivo negativo
+Rpta: A
+
+27. En un país "X", durante los últimos cinco años, el número total de casos de malaria mantiene una tendencia ascendente, superior a la del crecimiento de la población. Este cambio anual en la frecuencia total de la malaria tiene su origen en la modificación de su ...
+A. Letalidad
+B. Incidencia
+C. Mortalidad
+D. Riesgo atribuible
+E. Riesgo relativo
+Rpta: B
+
+28. Se presentan los resultados de un estudio acerca de la relación entre la hipertensión y el infarto de miocardio. El riesgo relativo y la fracción atribuible son respectivamente:
+A. 0,5 y 20%
+B. 2,0 y 51%
+C. 1,4 y 51%
+D. 2,0 y 30%
+E. 3,0 y 41%
+Rpta: B
+
+
+# año: 2007
+
+29. La relación entre el hábito de fumar y el cáncer de pulmón fue establecida a través de diversos estudios de cohortes y de casos de controles realizados por varios investigadores en EE.UU. y Gran Bretaña, mostrando que a mayor consumo de cigarrillos el riesgo era mayor. ¿Cuál es de los siguientes criterios de causalidad se cumplieron?: I CONSISTENCIA; II TEMPORALIDAD; III FUERZA DE ASOCIACION; IV GRADIENTE DOSIS RESPUESTA; V ANALOGIA
+A. I - III
+B. I - IV
+C. I - V
+D. III - IV
+E. IV - V
+Rpta: B
+
+30. El diseño de estudio epidemiológico más adecuado para explorar los factores de riesgo asociados a enfermedades raras es…
+A. Longitudinal
+B. Estudios de correlación
+C. Serie de casos
+D. Casos y controles
+E. Transversal
+Rpta: D
+
+31. En los estudios experimentales, el objetivo de la aleatorización es:
+A. Controlar el afecto placebo
+B. Aplicar enmascaramiento posterior
+C. Evitar la subjetividad de los sujetos
+D. Establecer grupos homogéneos
+E. Lograr representatividad de la población.
+Rpta: D
+
+32. Previo al descubrimiento de la penicilina, la sífilis era tratada con inyecciones de neosalvarsán, que producía con frecuencia la "ictericia salvarsánica", concluyéndose en aquel entonces que había una relación casual. Posteriormente se estableció que la ictericia era producida por restos de suero en las jeringas por uso previo. En este caso, la relación estuvo afectada por...
+A. Sesgo en la medición del efecto.
+B. Definiciones operacionales
+C. Inadecuada selección de sujetos
+D. Inadecuado planteamiento
+E. Presencia de un factor de confusión
+Rpta: E
+
+33. La medición de asociaciones en epidemiología utiliza:
+A. El riesgo atribuible ocupacional
+B. El riesgo relativo
+C. El riesgo atribuible
+D. El riesgo diferencial
+E. La fracción etiológica de riesgo
+Rpta: B
+
+34. Con relación a los factores que incrementan la prevalencia de una enfermedad, indique si los siguientes enunciados son verdaderos (V) o falsos (F): () mayor duración de enfermedad; () elevada letalidad por la enfermedad; () mejora del proceso diagnostico; () inmigración de susceptibles; () disminución de la incidencia
+A. FVFFV
+B. VFVVF
+C. VFFVV
+D. VVFFV
+E. VVFVF
+Rpta: B
+
+
+# año: 2009
+
+35. Dos estudios realizados en tiempos diferentes presentan los mismos resultados. ¿Cómo se denomina a estas características en estadística?
+A. Valor predictivo positivo
+B. Consistencia
+C. Significancia
+D. Valor predictivo negativo
+E. Especificidad
+Rpta: B
+
+36. Son enfermedades de notificación internacional…
+A. Malaria, Dengue y Chikungunya
+B. Peste, Cólera y Fiebre amarilla
+C. Peste, Rabia silvestre y Dengue
+D. Malaria, Fiebre amarilla y Oropouche
+E. Ébola, Fiebre amarilla y Dengue
+Rpta: B
+
+37. Para un estudio de factores de riesgo en pacientes enfermos con cáncer de pulmón, el diseño más acorde, es:
+A. Experimental
+B. Cohortes
+C. Ensayo clínico
+D. Casos-controles
+E. Ensayo cuasi experimental
+Rpta: D
+
+38. ¿Qué tipo de estudio epidemiológico es el más adecuado para establecer la asociación entre factores de riesgo y enfermedades poco frecuentes?
+A. Estudio experimental
+B. Estudio de Cohortes
+C. Metaanálisis
+D. Estudio de casos y controles
+E. Ensayo controlado
+Rpta: D
+
+
+# año: 2010
+
+39. En la pandemia AH1N1, la extensión de la enfermedad se calculó usando la siguiente tasa:
+A. Tasa de incidencia
+B. Tasa de mortalidad específica
+C. Tasa de mortalidad
+D. Tasa de ataque
+E. Tasa de prevalencia
+Rpta: D
+
+40. Una medida cuantitativa para determinar la extensión de un brote epidémico es la tasa de:
+A. Incidencia
+B. Incidencia acumulada
+C. Prevalencia
+D. Ataque
+E. Letalidad
+Rpta: D
+
+41. El caso índice corresponde a:
+A. Número de fallecidos en una epidemia
+B. Primer fallecido en una epidemia
+C. Número de casos de una epidemia
+D. Primer caso detectado en una epidemia
+E. Primer caso grave de una epidemia
+Rpta: D
+
+42. En un estudio de casos y controles se evalúa a 600 pacientes para determinar si el uso de tintes para cabello constituye un factor de riesgo de cáncer de vejiga. Hubo 200 casos y 400 controles. ¿Cuál de los siguientes indica asociación?
+A. Incidencia
+B. Riesgo relativo
+C. Odds ratio
+D. Prevalencia
+E. T de Student
+Rpta: C
+
+43. El estudio de elección para evaluar si existe una relación causa-efecto entre un factor y una enfermedad poco frecuente es…
+A. Ensayo clínico controlado
+B. Cohortes
+C. Casos y controles
+D. Estudio epidemiológico
+E. Estudio observacional
+Rpta: C
+
+44. En epidemiología. ¿Cuáles son fuentes de información primaria?
+A. Datos del INEI, Reniec
+B. Periódicos, semanarios
+C. Encuestas, observación, grupos focales
+D. Datos de las Municipalidades
+E. Certificados de nacimiento y defunción
+Rpta: C
+
+45. La medida que permite medir la asociación entre la incidencia en expuestos con los no expuestos es:
+A. Odds ratio
+B. Factor de riesgo
+C. Riesgo atribuible
+D. Riesgo relativo
+E. Riesgo parcial
+Rpta: D
+
+46. En una población de 30.000 habitantes, se detectan 15 pacientes con TBC, habiendo ya 30 pacientes con esta enfermedad. Hallar la incidencia por 10.000 habitantes:
+A. 0.1
+B. 0.3
+C. 0.2
+D. 0.5
+E. 0.4
+Rpta: D
+
+47. Durante el año 2009, en una población media de 3900 habitantes nacieron 80 y fallecieron 64; ¿Cuál es la tasa de incremento natural?
+A. 3.1 x 10000
+B. 5.1 x 10000
+C. 6.1 x 10000
+D. 4.1 x 10000
+E. 7.1 x 10000
+Rpta: D
+
+
+# año: 2011
+
+48. No forma parte de la cadena epidemiológica
+A. Huésped
+B. Todos forman parte
+C. Agente
+D. Puerta de entrada
+E. Reservorio
+Rpta: B
+
+49. El aumento repentino e inesperado de la frecuencia de una enfermedad en la población se denomina:
+A. Pandemia
+B. Epidemia
+C. Endemia
+D. Prevalencia
+E. Recurrencia
+Rpta: B
+
+50. La capacidad de afectación a una población después de un brote se denomina:
+A. Tasa de ataque secundario
+B. Tasa de ataque
+C. Epidemia
+D. Tasa de incidencia
+E. Endemia
+Rpta: A
+
+51. La incidencia de una enfermedad transmisible está dada por lo siguiente:
+A. Ninguna anterior
+B. Todos los casos que ocurrieron en años anteriores.
+C. Todos los casos existentes.
+D. Todos los casos que transmitieron la enfermedad
+E. Todos los casos nuevos que se presentan en un año.
+Rpta: E
+
+52. Se decide tomar el seguimiento por 05 años de todos los pacientes diagnosticados como casos nuevos de TBC pulmonar BK (+) durante el año 2010, para descartar la multidrogorresistencia (MDR), ¿Cuál de los siguientes diseños utilizaría?
+A. Cohortes
+B. Casos y controles
+C. Clínico
+D. Experimental
+E. Ensayo controlado
+Rpta: A
+
+53. El ensayo clínico controlado es un tipo de estudio:
+A. Experimental
+B. Casos y controles
+C. Cohortes
+D. Descriptivo
+E. Retrospectivo
+Rpta: A
+
+54. ¿Cuáles son las constantes utilizadas más frecuentes en epidemiología?
+A. Tiempo, espacio y persona
+B. Tasa mortalidad, morbilidad
+C. Tasa incidencia, prevalencia, brote
+D. Sensibilidad y especificidad
+E. Infectividad y morbilidad
+Rpta: A
+
+55. En una población hay 50,000 habitantes, el 60% de los cuales son mujeres y el 50% de estas están en edad fértil. Se murieron 4,000 niños y 80 madres fallecieron. ¿Cuál es la tasa de mortalidad materna?
+A. 20
+B. 60
+C. 53
+D. 10
+E. 15
+Rpta: C
+
+56. La velocidad de propagación de un daño a la salud se mide utilizando la tasa de…
+A. Prevalencia
+B. Mortalidad
+C. Letalidad
+D. Incidencia
+E. Morbilidad
+Rpta: D
+
+
+# año: 2012
+
+57. A nivel mundial la Viruela se encuentra:
+A. Erradicada
+B. Eliminada
+C. Controlada
+D. Incrementada
+E. Disminuida
+Rpta: A
+
+58. Se realizó un estudio para relacionar la ingesta rica/pobre en grasas y la existencia/no existencia posterior de cáncer de próstata en adultos mayores de 40 años. La observación duro 10 años. ¿Cuál es el tipo de estudio de la investigación?
+A. Cohortes
+B. Casos y controles
+C. Ecológica
+D. Experimental
+E. Transversal
+Rpta: A
+
+59. Son indicadores para medir asociaciones entre variables independientes y dependientes:
+A. Riesgo atribuible
+B. Riesgo relativo
+C. Fracción atribuible
+D. Tasa de incidencia
+E. Tasa de prevalencia
+Rpta: B
+
+
+# año: 2013
+
+60. El surgimiento rápido de una enfermedad que afecta a un amplio rango de población y que compromete a más de un país de una región, se denomina:
+A. Pandemia
+B. Endemia
+C. Epidemia
+D. Brote
+E. Incidencia
+Rpta: A
+
+61. Con la finalidad de determinar si el consumo de carnes rojas es factor de riesgo del cáncer de colon se realizó un estudio de casos y controles; los mismos que deben ser seleccionados según:
+A. Tienen cáncer de colon (casos) y los que no tienen cáncer de colon (controles)
+B. Tienen cáncer de colon y consumen carnes rojas (casos) y los que no tienen cáncer de colon (controles)
+C. Consumen carnes rojas (casos) y los que no consumen carnes rojas (controles)
+D. Tienen cáncer de colon y consumen carnes O rojas (casos) y los que no tienen cáncer (controles)
+E. Consumen carnes rojas (casos) y los que O no consumen carnes rojas ni tienen cáncer de colon (controles)
+Rpta: A
+
+62. ¿En qué fase de los estudios clínicos de los nuevos fármacos se inicia la vigilancia epidemiológica?
+A. IV
+B. III
+C. II
+D. I
+E. 0
+Rpta: A
+
+63. En una población de 1000 personas fallecen 10, entonces 10/1000 x 1000, corresponde a:
+A. Índice
+B. Razón
+C. Porcentaje
+D. Tasa
+E. Proporción
+Rpta: E
+
+
+# año: 2014
+
+64. La presencia habitual de una enfermedad o un agente infeccioso en una determinada población o zona geográfica corresponde a:
+A. Holoendemia
+B. Epidemia
+C. Brote
+D. Pandemia
+E. Endemia
+Rpta: E
+
+65. La proporción de personas que enfermaron en relación con las expuestas a un agente infeccioso corresponde a la tasa de:
+A. Morbilidad
+B. Letalidad
+C. Enfermedad
+D. Prevalencia
+E. Ataque
+Rpta: E
+
+66. Ayer, tres estudiantes acudieron a emergencia del hospital, lugar donde realizan sus prácticas, refiriendo fiebre, vómitos, diarrea con moco y sangre de 10 a 26 cámaras. Los tres han ingerido alimentos en un mismo lugar. Hoy se presentan 24 estudiantes con la misma sintomatología. Desde el punto de vista epidemiológico la conducta a seguir es:
+A. Estudio de brote de enfermedad
+B. Identificar la etiología
+C. Elaborar una hipótesis
+D. Conformar el equipo de investigación
+E. Determinar la tasa de ataque
+Rpta: A
+
+67. En la vigilancia de las enfermedades transmisibles, el primer caso detectado por el sistema corresponde al caso…
+A. prevalente
+B. primario
+C. secundario
+D. incidente
+E. índice
+Rpta: E
+
+68. La vigilancia epidemiológica activa que se refiere a entidades o eventos trazadores relacionados con diagnóstico o asociado a los mismos factores de riesgo, se denomina:
+A. Centinela
+B. Local
+C. Activa
+D. Pasiva
+E. Especializada
+Rpta: A
+
+69. La porción de individuos no afectados que contraerá la enfermedad. Corresponde al concepto de:
+A. Supervivencia
+B. Incidencia
+C. Prevalencia
+D. Razón
+E. Riesgo
+Rpta: E
+
+70. En una reunión de 200 participantes se presenta un brote de 100 casos de vómitos, diarreas, náuseas, cefalea y otros síntomas. Implicó al consumo de sándwich de jamón y queso confirmándose su etiología por estafilococo. Se presenta el siguiente cuadro estadístico: ... La tasa de ataque en los expuestos es:
+A. 0.5
+B. 0.08
+C. 1
+D. 0.2
+E. 0.8
+Rpta: E
+
+71. En un estudio de casos y controles, el grupo control debe estar integrado por:
+A. Los sanos que enfermaron por la causa
+B. Los enfermos expuestos a la causa
+C. Personas sanas, expuestas a la causa
+D. Los enfermos no expuestos a la causa
+E. Personas sin la enfermedad en estudio
+Rpta: E
+
+72. ¿Cuál de las siguientes alternativas es una ventaja de los estudios de cohorte?
+A. Sirven para todos los eventos de salud
+B. Son útiles para enfermedades raras
+C. Los grupos de estudio se conforman de acuerdo con la enfermedad.
+D. El costo operativo en ellos es bajo
+E. Permiten medir el riesgo de forma directa
+Rpta: E
+
+73. ¿Cuál es la ventaja de un estudio de cohorte en relación con un estudio de casos y controles?
+A. Menor costo
+B. No establece una relación de causa y efecto
+C. Reduce el sesgo
+D. No genera información sobre exposiciones múltiples
+E. No hay relación temporal entre exposición y enfermedad
+Rpta: C
+
+74. Una característica relevante del estudio de cohortes es:
+A. El estudio se inicia por el efecto
+B. Facilita elaboración de hipótesis
+C. Se inicia el estudio en sanos
+D. Requiere aleatorización
+E. Correlaciona medidas de las variables
+Rpta: C
+
+75. El concepto "porcentaje de enfermos detectados por la prueba" corresponde a:
+A. Sensibilidad
+B. Especificidad
+C. Prevalencia
+D. Valor predictivo positivo
+E. Incidencia
+Rpta: A
+
+76. Las enfermedades más frecuentes que se presentan en una localidad corresponden a enfermedades…
+A. prevalentes
+B. reemergentes
+C. endémicas
+D. epidémicas
+E. emergentes
+Rpta: A
+
+77. En una población de 21000 habitantes se diagnostican 1000 pacientes con diabetes. ¿Cuál es la razón entre la población con diabetes y la población no diabética?
+A. 0.05
+B. 0.17
+C. 0.1
+D. 0.2
+E. 0.47
+Rpta: A
+
+
+# año: 2015
+
+78. ¿Qué tipo de relación causal puede establecerse entre el bacilo tuberculoso y la tuberculosis?
+A. Predisponente y necesaria
+B. Suficiente, pero no necesaria
+C. Necesaria y suficiente
+D. Ni suficiente, ni necesaria
+E. Necesaria, pero no suficiente
+Rpta: E
+
+79. ¿Cuál es la disciplina que fundamenta a la Medicina basada en la evidencia?
+A. Demografía
+B. Semiología
+C. Clínica
+D. Ciencias biológicas
+E. Epidemiología clínica
+Rpta: E
+
+80. Se desarrolló una investigación para establecer la posible asociación entre un determinado factor de riesgo (F) y el desarrollo de la enfermedad. Se establecieron dos grupos de participantes diferenciados por la presencia del factor (F). Luego de una observación de dos años se determinaron cuántos casos (E) se habían producido en cada grupo, para hacer el análisis correspondiente. ¿A qué diseño epidemiológico corresponde esta investigación?
+A. Cuasiexperimental
+B. Casos y controles
+C. Cohortes
+D. Estudio de prevalencia
+E. Ecológicos
+Rpta: C
+
+81. Los estudios de Cohorte pueden ser clasificados como:
+A. Analítico, prospectiva y asociación cruzada
+B. Ensayo, serie de casos y ambispectiva
+C. Prevalencia, transversal y concordancia
+D. Prospectivas, de expuestos y de tendencias
+E. Prospectivos, retrospectivos y ambispectiva
+Rpta: E
+
+82. De acuerdo con la intervención del investigador. ¿Cuál de los siguientes es un tipo de estudio observacional?
+A. Ensayo controlado secuencial
+B. Metaanálisis
+C. Ensayo controlado concurrente
+D. Ensayo no controlado
+E. Cohorte
+Rpta: E
+
+83. ¿Cuál de los siguientes estudios epidemiológicos corresponde al estudio que no tiene direccionalidad y parte de una población de estudio extraída de una población de referencia dentro de la cual buscará enfermos y sanos, expuestos y no expuestos, pero en un momento del tiempo?
+A. De incidencia
+B. Casos y controles
+C. De prevalencia
+D. Panel
+E. Ecológico
+Rpta: C
+
+84. La sensibilidad de una prueba diagnóstica es la probabilidad de que una persona…
+A. Con la enfermedad de resultado positivo
+B. Enferma de negativo
+C. Que da negativo no tenga la enfermedad
+D. Sana de un resultado negativo
+E. Que da positivo tenga la enfermedad
+Rpta: A
+
+85. En un seguimiento por 10 años a 200 varones, 100 con hipertrofia de próstata y 100 sin hipertrofia. En el primer grupo 24 paciente desarrollaron cáncer de próstata y 5 en el otro. ¿Cuál es el riesgo relativo de la hipertrofia de próstata de desarrollar cáncer?
+A. 0.2
+B. 4.8
+C. 2
+D. 0.48
+E. 48
+Rpta: B
+
+86. Se tiene que la tasa de incidencia de una enfermedad es tres veces mayor en varones que en mujeres, pero las tasas de prevalencia no muestran diferencia por sexo. ¿Cuál de las siguientes propuestas es la mejor explicación a esta situación?
+A. La tasa bruta de mortalidad es mayor en los varones
+B. La tasa de letalidad es mayor en varones
+C. La duración de la enfermedad es más corta en las mujeres
+D. Los factores de riesgo de la enfermedad son más frecuentes en los varones
+E. La población de varones es mayor que la de las mujeres
+Rpta: B
+
+87. ¿Cuál es la medida que se utiliza para calcular la proporción de la incidencia en expuestos que se debe a la exposición de un factor determinado?
+A. Riesgo relativo
+B. Riesgo atribuible porcentual
+C. Odds ratio
+D. Riesgo atribuible.
+E. Riesgo atribuible poblacional
+Rpta: B
+
+
+# año: 2016
+
+88. En la cadena epidemiológica. ¿Cuál de las siguientes puertas de salida, es en general la más importante y difícil de controlar?
+A. Tracto respiratorio
+B. Tracto digestivo
+C. Tracto genitourinario
+D. La piel
+E. La placenta
+Rpta: A
+
+89. Un Médico interviene un brote de enfermedad transmitida por alimentos (ETA) en trabajadores de una fábrica; identificando como factor común el almuerzo consumido el día anterior en el comedor institucional. Para lo cual estudios a 20 trabajadores afectados asignando un testigo para cada uno; encontrando que, de 5 posibles causas, el alimento asociado fue la mayonesa con un OR de 3.5 y un IC: 1.9 a 7.2. ¿Qué tipo de estudio realizó para encontrar el alimento asociado a la ETA?
+A. Correlacional
+B. Cohortes
+C. Casos y controles
+D. Ecológico
+E. Transversal
+Rpta: C
+
+90. En los diseños experimentales tipo ensayo controlado. ¿A qué se denomina efecto Hawthorne?
+A. Renuncia al consentimiento informado.
+B. Sentirse bien recibiendo productos sin acción farmacológica
+C. Participar en un estudio hace que las personas modifiquen comportamientos.
+D. Enmascaramiento en el ensayo clínico controlado
+E. Al problema de ética que se produce en el diseño experimental
+Rpta: C
+
+91. En una localidad rural de 5000 habitantes en el año anterior se registraron 20 fallecimientos. ¿Cuál es la tasa de mortalidad bruta?
+A. 25 x 1000
+B. 4 x 1000
+C. 5 x 1000
+D. 2 x 1000
+E. 40 x 1000
+Rpta: B
+
+
+# año: 2017
+
+92. ¿Cuál es el instrumento utilizado para definir si un número determinado de casos corresponde a una epidemia?
+A. Canal endémico
+B. Línea de epidemia
+C. Curva epidemiológica
+D. Proporción epidémica
+E. Relación casos tiempo
+Rpta: A
+
+93. ¿Cuál de las siguientes afirmaciones define una situación de altas tasas de fecundidad y mortalidad a una de bajas tasas; así como el cambio de un patrón en el que predominan las enfermedades infectocontagiosas a otro en el que las principales causas de muerte son los padecimientos crónico – degenerativos?
+A. Transición epidemiológica
+B. Curva epidemiológica
+C. Canal endémico
+D. Variación de patrón endémico
+E. Curva endémica
+Rpta: A
+
+94. ¿Cómo está integrado el grupo control en un estudio caso-control?
+A. Grupo de sanos que fueron enfermos por la causa
+B. Los enfermos expuestos a la causa
+C. Grupo de sanos expuestos a la causa
+D. Los enfermos no expuestos a la causa
+E. Grupo de sanos no expuestos o expuestos
+Rpta: E
+
+95. ¿Cuáles son los estudios que mejor demuestran una relación causal?
+A. Ecológicos
+B. Cohortes
+C. Casos y controles
+D. Transversales
+E. Aleatorios controlados
+Rpta: E
+
+96. En Tembladera, se tiene malaria como enfermedad endémica, hasta el mes de Julio del 2012 se han presentado 217 casos de dicha enfermedad. En el mes de agosto aparecen 35 nuevos casos. ¿Cómo se denomina al estudio de los nuevos casos?
+A. Incidencia
+B. Prevalencia
+C. Morbilidad
+D. Riesgo relativo
+E. Riesgo atribuible
+Rpta: A
+
+97. El distrito de San Juan de Lurigancho tiene una población de 1´000,000 habitantes y en el año 2017 se presentaron 800 casos de dengue, de los cuales fallecen 80 enfermos. ¿Cuál es la tasa de letalidad?
+A. 80 fallecidos por cada 100,000 habitantes
+B. 10 fallecidos por cada 100 casos de dengue
+C. 800 fallecidos por cada 100,000 habitantes
+D. 100 fallecidos por cada 100 casos de dengue
+E. 8 fallecidos por cada 1,000 habitantes
+Rpta: B
+
+
+# año: 2018
+
+98. ¿Cuál de las siguientes es una enfermedad reemergente?
+A. Diabetes mellitus tipo 2
+B. Gripe aviar
+C. Leishmaniasis
+D. Zika
+E. Cólera
+Rpta: E
+
+99. ¿Cuál es el procedimiento ideal de vigilancia epidemiológica, de las infecciones intrahospitalarias en el establecimiento de salud, según la Directiva Sanitaria de Supervisión?
+A. Centinela
+B. De eventos
+C. Activa
+D. Mixta
+E. Pasiva
+Rpta: D
+
+100. ¿Cuál de los siguientes estudios epidemiológicos se aplica para conocer la prevalencia de una enfermedad en la población?
+A. Experimental
+B. Correlacional
+C. Cohorte
+D. Caso control
+E. Transversal
+Rpta: E
+
+101. La razón de la muerte materna se determina entre número de defunciones maternas como numerador y número de nacidos vivos como denominador por…
+A. 100000
+B. 50000
+C. 10000
+D. 150000
+E. 1000
+Rpta: A
+
+102. En una localidad rural de 2000 habitantes, la mitad eran varones y se representaron 10 casos confirmados de Bartonelosis aguda en el mes de abril, de los cuales 5 fueron mujeres. ¿Cuál es la incidencia por 10000 habitantes en el sexo femenino?
+A. 50
+B. 100
+C. 10
+D. 200
+E. 5
+Rpta: A
+
+103. ¿Cuál es el mejor indicador para determinar el riesgo absoluto de enfermar o morir en una población?
+A. Tasa de incidencia
+B. Odds ratio
+C. Riesgo atribuible
+D. Tasa de prevalencia
+E. Riesgo relativo
+Rpta: A
+
+104. En el hospital III-I se vigilaron 3 pacientes con ventilación mecánica, los que acumularon 100 días exposición a ventilación mecánica y se identificó 5 casos de neumonía asociada a ventilador. ¿Cuál es el indicador epidemiológico a calcular?
+A. Densidad de incidencia
+B. Incidencia acumulada
+C. Prevalencia puntual
+D. Prevalencia lápsica
+E. Riesgo atribuible
+Rpta: A
+
+
+# año: 2019
+
+105. Usted es el responsable de Epidemiología en una Red de Servicio de Salud, acaba de producirse un brote por enfermedad transmitida por alimentos. Si quiere determinar de manera rápida la probable causa del brote. ¿Cuál es el tipo de estudio más adecuado
+A. Serie de casos
+B. Cuasi- experimental
+C. Casos y controles
+D. Ecológico
+E. Cohortes concurrentes
+Rpta: C
+
+106. Asumiendo que la mamografía tiene una sensibilidad del 90% y una especificidad del 98%, y que las pruebas consecutivas son independientes. ¿Cuál es la probabilidad que una mujer con cáncer de mama tenga una mamografía negativa durante dos años consecutivos?
+A. 1/100
+B. 5/100
+C. 2/100
+D. 8/100
+E. 4/100
+Rpta: A
+
+107. Si la ciudad de Lima tuviera las tasas específicas de mortalidad por edad de Cáncer de estómago de Tokio, tendría 0,78 veces las muertes que presenta actualmente. El enunciado hace referencia a:
+A. Razón estandarizada de mortalidad
+B. Número necesario para dañar
+C. Número necesario para tratar
+D. Modelo aditivo de riesgo
+E. Riesgo relativo
+Rpta: A
+
+
+# año: 2020
+
+108. Se denomina ……… a toda enfermedad infecciosa que afecta a un porcentaje elevado de la población en dos o más países de una región epidemiológica.
+A. Endemia
+B. Hiperendemia
+C. Brote
+D. Pandemia
+E. Epidemia
+Rpta: D
+
+109. La presentación de los dos primeros casos de COVID-19 presentados en Wuhan (China) en el 2019 se considera como:
+A. Pandemia
+B. Epidemia
+C. Holoendemia
+D. Hiperendemia
+E. Endemia
+Rpta: B
+
+110. Usted es el responsable de Epidemiología en una DIRIS. acaba de producirse un brote por enfermedad transmitida por alimentos. Si quiere determinar de manera rápida la probable causa del brote. ¿Cuál es el tipo de estudio más adecuado?
+A. Cuasi experimental
+B. Cohortes concurrentes
+C. Ecológico
+D. Serie de casos
+E. Casos y controles
+Rpta: E
+
+111. Se realiza el seguimiento a un grupo de pacientes con y otro sin concentración elevada de colesterol sanguíneo, para asociar un mayor riesgo de enfermedad coronaria. ¿Cuál es el tipo de estudio realizado?
+A. Ecológico
+B. Cohortes
+C. Casos y controles
+D. Cuasi experimental
+E. Experimental
+Rpta: B
+
+112. Se hace un estudio con sujetos que ingresan por primera vez a prisión y no son portadores de anticuerpos Anti VIH. Se les interroga si han tenido conductas de riesgo, luego son sometidos a prueba cada medio año para determinar presencia de Ac VIH. ¿Cuál es el tipo de estudio realizado?
+A. De casos y controles
+B. De cohortes
+C. Transversal
+D. Cuasi experimental
+E. Descriptivo
+Rpta: E
+
+113. En el año 2019 se registraron un total de 2000 defunciones en la localidad industrial, del total de causas 300 fueron por cáncer de pulmón. La población censada fue 20,000 habitantes; ese año se aplicó una encuesta notificándose 1,000 fumadores, ¿Cuál es la tasa específica de mortalidad por cáncer de pulmón por mil habitantes?
+A. 150
+B. 15
+C. 75
+D. 65
+E. 300
+Rpta: B
+

@@ -1,0 +1,491 @@
+// Banco histórico Oftalmología — solo preguntas con etiqueta
+// de examen oficial RM; origen: compilados QxMedic 2022 (Drive del usuario).
+// Clave extraída de la burbuja marcada del PDF (tools de esta rama).
+
+@ Cirugía / Oftalmología
+
+# año: 2000
+
+1. El ectropión puede ocasionar…
+A. Blefaritis
+B. Queratoplastia por exposición
+C. Triquiasis
+D. Blefaroespasmo
+E. Distiquiasis
+Rpta: B
+
+2. La mayoría de las conjuntivitis infecciosas neonatales son producidas por…
+A. Streptococcus pneumoniae
+B. Adenovirus
+C. Neisseria gonorrhoeae
+D. Neisseria meningitidis
+E. Chlamydia
+Rpta: E
+
+
+# año: 2001
+
+3. El tumor palpebral maligno más frecuente en el adulto mayor es…
+A. Carcinoma de células sebáceas
+B. Carcinoma espinocelular
+C. Queratoacantoma
+D. Papiloma
+E. Carcinoma basocelular
+Rpta: E
+
+4. La queratoconjuntivitis epidémica es producida por…
+A. Herpes zoster
+B. Adenovirus
+C. Herpes virus
+D. Poxvirus
+E. Molusco contagioso
+Rpta: B
+
+
+# año: 2002
+
+5. En el recién nacido, nacido a término la agudeza visual se aproxima a 20/150 y alcanza el nivel de 20/20 hacia la edad es…
+A. Un año
+B. Tres años
+C. Dos años
+D. Un año y medio
+E. Cuatro años
+Rpta: E
+
+6. De los siguientes signos. ¿Cuáles caracterizan al síndrome de Horner? 1. La luz tenue acentúa la anisocoria. 2. Se asocia con ausencia de reflejos tendinosos. 3. La ptosis palpebral habitualmente es parcial. 4. Puede afectarse la mirada hacia arriba o hacia abajo. 5. Anhidrosis ipsilateral de la cara. 6. Enoftalmos.
+A. 3, 4, 5 y 6
+B. 1, 3, 5 y 6
+C. 1, 2, 5 y 6
+D. 2, 3, 4 y 5
+E. 2, 4, 5 y 6
+Rpta: B
+
+
+# año: 2003
+
+7. Mujer de 30 años presenta un forúnculo muy inflamado en la frente. Una semana después desarrolla cefalea frontal, dolor retro orbitario izquierdo, diplopía y potosís palpebral. Al examen hay signo de quemosis en la región orbitaria izquierda y oftalmoplejía. El diagnóstico completo sería: trombosis séptica del seno venoso...
+A. Lateral
+B. Longitudinal superior
+C. Cavernoso
+D. Longitudinal inferior
+E. Sigmoideo
+Rpta: C
+
+8. Las "manchas algodonosas" en la retina son…
+A. Depósitos de pigmentación de lipofuscina
+B. Exudados verdaderos
+C. Depósitos de lipoproteínas en la retinopatía diabética
+D. Exudados blandos en el epitelio pigmentario de la retina
+E. Microinfartos de fibras nerviosas
+Rpta: E
+
+
+# año: 2004
+
+9. La enfermedad de Wilson se caracteriza por…
+A. Depósito de hierro a nivel del hígado
+B. Depósito de Zinc a nivel del hígado
+C. Presencia de anillo de Kayser Fleischer en el iris
+D. Presencia del anillo de Kayser Fleischer en la córnea
+E. Depósito de plomo a nivel del hígado
+Rpta: D
+
+10. En el Síndrome de ojo rojo, la mayor intensidad del dolor se presenta en…
+A. La queratitis
+B. La iritis
+C. El glaucoma agudo
+D. La conjuntivitis
+E. La escleritis
+Rpta: C
+
+
+# año: 2006
+
+11. Mujer de 40 años, que hace dos días tiene sensación de cuerpo extraño ocular, lagrimeo, fotofobia, pesadez de los párpados, congestión ocular, picazón y lagañas. Su agudeza visual es: OD: 20/30, y OI: 20/25. El diagnóstico probable es conjuntivitis…
+A. Primaveral
+B. Alérgica
+C. Micótica
+D. Bacteriana
+E. Viral
+Rpta: D
+
+12. Paciente con fotofobia, lagrimeo, congestión ocular unilateral, de tres días de evolución. Se le aplica fluoresceína para evaluar la córnea del ojo afectado, encontrándose lesiones dendríticas. ¿Cuál es el diagnóstico más probable?
+A. Queratitis micótica
+B. Queratitis disciforme
+C. Queratitis inmune
+D. Queratitis herpética
+E. Úlcera bacteriana
+Rpta: D
+
+13. En nuestro medio, la causa más frecuente de queratitis micótica es…
+A. Aspergillus
+B. Cándida
+C. Criptococcus
+D. Fusarium
+E. Mucor
+Rpta: A
+
+14. De los siguientes diagnósticos post trauma ocular, ¿Cuál NO es una emergencia quirúrgica?
+A. Cuerpo extraño intraocular
+B. Hifema parcial
+C. Desprendimiento de retina
+D. Luxación anterior del cristalino
+E. Trauma ocular abierto
+Rpta: B
+
+15. ¿Cuál es el principal factor de riesgo del desprendimiento de retina?
+A. Alta miopía
+B. Afaquia
+C. Desprendimiento de vítreo
+D. Pseudofaquia
+E. Trauma ocular
+Rpta: A
+
+16. En el mundo, la causa más frecuente de ceguera curable es…
+A. Glaucoma
+B. Degeneración macular por la edad
+C. Catarata
+D. Retinopatía diabética
+E. Trauma ocular
+Rpta: C
+
+
+# año: 2007
+
+17. La cavidad orbitaria se comunica con el seno cavernoso a través de:
+A. El plexo pterigoideo
+B. El plexo naso ciliar
+C. Las venas oftálmicas
+D. La vena dorsal de la nariz
+E. Las venas naso ciliares cortas
+Rpta: C
+
+18. ¿Qué sustancia se forma en los bastones de la retina?
+A. Yodopsina
+B. Retinol
+C. Retinol-trans
+D. Rodopsina
+E. Yoduro
+Rpta: D
+
+19. El lagrimeo constante con secreción acuosa en el ángulo interno del ojo. ¿qué diagnóstico sugiere?
+A. Conjuntivitis por Pseudomona aeruginosa
+B. Conjuntivitis por estafilococo aureus
+C. Dacrioestenosis
+D. Glaucoma
+E. Queratoconjuntivitis herpética
+Rpta: C
+
+20. El absceso estafilocócico del folículo de una pestaña asociado a su glándula se conoce con el nombre de:
+A. Verruga
+B. Chalazión
+C. Molusco contagioso
+D. Orzuelo
+E. Xantelasma
+Rpta: D
+
+21. Los ojos más predispuestos al desprendimiento de retina son:
+A. Afáquicos
+B. Miopes
+C. Seniles
+D. Seudofáquicos
+E. Traumatizados
+Rpta: B
+
+22. El primer signo oftalmoscópico de la retinopatía diabética es:
+A. Hemorragia vítrea
+B. Exudados blandos
+C. Exudados duros
+D. Micro aneurismas
+E. Hemorragias
+Rpta: D
+
+23. En la retina, las hemorragias "en llama" se localizan en la capa…
+A. Nuclear interna
+B. Nuclear externa
+C. De fibras nerviosas
+D. Plexiforme externa
+E. Plexiforme interna
+Rpta: C
+
+24. ¿Qué alteración refractiva es más frecuente en los niños recién nacidos?
+A. Anisometropía
+B. Hipermetropía
+C. Astigmatismo
+D. Emetropía
+E. Miopía
+Rpta: B
+
+
+# año: 2009
+
+25. ¿Cuáles son las medidas a realizar en caso de quemadura de córnea…?
+A. Anestesia local, lavado enérgico y oclusión ocular
+B. Lavado con solución salina y uso de colirios
+C. Anestesia local, uso de colirios y oclusión ocular
+D. Anestesia general, limpieza quirúrgica y oclusión ocular
+E. Anestesia general, uso de colirios y oclusión ocular
+Rpta: A
+
+
+# año: 2010
+
+26. Paciente con ptosis palpebral. La etiología neurogénica más probable es:
+A. Lesión del III par craneal
+B. Lesión del nervio facial
+C. Tumor cerebral
+D. Lesión del V par craneal
+E. Lesión del VI par
+Rpta: A
+
+27. ¿Cuál es la causa más frecuente de uveítis posterior?
+A. Lúes
+B. Catarata senil
+C. Toxoplasmosis
+D. Toxocariasis
+E. Metabólica
+Rpta: C
+
+
+# año: 2011
+
+28. La Lamina Papirácea, que forma parte del techo de la órbita, pertenece al hueso:
+A. Esfenoides
+B. Etmoides
+C. Nasal
+D. Frontal
+E. Lagrimal
+Rpta: B
+
+29. Tumoración en parpado superior (orzuelo), ¿Qué glándula está implicada?
+A. Zeiss
+B. Meibomio
+C. Apocrinas
+D. Pilosas
+E. Sudoríparas
+Rpta: B
+
+
+# año: 2012
+
+30. La membrana de Descemet se encuentra a nivel de:
+A. Cristalino
+B. Coroides
+C. Retina
+D. Córnea
+E. Conjuntiva ocular
+Rpta: D
+
+31. La presencia de sangre en cámara anterior del ojo se conoce como:
+A. Hipopion
+B. Hifema
+C. Hiperopia
+D. Hipertropía
+E. Hipotropia
+Rpta: B
+
+32. Varón de 70 años acude a emergencia por pérdida de visión súbita en el ojo derecho. Al examen del fondo de ojo se encuentra el signo de la "mancha rojo cerezo". ¿Cuál es el diagnóstico más probable?
+A. Oclusión de la vena central de la retina
+B. Oclusión de arteria central de la retina
+C. Desprendimiento de retina
+D. Hemovítreo
+E. Papiledema
+Rpta: B
+
+
+# año: 2013
+
+33. El conducto lacrimonasal drena en el cornete nasal.
+A. Supremo
+B. Superior
+C. Inferior
+D. Medio
+E. Lateral
+Rpta: C
+
+34. Varón de 30 años con celulitis orbitaria del ojo izquierdo de un día de evolución, es hospitalizado iniciándose tratamiento antibiótico. A las 24 horas presenta ceguera del ojo contralateral. ¿Cuál es el diagnóstico?
+A. Trombosis de arteria central de la retina
+B. Reflejo simpático
+C. Accidente cerebrovascular
+D. Trombosis del seno cavernoso
+E. Meningitis aguda
+Rpta: D
+
+35. Varón de 20 años acude a consulta por enrojecimiento ocular, sensación de cuerpo extraño, quemazón y secreción purulenta. ¿Cuál es el diagnóstico más probable?
+A. Chalazión
+B. Glaucoma
+C. Conjuntivitis
+D. Orzuelo
+E. Blefaritis
+Rpta: C
+
+
+# año: 2014
+
+36. ¿Cuál de los siguientes nervios constituye la vía aferente del reflejo corneal?
+A. Oculomotor
+B. Óptico
+C. Cigomático
+D. Lagrimal
+E. Naso ciliar
+Rpta: E
+
+37. Mujer de 21 años con nódulo en el párpado superior derecho, firme e indoloro de crecimiento lento. ¿Cuál es el diagnóstico más probable?
+A. Blefaritis
+B. Queratoacantosis
+C. Orzuelo
+D. Chalazión
+E. Absceso
+Rpta: D
+
+38. ¿Cuál es la bacteria que causa blefaritis?
+A. Streptococcus B hemolítico
+B. Haemophilus influenza
+C. Staphylococcus aureus
+D. Neisseria gonorrhoeae
+E. Pseudomona aeruginosa
+Rpta: C
+
+39. ¿Cuáles son los agentes infecciosos que causan con más frecuencia oftalmia neonatal severa?
+A. Haemophilus influenza y Neisseria gonorrhoeae
+B. Neisseria gonorrhoeae y Chlamydia trachomatis
+C. Haemophilus influenzae y Staphylococcus aureus
+D. Streptococcus pneumoniae y enterococo
+E. Streptococcus pneumoniae y Neisseria gonorrhoeae
+Rpta: B
+
+40. Varón de 50 años con ojo rojo, dolor ocular, náuseas y vómitos, midriasis y edema de córnea. ¿Cuál es el diagnóstico más probable?
+A. Degeneración macular
+B. Glaucoma
+C. Úlcera corneal
+D. Conjuntivitis
+E. Queratitis
+Rpta: B
+
+41. Adolescente de 12 años "ve bien de cerca" y contrae los párpados para ver de lejos. ¿Cuál es el diagnóstico más probable?
+A. Astigmatismo
+B. Glaucoma
+C. Hipermetropía
+D. Miopía
+E. Anisometropía
+Rpta: D
+
+
+# año: 2015
+
+42. De las siguientes entidades patológicas. ¿Cuál es la causa más frecuente del síndrome de ojo rojo?
+A. Herpes ocular
+B. Conjuntivitis bacteriana
+C. Queratitis aguda
+D. Hemorragia subconjuntival
+E. Conjuntivitis alérgica
+Rpta: B
+
+43. ¿Cuál es el germen más frecuente de la conjuntivitis bacteriana en los niños?
+A. Staphylococcus aureus
+B. Streptococcus feacalis
+C. Haemophilus influenzae
+D. Mycobacterium tuberculosis
+E. Pseudomona aeruginosa
+Rpta: A
+
+44. ¿Cuál es la triada que acompaña al cuerpo extraño en la córnea?
+A. Lagrimeo, disminución de la motilidad ocular y queratitis
+B. Fotofobia, ojo rojo, disminución de la visión
+C. Fotofobia, lagrimeo y blefaroespasmo
+D. Queratitis, ojo rojo y fotofobia
+E. Blefaroespasmo, ojo rojo y fotofobia.
+Rpta: C
+
+45. Varón de 20 años, sufre trauma severo con compromiso de órbita. Al examen: destello y escotomas en campo visual, horas después presenta disminución de la agudeza visual. ¿Cuál es el diagnóstico más probable?
+A. Proptosis
+B. Neuritis transitoria
+C. Neuritis traumática
+D. Desprendimiento de retina
+E. Degeneración macular
+Rpta: D
+
+
+# año: 2016
+
+46. Mujer de 23 años, acude a la consulta por presentar congestión ocular bilateral, que se corrobora al examen, sin antecedente de traumatismo ocular. ¿Cuál es la causa más frecuente de ojo rojo que presenta el paciente?
+A. Glaucoma agudo
+B. Uveítis anterior aguda
+C. Conjuntivitis
+D. Iritis aguda
+E. Abrasión de la córnea
+Rpta: C
+
+47. En el ojo que ha sufrido una lesión penetrante y después de tomar las medidas locales oftalmológicas. Es aconsejable prevenir un probable traumatismo posterior. ¿Qué fármaco se administra?
+A. Antiinflamatorio
+B. Antihipertensivo
+C. Diurético de asa
+D. Antiemético
+E. Diurético osmótico
+Rpta: D
+
+
+# año: 2017
+
+48. ¿Cuál es el síntoma más característico de la queratoconjuntivitis flictenular?
+A. Secreción acuosa
+B. Edema
+C. . Hiperemia
+D. Prurito ocular
+E. Secreción mucosa
+Rpta: D
+
+49. ¿Cuál de los siguientes signos es indicativo de perforación ocular?
+A. Hiposfagma
+B. Edema palpebral
+C. Atalamia
+D. Hifema
+E. Enoftalmos
+Rpta: C
+
+
+# año: 2018
+
+50. Adolescente de 15 años, desde hace 48 horas presenta secreción ocular derecha que se acompaña de dolor, escozor intenso y fotofobia. Se diagnostica conjuntivitis bacteriana. ¿Cuál es el germen más frecuente?
+A. Staphylococcus aureus
+B. Klebsiella sp
+C. Streptococcus pneumoniae
+D. Chlamydia trachomatis
+E. Mycoplasma pneumoniae
+Rpta: A
+
+51. Recién nacido, con inyección conjuntival y secreción. En el frotis se evidencia diplococos gram negativos. ¿Cuál es el tratamiento de elección?
+A. Cloranfenicol
+B. Ceftriaxona
+C. Eritromicina
+D. Cotrimoxazol
+E. Tetraciclina
+Rpta: B
+
+52. Niño de 12 años que sufre quemadura oftálmica con lejía, se le diagnostica queratitis traumática. ¿Cuál es el tratamiento inicial?
+A. Lavado y antibioticoterapia
+B. Antinflamatorios sistémicos
+C. Corticoterapia sistémica
+D. Oclusión de ojo afectado
+E. Anestésicos locales
+Rpta: A
+
+
+# año: 2019
+
+53. Niño de 7 años, hace 2 días presenta ojo rojo izquierdo, al día siguiente en lado derecho, lagrimeo que aumenta al levantarse. Examen: congestión en ambas conjuntivas, lagrimeo, párpados pegados. Diagnóstico: conjuntivitis. ¿Cuál es el agente etiológico?
+A. Virus coxsackie
+B. Enterovirus
+C. Adenovirus
+D. Herpes virus
+E. Coronavirus
+Rpta: C
+
+54. En un traumatismo de zona periorbitaria, el dolor en el movimiento ocular en sentido horizontal es un síntoma de fractura de...
+A. pared interna
+B. pared externa
+C. del vértice
+D. pared inferior
+E. pared superior
+Rpta: A
+

@@ -1,0 +1,1353 @@
+// Banco histórico Cardiología — solo preguntas con etiqueta
+// de examen oficial RM; origen: compilados QxMedic 2022 (Drive del usuario).
+// Clave extraída de la burbuja marcada del PDF (tools de esta rama).
+
+@ Clínicas / Cardiología
+
+# año: 2000
+
+1. En las células endoteliales de los vasos sanguíneos, el óxido nítrico estimula la:
+A. Vasoconstricción
+B. Síntesis de neurotransmisores
+C. Liberación de toxinas
+D. Vasodilatación
+E. Adhesión plaquetaria
+Rpta: D
+
+2. La clonidina es un fármaco antihipertensivo de tipo…
+A. Antagonista adrenérgico mixto
+B. Antagonista adrenérgico
+C. Agonista adrenérgico
+D. Vasodilatador arterial
+E. Bloqueador ganglionar
+Rpta: C
+
+3. ¿Cuál es el mecanismo fisiopatológico principal de la angina de pecho estable?
+A. Hipotensión severa
+B. Desbalance del aporte y demanda de oxígeno
+C. Vasoespasmo coronario
+D. Agregación plaquetaria
+E. Circulación coronaria colateral deficiente
+Rpta: B
+
+
+# año: 2001
+
+4. El factor que favorece el retorno venoso es.
+A. La espiración
+B. Aumento de presión en aurícula derecha
+C. La inspiración
+D. Disminución de la presión intraabdominal
+E. Relajación muscular
+Rpta: C
+
+5. ¿Qué órgano tiene mayor consumo de oxígeno (μmol/min/100g)?
+A. Riñón
+B. Corazón
+C. Cerebro
+D. Piel
+E. Músculo
+Rpta: B
+
+6. Indique ¿Cuál es el precursor del óxido nítrico?
+A. Calmodulina
+B. Renina
+C. L-arginina
+D. Glucógeno
+E. Acetil colina
+Rpta: C
+
+7. En el tratamiento de la angina de pecho, los betabloqueadores son útiles por:
+A. Aumentar el consumo de oxígeno.
+B. Disminuir la frecuencia cardíaca y la contractibilidad miocárdica
+C. Aumentar la contractibilidad miocárdica
+D. Incrementar la frecuencia cardíaca
+E. Su marcado efecto como vasodilatador coronario
+Rpta: B
+
+8. La forma de enfermedad vascular responsable de hipertensión maligna es…
+A. Arterioesclerosis hialina
+B. Calcificación esclerótica de la media
+C. Arterioesclerosis obliterante
+D. Arterioesclerosis hiperplásica
+E. Tromboangeítis obliterante
+Rpta: D
+
+
+# año: 2002
+
+9. De acuerdo con los criterios de Jones para el diagnóstico de fiebre reumática. ¿Cuál es criterio menor?
+A. Nódulos subcutáneos
+B. Carditis
+C. Poliartritis
+D. Eritema marginado
+E. Fiebre
+Rpta: E
+
+
+# año: 2003
+
+10. El efecto inotrópico positivo de la digoxina, a nivel del miocardio, se debe a…
+A. Bloqueo del canal de sodio
+B. Inhibición de la enzima Na-k-ATPasa
+C. Inhibición de la calmodulina
+D. Bloqueo del receptor alfa-1 adrenérgico
+E. Inhibición de la enzima Fosfodiesterasa
+Rpta: B
+
+11. Relacione los medicamentos con su mecanismo de acción en el tratamiento de la insuficiencia cardíaca: 1. Inhibe la bomba de sodio potasio 2. Inhibe los receptores de aldosterona 3. Bloqueo de receptores beta 4. Inhibe la síntesis de angiotensina II; a. Espironolactona b. Digoxina c. Captopril d. Carvedilol
+A. (a,3) (b,1) (c,4) (d,2)
+B. (a,4) (b,3) (c,2) (d,1)
+C. (a,1) (b,2) (c,3) (d,4)
+D. (a,2) (b,1) (c,4) (d,3)
+E. N.A.
+Rpta: D
+
+12. Respecto a la terapia de la insuficiencia cardíaca por cardiopatía coronaria e hipertensión arterial, señale el enunciado correcto…
+A. Los inhibidores de la enzima convertidora más la espironolactona mejoran la supervivencia.
+B. La digoxina mejora la supervivencia a largo plazo
+C. Los diuréticos de asa mejoran la supervivencia a largo plazo
+D. Los inhibidores de la enzima convertidora aumentan el riesgo de muerte.
+E. Los betabloqueadores disminuyen la supervivencia.
+Rpta: A
+
+
+# año: 2004
+
+13. De los siguientes casos señale el manejo incorrecto…
+A. Paciente hipertenso con insuficiencia renal crónica avanzada, tratado con hidroclorotiazida
+B. Paciente hipertenso diabético, tratado con inhibidores de la ECA
+C. Paciente hipertenso con taquicardia, tratado con atenolol
+D. Paciente hipertenso coronario, tratado con Diltiazem
+E. Paciente hipertenso con tos persistente, tratado con Losartán
+Rpta: A
+
+14. De los siguientes estados patológicos. ¿Cuál no es factor de riesgo para trombo embolismo?
+A. Estenosis mitral con fibrilación auricular
+B. Antecedentes de trombo embolismo previo
+C. Estenosis aórtica severa e hipertrofia ventricular izquierda
+D. Prótesis valvulares
+E. Estados o condiciones de hipercoagulabilidad
+Rpta: C
+
+15. Mujer de 18 años en etapa premenstrual, concurre al servicio de emergencia por presentar palpitaciones, ansiedad y sudoración al examen: palidez, pulso regular, filiforme, hipotensión arterial. No se ve onda P, complejos QRS estrechos, no arrítmica. Maniobras vagales negativas. ¿Cuál es el diagnóstico más probable?
+A. Fibrilación auricular
+B. Flutter auricular
+C. Taquicardia ventricular
+D. Taquicardia supraventricular paroxística
+E. Taquicardia sinusal
+Rpta: D
+
+
+# año: 2005
+
+16. Varón de 45 años, con HTA sostenida de 139/95, sin antecedentes de tabaquismo ni obesidad. Lípidos normales. Ecocardiograma: hipertrofia ventricular izquierda. ¿Cuál es la terapia más indicada?
+A. Terapia no farmacológica
+B. Amlodipino
+C. Hidroclorotiazida
+D. Enalapril
+E. Diltiazem
+Rpta: D
+
+17. ¿Cuál es la conducta terapéutica de elección en un paciente varón de 45 años, con diagnóstico de endocarditis brucelósica, que persiste febril pese al uso de dosis terapéuticas de Doxiciclina, rifampicina y cotrimoxazol por tres semanas, notándose además que se agrega insuficiencia cardiaca?
+A. Cambio en la Terapia antimicrobiana
+B. Intervención quirúrgica valvular
+C. Añadir a la terapéutica corticoides sistémicos
+D. TTO de la insuficiencia y observación
+E. Mantener la terapia prescrita por tres semanas más.
+Rpta: B
+
+
+# año: 2006
+
+18. ¿Cuál de las siguientes acciones corresponde a los diuréticos de asa?
+A. Disminuyen la filtración glomerular
+B. Disminuyen la excreción urinaria de potasio
+C. Disminuyen la presión de llenado del ventrículo izquierdo
+D. Estimulan la reabsorción de calcio y magnesio
+E. Tienen actividad estimulante de la enzima anhidrasa carbónica
+Rpta: C
+
+19. ¿Cuál es el fármaco que actúa sobre los receptores AT1 de la angiotensina II?
+A. Nifedipina
+B. Diltiazem
+C. Enalapril
+D. Valsartán
+E. Propanolol
+Rpta: D
+
+20. Varón de 40 años, portador de hipertensión arterial moderada. Al examen: PA: 170/90 en brazo derecho y 120/80 en pierna derecha. Soplo sistólico de eyección 2/6 en foco aórtico; soplo diastólico suave en borde izquierdo del esternón. ECG: leve crecimiento ventricular izquierdo. ¿Cuál es su posibilidad diagnóstica?
+A. Cardiopatía hipertensiva más regurgitación aórtica
+B. Coartación de aorta y válvulas aórticas bicúspides
+C. Estenosis aórtica reumática
+D. Insuficiencia aórtica aislada
+E. Persistencia del ductus arterioso
+Rpta: B
+
+21. En el tratamiento de la HTA, entre los bloqueadores de receptores beta-2, ¿Cuál tiene propiedades cardioselectivas beta-1 a dosis convencionales?
+A. Pindolol
+B. Nadolol
+C. Atenolol
+D. Propanolol
+E. Timolol
+Rpta: C
+
+22. El bloqueo AV tipo Mobitz II es causado con mayor frecuencia por…
+A. Infarto agudo de miocardio de cara inferior
+B. Infarto agudo de miocardio anteroseptal
+C. Intoxicación digitálica
+D. Uso de betabloqueadores
+E. Uso de calcioantagonistas (verapamilo)
+Rpta: B
+
+23. Mujer de 19 años, en estadio premenstrual, conducida a Emergencia por desvanecimiento. Al examen: pálida, somnolienta, PA: 70/50 mmHg, pulso: 170 x'. ECG: ausencia de onda P. Ecocardiograma: fracción de eyección 51% sin otras alteraciones. ¿Cuál sería el diagnóstico y la terapia de urgencia a indicar luego del fracaso de maniobras vagales?
+A. Taquicardia paroxística supraventricular/adenosina EV
+B. Fibrilación auricular / lanatósido C
+C. Fibrilación ventricular/resucitación eléctrica
+D. Taquicardia sinusal / propanolol
+E. Taquicardia ventricular / lidocaína
+Rpta: A
+
+
+# año: 2007
+
+24. ¿Cuál de los siguientes es el más potente antihipertensivo?
+A. Enalapril
+B. Alfa-metil dopa
+C. Clonidina
+D. Nitroprusiato de sodio
+E. Nifedipino
+Rpta: D
+
+25. Mujer de 65 años con diagnóstico de falla cardiaca post infarto de miocardio; no refiere al momento dolor precordial. Al examen: FR: 32 X', ortopnea y crepitantes en la mitad inferior de la arteria pulmonar (POAP) dentro de límites normales; sin embargo, el índice cardíaco está disminuido (<2,0 L/min/m2). ¿Cuál es la acción terapéutica indicada?
+A. Furosemida en bolo
+B. Bolos de lidocaína preventiva para ectopia ventricular
+C. Dopamina en altas dosis
+D. Administrar dobutamina
+E. Ventilación mecánica asistida
+Rpta: D
+
+26. Paciente de 60 años con 30 minutos de dolor torácico. El ECG muestra elevación del ST en 2 mm en varias derivaciones. ¿Cuál es la combinación indicada?
+A. Nitroglicerina EV, heparina EV y betabloqueante
+B. Heparina, aspirina e inhibidores de la glucoproteína llb/lla
+C. Lidocaína EV, 02 por cánula y petidina
+D. Lidocaína EV, reto de fluidos e infusión de vasopresor
+E. Fibrinolítico o angioplastia percutánea, aspirina y betabloqueante.
+Rpta: E
+
+27. ¿En cuál de las siguientes estructuras se puede localizar un trombo mural?
+A. Vénula
+B. Arteriola
+C. Capilar
+D. Pericardio
+E. Cavidad cardíaca
+Rpta: E
+
+28. Mujer de 80 años acude por palpitaciones, mareos, palidez y disminución del sensorio. ECG: taquicardia de complejo angosto, regular, 180X', la maniobra de Valsalva permite disminuir la frecuencia ventricular apareciendo ondas clásicas de aleteo auricular, pero no logra convertir el aleteo a ritmo sinusal. ¿Cuál es la terapéutica indicada?
+A. Adenosina
+B. Cardioversión
+C. Digital
+D. Diltiazem
+E. Dopamina
+Rpta: B
+
+29. Varón de 86 años, alcohólico crónico, desnutrido. Al examen: FC: 120-160 X', irregular. PA: 96/65 sin signos de disfunción cardíaca. ECG: taquicardia ventricular polimórfica tipo Torsades de Pointes. ¿Cuáles el tratamiento endovenoso a indicar en este momento?
+A. Magnesio
+B. Amiodarona
+C. Diltiazem
+D. Lidocaína
+E. Procainamida
+Rpta: A
+
+30. ¿En cuál de las siguientes causas de AESP (actividad eléctrica sin pulso) está indicado el uso de 1 mEq/Kg de bicarbonato de sodio?
+A. Neumotórax a tensión tratado con descomprensión
+B. Hipokalemia grave demostrada
+C. Hiperkalemia grave demostrada
+D. Paro cardíaco de breve duración
+E. Taponamiento cardíaco y shock
+Rpta: C
+
+
+# año: 2009
+
+31. En células endoteliales de los vasos, el óxido nítrico estimula a:
+A. Disminuye el flujo sanguíneo
+B. Vasoconstricción
+C. Vasodilatación
+D. Formación de ateromas
+E. Formación de trombos
+Rpta: C
+
+32. Fármaco que como efecto secundario produce tos en pacientes…
+A. Amoxicilina
+B. Captopril
+C. Diltiazem
+D. Prednisona
+E. Dextrometorfano
+Rpta: B
+
+33. Fármaco antiarrítmico, que bloquea la conversión periférica de T4 a T3 es…
+A. Quinidina
+B. Procainamida
+C. Propanolol
+D. Amiodarona
+E. Verapamilo
+Rpta: D
+
+34. En el síncope vasovagal clásico se presentan las siguientes manifestaciones:
+A. Hipertensión, bradicardia, náuseas, palidez, diaforesis
+B. Hipotensión, bradicardia, náuseas, palidez, diaforesis
+C. Hipotensión, taquicardia, náuseas, palidez, diaforesis
+D. Hipotensión, bradicardia, náuseas, rubicundez, diaforesis
+E. Hipotensión, taquicardia, náuseas, rubicundez, diaforesis
+Rpta: B
+
+35. ¿Cuál es la localización neuroanatómica más frecuente de la hemorragia cerebral por hipertensión arterial?
+A. Núcleo caudado
+B. Putamen
+C. Hipotálamo
+D. Hipocampo
+E. Cápsula interna
+Rpta: B
+
+36. Paciente de 40 años, acude a Emergencia por palpitaciones intensas de inicio brusco, regulares. Tiene antecedentes de episodios similares de inicio y terminación brusca. La primera alternativa diagnóstica es…
+A. Fibrilación auricular
+B. Taquicardia paroxística supraventricular
+C. Taquicardia ventricular
+D. Flutter auricular
+E. Taquicardia sinusal
+Rpta: B
+
+37. Niño que presenta de forma súbita incapacidad para respirar con el antecedente inmediato de presencia de cuerpo extraño en la nariz. ¿Qué se procede?
+A. Intubación orotraqueal
+B. Traqueostomía
+C. Maniobra de Heimlich
+D. Masaje cardiaco
+E. Respiración boca a boca
+Rpta: C
+
+38. ¿Qué válvula se afecta más en los cuadros de Endocarditis infecciosa que se presentan en adicto a drogas de uso intravenoso?
+A. Aórtica
+B. Mitral
+C. Pulmonar
+D. Tricúspide
+E. Tebesio
+Rpta: D
+
+39. De los siguientes enunciados ¿cuál es la definición de shock séptico?
+A. Síndrome de Respuesta Inflamatoria Sistémica
+B. Síndrome de Respuesta Inflamatoria Sistémica asociada a disfunción de un órgano y que necesita el uso de vasopresores.
+C. Síndrome de Respuesta Inflamatoria Sistémica asociada a disfunción de un órgano
+D. Disfunción de órgano blanco asociado a fiebre
+E. Fiebre en un paciente que requiere hidratación
+Rpta: B
+
+40. Paciente es traído a emergencia con hemorragia digestiva alta y baja masiva. ¿Cuál es el plan de trabajo a ejecutar inmediatamente?
+A. Infusión de sangre total
+B. Contener la hemorragia
+C. Administrar coloides
+D. Infusión de paquete globular
+E. Administrar plasma
+Rpta: A
+
+
+# año: 2010
+
+41. ¿Qué tipo de tejido presenta la válvula cardíaca?
+A. Tejido conectivo laxo recubierto por endocardio
+B. Tejido conectivo laxo recubierto por pericardio
+C. Tejido conectivo denso recubierto por miocardio
+D. Tejido conectivo denso recubierto por endocardio
+E. Tejido conectivo denso recubierto por pericardio
+Rpta: D
+
+42. Los vasa vasorum irriga a las células de:
+A. Las venas pulmonares
+B. El endotelio vascular
+C. Los nervios periféricos
+D. Las arterias coronarias
+E. La capa adventicia de los vasos sanguíneos
+Rpta: E
+
+43. En el ECG, el intervalo QT registra el siguiente evento…
+A. Despolarización ventricular y despolarización auricular
+B. Despolarización ventricular y repolarización auricular
+C. Despolarización auricular y repolarización auricular
+D. Despolarización auricular y repolarización ventricular
+E. Despolarización ventricular y repolarización ventricular.
+Rpta: E
+
+44. ¿Cuál es el sincope más frecuente?
+A. Emotivo
+B. Cardiogénico
+C. Por baroreceptores
+D. Vasovagal
+E. Por dolor
+Rpta: D
+
+45. ¿Cómo se establece el diagnóstico electrocardiográfico de un infarto agudo al miocardio?
+A. Por la presencia de aplanamiento del segmento ST y desarrollo de ondas Q patológicas
+B. Por la presencia de elevación del segmento ST y desarrollo de ondas R patológicas
+C. Por la presencia de elevación del segmento ST y desarrollo de ondas Q patológicas
+D. Por la presencia de elevación del segmento ST y desarrollo de ondas U patológicas
+E. Por la presencia de elevación del segmento ST y desarrollo de ondas T patológicas
+Rpta: C
+
+46. ¿Qué derivaciones se alteran en un infarto de cara lateral?
+A. AvF y II
+B. Derivación AvL y I
+C. V1 y V2
+D. V2 y V3
+E. III y AvL
+Rpta: B
+
+47. Un paciente con gota e HTA. ¿Qué medicamento no debe recibir?
+A. Ácido Acetil Salicílico
+B. Inhibidores ECA
+C. Diuréticos tiazídicos
+D. Betabloqueadores
+E. Calcioantagonistas
+Rpta: C
+
+48. ¿Cómo se traduce la hiperkalemia en el ECG?
+A. Ondas T picudas
+B. Ondas T planas
+C. QRS angosto
+D. QT corto
+E. Supradesnivel del ST
+Rpta: A
+
+49. El signo específico de insuficiencia cardiaca en mayores de 40 años es…
+A. Disnea paroxística nocturna
+B. Edemas
+C. Soplo sistólico aórtico
+D. Tercer ruido
+E. Soplo diastólico mitral
+Rpta: D
+
+50. Respecto a la fisiopatología del shock hipovolémico. ¿Cuál es el principal factor desencadenante?
+A. Frecuencia cardíaca disminuida
+B. Taponamiento cardiaco
+C. Vasodilatación venosa
+D. Disminución de la precarga
+E. Aumento de la poscarga
+Rpta: D
+
+
+# año: 2011
+
+51. A qué nivel actúan principalmente los diuréticos tiazídicos…
+A. Tubo contorneado distal
+B. Asa ascendente de Henle
+C. Asa descendente de Henle
+D. Tubo colector
+E. Tubo contorneado proximal
+Rpta: A
+
+52. En la emergencia usted recibe un paciente varón de 64 años, fumador crónico, con dolor precordial intenso, usted solicita un EKG, y al leerlo observa ondas T negativas simétricas, con elevación del segmento ST en DII, DIII y AVF. Nos encontramos ante un caso de IMA de cara...
+A. Diafragmática
+B. Septal alta
+C. Septal baja
+D. Posterior
+E. Anterior
+Rpta: A
+
+53. ¿Cuál de las siguientes pruebas de laboratorio tiene más especificidad y sensibilidad para el diagnóstico de IMA?
+A. Aspartato transaminasa
+B. Troponina T
+C. Alanina transaminasa
+D. Deshidrogenada láctica
+E. Creatinina fosfoquinasa MM
+Rpta: B
+
+54. En la hipertensión arterial. ¿Qué factor de riesgo se considera modificable?
+A. Raza negra y tabaco
+B. Diabetes mellitus y sexo masculino
+C. Alcohol y tabaco
+D. Hipercolesterolemia y sexo femenino
+E. Obesidad y edad avanzada
+Rpta: C
+
+55. Usted encuentra ondas T picudas en la lectura del electrocardiograma de un paciente, en esta ocasión el trastorno electrolítico de sospecha es…
+A. hipocalcemia
+B. Hiperkalemia
+C. Hipercalcemia
+D. Hipernatremia
+E. Hipomagnesemia
+Rpta: B
+
+
+# año: 2012
+
+56. El enunciado: "La fuerza de contracción de la fibra muscular cardíaca, es proporcional a su longitud inicial", corresponde a:
+A. Efecto Haldane
+B. Ley de Fick
+C. Ley de Laplace
+D. Ley de Starling
+E. Efecto Bohr
+Rpta: D
+
+57. ¿Cuál de las siguientes alternativas es una acción de la angiotensina II?
+A. Inhibe la liberación de la hormona antidiurética
+B. Su efecto presor al inicio, es de acción lenta
+C. Reduce la liberación de aldosterona
+D. Produce proliferación del miocito cardíaco
+E. Actúa sobre la médula suprarrenal
+Rpta: D
+
+58. El segundo mensajero implicado en la relajación del músculo liso vascular, por acción del óxido nítrico es:
+A. AMP cíclico
+B. GMP cíclico
+C. Calcio
+D. Endotelina
+E. Diacilglicerol
+Rpta: B
+
+59. Varón de 60 años, debuta con cuadro de 2 horas de duración presentando dolor precordial opresivo irradiado a miembro superior izquierdo, disnea y palpitaciones. EKG de ingreso normal. ¿Qué paso debería seguir para llegar el diagnóstico?
+A. Esperar 30 minutos y tomar nuevo EKG
+B. Dosaje de CPK-MB y transaminasas
+C. Dosaje de CPK-MB y Deshidrogenasa láctica
+D. Dosaje de troponina y CPK-MB
+E. Tomografía helicoidal multicorte de corazón y grandes vasos
+Rpta: D
+
+60. Varón de 30 años, con diagnóstico de hipertensión arterial. Laboratorio: ácido vanililmandélico urinario elevado. ¿Dónde se encuentra la lesión?
+A. Corpúsculo carotideo
+B. Corteza renal
+C. Endotelio vascular
+D. Miocardio
+E. Médula suprarrenal
+Rpta: E
+
+61. ¿Cuál de los siguientes hallazgos en el electrocardiograma determina el diagnóstico de Fibrilación auricular?
+A. Ondas P bifásicas
+B. Complejo QRS ancho
+C. Ausencia de ondas P
+D. Supradesnivel del segmento ST
+E. Ondas T aplanadas
+Rpta: C
+
+62. ¿Cuál es la terapia de primera opción en arritmias ventriculares causadas por isquemia miocárdica aguda?
+A. Procainamida
+B. Lidocaína
+C. Quinidina
+D. Propanolol
+E. Adenosina
+Rpta: B
+
+63. ¿Cuál de las siguientes patologías causan con mayor frecuencia insuficiencia cardíaca?
+A. Hipertensión arterial y estenosis mitral
+B. Hipertensión arterial y enfermedad coronaria crónica
+C. Enfermedad coronaria crónica y estenosis mitral
+D. Hipertensión arterial y miocardiopatías
+E. Enfermedad coronaria crónica y valvulopatía aórtica
+Rpta: B
+
+64. En el paciente con shock. ¿Cuál es la medida inicial de máxima prioridad?
+A. Fluidoterapia
+B. Antibioticoterapia
+C. Vasopresores
+D. Anticoagulación
+E. Inotropos
+Rpta: A
+
+
+# año: 2013
+
+65. En el electrocardiograma estándar la derivación DII se registra cuando se conecta el polo positivo en:
+A. la pierna izquierda y polo negativo en el brazo derecho
+B. el brazo izquierdo y polo negativo en el brazo derecho
+C. la pierna izquierda y polo negativo en el brazo izquierdo
+D. el brazo izquierdo y polo negativo en los dos restantes
+E. El brazo derecho y polo negativo en los dos restantes
+Rpta: A
+
+66. El pulso carotídeo se puede palpar con facilidad en el borde…
+A. inferior del cartílago tiroides
+B. posterior del esternocleidomastoideo
+C. anterior del esternocleidomastoideo
+D. inferior del cartílago cricoides
+E. del extremo medial de la clavícula
+Rpta: C
+
+67. Mujer de 30 años sin antecedente cardiovascular, presenta dolor torácico punzante de 3 días de evolución que se intensifica con la inspiración profunda. Auscultación cardiovascular y respiratoria sin alteraciones. ¿Cuál es la conducta a seguir?
+A. Internar en cuidados críticos
+B. Buscar sensibilidad condrostral
+C. Realizar toracocentesis
+D. Solicitar electrocardiograma
+E. Solicitar CPK-MB y troponina
+Rpta: B
+
+68. ¿Cuál es el marcador más específico para necrosis del miocardio?
+A. CK-MB
+B. Mioglobina
+C. Troponina T
+D. Transaminasa oxalacética
+E. Dímero D
+Rpta: C
+
+69. ¿Cuál es el principal mecanismo causante de la elevación de la presión arterial en un paciente con estenosis bilateral de la arteria renal?
+A. Incremento de la producción de vasopresina
+B. Incremento de la secreción de renina
+C. Disminución de la secreción de vasopresina
+D. Incremento de la producción del péptido natriurético C
+E. Disminución de la producción del péptido natriurético C
+Rpta: B
+
+70. ¿Cuál es la arritmia supraventricular más frecuente?
+A. Fibrilación auricular
+B. Taquicardia sinusal
+C. Flutter auricular
+D. Taquicardia auricular multifocal
+E. Taquicardia de la unión auriculoventricular
+Rpta: B
+
+71. En la reanimación cardiopulmonar de un niño de 2 años con 2 reanimadores. ¿Qué secuencia debe realizarse?
+A. 15--2
+B. 15--1
+C. 7--1
+D. 30--2
+E. 30--1
+Rpta: A
+
+72. ¿Cuáles son las válvulas que más frecuentemente se afectan en la fiebre reumática?
+A. Aórtica y tricúspide
+B. Aórtica y pulmonar
+C. Tricúspide y pulmonar
+D. Mitral y aórtica
+E. Mitral y pulmonar
+Rpta: D
+
+73. Paciente con shock hipovolémico hemorrágico, en quien se ha logrado la estabilización hemodinámica y el control de la hemorragia. ¿Cuál es el valor hematológico mínimo alcanzado para suspender la transfusión?
+A. Hb > 10 g/dL
+B. Hb > 8 g/dL
+C. Hb < 7 g/dL
+D. Hb > 7 g/dL
+E. Hb > 9 g/dL
+Rpta: D
+
+
+# año: 2014
+
+74. La arteria circunfleja en el corazón es rama de la:
+A. Septal anterior
+B. Coronaria izquierda
+C. Marginal
+D. Septal posterior
+E. Mamaria interna
+Rpta: B
+
+75. La túnica adventicia tiene tejido conjuntivo laxo en:
+A. Arterias musculares
+B. Venas grandes
+C. Arterias elásticas
+D. Arteriolas
+E. Vénulas
+Rpta: D
+
+76. ¿Cuál de las siguientes capas o túnicas de las arteriolas intervienen en la regulación de la resistencia vascular periférica?
+A. Elástica externa
+B. Adventicia
+C. Media.
+D. Elástica interna
+E. Endotelio
+Rpta: C
+
+77. En relación con el periodo refractario absoluto en despolarización celular del miocito, señale lo correcto:
+A. Es el momento del potencial de acción en que la célula responde a un estímulo de mayor intensidad
+B. Se debe al flujo de calcio hacia el espacio intracelular
+C. Es el momento del potencial de acción en que la célula puede responder a un estímulo de menor intensidad.
+D. Es el momento del potencial de acción en que la célula no puede responder a un estímulo
+E. Es el momento del potencial de acción en que la célula responde a un estímulo similar al estímulo inicial
+Rpta: D
+
+78. ¿Cuál de los siguientes órganos tiene el mayor flujo sanguíneo por 100 gr. de tejido?
+A. Riñón
+B. Hígado
+C. Cerebro
+D. Miocardio
+E. Piel
+Rpta: A
+
+79. La furosemida es un diurético cuyo mecanismo de acción es inhibir:
+A. El receptor V2
+B. La bomba Na+/Cl-
+C. La anhidrasa carbónica
+D. El canal epitelial de Na+
+E. Cotransporte Na+/K+/2Cl-
+Rpta: E
+
+80. En la clasificación de antihipertensivos según el mecanismo de acción, el Atenolol corresponde a un…
+A. antagonista del receptor alfa
+B. antagonista mixto del receptor alfa y beta
+C. antagonista del receptor beta
+D. agente adrenérgico con acción central
+E. bloqueante de neuronas adrenérgicas
+Rpta: C
+
+81. ¿Cuáles son los factores de riesgo cardiovascular más importantes para la aparición de arteriopatía coronaria?
+A. Hipertensión arterial, tabaquismo, sedentarismo
+B. Hipertensión arterial, diabetes mellitus, hiperlipidemia
+C. Hipertensión arterial, diabetes mellitus, obesidad
+D. Tabaquismo, diabetes mellitus, estrés
+E. Estrés, tabaquismo, sedentarismo
+Rpta: B
+
+82. Mujer de 75 años diabética e hipertensa en tratamiento irregular desde hace 5 años. Acude a Emergencia por disnea en forma súbita, sudoración profusa y palpitaciones. Examen físico: pálida sudorosa y polipneica. PA: 90/60 mm Hg. FC: 98 x'. Cardiovascular: ruidos cardiacos arrítmicos, extrasístoles ventriculares aislados. Pulmones: sin alteraciones. Examen de laboratorio: hemograma normal, glucosa: 150 mg/dL. ¿Qué exámenes solicita inicialmente para confirmar el diagnóstico?
+A. TAC torácico y CPK totales
+B. Radiografía de tórax y dímero D
+C. Interleucina-6 y Procalcitonina
+D. Electrocardiograma y troponina T
+E. Ecocardiografía y AGA
+Rpta: D
+
+83. Varón de 62 años, hipertenso, presenta dolor torácico retroesternal y diaforesis. EKG: supradesnivel del segmento ST, ondas T negativas de V1 a V4. ¿Cuál es el mejor marcador cardiaco que confirma el diagnóstico de infarto miocardio agudo?
+A. Mioglobina
+B. CPK-MB
+C. LDH
+D. Troponina I
+E. Péptido natriurético atrial
+Rpta: D
+
+84. ¿Cuál de las siguientes enzimas se incrementa durante el infarto agudo de miocardio?
+A. Fosforilasa
+B. Fosfolipasa
+C. Fosfoquinasa
+D. Gamaglutamiltransferasa
+E. Creatinfosfoquinasa
+Rpta: E
+
+85. Varón de 55 años, acude a Emergencia con síntomas compatibles de infarto de miocardio y bloqueo de rama izquierda de novo. Si se requiere iniciar terapia fibrinolítica. ¿Cuál sería la contraindicación absoluta?
+A. Reanimación cardiopulmonar prolongada
+B. Antecedentes de úlcera péptica
+C. Hipertensión grave no controlada
+D. Punciones vasculares
+E. Neoplasia intracraneal
+Rpta: E
+
+86. Varón de 75 años con diagnóstico de Hipertensión Arterial severa desde hace 15 años. Electrocardiograma hipertrofia ventricular izquierda ¿En cuál de los siguientes grados se encuentra el eje del vector del QRS?
+A. -60º
+B. -30 º
+C. 0 º
+D. -150º
+E. 30 º
+Rpta: A
+
+87. Varón de 35 años que acude a emergencia con crisis hipertensivas a repetición. En una oportunidad presentó dolor abdominal por lo cual le solicitaron una TAC abdominal encontrándose una tumoración sobre el riñón izquierdo. ¿Qué examen se solicita para precisar el diagnóstico?
+A. Renina sérica
+B. Cortisol plasmático
+C. Metanefrinas urinarias
+D. IGF-1
+E. Aldosterona
+Rpta: C
+
+88. Mujer de 19 años con pérdida de peso, temblor e intolerancia al calor. Examen: bocio, piel húmeda y temblor fino de manos. TSH: bajo, T3 y T4 elevados. ¿Cuál es la manifestación cardiovascular más probable que ocurra?
+A. Cardiomegalia
+B. Taquicardia sinusal
+C. Fibrilación auricular
+D. Bradicardia
+E. Derrame pericárdico
+Rpta: B
+
+89. La lidocaína es un anestésico local, que también es utilizado en arritmias…
+A. Supraventriculares
+B. auriculoventriculares
+C. auriculares
+D. ventriculares
+E. refractarias
+Rpta: D
+
+90. ¿Cuál de los siguientes hallazgos clínicos son más específicos de insuficiencia cardiaca derecha?
+A. Síncope, angina y arritmia
+B. Disnea paroxística nocturna palpitaciones y tos
+C. Ingurgitación yugular, hepatomegalia y ascitis
+D. Edema, hemoptisis y ortopnea
+E. Nicturia, ictericia y hepatomegalia
+Rpta: C
+
+91. ¿Cuál es el primer mecanismo compensador de la caída de presión arterial en el shock?
+A. Elevación de factor natriurético atrial
+B. Elevación de renina
+C. Taquipnea.
+D. Taquicardia sinusal
+E. Aumento de la retención de sodio
+Rpta: D
+
+92. Paciente que acude a emergencia por accidente de tránsito trasladado por los bomberos. Examen: PA: 100/70 mmHg, pulso rápido y filiforme, piel fría, pálida y pegajosa; sed intensa, respiración rápida y adormecimiento. ¿Qué tipo de shock presenta el paciente?
+A. Distributivo
+B. Hipovolémico
+C. Cardiogénico
+D. Obstructivo
+E. Vagal
+Rpta: B
+
+93. Paciente con presión arterial media disminuida, pulso filiforme, extremidades frías y llenado capilar lento. El tipo de Shock que presenta es con…
+A. resistencia vascular baja
+B. gasto cardiaco bajo
+C. resistencia vascular alta
+D. gasto cardiaco alto
+E. resistencia vascular normal y gasto cardiaco alto
+Rpta: B
+
+94. Para invertir el shock hipovolémico por deshidratación se recomienda la solución fisiológica (ClNa 0.9%) en forma rápida a razón de. ml/kg de peso.
+A. 15 a 25
+B. 30 a 40
+C. 10 a 20
+D. 60 a 70
+E. 40 a 50
+Rpta: C
+
+
+# año: 2015
+
+95. El plexo cardíaco tiene su origen en:
+A. Nervio vago y ganglios simpáticos
+B. Ramas anteriores del vago y del nervio T12
+C. Ramas cervicales anteriores y ramo anterior del nervio T12.
+D. Ganglios simpáticos y ramas posteriores de nervios C3 - 5
+E. Ramas cervicales del vago y tronco simpático
+Rpta: E
+
+96. ¿Cuáles son las estructuras que se dirigen desde el nódulo AV hacia los ventrículos siendo estas mayormente grandes y de rápida transmisión, con respecto a otras estructuras?
+A. Fibras del nódulo AV
+B. Nervios simpáticos
+C. Haz AV derecha
+D. Fibras de Purkinje
+E. Fibras musculares lisas
+Rpta: D
+
+97. ¿Cuál de las siguientes fases NO forma parte del ciclo cardíaco?
+A. Contracción isovolumétrica
+B. Llenado
+C. Relajación isobarométrica
+D. Eyección
+E. Relajación isovolumétrica
+Rpta: C
+
+98. En la administración prolongada de Amlodipino, la reacción adversa más frecuente es:
+A. Hipotensión ortostática
+B. Trombocitopenia
+C. Edema periférico
+D. Sialorrea
+E. Anemia hipocrómica
+Rpta: C
+
+99. Varón de 53 años, hipertenso, diabético y obeso, con tratamiento irregular. Ingresa a Emergencia con cuadro de dolor torácico, diaforesis e inestabilidad hemodinámica. Al Examen físico: PA: 80/60 mm Hg, FC: 50 x'. Electrocardiograma: elevación del ST en II, III y aVF. ¿Cuál es el diagnóstico más probable?
+A. Infarto de miocardio de cara lateral
+B. Bloqueo completo de rama derecha del haz de Hiss
+C. Infarto de miocardio de cara inferior
+D. Pericarditis aguda
+E. Infarto de miocardio de cara anterior
+Rpta: C
+
+100. ¿Cuál es el marcador de elección en el infarto agudo de miocardio en emergencia?
+A. Troponina
+B. Mioglobina
+C. CPK-MB
+D. Transaminasa oxalacética
+E. Deshidrogenasa láctica
+Rpta: A
+
+101. La hipertensión arterial es la causa más común de cuadros de accidente cerebrovascular. ¿Cuál es el mecanismo más frecuente?
+A. Hemorragia subaracnoidea
+B. Trombosis
+C. Ruptura de aneurisma
+D. Hemorragia
+E. Embolia
+Rpta: B
+
+102. Los inhibidores directos de la reina son una clase novedosa de antihipertensivos que inhiben al sistema renina angiotensina (SRA) en su origen, un ejemplo de estos fármacos es:
+A. Aliskirem
+B. Enalaprilato
+C. Telmisartán
+D. Ramipril
+E. Valsartán
+Rpta: A
+
+103. Varón de 60 años consulta por presentar desde hace 2 semanas edema de miembros inferiores. Como antecedente fue diagnosticado de HTA, obesidad hace 3 meses y le indican atorvastatina, ácido acetil salicílico, amlodipino, metformina e hidroclorotiazida. ¿Cuál de los fármacos que recibe es el causante del edema que presenta el paciente?
+A. Atorvastatina
+B. Amlodipino
+C. Ácido acetil salicílico
+D. Metformina
+E. Hidroclorotiazida
+Rpta: B
+
+104. Varón de 55 años, que acude al servicio de Emergencia por cefalea y sensación nauseosa. Al Examen clínico: PA: 180/120 mmHg, pulso 100. ¿Cuál es el tratamiento indicado?
+A. Metildopa
+B. Propanolol
+C. Hidralazina
+D. Nitroprusiato de sodio
+E. Minoxidil
+Rpta: D
+
+105. En el tratamiento agudo de taquicardia paroxística supraventricular (TPSV) sin compromiso hemodinámico. ¿Cuál es el fármaco de elección?
+A. Atropina
+B. Lidocaína
+C. Adenosina
+D. Amiodarona
+E. Quinidina
+Rpta: C
+
+106. En la reanimación cardiopulmonar (RCP) básica está indicado usar…
+A. avisar a bomberos después de la desfibrilación
+B. ventilación antes del masaje cardiaco
+C. colocación de fármacos antes del masaje
+D. masaje cardiaco antes de la ventilación
+E. colocación de collarín cervical antes del masaje
+Rpta: D
+
+107. Varón de 34 años, es traído a la emergencia por los bomberos en estado de inconciencia. Médico confirma que se encuentra en paro cardiorrespiratorio e inicia la reanimación cardiorrespiratoria. Si el médico se encuentra solo. ¿Cuál es la relación correcta entre el número de insuflaciones pulmonares y el número de compresiones del tórax?
+A. 03--30
+B. 02--30
+C. 01--30
+D. 03--20
+E. 02--20
+Rpta: B
+
+108. Preescolar de 5 años, con diagnóstico de cardiopatía y sepsis, en monitoreo permanente con ECG continua, presenta paro cardio respiratorio. ¿Cuál de los siguientes ritmos requiere desfibrilación?
+A. Taquicardia sinusal
+B. Asistolia
+C. Bradicardia severa
+D. Taquicardia ventricular sin pulso
+E. Bradiarritmia
+Rpta: D
+
+109. En la reanimación cardiopulmonar avanzada en el niño que presenta paro cardiorrespiratorio se usa inicialmente:
+A. Amiodarona 10 mg. /kg en bolo
+B. Bicarbonato de sodio a 2 meq/kg e.v.
+C. Procainamida 30 mgr/kg e.v en bolo
+D. Cardioversión a 0,5 a 2 j/kg
+E. Adenosina 0,5 mgr/kg en infusión e.v.
+Rpta: D
+
+110. ¿Cuál de los siguientes hallazgos es un criterio importante para el diagnóstico de endocarditis infecciosa?
+A. Fiebre de 38º C por más de dos semanas
+B. Tomografía computarizada cardíaca
+C. Hemocultivo positivo
+D. Ecocardiograma positivo
+E. Antecedente de cateterismo cardíaco
+Rpta: C
+
+111. ¿Cuál es la causa de muerte en la embolia pulmonar?
+A. Distrés respiratorio del adulto
+B. Shock hipovolémico
+C. Hipoxemia aguda severa
+D. Shock cardiogénico
+E. Hipercapnia aguda severa
+Rpta: D
+
+112. ¿Cuáles son los componentes de la llamada triada mortal en shock hemorrágico severo?
+A. Acidosis metabólica, Hiperkalemia y coagulopatía
+B. Coagulopatía, hipercalcemia e insuficiencia respiratoria
+C. Hipotermia, coagulopatía y acidosis metabólica
+D. Hipotermia, alcalosis metabólica y coagulopatía
+E. Hiperkalemia, hipertermia y coagulopatía
+Rpta: C
+
+113. Varón de 54 años, indigente e historia de ingesta de bebidas alcohólicas, que ingresa a Emergencia con historia de malestar general, sensación de alza térmica, tos con expectoración purulenta y dolor en hemitórax derecho. Al examen físico: FC: 98 X', FR: 25 X', T: 38. 6º C, PA: 80/55 mm Hg. y crepitantes en 1/3 medio de HTD. ¿Cuál es la primera actitud frente al paciente?
+A. Fluidoterapia
+B. Solicitar evaluación para admisión en cuidados intensivos
+C. Solicitar hemocultivo
+D. Metamizol 1 gr. IM stat
+E. Iniciar apoyo vasopresor por bomba de infusión
+Rpta: A
+
+114. Varón de 67 años presenta falta de aire de modo abrupto posterior a esfuerzo físico, refiere dolor leve retroesternal, con antecedente 03 episodios de dolor opresivo en el pecho de intensidad moderada en el último año, presenta sobrepeso. Al examen: orientado, lúcido. FC: 100 x m, PA: 96/60 mmHg., 2do ruido con aumento moderado de intensidad. Pulmones: murmullo vesicular audible en ambos campos pulmonares, no ruidos sobre agregados. Resto del examen normal. ¿En enfoque del padecimiento del paciente es de naturaleza?
+A. Tromboembolismo
+B. Pulmonar
+C. Psiquiátrica
+D. Hipoventilatorio
+E. Cardíaca
+Rpta: E
+
+115. Varón de 65 años, 06 horas después de prostatectomía presenta hematuria franca con hipotensión de 66/40 mmHg por aproximadamente 4 horas. Dos horas después presenta diuresis de 15 ml/hora. La urea y creatinina en sangre se duplican. ¿Cuál es el manejo inmediato?
+A. Indicar ligadura de vaso sangrante
+B. Mantener el volumen arterial efectivo
+C. Indicar oxigenoterapia con bolsa de reservorio
+D. Terapia de reemplazo renal urgente
+E. Antibioticoterapia para infección renal
+Rpta: B
+
+
+# año: 2016
+
+116. ¿Dónde se sintetiza la hormona cardionatrina?
+A. Pericardio
+B. Epicardio
+C. Endocardio
+D. Subendotelio
+E. Miocardio
+Rpta: E
+
+117. El aumento de presión arterial secundario a la administración rápida de dosis altas de adrenalina endovenosa se produce debido a…
+A. Efecto inotrópico negativo directo
+B. Predominancia del efecto alfa 1 adrenérgico
+C. Disminución de la frecuencia cardiaca
+D. Vasodilatación venosa
+E. Vasodilatación de las arterias coronarias.
+Rpta: B
+
+118. ¿En qué derivaciones del EKG se observan las alteraciones de un infarto lateral de miocardio?
+A. V1, V2
+B. DI, aVL
+C. V3, V4
+D. DI, V1
+E. DII, aVL
+Rpta: B
+
+119. Varón de 48 años con antecedentes de tabaquismo, refiere cefaleas esporádicas desde hace 5 años, se automedica con analgésicos. Desde hace 3 meses las cefaleas son constantes y se acompañan de mareos e insomnio. Examen: lúcido, colaborador, IMC: 32, PA: 150/100 mmHg, FC: 85 X'. Cardiovascular: RC: rítmicos regulares y no soplos resto de examen físico sin alteraciones. ¿Cuál es la conducta terapéutica inicial?
+A. Iniciar terapia combinada antihipertensiva
+B. Solo monoterapia antihipertensiva
+C. Cambios en los estilos de vida.
+D. Uso de antiagregantes plaquetarios
+E. Uso de hipolipemiantes
+Rpta: C
+
+120. Según las guías de la American Heart Association, ¿cuál es la relación de compresión - ventilación con 2 reanimadores en niños de 8 años?
+A. 10--01
+B. 30- 2
+C. 5--01
+D. 3--01
+E. 15--02
+Rpta: E
+
+121. Para el diagnóstico de endocarditis infecciosa. ¿Cuál de los siguientes enunciados de Duke es un criterio mayor?
+A. Evidencia serológica de infección activa
+B. Fiebre igual o superior a 38ºC
+C. Hemocultivos positivos para microorganismos típicos
+D. Fenómenos vasculares embólicos periféricos
+E. Factor reumatoideo positivo
+Rpta: C
+
+122. En paciente con diagnóstico de shock séptico. ¿Cuál es la primera medida terapéutica a indicar?
+A. Infusión de dopamina
+B. Administración de cloruro de socio al 9%
+C. Transfusión de sangre total sodio al 0.9%
+D. Administración de bicarbonato de sodio
+E. Infusión de adrenalina
+Rpta: B
+
+123. Varón de 30 años, politraumatizado por accidente de tránsito, es evaluado en emergencia. Examen: ansioso, confuso, pálido, pulso: > 120 X', hipotenso, FR: 30 - 40 X' y diuresis: 5-15 ml/h. Abdomen distendido y doloroso; se sospecha hemoperitoneo. ¿Qué clase de shock hemorrágico presenta?
+A. IV
+B. I
+C. II
+D. III
+E. V
+Rpta: D
+
+
+# año: 2017
+
+124. En la mayoría de los casos, el nodo sinusal y auriculoventriculares están irrigados por la arteria:
+A. Ramas de la circunfleja
+B. Coronaria izquierda
+C. Marginal
+D. Coronaria derecha
+E. Interventricular
+Rpta: D
+
+125. Varón de 60 años presenta dolor precordial intenso hace 2 horas. Antecedente de HTA y fumador desde hace 20 años. Examen: sudoroso, pálido. PA: 120/60 mmHg. FC: 60 X’ FR: 24 X’. RC arrítmicos. EKG: Segmento ST con supradesnivel y ondas T negativas y simétricas en DII, DIII y aVF. Tiene diagnóstico probable de IMA. ¿Qué cara del corazón está comprometida?
+A. Lateral
+B. Inferior
+C. Posterior
+D. Anterior
+E. Septal
+Rpta: B
+
+126. Varón de 35 años, acude a emergencia por presentar crisis hipertensiva con valores de presión arterial superior a 200/100 mmHg, situación que se ha repetido en varias oportunidades. Antecedente de presentar dolor abdominal, por lo cual le solicitaron una TAC abdominal encontrándose una tumoración sobre el riñón izquierdo. ¿Qué examen solicita para precisar el diagnóstico?
+A. B. Cortisol plasmático
+B. Metanefrinas urinarias
+C. Renina sérica
+D. Eritropoyetina
+E. Aldosterona
+Rpta: B
+
+127. Varón de 50 años presenta orinas espumosas. Antecedente: DM-2 hace 10 años. HTA hace 2 años sin tratamiento. Examen: PA: 160/90 mmHg. Leve palidez, edemas +/+++ en miembros inferiores. Laboratorio: proteinuria ++. ¿Cuál es el antihipertensivo más recomendado?
+A. Carvedilol
+B. Metildopa
+C. Enalapril
+D. Nicardipino
+E. Verapamilo
+Rpta: C
+
+128. ¿Qué antihipertensivo está contraindicado en un hipertenso con antecedente de asma?
+A. Enalapril
+B. Amlodipino
+C. Metildopa
+D. Propranolol
+E. Valsartán
+Rpta: D
+
+129. ¿Cuál es la causa más frecuente de embolias de origen cardiaco?
+A. Miocardiopatía dilatada
+B. Infarto agudo de miocardio
+C. Fibrilación auricular
+D. Endocarditis infecciosa subaguda
+E. Insuficiencia aórtica
+Rpta: C
+
+130. ¿Cuál es la patogenia en el edema pulmonar cardiogénico?
+A. Alteración de sustancia tensoactiva
+B. Alteración del endotelio vascular
+C. Aumento de presión oncótica
+D. Aumento de presión hidrostática
+E. Colapso alveolar
+Rpta: D
+
+131. ¿Cuál es el tipo de shock que presenta un paciente con presión arterial media disminuida, pulso filiforme, extremidades frías y llenado capilar lento?
+A. Mixto
+B. Con resistencia vascular alta
+C. Con gasto cardíaco alto
+D. Con resistencia vascular baja
+E. Con gasto cardíaco bajo
+Rpta: E
+
+132. Mujer de 65 años, es llevada a emergencia por disnea y palpitaciones de hace 6 horas. Antecedente de Hipertensión arterial e insuficiencia cardiaca hace 5 años con tratamiento irregular. Examen: palidez y sudoración con frialdad de extremidades. Llenado capilar lento, PA: 90/50mmHg, FC: 120 X’. FR: 28 X’. Cuello: IY (+) Tórax: crepitantes difusos en ACP. ¿Cuál es el tratamiento inicial?
+A. Noradrenalina
+B. Nitroprusiato
+C. Nitroglicerina
+D. Cloruro de Sodio
+E. Plasma
+Rpta: A
+
+
+# año: 2018
+
+133. Varón de 52 años, diabético y enfermedad renal crónica en hemodiálisis, presenta hemorragia digestiva alta, hipotenso y taquicárdico. Hb: 5g/dl. Evoluciona con dolor precordial opresivo y disnea. EKG: cambios compatibles con síndrome coronario agudo. Según la clasificación universal de infarto de miocardio. ¿A qué tipo corresponde?
+A. 2
+B. 1
+C. 4
+D. 3
+E. 5
+Rpta: A
+
+134. ¿Cuál es el medicamento que está contraindicado en pacientes con dislipidemia e hipertensión arterial?
+A. Hidroclorotiazida
+B. Valsartán
+C. Amlodipino
+D. Alfametildopa
+E. Enalapril
+Rpta: A
+
+135. ¿En qué parte del trazado del EKG esperaría encontrar la alteración más característica en un paciente con hipercalcemia?
+A. Intervalo QT
+B. Segmento ST
+C. Onda Q
+D. Onda P
+E. Intervalo PR
+Rpta: A
+
+136. Varón de 48 años, hipertenso, ingresa a emergencia por palpitaciones, síncope y disnea. Examen: despierto, taquipneico, PA: 110/70 mm/Hg, FC: 140X', FR: 22X', Sat O2: 97%. EKG: taquiarritmia de complejos angostos irregulares compatibles con fibrilación auricular. ¿Cuál es el tratamiento de elección para el control de frecuencia cardiaca?
+A. Labetalol
+B. Digoxina
+C. Lidocaína
+D. Propafenona
+E. Adenosina
+Rpta: A
+
+137. En el RCP básico con 2 reanimaciones. ¿Cuál es la relación de compresiones torácicas y ventilaciones?
+A. 30--02
+B. 15--01
+C. 30--01
+D. 15--02
+E. 20--02
+Rpta: A
+
+138. Varón de 65 años ingresa a emergencia por presentar hace 10 minutos precordalgia intensa en forma brusca, angustia, diaforesis profusa y pérdida de conocimiento. Antecedente: diabético e hipertenso hace 10 años no controlado. Examen: Mal estado general, inconsciente, cianótico y jadeante. Se confirma inminente paro cardiaco. ¿Cuál es la primera medida a realizar?
+A. Desfibrilación inmediata
+B. Golpes precordiales con puño cerrado
+C. Administración de vasopresores
+D. Solicita CPK, troponina
+E. Cuidar la función respiratoria
+Rpta: E
+
+139. ¿Qué tipo de shock puede originar el taponamiento pericárdico?
+A. Obstructivo
+B. Distributivo
+C. Neurogénico
+D. Cardiogénico
+E. Hipovolémico
+Rpta: A
+
+140. ¿Cuál es la respuesta neuroendocrina hallada en shock?
+A. Mayor liberación de ACTH
+B. Descenso del estímulo adrenérgico
+C. Inhibición de liberación del péptido natriurético cerebral
+D. Disminución de liberación de renina
+E. Menor secreción pancreática de glucagón
+Rpta: A
+
+141. Varón de 65 años, ingresa a emergencia por fiebre, taquipnea, oliguria. Antecedente de hipertrofia prostática benigna, portador de sonda vesical. Examen: PA 80/40 mmHg, FC: 98X', FR: 24X', soporoso, ictericia de piel y escaleras. Laboratorio: Leucocitosis con desviación izquierda, trombocitopenia, lactato elevado. ¿Cuál es el tratamiento inicial para la hipoperfusión?
+A. Cristaloides
+B. Coloides
+C. Plasma
+D. Paquete globular
+E. Almidones
+Rpta: A
+
+
+# año: 2019
+
+142. El nodo sinusal es irrigado con mayor frecuencia por una rama de la arteria...
+A. marginal izquierda
+B. marginal derecha
+C. coronaria derecha
+D. ventricular anterior
+E. interventricular anterior
+Rpta: C
+
+143. ¿Desde qué organela ocurre una gran liberación de calcio hacia el citoplasma en el proceso de contracción muscular cardiaca?
+A. Retículo sarcoplásmico
+B. Proteosoma
+C. Lisosoma
+D. Nucleolo
+E. Aparato de Golgi
+Rpta: A
+
+144. ¿Qué parámetro representa uno de los determinantes de la precarga en la curva presión- volumen de ventrículo izquierdo?
+A. Presión al inicio de la diástole
+B. Volumen al inicio de la diástole
+C. Volumen al final de la diástole
+D. Volumen al final de la sístole
+E. Presión al final de la sístole
+Rpta: C
+
+145. Después de iniciados los síntomas de infarto agudo de miocardio. ¿Dentro de qué tiempo en horas se produce el inicio de aumento de troponinas?
+A. 6
+B. 3
+C. 2
+D. 1
+E. 4
+Rpta: E
+
+146. Mujer de 65 años, diabética compensada, es llevada a emergencia por sensación de desvanecimiento, disnea, mareos y náuseas. Examen: pálida, sudorosa y fascies ansiosa. PA: 90/50mmHg, FC: 98X', FR: 26X'. Cardiovascular: RC de tono bajo, rítmicos y presencia de tercer ruido. Pulmones: MV disminuidos en bases. Laboratorio: troponina I elevadas, EKG: lesión subepicárdica en derivadas II, III y aVF y ondas Q. ¿Cuál es la complicación mecánica más frecuente?
+A. Arritmias ventriculares
+B. Aneurismas ventriculares
+C. Pericarditis
+D. Embolias sistémicas
+E. Insuficiencia cardiaca
+Rpta: E
+
+147. Varón de 68 años, 60Kg de peso, refiere presentar hace 3 meses cefalea global en forma episódica, astenia, hiporexia, edema palpebral; con antecedente de hipertensión arterial no controlada. Funciones vitales: PA: 170/100 mmHg, FC: 62X' FR: 20X', afebril. Laboratorio: Hto: 28%, creatinina 3mg/dl, urea 68 mg/dl. Sedimento urinario: leucocitos: 3-5/campo, hematíes: 15-18/campos. ¿Qué antihipertensivo elegiría?
+A. Nifedipino
+B. Atenolol
+C. Enalapril
+D. reserpina
+E. Hidroclorotiazida
+Rpta: A
+
+148. Varón de 56 años, hipertenso con tratamiento irregular, acude a emergencia por cefalea tipo opresivo, náuseas y alteraciones visuales. Examen: PA: 200/140 mmHg. FC 102X' y saturación de 98%, fondo de ojo: retinopatía hipertensiva grado III; pasa a Shock trauma donde se inicia Labetalol endovenoso. ¿A qué valor se de disminuir la presión diastólica en mmHg?
+A. 110 a 115
+B. 90 a 95
+C. 80 a 90
+D. 115 a 120
+E. 100 a 105
+Rpta: E
+
+149. Paciente con fibrilación auricular persistente e insuficiencia cardiaca. ¿Cuál es el tratamiento de elección?
+A. Digoxina
+B. Cardioversión
+C. Diltiazem
+D. Verapamilo
+E. Metoprolol
+Rpta: A
+
+150. Mujer de 30 años, acude a emergencia por palpitaciones, dolor precordial y ansiedad. Examen: PA: 110/70mmHg, FC: 210X', FR: 24X', SaO2: 97%. EKG: complejos QRS angostos, regulares, P retrógrada luego del QRS. Luego de realizar maniobras vagales sin respuestas favorable. ¿Cuál es el fármaco de elección?
+A. Verapamilo
+B. Adenosina
+C. Metoprolol
+D. Lanatósido
+E. Amiodarona
+Rpta: B
+
+151. La interrupción repentina de la función mecánica del corazón que puede ser reversible si se realiza de inmediato una intervención, pero que culminará en muerte en caso de no realizarla. ¿A qué definición corresponde?
+A. Colapso cardiovascular
+B. Shock cardiogénico
+C. Infarto de miocardio masivo
+D. Muerte cardiaca súbita
+E. Paro cardiaco
+Rpta: E
+
+152. ¿Cuál es el factor pronóstico más importante en el síndrome postparo cardiaco?
+A. Encefalopatía anóxica
+B. Isquemia coronaria
+C. Hipoperfusión periférica
+D. Hipotermia periférica
+E. Bradiarritmia
+Rpta: A
+
+153. ¿Cuál es el criterio mayor más frecuente para el diagnóstico de fiebre reumática?
+A. Carditis
+B. Fiebre
+C. Artritis
+D. Corea
+E. Eritema marginado
+Rpta: C
+
+154. Varón de 65 años, ingresa a emergencia por hipotermia 35°C, FR24X', FC: 120X', PA 80/40mmHg, oliguria. Hemograma con leucocitos 3500/µl, plaquetas 60,000/µl, PH: 6.7. Luego de fluidoterapia y vasopresores por más de 90 minutos y sin respuesta favorable. ¿Cuál es el diagnóstico?
+A. Septicemia grave
+B. Shock séptico resistente
+C. Bacteriemia
+D. Shock hipovolémico
+E. Sepsis
+Rpta: B
+
+155. Varón de 45 años, 60 Kg de peso, 6 horas después de haber consumido mayonesa presenta intenso dolor abdominal, náuseas, vómitos y diarreas profusas. Examen: PA: 60/40mmHg, FC: 120X', FR: 24X', piel fría diaforética, cianosis distal, somnoliento, ojos muy hundidos, signo del pliegue y rodete muscular presentes. ¿Qué volumen de cloruro de sodio al 0.9% administraría en la primera hora?
+A. 2 litros
+B. 3 litros
+C. 6 litros
+D. 1.5 litros
+E. 1 litro
+Rpta: B
+
+
+# año: 2020
+
+156. Varón de 56 años, llega a emergencia por dolor retroesternal tipo opresivo desde hace 12 horas. Antecedentes: HTA hace 20 años en tratamiento irregular. Examen: PA: 160/100 mmHg, FC: 90X', FR: 20x'; diaforético; soplo sistólico en foco mitral III/VI, Ante la sospecha de un infarto de miocardio. ¿Qué proteína espera encontrar anormalmente elevada en la sangre?
+A. Calsecuestrina
+B. Fosfolamban
+C. Troponina T
+D. Actina
+E. Titina
+Rpta: C
+
+157. Mujer de 50 años, diagnosticada de diabetes mellitus hace 10 años, en tratamiento irregular con metformina, sin tratamiento farmacológico antihipertensivo. Examen: peso: 72 kg, Talla: 1.55 m; PA: 155/95 mmHg. Laboratorio: Hb glicosilada: 7.8%, creatinina: 1.0 mg/dl, razón albúmina/ creatinina urinaria: 1000 mg/mmol. ¿Qué antihipertensivos se le debe prescribir como primera opción?
+A. Bloqueador de receptores de angiotensina
+B. Antagonista de aldosterona
+C. Betabloqueador selectivo
+D. Calcioantagonista
+E. Diurético tiazídico
+Rpta: A
+
+158. Varón de 42 años, desde hace una semana cursa con tos seca exigente y picazón en garganta; acude a emergencia por presentar edema facial a predominio de parpados y labios. Antecedentes: HTA diagnosticada hace 2 semanas, inició tratamiento con un fármaco que ha estado recibiendo regularmente, Examen: PA: 120/70 mmHg, FC: 90 X, FR: 22 X'; edema asimétrico de parpados, edema de labios y lengua. ¿Qué antihipertensivo está asociado a estos efectos secundarios?
+A. Verapamilo
+B. Nifedipino
+C. Captopril
+D. Carvedilol
+E. Atenolol
+Rpta: C
+
+159. Mujer de 50 años, diagnosticada de diabetes mellitus hace 10 años, en tratamiento irregular con metformina, sin tratamiento farmacológico antihipertensivo. Examen: peso: 72 kg, Talla: 1.55 m; PA: 155/95 mmHg. Laboratorio: Hb glicosilada: 7.8%, creatinina: 1.0 mg/dl, razón albúmina/ creatinina urinaria: 1000 mg/mmol. ¿Qué antihipertensivos se le debe prescribir como primera opción?
+A. Bloqueador de receptores de angiotensina
+B. Antagonista de aldosterona
+C. Betabloqueador selectivo
+D. Calcioantagonista
+E. Diurético tiazídico
+Rpta: A
+
+160. Varón de 50 años, llega a emergencia por dolor retroesternal desde hace 12 horas, de intensidad 10/10 que migra a región de epigastrio. Antecedentes: consume una cajetilla de cigarrillos desde hace 10 años. Examen: PA: 100/60 mmHg, FC: 100 X’, FR: 26 X; Sat O2: 92% a FiO2: 0.21; T°: 37 °C; ingurgitación yugular que se acentúa a la inspiración; ruidos cardiacos de baja intensidad. ¿Qué tipo de pulso arterial espera encontrar en este caso?
+A. Paradójico
+B. Tardus
+C. Parvus
+D. Celer
+E. Dicroto
+Rpta: A
+
+161. Niño de 4 años, llevado al centro de salud porque cinco minutos antes, comienza con cuadro de hipotensión arterial con angioedema en la cara, inyección conjuntival, congestión nasal y ronquera, coincidiendo con la ingesta de dulces que le dieron en el colegio. Antecedente de alergia alimentaria. Examen físico: hipotensión, FC 110X', Sat O2: 93%, pálido y algo sudoroso, con sibilancias diseminadas ¿Cuál es el tratamiento inicial de elección?
+A. Carbón activado
+B. Loratadina oral
+C. Adrenalina 1/1000 intramuscular
+D. Metilprednisolona intramuscular
+E. Salbutamol nebulizado
+Rpta: C
+

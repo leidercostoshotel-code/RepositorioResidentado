@@ -1,0 +1,579 @@
+// Banco histórico Urología — solo preguntas con etiqueta
+// de examen oficial RM; origen: compilados QxMedic 2022 (Drive del usuario).
+// Clave extraída de la burbuja marcada del PDF (tools de esta rama).
+
+@ Cirugía / Urología
+
+# año: 2000
+
+1. ¿Cuál es la conducta terapéutica en una torsión testicular?
+A. Fijación quirúrgica bilateral distorsión manual
+B. Fijación quirúrgica unilateral
+C. Observación y reposo
+D. Epididimectomía
+E. Fotoluminiscencia
+Rpta: A
+
+2. En la hiperplasia prostática benigna las molestias urinarias están en relación con…
+A. El crecimiento de la próstata
+B. Los factores subjetivos
+C. El grado de obstrucción
+D. La infección agregada
+E. La inflamación vesical
+Rpta: C
+
+
+# año: 2001
+
+3. El diagnóstico de prostatitis bacteriana crónica se realiza encontrando:
+A. En líquido prostático menos de 10 leucocitos por campo y cultivo negativo
+B. En líquido prostático más de 10 leucocitos por campo y cultivo negativo
+C. Dolor perineal y ardor al eyacular
+D. En líquido prostático más de 10 leucocitos por campo y cultivo positivo
+E. Dolor testicular y suprapúbico
+Rpta: D
+
+4. El adenoma de próstata inicia su formación en la zona ……, y el mayor porcentaje de carcinoma de próstata, se forma en la zona ……
+A. Central / de transición
+B. De transición / periférica
+C. Periférica / central
+D. Fibromuscular / de transición
+E. Central / periférica
+Rpta: B
+
+
+# año: 2003
+
+5. Las prostaglandinas del semen son producidas en…
+A. La próstata
+B. Las vesículas seminales
+C. El epidídimo
+D. El testículo
+E. El conducto deferente
+Rpta: B
+
+6. En los varones, ¿cuáles son las células que producen INHIBINA?
+A. Células de Sertoli
+B. Células de Ito
+C. Células de Leydig
+D. Células de Paneth
+E. Células intersticiales de Cajal
+Rpta: A
+
+
+# año: 2004
+
+7. Los medios de fijación del riñón son fundamentalmente…
+A. Pedículo renal y ligamento vértebrolumbar
+B. Pedículo renal y uréter
+C. Uréter y ligamento vértebrolumbar
+D. Pedículo renal y ligamento vértebrodorsal
+E. Uréter y ligamento vértebrodorsal
+Rpta: B
+
+
+# año: 2006
+
+8. Un escolar de 12 años que es evaluado por tumefacción escrotal manifiesta súbito dolor irradiado al abdomen y náuseas. Al examen el testículo es difusamente doloroso y la piel es edematosa. El diagnóstico es:
+A. Hernia inguinal
+B. Epididimitis
+C. Torsión testicular
+D. Orquitis
+E. Tumor testicular
+Rpta: C
+
+9. El varicocele derecho puede ser producido por…
+A. Ausencia de válvulas conniventes
+B. Presencia de tumor retroperitoneal
+C. Comprensión entre la arteria mesentérica superior y la aorta
+D. Forma perpendicular de la desembocadura de los vasos espermáticos
+E. Lugar de desembocadura de vasos espermáticos en la vena renal.
+Rpta: B
+
+10. Varón de 19 años que refiere aumento de volumen en el hemiescroto derecho en forma rápida y progresiva, al inicio indoloro, luego con sensación de pesadez y dolor en el bajo vientre. Antecedente de haber sido operado por criptorquidia a los 8 años. El diagnóstico más probable es...
+A. Quiste del epidídimo
+B. Hernia inquino escrotal
+C. Hidrocele a tensión
+D. Tumor testicular
+E. TBC genital
+Rpta: D
+
+
+# año: 2007
+
+11. Paciente con abrupta baja de peso. Refiere que se levanta en las mañanas sin molestias y en el transcurso del día presenta dolor en el flanco derecho, el cual va en aumento y se alivia con el decúbito. El diagnóstico probable es:
+A. Pionefrosis
+B. Absceso retroperitoneal
+C. Infección urinaria crónica
+D. Ptosis renal
+E. TBC urinaria
+Rpta: D
+
+12. Con relación a la etiología de la relajación del piso pélvico en incontinencia urinaria de esfuerzo. ¿Cuál es el diagnóstico INCORRECTO?
+A. Enfermedad pulmonar crónica
+B. Atrofia genital por menopausia
+C. Debilidad congénita del piso pélvico
+D. Infección crónica de las vías urinarias
+E. Traumatismo obstétrico
+Rpta: D
+
+13. La fisioterapia a través de los ejercicios de Kegel tiene un rol importante en el tratamiento médico de la incontinencia urinaria de esfuerzo. ¿A qué estructura del piso pélvico refuerza fundamentalmente?
+A. Músculo isquiocavernoso
+B. Esfínter uretrovesical
+C. Músculo elevador del ano
+D. Músculo pubococcígeo
+E. Músculo puborrectal
+Rpta: D
+
+14. Paciente de 23 años con antecedentes de TBC pulmonar. Actualmente acude por presentar hematuria macroscópica pequeñas nodulaciones no dolorosas en ambos testículos, examen azoospermia. El diagnóstico más probable es:
+A. Orquiepididimitis tuberculosa
+B. Granuloma espermático
+C. Hidrocele comunicante
+D. Existencia de citoquinas en el urotelio
+E. Existencia de mucinas en la mucosa vesical
+Rpta: A
+
+15. Paciente de 16 años con antecedentes de dolor eventual en el testículo izquierdo. Refiere que desde hace cuatro horas tiene dolor continuo y en aumento en dicha zona. El diagnóstico más probable es…
+A. Contusión testicular
+B. Torsión testicular
+C. Epididimitis aguda
+D. Hidátide de Morgagni torcida
+E. Hidrocele testicular
+Rpta: B
+
+16. El hidrocele en el recién nacido es debido a:
+A. Contusión genital en el parto
+B. Agenesia testicular
+C. Permanencia del canal peritoneo vaginal
+D. Criptorquidia intraabdominal
+E. Quiste epididimario
+Rpta: C
+
+17. Se postula como factor etiopatogénico de la hipertrofia benigna próstata:
+A. Cuello vesical estrecho y retención de orina
+B. Alta frecuencia de relaciones sexuales
+C. Aumento de estrógenos
+D. Aumento de progestágenos
+E. Retención de la dihidrotestosterona
+Rpta: E
+
+
+# año: 2009
+
+18. El músculo cremáster, cuya función es elevar el testículo, es una prolongación del…
+A. Nervio genitofemoral
+B. Ligamento redondo
+C. Músculo oblicuo menor
+D. Cordón espermático
+E. Nervio ilioinguinal
+Rpta: C
+
+19. Niño con testículo no descendido. ¿A qué edad operar?
+A. Entre 10 a 20 años de vida
+B. Entre 1 a 2 años de vida
+C. Entre 2 a 5 años de vida
+D. Entre 6 a 10 años de vida
+E. Entre 8 a 14 años de vida
+Rpta: B
+
+20. ¿Cuál es el más común de los tumores germinales testiculares?
+A. Linfoma
+B. Teratoma
+C. Seminoma
+D. Gonadoblastoma
+E. Neuroblastoma
+Rpta: C
+
+
+# año: 2010
+
+21. La vena gonadal izquierda drena en la vena…
+A. Poplítea
+B. Iliaca común
+C. Gonadal superior
+D. Renal derecha
+E. Renal izquierda
+Rpta: E
+
+22. Paciente varón de 45 años con clínica de litiasis renal. ¿Cuál es el estudio diagnóstico inicial?
+A. Pielografía
+B. Tomografía
+C. Ecografía renal
+D. Radiografía de abdomen
+E. Examen de orina
+Rpta: C
+
+23. En un paciente diagnosticado de hipertrofia benigna de próstata, se puede utilizar:
+A. Estrógenos
+B. Antidepresivos tricíclicos
+C. Bloqueadores alfa-2 adrenérgicos
+D. Bloqueadores alfa-1 adrenérgicos
+E. Desmopresina
+Rpta: D
+
+24. ¿Qué exámenes nos dan mayor certeza de cáncer de próstata?
+A. Dosaje de PSA total
+B. Biopsia próstata ecodirigida
+C. Dosaje de PSA libre
+D. Ecografía prostética transabdominal
+E. Tomografía prostética
+Rpta: B
+
+
+# año: 2011
+
+25. Paciente varón de 18 años con antecedentes de parotiditis bilateral, que presenta aumento de volumen y dolor en ambos testículos, en el espermatograma se observan: espermatozoides disminuidos en cantidad, en que parte anatómica se encuentra la lesión:
+A. Rete testis
+B. Túbulos seminíferos
+C. Albugínea
+D. Conducto eferente
+E. Túnica vaginal
+Rpta: B
+
+26. El mecanismo fisiopatológico que explica la incontinencia urinaria es…
+A. Falta de progestágenos
+B. Degeneración vesical
+C. Cambios funcionales en vejiga
+D. Patología prostática
+E. Pérdida del ángulo uretro-vesical
+Rpta: C
+
+27. ¿Cuál es el tipo de incontinencia urinaria que se relaciona con el deseo imperioso de miccionar?
+A. Por rebosamiento
+B. De urgencia
+C. Stress
+D. De esfuerzo
+E. Por estornudo o tos
+Rpta: B
+
+
+# año: 2012
+
+28. La principal fuente energética del espermatozoide es la fructuosa, la cual se produce mayormente en la…
+A. uretra prostética
+B. Próstata
+C. vesícula seminal
+D. Glándula de Cooper
+E. glándula de Tyson
+Rpta: C
+
+29. ¿Cuál de las siguientes patologías cursa con capacidad vesical aumentada?
+A. Vejiga post quirúrgica
+B. Vejiga neurogénica
+C. Infecciones vesicales
+D. Cistitis intersticial
+E. Vejiga desfuncionalizada
+Rpta: B
+
+30. ¿Cuáles son los fármacos de elección para la vejiga hiperactiva?
+A. Nicotínicos
+B. Adrenérgicos
+C. Anticolinérgicos
+D. Antiinflamatorios
+E. Serotoninérgicos
+Rpta: C
+
+
+# año: 2013
+
+31. ¿En qué semana de gestación se produce el descenso de los testículos a través del conducto inguinal?
+A. 20
+B. 26
+C. 24
+D. 28
+E. 30
+Rpta: B
+
+32. ¿Cuál de los siguientes órganos produce fructuosa y prostaglandinas que contribuyen al volumen del semen?
+A. Túbulos seminíferos
+B. Próstata
+C. Epidídimo
+D. Glándula de Cowper
+E. Vesículas seminales
+Rpta: E
+
+33. La pérdida involuntaria de orina a través de la uretra por aumento de la presión intraabdominal, se denomina incontinencia urinaria…
+A. de esfuerzo
+B. de urgencia
+C. mixta
+D. por rebosamiento
+E. neurogénica
+Rpta: A
+
+34. ¿Cuál es el agente etiológico que se encuentra con mayor frecuencia en la infección urinaria con litiasis coraliforme?
+A. Klebsiella spp
+B. Proteus mirabilis
+C. Escherichia coli
+D. Staphylococcus saprophyticus
+E. Enterococcus faecalis
+Rpta: B
+
+35. ¿Cuál es el tratamiento esencial de la fasceítis necrotizante?
+A. Curaciones diarias
+B. Antibioticoterapia
+C. Soporte hemodinámico
+D. Desbridamiento quirúrgico amplio
+E. Antibioticoterapia más curaciones
+Rpta: D
+
+36. El nivel alto del marcador tumoral alfafetoproteína, sugiere la presencia de cáncer de:
+A. Mama
+B. Riñón
+C. Páncreas
+D. Tiroides
+E. Testículo
+Rpta: E
+
+
+# año: 2014
+
+37. ¿Cuál es la principal fuente de energía que utilizan los espermatozoides eyaculados?
+A. Fosfatasa ácida prostática
+B. Glucosa interna
+C. Fructuosa de líquido seminal
+D. Ácido cítrico prostático
+E. Glucógeno del epitelio vaginal
+Rpta: C
+
+38. ¿Cuál de las siguientes funciones es realizada por las células de Sertoli?
+A. Síntesis de FSH
+B. Nutrición de las células germinales
+C. Fagocitosis del núcleo de las espermátides
+D. Secreción de proteínas fijadoras de estrógenos
+E. Liberación de espermátides inmaduros a la luz de los túbulos
+Rpta: B
+
+39. ¿Cuál es la característica de la incontinencia urinaria de urgencia?
+A. Baja ampliación vesical
+B. Contracciones inhibidas del detrusor
+C. Primer deseo miccional retardado
+D. Pérdida de orina con maniobra de Valsalva
+E. Contracciones involuntarias del detrusor
+Rpta: E
+
+40. ¿Qué puede producir la evacuación brusca de la vejiga mediante cateterismo en un paciente con retención urinaria aguda?
+A. Falsa vía uretral
+B. Hematuria macroscópica severa
+C. Uretrorragia
+D. Dolor suprapúbico
+E. Infección urinaria
+Rpta: B
+
+41. ¿Cuál es un factor causal determinante para el desarrollo de cáncer de próstata?
+A. Alcoholismo
+B. Actividad sexual aumentada
+C. Hormonal
+D. Tabaquismo
+E. Mayor consumo de selenio
+Rpta: C
+
+42. ¿Cuál es la estructura prostática que se palpa mediante el tacto rectal?
+A. Lobulillo inferolateral
+B. Lóbulo medio
+C. Conductillo prostático
+D. Lobulillo inferoposterior
+E. Istmo prostático
+Rpta: D
+
+43. Fumigador de 55 años, presenta hace dos meses hematuria, polaquiuria y nicturia. Con el antecedente epidemiológico. ¿Cuál es su probable diagnóstico?
+A. Cáncer de próstata
+B. Cáncer de vejiga
+C. Adenoma de próstata
+D. Cáncer renal
+E. Tumor suprarrenal
+Rpta: B
+
+
+# año: 2015
+
+44. ¿Qué estructura anatómica es responsable de la continencia urinaria en el género femenino?
+A. Músculo detrusor
+B. Cuello vesical
+C. Esfínter interno
+D. Esfínter externo
+E. Músculo isquiocavernoso
+Rpta: D
+
+45. ¿Cuál es el tipo de incontinencia urinaria que se presenta por contracciones involuntarias del músculo detrusor?
+A. Mixta
+B. Esfuerzo
+C. Estrés
+D. Urgencia
+E. Rebosamiento
+Rpta: D
+
+46. Mujer de 31 años, refiere sensación inminente de micción, pero no alcanza a llegar al baño, presentando escape involuntario de orina. ¿Cuál es el diagnóstico más probable?
+A. Incontinencia urinaria continua
+B. Incontinencia urinaria de urgencia
+C. Incontinencia urinaria de esfuerzo
+D. Disfunción del vaciado vesical
+E. Fistula genitourinaria
+Rpta: B
+
+47. En pacientes con antecedente de cólicos renales frecuentes asociados a litiasis renal. ¿Cuál es la bacteria que se asocia con mayor frecuencia?
+A. Escherichia coli
+B. Proteus mirabilis
+C. Estafilococo saprophyticus
+D. Enterococos faecalis
+E. Pseudomona aeruginosa
+Rpta: B
+
+48. ¿Cuál es la composición química más frecuente de los cálculos renales?
+A. Oxalato de calcio
+B. Fosfato de calcio
+C. Fosfato de magnesio
+D. Ácido úrico
+E. Cistina
+Rpta: A
+
+49. Varón de 72 años con asma bronquial y medicación irregular, llega a emergencia con retención urinaria. ¿Cuál de los siguientes fármacos ha ocasionado el efecto secundario?
+A. Budesonida
+B. Salbutamol
+C. Teofilina
+D. Fenoterol
+E. Bromuro de Ipatropio
+Rpta: E
+
+50. ¿En qué zona de la glándula prostática es más frecuente el cáncer?
+A. Periférica
+B. Uretral
+C. Posterior
+D. Anterior
+E. Central
+Rpta: A
+
+51. ¿Cuál de las siguientes pruebas es la indicada para el diagnóstico de cáncer de próstata?
+A. Fosfatasas alcalinas
+B. Antígeno prostático específico
+C. Fosfatasas ácidas
+D. TAC pélvico
+E. Urografía excretora
+Rpta: B
+
+52. ¿Cuál de los siguientes procedimientos diagnósticos debe incluirse en el estudio inicial de las tumoraciones testiculares sólidas malignas evidenciadas en el examen clínico y ecográfico?
+A. Dosaje de PSA y de CA 123
+B. Dosaje de fetoproteína y gonadotropina coriónica humana
+C. Radiografía de pulmones y Dosaje de PSA
+D. Dosaje de Gonadotropina y PSA
+E. Radiografía de pulmones, dosaje de Ca 121 y PSA
+Rpta: B
+
+
+# año: 2016
+
+53. ¿En qué tipo de célula se produce principalmente la testosterona?
+A. Germinativa
+B. Sertoli
+C. Paneth
+D. Leydig
+E. Intercalada
+Rpta: D
+
+54. Mujer de 45 años, acude por escape involuntario de orina desencadenada por actividad física y grandes esfuerzos desde hace 2 años. G: 5 P: 5005. En la evaluación no es posible realizar pruebas urodinámicas. Examen: maniobra de Valsalva positiva: ¿Qué tipo de incontinencia urinaria presenta?
+A. Urgencia
+B. De esfuerzo genuina
+C. De esfuerzo
+D. Mixta
+E. Rebosamiento
+Rpta: C
+
+55. ¿Qué examen preferencial se solicita en un paciente con sospecha de urolitiasis?
+A. Cistoscopía
+B. Ecografía renal
+C. Radiografía simple de abdomen
+D. Pielografía retrógrada
+E. Tomografía computarizada
+Rpta: E
+
+56. Varón de 75 años que refiere estar en tratamiento por hiperplasia benigna de próstata; sin embargo, nota hematuria e infecciones urinarias repetidas. ¿Qué solicita inicialmente para descartar cáncer de próstata?
+A. Citología de la orina
+B. Dosaje de antígeno específico de la próstata
+C. Cistoscopía
+D. Ecografía prostática
+E. Tomografía
+Rpta: B
+
+
+# año: 2017
+
+57. ¿Cuál es el tratamiento más recomendado para un paciente que tiene litiasis renal cuyos cálculos están localizados en múltiples cálices?
+A. Nefrostomía abierta
+B. Litotripsia extracorpórea
+C. Ureteroscopía retrógrada
+D. Nefroscopía percutánea
+E. Nefrectomía total
+Rpta: D
+
+58. ¿Cuál es la causa más frecuente de torsión testicular en niños?
+A. Epididimitis
+B. Tumor testicular
+C. Fijación a la pared escrotal
+D. Testículo no descendido
+E. Quiste de epidídimo
+Rpta: D
+
+59. Varón de 80 años con diagnóstico de cáncer prostático con clasificación de Gleason 6: enfermedad en etapa temprana y tumor de pequeño tamaño (establecido por biopsia). ¿Cuál es una estrategia útil en pacientes que se espera una supervivencia inferior a 10 años?
+A. Quimioterapia
+B. Prostatectomía
+C. Observación
+D. Braquiterapia
+E. Radioterapia
+Rpta: C
+
+
+# año: 2018
+
+60. ¿Cuál es el tipo de incontinencia urinaria que se presenta en mujeres, cuando por deseos imperiosos de miccionar, se pierde orina antes de llegar a los servicios higiénicos?
+A. Esfuerzo
+B. Stress
+C. Urgencia
+D. Mixta
+E. Rebosamiento
+Rpta: C
+
+61. Varón de 35 años con antecedente de prostatitis, acude a consulta por presentar disuria, polaquiuria y dolor suprapúbico. Examen: puntos renoureterales medios (+). Examen de orina: leucocitos 20 por campo y urocultivo en proceso. ¿Cuál es el tratamiento de elección?
+A. Amoxicilina
+B. Nitrofurantoína
+C. Levofloxacino
+D. Cotrimoxazol
+E. Cefuroxima
+Rpta: C
+
+62. Varón de 15 años, con diagnóstico de torsión testicular. ¿Cuál es el tiempo ideal en horas para realizar la cirugía?
+A. 00-12
+B. 00-24
+C. 00-48
+D. 00-06
+E. 00-30
+Rpta: D
+
+
+# año: 2019
+
+63. Mujer de 49 años, G1P1001, con últimas menstruaciones irregulares, obesa, presenta pérdida involuntaria de orina acompañada o precedida por una imperiosa necesidad de miccionar, niega nicturia, niega incapacidad para vaciar la vejiga. Examen ginecológico normal. ¿Cuál es el diagnóstico más probable?
+A. Incontinencia urinaria por rebosamiento
+B. Síndrome de vejiga hiperactiva
+C. Incontinencia urinaria mixta
+D. Incontinencia urinaria de urgencia
+E. Incontinencia urinaria de esfuerzo
+Rpta: D
+
+64. Niño de 10 años con dolor escrotal izquierdo de inicio súbito y aumento de volumen del testículo. Examen físico: aumento de volumen y asimetría escrotal dolorosa izquierda. ¿Cuál es la conducta más adecuada?
+A. Uso de analgésicos y antinflamatorios
+B. Reducción manual
+C. exploración quirúrgica antes de las 6 horas
+D. Exploración quirúrgica después de las 6 horas
+E. Tratamiento con medios físicos
+Rpta: C
+
+
+# año: 2020
+
+65. Niño de 10 años, llega a urgencias con dolor inguinal y escrotal intenso que comenzó de forma brusca, después de un partido de fútbol. Examen: el niño está afectado y se observa tumefacción y dolor en escroto derecho, no se detecta reflejo cremastérico y el testículo derecho está elevado y rotado. ¿Cuál es el tratamiento adecuado?
+A. Exploración quirúrgica inmediata
+B. Antibióticos por vía endovenosa
+C. Administración de líquidos por vía endovenosa
+D. Ingreso hospitalario para observación clínica
+E. Tratamiento analgésico ambulatorio
+Rpta: A
+

@@ -1,0 +1,416 @@
+// Banco histórico Reumatología — solo preguntas con etiqueta
+// de examen oficial RM; origen: compilados QxMedic 2022 (Drive del usuario).
+// Clave extraída de la burbuja marcada del PDF (tools de esta rama).
+
+@ Clínicas / Reumatología
+
+# año: 2000
+
+1. ¿En qué enfermedad se observan cristales de urato monosódico en líquido sinovial?
+A. Gota
+B. Pseudogota
+C. Amiloidosis
+D. Tuberculosis
+E. Lupus eritematoso sistémico
+Rpta: A
+
+2. Los anticuerpos anticardiolipinas se relacionan a…
+A. Nefritis
+B. Vasculitis
+C. Artritis
+D. Trombosis
+E. Cardiomiopatías
+Rpta: D
+
+
+# año: 2003
+
+3. Mujer de 28 años, consulta por hemoptisis, recurrente, disnea, anemia, presión arterial 120/85, respiraciones 28x'. Ex. De orina: hematuria microscópica con cilindros hemáticos; creatinina: 3.2 mg%; urea: 65mg%, Hb: 6 gr%; anticuerpos nucleares: negativo; anticuerpos anticitoplasmáticos ANCA-C+52U. Rx de pulmones: lesión homogénea 1/3 medio de hemitórax izquierdo. ¿Cuál es el diagnóstico más probable?
+A. Síndrome de Good Pasture
+B. Lupus eritematoso sistémico
+C. Tuberculosis pulmonar y renal
+D. Granulomatosis de Wegener
+E. Aspergilosis pulmonar
+Rpta: D
+
+
+# año: 2004
+
+4. Forman parte del perfil de riesgo de la mujer a desarrollar osteoporosis, excepto…
+A. Historia familiar de osteoporosis
+B. Multiparidad
+C. Vida sedentaria
+D. Menopausia prematura
+E. Dieta rica en carnes rojas y alcohol
+Rpta: B
+
+
+# año: 2005
+
+5. ¿Cuál es la articulación que se afecta con mayor frecuencia en la condrocalcinosis?
+A. Interfalángica distal
+B. Sacroilíaca
+C. Escapulohumeral
+D. Rodilla
+E. Interfalángica proximal
+Rpta: D
+
+6. El marcador clínico de la vasculitis es…
+A. Púrpura palpable
+B. Excoriación neurótica
+C. Petequias
+D. Equimosis
+E. Eritema nodoso
+Rpta: A
+
+
+# año: 2006
+
+7. En la artritis infecciosa aguda no gonocócica, el criterio más importante para elegir el antibiótico es:
+A. Radiografía de la articulación afectada
+B. Cultivo de secreción faríngea
+C. Hemocultivo
+D. Frotis de líquido sinovial teñido con Gram
+E. Recuento de leucocitos en líquido sinovial
+Rpta: D
+
+8. Niña de 3 años de edad acude al consultorio por presentar cojera. El día anterior estuvo febril (39ºC), irritable. No hay antecedentes de trauma. Al examen: pierna izquierda flexionada y en rotación externa, dolor a la movilización de cadera izquierda. La rodilla y tobillo del mismo lado lucen normales. Hemograma: 12300 x mm3, segmentado 72%, linfocitos 25%, monocitos 4%. Proteína C reactiva 8,9 mg/dL. Velocidad de sedimentación 50 mm/h. Radiografía de cadera negativa. El cuadro más probable es:
+A. Osteomielitis de cabeza de fémur
+B. Artritis reumatoide juvenil
+C. Enfermedad de Legg Calves Perthes
+D. Artritis séptica
+E. Sinovitis viral
+Rpta: D
+
+9. Mujer de 79 años, con dolor y aumento de volumen en ambas rodillas, a predominio derecho, imposibilidad para la marcha. Hb: 12 g%. Leucocitos: 9.000. Glicemia: 135 mg%. Urea: 18 mg%. Velocidad de sedimentación: 40 mm a la hora. Ca: 11 mg%. P:3 mg%. Ácido úrico: 9 mg%. ANA: 1/100. Factor reumatoide: 1/80. Radiografía de rodillas: aumento de partes blandas y calcificación lineal intraarticular derecha. Se realizó Artrocentesis. ¿Cuál es el hallazgo más probable?
+A. Líquido turbio purulento
+B. Cristales de urato monosódico
+C. Cristales de pirofosfato de calcio
+D. Líquido turbio sin viscosidad
+E. Sangre incoagulable
+Rpta: C
+
+10. Paciente con artritis reumatoide, tratado con diclofenaco a dosis completa por 3 semanas, muestra evidente recuperación. ¿Cuál de los siguientes mecanismos explica la efectividad del fármaco?
+A. Inhibición de la producción de prostaglandinas
+B. Alteración del turnover de la dopamina
+C. Estimulación de la producción de endorfinas
+D. Inhibición de los receptores delta
+E. Inhibición de los receptores mu
+Rpta: A
+
+11. Niño de 6 años con dolor abdominal, artritis, exantema purpúricas localizado exclusivamente en miembros inferiores y heces parecidas a la jalea de fresas. ¿Cuál es el diagnóstico más probable?
+A. Varicela
+B. Glomerulonefritis postestreptocócica
+C. Meningococemia
+D. Mononucleosis infecciosa
+E. Vasculitis de Schönlein-Henoch
+Rpta: E
+
+
+# año: 2007
+
+12. El efecto adverso más frecuente de la terapia prolongada con corticoides sistémicos para enfermedades del tejido conectivo y vasculitis es…
+A. Hemorragia digestiva masiva
+B. Convulsiones
+C. Colapso vertebral osteoporótico
+D. Psicosis
+E. Queratitis y queratomalacia
+Rpta: C
+
+13. Mujer de 19 años sexualmente activa que acude por tumefacción de rodilla izquierda. Refiere sensación febril, mialgias y artralgias en manos y muñecas. Al examen destaca lesión vesiculo-pustulosa y ligera tumefacción de la rodilla izquierda. El procedimiento diagnóstico más orientador y eficiente es:
+A. Cultivo cervicouterino
+B. Biopsia cutánea
+C. Cultivo sinovial
+D. Estudio de complemento sérico
+E. Hemocultivo
+Rpta: A
+
+14. Mujer de 14 que presenta artralgias y exantema malar. ¿Cuál es el diagnóstico más probable?
+A. Esclerodermia
+B. Artritis reactiva
+C. Dermatitis fotosensible
+D. Dermatomiositis juvenil
+E. Lupus eritematoso sistémico
+Rpta: E
+
+15. ¿Cuál de las siguientes enfermedades del tejido conectivo se asocia con mayor frecuencia con el fenómeno de Raynaud?
+A. Lupus eritematoso sistémico
+B. Artritis reumatoide
+C. Dermatomiositis
+D. Espondilitis anquilosante
+E. Esclerosis sistémica difusa
+Rpta: E
+
+16. Niño de 6 años con lesiones purpúricas palpables localizadas predominantemente en miembros inferiores. ¿Cuál es el diagnóstico probable?
+A. Deficiencia de vitamina K
+B. Coagulación intravascular diseminada
+C. Deficiencia de factores de coagulación
+D. Púrpura de Henoch-Schönlein
+E. Púrpura trombocitopénica idiopática
+Rpta: D
+
+
+# año: 2009
+
+17. Microorganismo más frecuentemente en la artritis no gonocócica:
+A. Escherichia coli
+B. Estafilococo aureus
+C. Salmonella spp
+D. Klebsiella pneumoniae
+E. Streptococcus pyogenes
+Rpta: B
+
+18. En un paciente diagnosticado de artritis séptica donde se aisló a partir del líquido articular Staphylococcus aureus resistente a Cloxacilina, está indicado…
+A. Tobramicina
+B. Ciprofloxacino
+C. Clindamicina
+D. Vancomicina
+E. Ceftriaxona
+Rpta: D
+
+19. La articulación que se afecta con mayor frecuencia en la condrocalcinosis es…
+A. Escápulo humeral
+B. Metacarpofalángicas proximales
+C. Rodilla
+D. Sacroilíaca
+E. Sacro coccígea
+Rpta: C
+
+20. La artritis simétrica es típica de…
+A. Artritis idiopática
+B. Artritis por micro cristales
+C. Artritis séptica
+D. Artritis reumatoide
+E. Artritis viral
+Rpta: D
+
+21. ¿Cuál es la porción del tracto gastrointestinal que se ve afectada por la esclerodermia con mayor frecuencia?
+A. Estómago
+B. Esófago
+C. Intestino grueso
+D. Duodeno
+E. Íleon
+Rpta: B
+
+
+# año: 2010
+
+22. Podagra es la inflamación de la…
+A. Primera metatarso falángica
+B. Muñeca
+C. Primera interfalángica distal
+D. Primera interfalángica proximal
+E. Primera metacarpo falángica
+Rpta: A
+
+23. Niño con la triada de: artralgia, lesiones purpúricas palpables y dolor abdominal, con antecedente de proceso respiratorio de hace una semana. ¿Cuál es la sospecha diagnóstica?
+A. Henoch Schönlein
+B. Trombastenia de Glanzmann
+C. Púrpura trombocitopénica
+D. Hemofilia A
+E. Enfermedad de Kawasaki
+Rpta: A
+
+
+# año: 2012
+
+24. Ante un niño con fiebre de 40°C de 5 días de evolución, exantema polimorfo generalizado, con inyección conjuntival bilateral sin exudado, lengua en fresa, labios secos y agrietados. ¿Cuál es el diagnóstico probable?
+A. Kawasaki
+B. Escarlatina
+C. Sarampión
+D. Parvovirus
+E. Mononucleosis
+Rpta: A
+
+
+# año: 2013
+
+25. ¿Cuál de los siguientes fármacos antirreumatoideos modificadores de enfermedad (FARME) actúa como antagonista del Factor de Necrosis T humoral a (TNF - a)?
+A. Rituximab
+B. Micofenolato mofetilo
+C. Leflunomida
+D. Infliximab
+E. Abatacept
+Rpta: D
+
+
+# año: 2014
+
+26. Varón de 55 años que presenta dolor agudo en región lumbar por diagnóstico de espondilitis anquilosante. Facultativo decide usar un antinflamatorio selectivo para la COX-2. ¿Cuál de los siguientes fármacos indicaría?
+A. Indometacina
+B. Piroxicam
+C. Nabumetona
+D. Sulindac
+E. Celecoxib
+Rpta: E
+
+27. Paciente mujer de 20 años de edad con tiempo de enfermedad de 6 meses caracterizado por artritis y edema de miembros inferiores, orinas espumosas. Exámenes de laboratorio: 10 mg/dl. Eritema malar, derrame pleural, PROTEÍNAS (++). Cilindros granulosos. El diagnóstico es:
+A. Síndrome nefrótico por LES
+B. Insuficiencia cardiaca
+C. Artritis reumatoide
+D. Vasculitis
+E. Necrosis tubular aguda
+Rpta: A
+
+
+# año: 2015
+
+28. ¿Cuál es la articulación más afectada en una artritis infecciosa?
+A. Hombro
+B. Muñeca
+C. Tobillo
+D. Rodilla
+E. Cadera
+Rpta: D
+
+29. ¿Cuál es el microorganismo causal más frecuente de la artritis séptica del adulto?
+A. Streptococcus pyogenes
+B. Escherichia coli
+C. Staphylococcus aureus
+D. Neisseria gonorrhoeae
+E. Pseudomonas aeruginosa
+Rpta: C
+
+30. Mujer de 25 años presenta artralgias y orinas espumosas. Examen: eritema en alas de mariposa, edema periférico (++). Laboratorio: ANA: (+), complemento C3: disminuido. Inicia tratamiento con corticoide por vía oral a altas dosis. ¿Qué efecto espera encontrar?
+A. Disminución de la producción de linfocitos T
+B. Incremento en la liberación de Interleucina I
+C. Disminución de la gluconeogénesis
+D. Incremento de la permeabilidad de los capilares
+E. Disminución de la movilización de ácidos grasos
+Rpta: A
+
+31. ¿Cuál es el factor de riesgo modificable y frecuente para desarrollar osteoartritis de rodilla?
+A. Obesidad
+B. acromegalia
+C. Traumatismos previos
+D. Actividad laboral
+E. Genu varo
+Rpta: A
+
+
+# año: 2016
+
+32. ¿Cuál es la principal complicación de la hiperuricemia?
+A. Artritis
+B. Nefrolitiasis
+C. C. Insuficiencia renal
+D. D. Hepatitis B
+E. E. Atresia de vías biliares
+Rpta: A
+
+
+# año: 2017
+
+33. A la emergencia llega un niño de 10 años de edad, en posición antálgica, proveniente del campo, traído por sus padres, quienes refieren ha presentado fiebre por 7 días consecutivos acompañado de dolor de miembro inferior izquierdo. Al examen físico se observa impotencia funcional en cadera izquierda. Se presume el diagnóstico de artritis séptica. ¿Qué prueba solicitaría usted para confirmar el diagnóstico?
+A. Resonancia magnética.
+B. Artroscopía
+C. Artrotomía
+D. Artrocentesis
+E. Radiografía
+Rpta: D
+
+
+# año: 2018
+
+34. Varón de 70 años hipertenso, diabético, hipertiroideo, llevado a emergencia por presentar dolor en primer dedo de pie derecho. Examen: aumento de volumen en primera articulación metatarso falángica derecha. ¿Cuál es el fármaco asociado a este efecto adverso?
+A. Hidroclorotiazida
+B. Enalapril
+C. Levotiroxina
+D. Metformina
+E. Insulina
+Rpta: A
+
+
+# año: 2019
+
+35. Futbolista con dolor en rodilla derecha de 6 días de evolución, recibió tratamiento con AINES, hace 2 días presenta sensación de alza térmica e incapacidad funcional. Examen: PA: 140/80mmHg, FC: 100X'. T°: 39°C Sat. O₂ 97%, rodilla derecha aumentada de volumen, flogótica, dolorosa a la movilización, se diagnóstica artritis séptica. ¿Cuál es la conducta terapéutica a seguir?
+A. Desbridamiento e irrigación por artroscopia
+B. Artrotomía abierta e irrigación
+C. Artrotomía abierta y drenaje
+D. Punción articular y drenaje
+E. Antibioticoterapia sistémica
+Rpta: A
+
+36. Preescolar de 6 años, con dolor e hinchazón de ambos tobillos, impotencia funcional, malestar y astenia. Dos semanas antes cuadro de diarrea disentérica. Examen: lesiones orales, dolor y aumento de volumen de ambos tobillos. ¿Cuál es el diagnóstico?
+A. Dermatomiositis juvenil
+B. Artritis post-infecciosa
+C. Artritis idiopática juvenil
+D. Artritis reactiva
+E. Lupus eritematoso sistémico
+Rpta: D
+
+37. Paciente de 5 años, presenta fiebre alta de 5 días que no remite fácilmente, agregándole inyección conjuntival, labios rojos y agrietados, lengua en fresa, exantema polimorfo, edema y eritema de manos y pies, y linfoadenopatías cervical. ¿Cuál es el diagnóstico probable?
+A. Exantema súbito
+B. Sarampión
+C. Enfermedad de Kawasaki
+D. Escarlatina
+E. Eritema infeccioso
+Rpta: C
+
+38. Escolar de 8 años, presenta desde hace 7 días dolor en rodilla, dolor abdominal difuso y petequias en miembros inferiores. Con antecedente de cuadro respiratorio alto hace 3 semanas. Examen: púrpura papable y simétrica en miembros inferiores. Edema subcutáneo en dorso de las manos y pies. Examen de orina: hematuria microscópica. ¿Cuál es el diagnóstico probable?
+A. Vasculitis urticarial
+B. Artritis de Takayasu
+C. Poliarteritis nudosa cutánea
+D. Enfermedad e Kawasaki
+E. Púrpura de Henoch- Schönlein
+Rpta: E
+
+
+# año: 2020
+
+39. La interleucina.... estimula la sobrevida, proliferación y diferenciación de las células T activadas por antígenos.
+A. 5
+B. 2
+C. 4
+D. 3
+E. 1
+Rpta: B
+
+40. La hipersensibilidad tipo I está mediada por la inmunoglobulina
+A. A
+B. D
+C. M
+D. E
+E. G
+Rpta: D
+
+41. Hallazgo característico en la pseudogota es la presencia en el líquido sinovial de cristales de:
+A. Pirofosfato cálcico
+B. Hidroxiapatita cálcica
+C. Oxalato cálcico
+D. Ésteres de corticoides
+E. Colesterol
+Rpta: A
+
+42. Varón de 66 años, llega a su consulta por presentar dolor intenso y tumefacción en su rodilla derecha desde el día anterior, confirmándose la presencia de un derrame sinovial a la exploración. Una radiografía de la articulación podrá aportar datos útiles para el diagnóstico, solo si el paciente sufre...
+A. Ataque de gota
+B. Artritis por pirofosfato cálcico
+C. Espondiloartropatías
+D. Artritis sética
+E. Hemofilia
+Rpta: B
+
+43. ¿Cuál de los siguientes fármacos se considera hoy en día de elección en el tratamiento de la artritis reumatoide?
+A. Prednisolona
+B. Ciclosporina
+C. Metotrexato
+D. Sales de oro
+E. D-penicilamina
+Rpta: C
+
+44. Paciente de 45 años, desde hace un mes presenta debilidad a nivel de cintura escapular y pelviana. En la piel se objetiva edema palpebral y coloración eritemato violácea peri orbitaria y lesiones eritemato descamativas sobre prominencias óseas de dorso de manos. ¿Cuál es el diagnóstico?
+A. Lupus eritematoso sistémico
+B. Eritema polimorfo
+C. Esclerodermia
+D. Dermatomiositis
+E. Artritis reumatoide
+Rpta: D
+
+45. Niño de tres años, presenta dolor en sus tobillos al que se agrega dolor abdominal y un exantema purpúrico en cintura y miembros inferiores. En los exámenes complementarios se observa proteinuria, hematuria; en la biopsia renal se muestra proliferación mesangial y depósitos de Ig A por inmunofluorescencia. ¿Cuál es el diagnóstico?
+A. Insuficiencia renal
+B. Displasia renal
+C. Granulomatosis de Wegener
+D. Púrpura de Henoch Schönlein
+E. Síndrome de Allport
+Rpta: D
+

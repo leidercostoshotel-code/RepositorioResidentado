@@ -1,0 +1,1121 @@
+// Banco histórico Neurología — solo preguntas con etiqueta
+// de examen oficial RM; origen: compilados QxMedic 2022 (Drive del usuario).
+// Clave extraída de la burbuja marcada del PDF (tools de esta rama).
+
+@ Clínicas / Neurología
+
+# año: 2000
+
+1. En la formación del polígono arterial de Willis, contribuyen las arterias…
+A. Cerebrales anteriores y cerebrales posteriores
+B. Cerebrales anteriores y cerebelosas superiores
+C. Cerebrales medias y cerebelosas posteriores
+D. Cerebrales medias y cerebrales posteriores
+E. Comunicante media y cerebrales posteriores
+Rpta: A
+
+2. La causa más común de hemorragia subaracnoidea espontánea es…
+A. Malformación arteriovenosa
+B. Discrasia sanguínea
+C. Aneurisma cerebral
+D. Vasculitis intracraneal
+E. Traumatismo cráneo encefálico
+Rpta: C
+
+3. El uso de corticoides está indicado preferentemente en…
+A. Meningoencefalitis viral
+B. Encefalitis post-infecciosa
+C. Meningitis crónica inespecífica
+D. Tuberculoma
+E. Meningitis aguda bacteriana por Haemophilus influenzae
+Rpta: E
+
+
+# año: 2001
+
+4. Por descarboxilación del triptófano se obtiene el siguiente neurotransmisor…
+A. Serotonina
+B. Gamma amino butirato
+C. Histamina
+D. Óxido nítrico
+E. Acetil colina
+Rpta: A
+
+5. ¿Cuál de los siguientes es el signo más característico de lesión de la neurona motora superior?
+A. Ataxia
+B. Arreflexia
+C. Atrofia muscular
+D. Babinski positivo
+E. Hipotonía
+Rpta: D
+
+6. Varón de 16 años, con meningoencefalitis de inicio brusco, LCR muy turbio, se inicia terapia con penicilina, cultivo: neumococo resistente a penicilina, ¿con qué antimicrobiano sustituiría a la penicilina?
+A. Metronidazol
+B. Dicloxacilina
+C. Clindamicina
+D. Eritromicina
+E. Ceftriaxona
+Rpta: E
+
+
+# año: 2002
+
+7. El principal neurotransmisor inhibidor en el sistema nervioso es…
+A. Gaba
+B. Glicina
+C. Dopamina
+D. Glutamato
+E. Acetil colina
+Rpta: A
+
+8. A fin de prevenir un mayor daño neuronal en un paciente en coma, los siguientes problemas deben corregirse de inmediato. Sólo uno de los señalados no es prioritario…
+A. Hipertermia
+B. Hiperémesis
+C. Hipotensión
+D. Hipoxia
+E. Hipercapnea
+Rpta: B
+
+9. Las convulsiones febriles en la infancia son…
+A. Parciales mioclónicas
+B. Espasmos infantiles
+C. Generalizados tónico-clónicas
+D. Parciales motoras
+E. Generalizadas mioclónicas
+Rpta: C
+
+10. Cefalea y pérdida de la conciencia sugieren en primer lugar…
+A. Meningitis bacteriana aguda
+B. Infarto de tronco cerebral
+C. Hemorragia subaracnoidea
+D. Hemorragia lobar o de cerebelo
+E. Edema cerebral por metástasis
+Rpta: C
+
+
+# año: 2003
+
+11. Se contrae por efecto del sistema simpático:
+A. Músculo pilomotor
+B. Músculo del esfínter del iris
+C. Músculo bronquial
+D. Músculo detrusor
+E. Músculo de la vesícula biliar
+Rpta: A
+
+12. ¿Cuál de las siguientes afirmaciones es correcta en relación a la convulsión febril?
+A. Estos niños no están en riesgo incrementado de desarrollar epilepsia.
+B. No ocurre en miembros de una misma familia.
+C. Usualmente ocurre en infecciones fuera del sistema nervioso central.
+D. A menudo la convulsión febril simple puede durar más de 15 minutos
+E. Usualmente los niños afectados tienen entre 6 y 10 años.
+Rpta: C
+
+13. Un paciente de 30 años, mientras conversa comienza a referir que siente que algo huele mal como si estuviera en estado de putrefacción, luego bruscamente queda con la mirada fija, sin hablar, realiza movimientos masticatorios y después de un minuto se muestra confuso por unos diez minutos más. Este cuadro correspondía a una crisis...
+A. Parcial compleja
+B. Parcial simple
+C. Tónico - clónica generalizada
+D. Mioclónica
+E. Atónica
+Rpta: A
+
+14. El fármaco con mayor evidencia de efectividad en el control de la neuralgia post herpética es…
+A. Oxicodona
+B. Carbamazepina
+C. Alprazolam
+D. Diazepam
+E. Antidepresivo tricíclico
+Rpta: E
+
+15. Sobre los síndromes miasténicos, señale lo correcto…
+A. El síndrome de Lambert Eaton se asocia a cáncer prostático
+B. En la miastenia gravis, las anomalías tímicas son poco frecuentes
+C. Pueden ser desencadenados por aminoglucósidos
+D. En el botulismo se produce un bloqueo postsináptico
+E. El hipertiroidismo no debe considerarse en el diagnóstico diferencial.
+Rpta: C
+
+16. ¿En cuál de las siguientes entidades clínicas no se ha demostrado que exista un claro mecanismo inmunológico?
+A. Esclerosis múltiple
+B. Miastenia Gravis
+C. Síndrome de Guillain Barré
+D. Dermatomiositis
+E. Esclerosis lateral amiotrófica
+Rpta: E
+
+
+# año: 2004
+
+17. El trastorno convulsivo más frecuente en la infancia es…
+A. La convulsión febril
+B. El espasmo infantil
+C. La crisis de ausencia
+D. La epilepsia mioclónica
+E. La crisis tónico clónicas generalizadas
+Rpta: A
+
+18. Sobre el síndrome de Guillain-Barré, señalé el enunciado correcto…
+A. El LCR normal descarta la enfermedad
+B. Todas las formas de presentación son desmielinizantes
+C. Siempre se presenta disfunción vesical persistente
+D. Es una parálisis aguda espástica e hiperreflexia
+E. La plasmaféresis es una terapia eficaz
+Rpta: E
+
+19. Los hematomas intracerebrales espontáneos primarios se deben con mayor frecuencia a…
+A. Aneurisma
+B. Enfermedad hipertensiva
+C. Malformaciones arteriovenosas
+D. Vasculopatías
+E. Uso de fibrinolíticos
+Rpta: B
+
+20. Sobre técnicas de neuroimagen para enfermedades neurológicas. La afirmación correcta es:
+A. La angioresonancia es el mejor método de estudio para detectar la vasculitis
+B. La resonancia magnética detecta mejor que la TAC la hemorragia subaracnoidea es estadio precoz.
+C. La TAC cerebral siempre detecta el infarto cerebral.
+D. La TAC cerebral es más sensible para detectar hemorragia intraparenquimal
+E. La angioresonancia es un método invasivo de evaluación vascular.
+Rpta: D
+
+
+# año: 2005
+
+21. Paciente de 18 años, acude a la consulta porque en los últimos seis meses presentó tres episodios de crisis parciales motoras con generalización secundaria y parálisis de Todd postictal. Antecedente familiar: madre y tío sufrieron epilepsia durante la niñez. El examen neurológico es normal y tras una TAC cerebral informada como normal. La indicación terapéutica más adecuada será:
+A. Esperar el resultado de un EEG
+B. Observación hasta la presentación de otra crisis
+C. Iniciar el tratamiento con carbamazepina
+D. Iniciar el tratamiento con fenobarbital
+E. Iniciar el tratamiento con fenitoína
+Rpta: C
+
+22. Un paciente con diagnóstico de miastenia gravis llega por sus propios medios al servicio de Emergencia, presenta marcada debilidad muscular orofacial y respiración disneica con frecuencia respiratoria de 40 por minuto. La primera medida terapéutica será...
+A. Brindar asistencia ventilatoria
+B. Administrar anticolinesterásicos por vía parenteral
+C. Iniciar tratamiento con corticoides
+D. Administrar antibióticos
+E. Realizar plasmaféresis
+Rpta: A
+
+23. Paciente de 54 años que dos meses después de haber sufrido una enfermedad cerebrovascular hemorrágica, no puede hablar ni hacer movimientos voluntarios corporales (miembros, cara, faringe) que pueden indicar que está despierto; sin embargo, mantiene los movimientos oculares verticales y la elevación de los párpados, lo que permite la comunicación con el examinador. ¿Cuál es el término más adecuado para calificar el estado del paciente?
+A. Catatonía
+B. Estupor
+C. Mutismo acinético
+D. Enclaustramiento
+E. Coma
+Rpta: D
+
+
+# año: 2006
+
+24. Varón de 22 años, fuma media cajetilla de cigarrillos diariamente. PA: 124/82 mmHg; Pulso: 68 x'. Consulta por presentar intenso dolor de cabeza unilateral y retro orbitario que le interrumpe el sueño; el dolor no le permite estar quieto, refiere lagrimeo, rinorrea y congestión conjuntival, el cuadro se exacerba con la Ingesta de licor. Desde hace 4 años tiene crisis diarias con duración de 4 a 6 semanas para desaparecer por intervalos de meses. ¿Cuál sería el diagnóstico más probable?
+A. Cefalea tipo migraña
+B. Cefalea tensional
+C. Cefalea en racimos
+D. Hipertensión endocraneana
+E. Tumor de quiasma óptico
+Rpta: C
+
+25. Mujer de 25 años con 8 semanas de gestación y diagnóstico de epilepsia generalizada. Recibe carbamazepina 200 mg cada 8 horas desde hace 2 años, siendo su última crisis epiléptica hace tres meses. ¿Cuál es la indicación más adecuada?
+A. Intercambiar carbamazepina por diazepam
+B. Continuar sin ningún cambio
+C. Controlarlas concentraciones séricas del antiepiléptico
+D. Pasar a un antiepiléptico de nueva generación
+E. Suspender inmediatamente toda medicación antiepiléptica
+Rpta: C
+
+26. Mujer de 40 años, consulta por presentar visión doble desde hace varias semanas. Últimamente se agregó afonía, dificultad para la deglución y disnea, observando que amanece sin molestias, las que aparecen, progresan y se agravan durante el día. PA: 130/85 mmHg. Pulso: 98 x'. FR: 29 x'. Radiografía de pulmones: tumoración simétrica en mediastino anterior ¿Cuál es su posibilidad diagnóstica?
+A. Síndrome de Eaton - Lambert
+B. Polimiositis
+C. Miastenia gravis
+D. Síndrome de Guillain - Barré
+E. Tétanos
+Rpta: C
+
+27. Paciente de 65 años, hace 8 horas súbitamente presenta afasia de expresión y hemiplejia derecha a predominio faciobraquial. Antecedentes de hipertensión arterial sin control médico ni farmacológico en los últimos años. PA: 160/100, temperatura: 38. 5º C. La TAC cerebral no muestra alteraciones. En esta fase. ¿cuál de las siguientes es la medida terapéutica inicial más conveniente?
+A. Bajar la fiebre
+B. Administrar trombolíticos
+C. Bajar la presión
+D. Dar heparina manteniendo un INR d 4
+E. Infundir dextrosa al 5% a 30 gotas por minuto
+Rpta: A
+
+28. Niño de 2 años, con diagnóstico clínico de meningitis. El LCR muestra cocobacilos gramnegativos intra y extracelulares. ¿En cuál microorganismo sospecharía?
+A. Haemophilus influenzae
+B. Escherichia coli
+C. Klebsiella pneumoniae
+D. Listeria monocytogenes
+E. Streptococcus pneumoniae
+Rpta: A
+
+29. En un neonato con diagnóstico clínico de meningitis bacteriana que el LCR presenta cocobacilos grampositivos intra y extracelulares, ¿en cuál de los siguientes microorganismos se debería sospechar?
+A. Listeria monocytogenes
+B. Enterococo faecalis
+C. Escherichia coli
+D. Klebsiella pneumoniae
+E. Streptococcus agalactiae
+Rpta: A
+
+30. Mujer de 45 años, procedente de Cañete, que presenta en los últimos cinco años irritabilidad, suspicacia, ideas paranoides y desinhibición. Evaluada en Psiquiatría recibió tratamiento con fenotiazinas; posteriormente presenta movimientos involuntarios coreiformes por lo que es evaluada en Neurología. Antecedente de familiares con alteraciones psiquiátricas sin lograr establecer presencia de movimientos involuntarios en ellos. ¿Qué tipo de estudio permitiría certificar el diagnóstico?
+A. Estudio cerebral por resonancia magnética
+B. Biopsia cerebral
+C. Dosaje de ácido gamma-aminobutírico
+D. Espectroscopia por resonancia magnética
+E. Estudio de expansión de repeticiones del ADN.
+Rpta: E
+
+
+# año: 2007
+
+31. ¿Cuál de los siguientes tipos de epilepsia se presenta muy raramente en adultos?
+A. Con crisis de ausencia típica
+B. Mioclónica
+C. Parcial compleja
+D. Parcial simple sensitiva
+E. Tónico clónico
+Rpta: A
+
+32. Varón de 45 años, que presenta desde hace 6 meses de manera progresiva dificultad para la marcha. Al examen se evidencia hipomimia facial, lentitud para iniciar la marcha, dificultad para atar los cordones de sus zapatos, temblor fino en miembro superior derecho y resistencia a la flexo-extensión pasiva de dicho miembro, configurando así el diagnóstico probable de enfermedad de:
+A. Hallervorden - Spatz
+B. Parkinson
+C. Huntington
+D. Leigh
+E. Wilson
+Rpta: B
+
+33. ¿Cuál de las siguientes condiciones remeda más cercanamente los signos y síntomas de un accidente cerebrovascular (ACV) agudo?
+A. Hipotensión vasovagal u ortostática aguda
+B. Deshidratación isotónica e hipovolémica
+C. Hipotensión por shock distributivo
+D. Hipoglicemia severa
+E. Hipoxia aguda
+Rpta: D
+
+34. Señale lo correcto con relación a infecciones del SNC en niños:
+A. Las de origen viral son las más frecuentes
+B. La etiología específica es la más frecuencia
+C. Las causadas por Rickettsias son frecuentes
+D. Las debidas a hongos y parálisis son más frecuentes que las bacterianas
+E. Las especies de Mycoplasma no producen infección neurológica
+Rpta: A
+
+35. Un cuadro clínico con instalación insidiosa de cefalea, irritabilidad, obnubilación, dolor y resistencia a la flexión pasiva de nuca. LCR levemente opalescente, con 200 células a predominio linfomononuclear, hiperproteinorraquia e hipoglucorraquia, corresponde a meningitis:
+A. Tuberculosa
+B. Meningocócica
+C. Neumocócica
+D. Parasitaria
+E. Viral
+Rpta: A
+
+
+# año: 2009
+
+36. En la formación de la barrera hematoencefálica la célula que participa es…
+A. Células de Kajal
+B. Oligodendrocito
+C. El astrocito
+D. Células gliales
+E. Cuerpos neuronales
+Rpta: C
+
+37. Son núcleos del cerebelo…
+A. Núcleo de Edinger-Westphal, núcleo del fastigio (o del techo), el globoso, el emboliforme y el dentado
+B. Núcleo de Edinger-Westphal, globoso y emboliforme
+C. Núcleo del fastigio (o del techo), el globoso, el emboliforme y el dentado
+D. Putamen, globoso, emboliforme
+E. Emboliforme, putamen, dentado
+Rpta: C
+
+38. El signo de la cortina de Vernet, que se asocia a una lesión en los pares craneales IX, X y XI, consiste en:
+A. Ageusia de la parte posterior de la lengua
+B. Pérdida del reflejo del vómito con disfagia
+C. Desplazamiento de la úvula hacia el lado sano
+D. Disartria con voz de resonancia nasal
+E. Disartria con disfagia
+Rpta: C
+
+39. ¿Cuál de los siguientes tumores del SNC es más frecuente en adultos?
+A. Glioblastoma multiforme
+B. Meduloblastoma
+C. Meningioma
+D. Neurinoma
+E. Colesteatoma
+Rpta: A
+
+40. Tratamiento del temblor esencial…
+A. Alprazolam
+B. Propranolol
+C. Inhibidores ECA
+D. Antidepresivos tricíclicos
+E. Fluoxetina
+Rpta: B
+
+41. ¿En qué días se altera el LCR en el Síndrome de Guillan Barre?
+A. 10 a 21 días
+B. 1 a 7 días
+C. 7 - 14 días
+D. 14 a 28 días
+E. 14 a 21 días
+Rpta: C
+
+42. El factor de riesgo más importante para ECV hemorrágico en ancianos, es:
+A. Fibrilación auricular
+B. Hipertensión arterial
+C. Dislipidemia
+D. Obesidad
+E. Tabaquismo
+Rpta: B
+
+43. Es signo de lesión de la neurona motora superior:
+A. Hipotonía
+B. Flacidez
+C. Hiporreflexia
+D. Babinski positivo
+E. Hipoestesias
+Rpta: D
+
+44. Paciente con ACV con hemiparesia derecha y afasia de expresión. ¿En qué lugar anatómico sospecha la lesión?
+A. Cerebral media rama inferior derecha
+B. Cerebral posterior rama inferior izquierda
+C. Cerebral anterior rama superior izquierda
+D. Cerebral media rama superior izquierda
+E. Cerebral posterior rama superior derecha
+Rpta: D
+
+
+# año: 2010
+
+45. Mujer de 15 años, se queja de cefalea en media cara, que se irradia a zona ocular, tipo pulsátil ¿Cuál es el diagnóstico más probable?
+A. Cefalea tensional
+B. Arteritis de la temporal
+C. Migraña
+D. Hipertensión endocraneana
+E. Tumor cerebral
+Rpta: C
+
+46. Paciente en coma, con respiración de Cheyne Stokes, presenta reflejo oculomotor conservado. La localización de la lesión es:
+A. Pedúnculo cerebral
+B. Mesencéfalo
+C. Puente
+D. Bulbo
+E. Corteza prefrontal
+Rpta: E
+
+47. ¿Cuál de los siguientes tipos de memoria se asocia con los recuerdos vividos durante la infancia?
+A. Memoria asociativa
+B. Memoria declarativa
+C. Memoria disociativa
+D. Memoria temporal
+E. Memoria inmediata
+Rpta: B
+
+48. ¿En dónde se ubica la lesión cuando se pierde la memoria a corto plazo?
+A. Cuerpo calloso
+B. Hipocampo
+C. Cuerpo geniculado
+D. Hipófisis
+E. Corteza motora
+Rpta: B
+
+49. La denominada "facies de máscara" es característica de la siguiente patología:
+A. Parkinson
+B. Alzheimer
+C. Dermatomiositis
+D. Esclerosis sistémica
+E. Depresión
+Rpta: A
+
+50. ¿Cuál es la especie de Clostridium capaz de producir una toxina causante de un cuadro neurológico en el ser humano?
+A. Clostridium difficile
+B. Clostridium perfringens
+C. Clostridium botulinum
+D. Clostridium septicum
+E. Clostridium novyi
+Rpta: C
+
+51. Una paciente presenta hemorragia intraparenquimal secundaria a HTA. ¿Cuál es la localización más frecuente?
+A. Cuerpo calloso
+B. Putamen-cápsula interna
+C. Lóbulo temporal
+D. Hipocampo
+E. Lóbulo frontal
+Rpta: B
+
+52. Mujer 55 años, sin antecedentes patológicos. Consulta por presentar cefalea brusca, intensa, en relación con la actividad física, acompañada por vómitos, diplopía y pérdida de conocimiento transitoria. Al examen clínico: somnolencia, paresia del VI par craneal bilateral. El diagnóstico más probable es:
+A. Ataque isquémico transitorio
+B. Infarto cerebral cardioembólico
+C. HSA
+D. Infarto cerebral lacunar
+E. Infarto vertebrobasilar
+Rpta: C
+
+
+# año: 2011
+
+53. ¿Cuál es el tratamiento de elección de la migraña aguda severa?
+A. Valproato
+B. AINES
+C. Aspirina
+D. Paracetamol
+E. Sumatriptán
+Rpta: E
+
+54. En un paciente con diagnóstico de miastenia graves en tratamiento conservador. ¿A cuál de las siguientes patologías se le puede relacionar el diagnóstico si el tratamiento no controla adecuadamente la enfermedad?
+A. Linfoma de Hodgkin
+B. Adenoma paratifoideo
+C. Timoma
+D. Carcinoma de tiroides
+E. Bocio
+Rpta: C
+
+55. Paciente diabético e hipertenso ingresa por emergencia, al examen físico de ingreso presenta visión borrosa en ojo derecho y hemiparesia en hemicara izquierda. A los 5 minutos el paciente refiere que ya no tiene ninguna sintomatología y al examen físico no se observan signos de focalización. ¿Cuál es el diagnóstico más probable?
+A. Crisis de ausencia
+B. Accidente cerebro vascular
+C. Epilepsia
+D. Accidente isquémico transitorio
+E. Esquizofrenia
+Rpta: D
+
+56. ¿Cuál es el agente etiológico más frecuente de MEC en adultos jóvenes?
+A. S. Pneumoniae
+B. Neisseria meningitidis
+C. H. influenzae
+D. S. aureus
+E. Tuberculosis
+Rpta: A
+
+57. Niño de 4 años hace 3 meses presenta cefalea matutina al levantarse, se intensifica con los cambios postulares, ataxia, vómitos.
+A. Hipervitaminosis
+B. Hidrocefalia
+C. Tumor cerebral
+D. Migraña
+E. Anemia
+Rpta: C
+
+58. Mujer de 30 años, hace 15 días presenta deposiciones líquidas el cual se resuelve espontáneamente. Hace 7 días presenta parestesias en miembros superior e inferior, no presenta fiebre, al examen físico debilidad en los miembros superiores e inferior a predominio de las partes distales, sensibilidad conservada, reflejos osteotendinosos aumentado. ¿Cuál es el diagnóstico probable?
+A. Mieloma múltiple
+B. LMP
+C. ELA
+D. Mielitis
+E. Síndrome de Guillain-Barré
+Rpta: C
+
+
+# año: 2012
+
+59. Al examen clínico, paciente presenta trastornos en el movimiento ocular. Considerando el origen aparente del nervio afectado, la lesión está en…
+A. telencéfalo
+B. protuberancia anular
+C. bulbo raquídeo
+D. diencéfalo
+E. mesencéfalo
+Rpta: E
+
+60. Niño de 3 años traído a emergencia por haber presentado sacudidas tónico-clónicas generalizadas que duraron 5 minutos. Al examen: Tº: 40º C, se auscultan roncantes en ambos campos pulmonares y presenta déficit motor en miembro inferior derecho y somnolencia post convulsión. No tiene antecedentes relevantes. ¿Cuál es el diagnóstico más probable?
+A. Convulsión febril compleja
+B. Episodio de escalofríos
+C. Síncope febril
+D. Crisis convulsiva febril simple
+E. Convulsión asociada a fiebre
+Rpta: A
+
+61. ¿Cuál de las siguientes manifestaciones son típicas de la enfermedad de Parkinson?
+A. Temblor de reposo y rigidez
+B. Temblor de acción e hiperreflexia
+C. Rigidez muscular y Babinski espontáneo
+D. Mioclonías detorsión
+E. Amnesia de fijación y flacidez
+Rpta: A
+
+62. Lactante de 8 meses inicia su enfermedad con fiebre de 39-40ºC desde hace 7 días y vómitos desde hace un día. Convulsiones tónico-clónicas generalizadas en emergencia. Al examen Fontanela abombada, hipertonía generalizada y reflejos aumentados. ¿Cuál es el diagnóstico más probable?
+A. Hemorragia subaracnoidea
+B. Hipertensión endocraneana
+C. Tumor cerebral
+D. Meningoencefalitis bacteriana
+E. Meningitis tuberculosa
+Rpta: D
+
+
+# año: 2013
+
+63. ¿Cuál de las siguientes entidades es la causa más común de demencia en adultos?
+A. Depresión
+B. Alcoholismo crónico
+C. Hipotiroidismo
+D. Sheehan
+E. Addison
+Rpta: B
+
+64. Un paciente con diagnóstico de enfermedad de Parkinson, durante su tratamiento presenta anorexia, náuseas y vómitos. ¿Cuál es el medicamento causal más probable?
+A. Levodopa
+B. Bromocriptina
+C. Ácido gamma aminobutírico
+D. Acetilcolina
+E. Pramipexol
+Rpta: A
+
+65. Varón de 58 años con antecedente de fibrilación auricular, consulta por presentar en forma brusca cefalea y dificultad para leer. Al examen se encuentra hemianopsia homónima derecha. El paciente escribe correctamente una frase al dictado, pero no puede leerla. ¿En qué arteria se localiza la obstrucción?
+A. Cerebral media derecha
+B. Cerebral media izquierda
+C. Coroidea anterior derecha
+D. Cerebral posterior izquierda
+E. Cerebral posterior derecha
+Rpta: D
+
+66. En la meningitis bacteriana. ¿Cuál es la alteración típica del LCR?
+A. Test de ADA positivo
+B. Aumento de la Glucosa en LCR > 40 mg/Dl
+C. Disminución de las proteínas
+D. Ausencia de leucocitos polimorfonucleares
+E. Disminución de la concentración de glucosa en LCR < 40 mg/dL
+Rpta: E
+
+
+# año: 2014
+
+67. Varón de 40 años con cefalea diaria de varias semanas de evolución que le impide conciliar el sueño. Se acompaña de congestión nasal, rinorrea y epifora. Examen: ptosis palpebral, miosis, enoftalmos y anhidrosis derecha. ¿Cuál es la presunción diagnóstica?
+A. Migraña
+B. Cefalea por tensión
+C. Cefalea en racimos
+D. Arteritis de células gigantes
+E. Tumor cerebral
+Rpta: C
+
+68. Mujer de 60 años, hipertensa en tratamiento regular. Refiere cefalea unilateral pulsátil de moderada intensidad que se exacerba con la actividad física, acompañada de náuseas y fotofobia. ¿Cuál es el diagnóstico más probable?
+A. Glaucoma
+B. Sinusitis frontal
+C. Migraña
+D. Isquemia cerebral
+E. Arteritis de la temporal
+Rpta: C
+
+69. Los hallazgos del electroencefalograma permiten clasificar los síndromes convulsivos en niños. Un trazado que presenta hipsarritmias corresponde al síndrome…
+A. Lennox - Gastaut
+B. Janz
+C. Sturge Weber
+D. Síndrome de West
+E. Landau
+Rpta: D
+
+70. Si un niño de 8 meses presenta cuadros convulsivos 10 veces en una hora corresponde a…
+A. Convulsión febril
+B. Status convulsivo
+C. Epilepsia
+D. Disturbio metabólico
+E. Síndrome de West
+Rpta: B
+
+71. Se recibe en Emergencia a un niño de 5 años de edad, febril, que en 35 minutos ha presentado 2 crisis convulsivas, entre las cuales no ha recuperado la conciencia, la madre del niño describe convulsiones tónico- clónicas generalizadas. ¿Cuál es el diagnóstico más probable?
+A. Epilepsia
+B. Convulsión febril
+C. Estado convulsivo
+D. Síndrome de West
+E. Convulsión tónico - clónica simple
+Rpta: C
+
+72. Varón de 32 años traído a emergencia por que desde hace 40 minutos se encuentra inconsciente. Examen FC: 98 x', PA: 123/74 mmHg. Equimosis en punta de lengua, relajación de esfínter vesical, sialorrea, desviación de la mirada, pupilas isocóricas de 3 mm. ¿Cuál es el diagnóstico más probable?
+A. Estado convulsivo
+B. Estado post ictal
+C. Epilepsia compleja
+D. Síncope
+E. Intoxicación por carbamato
+Rpta: A
+
+73. Paciente de 80 años, hipertenso y diabético en tratamiento con cognición y funcionabilidad adecuada. Hace tres días le agregaron dos medicamentos a su terapia convencional. Súbitamente se aísla, contesta solo lo necesario, está incoherente pero tranquilo y tiene alucinaciones visuales. ¿Cuál es el diagnóstico presuntivo?
+A. Hipoglicemia
+B. Delirio
+C. Enfermedad Cerebro Vascular Agudo
+D. Demencia de Alzheimer
+E. Hiperglicemia
+Rpta: B
+
+74. Varón de 82 años, postrado crónico por Enfermedad de Parkinson y Accidente Cerebro Vascular isquémico, con tos crónica y severo compromiso de la deglución. Mantiene adecuada comunicación verbal con sus familiares. Súbitamente presenta en forma fluctuante desorientación, agitación y alucinaciones. ¿Cuál es el diagnóstico más probable?
+A. Demencia por Parkinson
+B. Delirio
+C. Demencia vascular
+D. Depresión psicótica
+E. Esquizofrenia tardía
+Rpta: B
+
+75. ¿Cuál es el tratamiento más eficaz de la enfermedad de Parkinson?
+A. Levodopa
+B. Selegilina
+C. Bromocriptina
+D. Cabergolina
+E. Amantadina
+Rpta: A
+
+76. La pérdida de fuerza muscular ascendente simétrica y de predominio distal en forma aguda es característica de:
+A. Síndrome de Guillain-Barré
+B. Esclerosis lateral amiotrófica
+C. Porfiria intermitente aguda
+D. Polimiositis aguda
+E. Miopatía hipopotasémica
+Rpta: A
+
+77. ¿Cuál de los siguientes receptores colinérgicos es el blanco de los autoanticuerpos en la miastenia gravis?
+A. Nicotínico NN
+B. Muscarínico M1
+C. Nicotínico NM
+D. Muscarínico M4
+E. Muscarínico M3
+Rpta: C
+
+78. ¿Cuál de las siguientes entidades se presenta por déficit de acetilcolina en la unión neuromuscular de las terminaciones neurales?
+A. Miastenia Gravis
+B. Polimiositis
+C. Botulismo
+D. Parálisis periódica hiperkalémica
+E. Tétanos
+Rpta: C
+
+79. En la enfermedad cerebro vascular. ¿Cuál es el examen que permite diferenciar el ictus isquémico del hemorrágico?
+A. Doppler transcraneal de pulso
+B. Estudio de LCR
+C. Electroencefalograma
+D. Tomografía computarizada
+E. Tomografía por emisión de positrones
+Rpta: D
+
+80. Mujer de 25 años con diagnóstico de meningoencefalitis hospitalizada en emergencia. Se inicia tratamiento con Penicilina G sódica 2 millones c/4 horas EV durante 48 horas sin presentar mejoría. El cultivo revela Neisseria meningitidis. ¿Cuál es el antibiótico más adecuado?
+A. Cefuroxima
+B. Aztreonam
+C. Ampicilina/sulbactam
+D. Cefoxitima
+E. Ceftriaxona
+Rpta: E
+
+
+# año: 2015
+
+81. ¿Cuál de los siguientes síntomas acompaña con menos frecuencia los ataques de migraña?
+A. Náuseas
+B. Vértigo
+C. Convulsión
+D. Fotofobia
+E. Vómito
+Rpta: C
+
+82. Mujer de 50 años, quien presenta cuadro de cefalalgia en hemicráneo derecho acompañado de náuseas y vómitos, de tipo recurrentes. Manifiesta que su madre y abuela presentaron los mismos síntomas. Estos se iniciaron en la infancia y ha notado que antes de aparecer la cefalea siente ver luces brillantes. ¿Cuál sería la presunción diagnóstica?
+A. Hemorragia subaracnoidea
+B. Hipertensión intracraneal benigna
+C. Migraña clásica
+D. Tumor hipofisiario
+E. Cefalea tipo petit mal
+Rpta: C
+
+83. Escolar de 14 años, hace 30 minutos presenta cefalea occipital, tinnitus, visión borrosa, vértigos y ataxia. Al examen físico se evidencia ptosis palpebral derecha. ¿Qué tipo de migraña es?
+A. Sin aura
+B. Hemipléjica
+C. Basilar
+D. Abdominal
+E. Tensional
+Rpta: C
+
+84. Paciente de 20 años, posterior a discusión con su pareja, ingiere 30 tabletas de clonazepam de 2 mg. ¿Cuál es el antídoto de elección?
+A. Atropina
+B. Flumazenil
+C. Pralidoxima
+D. Naloxona
+E. Carbón activado
+Rpta: B
+
+85. ¿Cuál es un criterio de convulsión febril simple?
+A. Convulsión con pérdida de conocimiento > 30 minutos
+B. Convulsión con duración máxima de 15 minutos
+C. 2 o más crisis primarias con intervalo < a 24 horas
+D. Crisis focales parciales mayores a 15 minutos
+E. Convulsión con duración mayor a 30 minutos
+Rpta: B
+
+86. En la epilepsia mioclónica de la infancia. ¿Cuál es la presentación más frecuente?
+A. Epilepsia mioclónica progresiva
+B. Mioclonías benignas del lactante
+C. Epilepsia mioclónica compleja
+D. Epilepsia mioclónica típica de la infancia precoz
+E. Crisis de ausencia
+Rpta: A
+
+87. ¿Cuál es el anticonvulsivante más efectivo en el tratamiento de crisis de ausencia?
+A. Carbamazepina
+B. Fenitoína
+C. Etosuximida
+D. Gabapentina
+E. Pregabalina
+Rpta: C
+
+88. La lesión del subtálamo se manifiesta por:
+A. Hemibalismo
+B. Hemiplejia
+C. Atetosis
+D. Ataxia
+E. Acinesia
+Rpta: A
+
+89. ¿Cuál es las siguientes patologías cursa con degeneración de las neuronas, que se manifiesta como una combinación de temblor, rigidez muscular, lentitud de movimientos y alteración de la marcha?
+A. Enfermedad de Parkinson
+B. Ataxia cerebelosa
+C. Enfermedad de Alzheimer
+D. Demencia senil
+E. Depresión
+Rpta: A
+
+90. Preescolar de 4 años con fiebre, malestar general, anorexia, cefalea y mialgias, durante 2 o 3 días. Examen físico: congestión faríngea, dolor a la palpación muscular y debilidad de extremidades. Presenta recuperación neurológica completa. ¿Cuál es el diagnóstico más probable?
+A. Poliomielitis paralítica
+B. Poliomielitis no paralítica
+C. Poliomielitis abortiva
+D. Síndrome Guillain Barré
+E. Mielitis transversa
+Rpta: C
+
+91. Paciente con accidente cerebrovascular que presenta afasia de Broca. La lesión se produce en el lóbulo…
+A. Temporal derecho
+B. Parietal derecho
+C. Temporal izquierdo
+D. Frontal izquierdo
+E. Parietal izquierdo
+Rpta: D
+
+92. En el líquido cefalorraquídeo de pacientes con meningitis TBC. ¿Cuál es el hallazgo más considerable para el diagnóstico?
+A. Hipoproteinorraquia
+B. Pleocitosis polimorfonuclear
+C. Células normales por campo
+D. Hiperglucorraquia
+E. Pleocitosis mononuclear
+Rpta: E
+
+93. Varón de 35 años que presenta bruscamente fiebre, cefalea, náuseas y vómitos. Al examen físico: T: 38.5ºC, rigidez de nuca, letargo y confusión. La tinción de gram de LCR revela microorganismos intracelulares Gran negativos. ¿Cuál es el tratamiento antibiótico de elección?
+A. Oxifloxacina 400 mg V cada 6 horas
+B. Clindamicina 600 mg IV cada 8 horas
+C. Meropenem 1 gr. IV cada 8 horas post cultivo
+D. Ciprofloxacina 200 mg IV cada 8 horas
+E. Ceftriaxona 2 gr. IV cada 12 horas
+Rpta: E
+
+
+# año: 2016
+
+94. Varón de 35 años, con cefalea diaria de varias semanas de evolución que le impiden conciliar el sueño, se acompaña de congestión nasal, rinorrea y epífora. Examen: ptosis palpebral, miosis, enoftalmos y anhidrosis derecha. ¿Cuál es el diagnóstico más probable?
+A. Tumor cerebral
+B. Cefalea tensional
+C. Migraña
+D. Arteritis temporal
+E. Cefalea de racimos
+Rpta: E
+
+95. Lactante de 11 meses, presenta durante 20 minutos convulsiones en hemicuerpo derecho, que luego se generalizan con estado post ictal de recuperación rápida. Sin antecedentes de importancia. Al examen T: 39º C. FC: 110 X'. Resto del examen normal. ¿Cuál es el diagnóstico probable?
+A. Convulsión asociada a fiebre.
+B. Crisis febril simple
+C. Estatus epiléptico febril
+D. Epilepsia primaria
+E. Crisis febril compleja
+Rpta: E
+
+96. Mujer de 30 años, VIH positivo, hace 15 días presenta fiebre y cefalea. Examen: signos meníngeos presentes. Cultivo de líquido cefalorraquídeo positivo a Cryptococcus neoformans. ¿Cuál es el tratamiento de inducción para la meningitis?
+A. Sulfadiazina + Pirimetamina
+B. Trimetoprim + Sulfametoxazol
+C. Ganciclovir + corticoides
+D. Fluconazol + corticoides
+E. Anfotericina B + Flucitosina
+Rpta: E
+
+
+# año: 2017
+
+97. ¿Cuál es el tratamiento más adecuado en la cefalea tensional?
+A. Celecoxib
+B. Tramadol
+C. Gabapentina
+D. Lamotrigina
+E. Paracetamol
+Rpta: E
+
+98. Lactante de 8 meses es llevado a establecimiento de salud por fiebre y convulsión tónico-clónica generalizada hace 24 horas que duró 10 minutos. ¿A qué tipo de convulsión corresponde?
+A. Convulsión febril compleja
+B. Convulsión parcial simple
+C. Síndrome de Lennox-Gastaut
+D. Convulsión febril simple
+E. Espasmo infantil
+Rpta: D
+
+99. Lactante de 11 meses que es traído por presentar movimientos repetitivos del brazo durante 20 minutos, lo mismo presentó 12 horas antes. Examen: T: 40°C, orofaringe congestiva y resto normal. ¿Cuál es el diagnóstico?
+A. Convulsión febril compleja
+B. Convulsión febril simple
+C. Epilepsia
+D. Meningitis
+E. Encefalitis
+Rpta: A
+
+100. Ante un lactante previamente sano con convulsión tónico clónica generalizada de 35 minutos de duración, con T: 39.5°C, orofaringe congestiva, y durante el examen se evidencia nueva convulsión. ¿Cuál es el diagnóstico?
+A. Meningoencefalitis
+B. Convulsión febril simple
+C. Convulsión febril compleja
+D. Estatus convulsivo
+E. Epilepsia
+Rpta: D
+
+101. ¿Cuál es el tratamiento de primera línea en la epilepsia tónico-clónica generalizada primaria?
+A. Carbamazepina
+B. Fenitoína
+C. Ácido valproico
+D. Fenobarbital
+E. Primidona
+Rpta: C
+
+102. Mujer de 26 años acude por presentar episodios de movimientos involuntarios a nivel de miembro superior derecho. Durante dichos episodios cursa con enrojecimiento facial y ve destellos luminosos. Queda con paresia ipsilateral, que mejora en horas ¿Cuál es el tratamiento de primera elección indicado?
+A. Gabapentina
+B. Clonazepam
+C. Carbamazepina
+D. Etosuximida
+E. Fenobarbital
+Rpta: C
+
+103. ¿Cuál es el único neurotransmisor que actúa en la unión neuromuscular?
+A. GABA
+B. Glicina
+C. Acetilcolina
+D. Dopamina
+E. Serotonina
+Rpta: C
+
+104. ¿Cuál es el tiempo en horas de la resolución total de los signos y síntomas neurológicos para el diagnóstico de isquemia cerebral transitoria?
+A. 6
+B. 24
+C. 12
+D. 36
+E. 48
+Rpta: B
+
+
+# año: 2018
+
+105. Adolescente de 13 años presenta en forma recurrente cefalea pulsátil, focalizada en región frontal de moderada intensidad y en incremento, asociada a náuseas, vómitos y fotofobia. Antecedente de madre con cuadro similar. ¿Cuál es el diagnóstico probable?
+A. Aneurisma
+B. Depresión
+C. Ametropía
+D. Tumor cerebral
+E. Migraña
+Rpta: E
+
+106. Adolescente de 15 años, llega a emergencia presentando agitación psicomotriz, alucinaciones visuales. Examen: FC:120X', T° 38.5°C, PA 160/100 mmHg, piel sudorosa, pupilas dilatadas. ¿Cuál es el tóxico causal?
+A. Organofosforado
+B. Alcohol
+C. Benzodiazepina
+D. Heroína
+E. Cocaína
+Rpta: E
+
+107. Mujer de 45 años, luego de discusión familiar ingiere 30 tabletas de amitriptilina, llega a emergencia en sopor, hipotensa, taquicárdica y midriática. EKG. QRS ancho y QT prolongado. Luego de proteger la vía aérea. ¿Cuál es el medicamento a usar?
+A. Antagonistas H2
+B. Gluconato de calcio
+C. Fisostigmina
+D. Bicarbonato de sodio
+E. Naloxona
+Rpta: D
+
+108. Pre-escolar mujer de 3 años, bruscamente presenta parpadeo con giro ascendente de los ojos y caída mínima de la cabeza durante unos segundos, con reanudación inmediata de la actividad que estaba realizando; se repite de manera esporádica. EJE: Descarga de punta onda lenta. ¿Cuál es el diagnóstico?
+A. Síndrome de Lennox - Gastaut
+B. Epilepsia mioclónica
+C. Epilepsia focal
+D. Síndrome de West
+E. Crisis de ausencia
+Rpta: E
+
+109. Lactante de 12 meses, sin antecedentes patológicos, traído por su madre a emergencia por presentar bruscamente fiebre alta, convulsiones tónico-clónicas generalizadas con duración de 10 minutos y recuperación de la conciencia. ¿Cuál es el diagnóstico probable?
+A. Convulsión febril compleja
+B. Síncope febril
+C. Convulsión febril simple
+D. Estado epiléptico
+E. Mioclonías generalizadas
+Rpta: C
+
+110. Una convulsión parcial de 20 minutos de duración, con recidiva en dos oportunidades en un período de 24 horas, que se presenta en niños de 6 meses a 5 años de edad, con fiebre. ¿A qué diagnóstico corresponde?
+A. Convulsión febril compleja
+B. Síncope febril
+C. Mioclonías
+D. Estatus epiléptico febril
+E. Convulsión febril simple
+Rpta: A
+
+111. Preescolar mujer de 3 años bruscamente presenta parpadeo con giro ascendente de los ojos y caída mínima de la cabeza durante unos segundos, con reanudación inmediata de la actividad que estaba realizando; se repite de manera esporádica. EJE: Descarga de punta onda lenta. ¿Cuál es el diagnóstico?
+A. Crisis de ausencia
+B. Epilepsia mioclónica
+C. Epilepsia focal
+D. Síndrome de West
+E. Síndrome de Lennox - Gastault
+Rpta: A
+
+112. Una convulsión parcial de 20 minutos de duración, con recidiva en 2 oportunidades en un periodo de 24 horas, que se presenta en niños de 6 meses a 5 años, con fiebre. ¿A qué diagnóstico corresponde?
+A. Convulsión febril compleja
+B. Convulsión febril simple
+C. Mioclonías
+D. Síncope febril
+E. Estatus epiléptico febril
+Rpta: A
+
+113. ¿Cuál es el anticonvulsivante que actúa inhibiendo los canales de sodio?
+A. Etosuximida
+B. Gabapentina
+C. Fenitoína
+D. Pregabalina
+E. Vigabatrina
+Rpta: C
+
+114. ¿Cuál es el tratamiento de elección en pacientes con crisis de ausencia?
+A. Fenobarbital
+B. Gabapentina
+C. Ácido valproico
+D. Carbamazepina
+E. Fenitoína
+Rpta: C
+
+115. ¿Cuál es el valor de la presión arterial en mmHg a manejar en un paciente con ACV isquémico, con indicación de trombólisis?
+A. > 185/110
+B. > 220/110
+C. > 220/100
+D. > 190/100
+E. > 180/100
+Rpta: A
+
+116. En un paciente con fibrilación auricular, que ha presentado un ACV isquémico moderado con un NIHSS de 10 puntos. ¿A los cuántos días después del evento se debe reiniciar la anticoagulación oral?
+A. 3
+B. 8
+C. 10
+D. 6
+E. 12
+Rpta: D
+
+117. En el estudio de líquido cefalorraquídeo se encuentra: recuento de leucocitos 50 células por µl, a predominio de linfocitos, con hipoglucorraquia e hiperproteinorraquia. ¿Cuál es el agente etiológico más probable?
+A. Cryptococcus neoformans
+B. Virus de la inmunodeficiencia humana
+C. Naegleria fowleri
+D. Diplococos pneumoniae
+E. Mycobacterium tuberculosis
+Rpta: E
+
+
+# año: 2019
+
+118. ¿Cuál es el tratamiento de elección en la intoxicación por carbamatos?
+A. Vitamina K
+B. Acetilcisteína
+C. Carbón activado
+D. Atropina
+E. Flumazenil
+Rpta: D
+
+119. Paciente de 2 años, presenta súbitamente convulsiones tónico- clónicas generalizadas de 20 minutos de duración. Examen: T: 38.9°C, obstrucción nasal, hemiparesia derecha. ¿Cuál es el diagnóstico?
+A. Espasmo infantil
+B. Síncope febril
+C. Convulsión febril compleja
+D. Convulsión febril simple
+E. Epilepsia
+Rpta: C
+
+120. Preescolar de 5 años cuya madre refiere que varias veces al día la niña presenta súbitamente aleteo palpebral y giro ascendente de los ojos, chasquido de labios y mueve la cabeza hacia adelante; luego continúa la actividad que estaba haciendo. ¿En qué diagnóstico sospecha?
+A. Sincope
+B. Síndrome de Giles de la Tourette
+C. Corea
+D. Crisis de ausencia
+E. Vértigo paroxístico benigno
+Rpta: D
+
+121. Lactante que llega a emergencia por fiebre, luego presenta convulsión tónico- clónico generalizada. ¿Cuál es la primera conducta a seguir?
+A. Diazepam
+B. ABC de la reanimación
+C. Fenitoína
+D. Fenobarbital
+E. Hidratación
+Rpta: B
+
+122. ¿Cuál es el agente primario para el tratamiento de la crisis de ausencia generalizada?
+A. Clonazepam
+B. Fenitoína
+C. Carbamazepina
+D. Fenobarbital
+E. Etosuximida
+Rpta: E
+
+123. Mujer de 38 años, llega a emergencia por ptosis palpebral y dificultad para la deambulación. Examen: parálisis de motor ocular externo bilateral, debilidad muscular a predominio proximal. Se diagnostica patología autoinmune a nivel de la unión neuromuscular. ¿Los receptores de qué neurotransmisor se encuentran afectados?
+A. Histamina
+B. Dopamina
+C. Serotonina
+D. GABA
+E. Acetilcolina
+Rpta: E
+
+124. ¿Cuál es el ion que está involucrado en la fisiopatología de la apoplejía isquémica?
+A. Manganeso
+B. Magnesio
+C. Fósforo
+D. Calcio
+E. Cloro
+Rpta: D
+
+125. Varón de 25 años, desde hace 4 días presenta cefalea intensa, fiebre, náuseas, vómitos y 2 episodios convulsivos. Hace 2 semanas presentó sinusitis y hace 1 semana fue a nadar a un lago. Examen: PA: 110/70mmHg, FC: 90X', T°: 39°C. Neurológico: despierto con tendencia al sueño, rigidez de nuca, parálisis del III y VI par craneal. Laboratorio: leucocitos 18000/μl, glucosa: 105 mg/dl. LCR: pleocitosis, a predominio de polimorfonucleares, proteínas: 80 mg/dl, glucosa: 25mg/dl, ADA negativo. ¿Cuál es el germen probable?
+A. Streptococcus pneumoniae
+B. Naegleria fowleri
+C. Neisseria meningitidis
+D. Cryptococcus neoformans
+E. Acanthamoeba sp
+Rpta: B
+
+126. Mujer de 18 años, hace 3 días presenta malestar general, astenia, hiporexia, odinofagia, tos no productiva y rinorrea. Hace 24 horas mayor compromiso del estado general, tendencia a la somnolencia, cefalea intensa y vómitos explosivos. Examen: PA: 105/70mmHg, FC: 105X', FR: 22X', T°: 39°C. Paciente en mal estado general, estuporosa, con excitación psicomotriz, rigidez de nuca, Kernig y Brudzinski presente. Laboratorio: LCR: leucocitos 300/dl, 90% mononucleares, 10% polimorfonucleares, hematíes: 15-20/dl, proteínas: 55mg/dl, glucosa: 60mg/dl. ¿Cuál es el diagnóstico probable?
+A. Tromboflebitis intracraneal
+B. Meningoencefalitis viral
+C. Meningoencefalitis tuberculosa
+D. Meningoencefalitis bacteriana
+E. Absceso epidural
+Rpta: B
+
+
+# año: 2020
+
+127. Cuando el impulso nervioso alcanza la membrana presináptica de la placa terminal motora, ocurre la apertura de los canales de...
+A. Potasio
+B. Fósforo
+C. Calcio
+D. Cloro
+E. Sodio
+Rpta: C
+
+128. Varón de 30 años, hace una año presenta un episodio semanal de cefalea recurrente de lenta instalación, con dolor sordo, lo compara por una venda apretada alrededor de la cabeza; además presenta contracción de músculos posteriores del cuello, el dolor dura 4-10 horas y no empeora con el ejercicio físico. Examen físico normal. ¿Cuál es el diagnóstico más probable?
+A. Cefalea tensional
+B. Tumor cerebral
+C. Disfunción temporomandibular
+D. Cefalea en racimos
+E. Migraña
+Rpta: A
+
+129. Varón de 60 años, con cierta dificultad de movilizarse e incorporarse desde hace 1 año, presenta tremor en manos, el cual desaparece al realizar tareas manuales, no sonríe, está taciturno y permanece con una expresión fija facial, no ha perdido ninguna habilidad mental. ¿Cuál es el diagnóstico más probable?
+A. Encefalopatía de Wernicke
+B. Miastenia gravis
+C. Esclerosis lateral amiotrófica
+D. Enfermedad de Parkinson
+E. Enfermedad de Alzheimer
+Rpta: D
+
+130. Varón de 62 años con antecedentes de fibrilación auricular, consulta por presentar en forma brusca cefalea holocraneana y dificultad para leer. Examen: se encuentra hemianopsia homónima derecha. El paciente escribe correctamente una frase al dictado, pero no puede leerla. ¿En qué arteria se localiza la obstrucción?
+A. Cerebral media derecha
+B. Cerebral anterior izquierda
+C. Coroidea anterior derecha
+D. Cerebral posterior izquierda
+E. Cerebral media izquierda
+Rpta: D
+
+131. ¿Cuáles son las características del estudio del líquido cefalorraquídeo que determinan el diagnóstico de meningitis tuberculosa?
+A. Pleocitosis a predominio linfomononuclear, hiperproteinorraquia e hiperglucorraquia.
+B. Pleocitosis a predominio polimorfonuclear, Hipoproteinorraquia e hipoglucorraquia.
+C. Pleocitosis a predominio polimorfonuclear, hiperproteinorraquia e hipoglucorraquia.
+D. Pleocitosis a predominio linfomononuclear, hiperproteinorraquia y normoglucorraquia.
+E. Pleocitosis a predominio linfomononuclear, hiperproteinorraquia e hipoglucorraquia.
+Rpta: E
+
+132. Mujer de 18 años, con cefalea intensa y fiebre desde hace 24 horas; hace una hora se presenta confusa. Se sospecha de meningitis infecciosa, por lo que se le realiza raquicentesis, encontrándose cocos gram negativos. ¿Cuál es el tratamiento más adecuado?
+A. Antibióticos y manitol
+B. Corticoterapia y seguidamente antibióticos
+C. Corticoides y esperar cultivo para iniciar antibiótico
+D. Solo antibioticoterapia empírica para gram negativo
+E. Antibióticos y luego corticoides
+Rpta: B
+

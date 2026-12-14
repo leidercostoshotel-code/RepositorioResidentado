@@ -1,0 +1,341 @@
+// Banco histórico Cirugía Plástica — solo preguntas con etiqueta
+// de examen oficial RM; origen: compilados QxMedic 2022 (Drive del usuario).
+// Clave extraída de la burbuja marcada del PDF (tools de esta rama).
+
+@ Cirugía / Cirugía General
+
+# año: 2000
+
+1. En las quemaduras por agentes químicos el mecanismo de lesión se debe fundamentalmente a…
+A. Endoarteritis
+B. Espasmo vascular y trombosis
+C. Necrosis coagulativa
+D. Necrosis muscular
+E. Alteración de la permeabilidad capilar
+Rpta: C
+
+
+# año: 2001
+
+2. Una herida traumática con más de 4 a 6 horas de producida se considera que está…
+A. Limpia
+B. Contaminada
+C. Supurada
+D. Infectada
+E. Sucia
+Rpta: E
+
+3. ¿Por qué mecanismo se produce el prendido de una autoinjerto de piel?
+A. Incremento de bordes
+B. Tejido epitelial
+C. Conexiones vasculares
+D. Crecimiento por profundidad
+E. Tejido de granulación
+Rpta: C
+
+
+# año: 2002
+
+4. El tratamiento local de la fasceítis necrotizante, lo esencial es:
+A. Debridamiento quirúrgico amplio
+B. Antibioticoterapia de amplio espectro
+C. Curación con yodopovidona
+D. Abrir la herida
+E. Oxigenoterapia hiperbárica
+Rpta: A
+
+5. ¿Cuál es el mecanismo fundamental por el que se produce el prendido de un autoinjerto de piel?
+A. Crecimiento en profundidad
+B. Incremento de bordes
+C. Conexiones vasculares
+D. Tejidos de granulación
+E. Tejido epitelial
+Rpta: C
+
+
+# año: 2005
+
+6. Durante la intervención quirúrgica en un paciente de 13 años de edad por apendicitis aguda congestiva, accidentalmente se produce una perforación mínima del colon. ¿Cómo se clasifica la herida quirúrgica?
+A. Sucia contaminada
+B. Contaminada
+C. Limpia
+D. Sucia
+E. Limpia contaminada
+Rpta: E
+
+7. ¿Cuál de estos materiales quirúrgicos es no absorbible?
+A. Poliglicólico
+B. Poliglactina
+C. Poligluconato
+D. Polidioxanone
+E. Polipropileno
+Rpta: E
+
+8. La herida de piel que se acompaña de desgarro de los tejidos con pérdida de sustancia y exposición del tejido celular subcutáneo, se denomina:
+A. Avulsiva
+B. Penetrante
+C. Transfixiante
+D. Empalamiento
+E. Contusa
+Rpta: A
+
+
+# año: 2006
+
+9. Un niño de 8 años sufre una caída de un columpio golpeándose la frente contra el piso. En Emergencia se constata un desgarro abierto de 2 cm de longitud en el arco superciliar derecho. La herida luce limpia. Después de controlar el sangrado, la conducta más apropiada es...
+A. Afeitar la ceja para suturar la herida
+B. Dejar que cicatrice por segunda intención
+C. Lavar la herida con jeringa y suero fisiológico, afrontando los bordes con cinta adhesiva
+D. Suturar la herida y aplicar antibiótico tópico
+E. Limpiar con yodo povidona y alcohol al 70%
+Rpta: C
+
+10. Son características deseables en toda sutura gastrointestinal…
+A. Bordes invertidos, puntos separados, a tensión
+B. Bordes evertidos, libres de tensión, puntos separados
+C. Libre de tensión, impermeable, peritonizada
+D. Continua, bordes sangrantes, evertidos
+E. Tensión moderada, bordes evertidos, peritonizado
+Rpta: C
+
+11. Relaciona los tipos de técnicas de sutura con sus propiedades: a. Connell b. Pack c. Cruzado d. Jareta 1. Invaginante 2. Invierte los bordes 3. Evierte los bordes 4. Hemostática
+A. (a-2) (b-1) (c-4) (d-3)
+B. (a-1) (b-2) (c-3) (d-4)
+C. (a-2) (b-3) (c-4) (d-1)
+D. (a-3) (b-2) (c-4) (d-1)
+E. (a-4) (b-3) (c-2) (d-1)
+Rpta: C
+
+12. Un niño de 8 años sufre una caída de un columpio golpeándose la frente contra el piso. En Emergencia se constata un desgarro abierto de 2 cm de longitud en el arco superciliar derecho. La herida luce limpia. Después de controlar el sangrado, la conducta más apropiada es...
+A. Limpiar con yodo povidona y alcohol al 70%
+B. Afeitar la ceja para suturar la herida
+C. Dejar que cicatrice por segunda intención
+D. Lavar la herida con jeringa y suero fisiológico, afrontando los bordes con cinta adhesiva
+E. Suturar la herida y aplicar antibiótico tópico
+Rpta: D
+
+
+# año: 2010
+
+13. En cirugía, la profilaxis antimicrobiana se aplica…
+A. Después de la intervención
+B. Durante la intervención
+C. Inmediatamente antes y durante la intervención
+D. Al alta del paciente
+E. Una semana antes de la intervención
+Rpta: C
+
+14. ¿Cuál es el factor de riesgo más importante de infección de herida quirúrgica?
+A. Contaminación en sala de operaciones
+B. Colonización por MRSA
+C. Mala preparación de la piel
+D. Bacterias resistentes a betalactámicos
+E. Falta de profilaxis antimicrobiana
+Rpta: C
+
+
+# año: 2011
+
+15. ¿Cuál es el manejo más adecuado para una herida quirúrgica complicada con absceso?
+A. Antibióticos más antiinflamatorios
+B. Antibióticos solos
+C. Incisión más drenaje
+D. Observación
+E. Antiinflamatorios
+Rpta: C
+
+
+# año: 2012
+
+16. ¿Cómo se denomina al proceso de cicatrización de una herida, por sus propios medios y en el tiempo adecuado?
+A. Segunda intención
+B. Secundario tardío
+C. Primera intención
+D. Primario tardío
+E. Tercera intención
+Rpta: A
+
+17. En cirugía, la profilaxis antimicrobiana se aplica:
+A. Inmediatamente antes y durante la intervención
+B. Antes de drenar colecciones purulentas
+C. Conociendo el resultado del cultivo previo
+D. Para proteger la piel usando antibióticos locales
+E. Para convertir las heridas sucias a limpias
+Rpta: A
+
+
+# año: 2013
+
+18. La sutura de una herida quirúrgica infectada, que permanece abierta varios días para las curaciones, se denomina cierre por… intención.
+A. Tercera
+B. segunda
+C. primera
+D. cuarta
+E. quinta
+Rpta: A
+
+19. Varón de 60 años, sufre quemadura con agua caliente en el antebrazo e inmediatamente se aplica agua fría, al examen clínico luego de tres horas sólo se aprecia enrojecimiento en el área afectada. ¿Cuál es el grado de profundidad de la lesión?
+A. III
+B. II
+C. I
+D. IV
+E. V
+Rpta: C
+
+
+# año: 2014
+
+20. La fase proliferativa de la cicatrización de las heridas está entre los 4 - 12 días. ¿Cuál es la característica de esta etapa?
+A. Formación de tejido de granulación
+B. Detención de la síntesis del colágeno
+C. Gran actividad de macrófagos endoteliales
+D. Invasión de los linfocitos a la herida
+E. Disminuye la proliferación de células
+Rpta: A
+
+21. ¿Qué caracteriza a la cicatrización tipo queloide?
+A. Abundante fibroplasia
+B. Regresiona espontáneamente
+C. Desaparece con reintervención quirúrgica
+D. No es secundaria a picadura de insecto
+E. Se presenta por igual en todas las etnias
+Rpta: A
+
+22. ¿Qué tipo de herida quirúrgica se considera cuando se opera un divertículo de colon perforado?
+A. Sucia e infectada
+B. Medianamente contaminada
+C. Contaminada
+D. Limpia contaminada
+E. Limpia
+Rpta: A
+
+23. Las quemaduras que comprometen desde la epidermis hasta la zona profunda de la dermis se clasifican como de:
+A. Primer grado
+B. Segundo grado superficial
+C. Segundo grado profundo
+D. Tercer grado
+E. Cuarto grado
+Rpta: C
+
+24. Hombre de 20 años con quemadura de segundo grado, con una extensión de más de 20% de superficie corporal. ¿Qué tratamiento debe recibir?
+A. Limpieza quirúrgica
+B. Coloides
+C. Solución salina
+D. Autoinjertos
+E. Plasma
+Rpta: C
+
+25. Varón de 32 años, 70 kg. de peso, con quemadura del tercer grado y 20% de superficie corporal; según la fórmula de Parkland requiere 2800 mL. de suero fisiológico. En las primeras 8 horas se deben de pasar …. mL.
+A. 700
+B. 100
+C. 1400
+D. 500
+E. 2800
+Rpta: C
+
+
+# año: 2015
+
+26. ¿Cuál es el agente causal que determina mayor necrosis coagulativa de la piel y ocasiona una mayor profundidad?
+A. Agua caliente
+B. Aire caliente
+C. Grasa hirviendo
+D. Vapor de agua caliente
+E. Fuego directo
+Rpta: C
+
+27. Varón de 30 años sufre quemadura con agua hervida. Examen: lesión que compromete ambas caras anteriores de las extremidades inferiores. Según la regla de los nueves. ¿Cuál es la extensión de la quemadura?
+A. 36%
+B. 27%
+C. 18%
+D. 45%
+E. 9%
+Rpta: C
+
+28. ¿Cuál es la primera medida a tomar en un paciente quemado por inhalación?
+A. Ventilación mecánica
+B. Traqueostomía
+C. Terapia de soporte
+D. Intubación
+E. Corticoides
+Rpta: C
+
+
+# año: 2016
+
+29. ¿Cuál es el agente causal que en las quemaduras determina mayor necrosis coagulativa y profunda?
+A. Vapor de agua caliente
+B. Agua caliente
+C. Grasa hirviendo
+D. Fuego directo
+E. Aire caliente
+Rpta: C
+
+30. ¿Cómo se encuentra la presión oncótica plasmática en los tejidos quemados?
+A. Estable
+B. Elevada
+C. Disminuida
+D. Inestable
+E. Muy elevada
+Rpta: C
+
+
+# año: 2017
+
+31. Varón de 20 años que hace 8 horas presenta quemadura circular en antebrazo de II grado profunda. ¿Cuál es el tratamiento quirúrgico más recomendado para evitar el síndrome compartimental?
+A. Injerto parcial de piel
+B. Injerto total de piel
+C. Escarotomia
+D. Escarectomía
+E. Colgajo rotario
+Rpta: C
+
+
+# año: 2018
+
+32. ¿Cuál es la fase de cicatrización que se caracteriza por migración de polimorfonucleares a la herida?
+A. Inflamatoria
+B. Fibroblástica
+C. Remodelación
+D. Maduración
+E. Epitelización
+Rpta: A
+
+33. ¿Quiénes son los responsables del manejo inicial del gran quemado?
+A. Equipo multidisciplinario
+B. Cirujanos plásticos
+C. Dermatólogos
+D. Médicos internistas
+E. Cirujanos generales
+Rpta: A
+
+
+# año: 2019
+
+34. En la cicatrización de una herida, la fase de maduración se caracteriza por:
+A. Estimulación de angiogénesis
+B. Reorganización del colágeno sintetizado
+C. Migración de polimorfonucleares
+D. Proliferación de células endoteliales
+E. Proliferación de fibroblastos
+Rpta: B
+
+35. Varón de 27 años de 70 Kg, sufre quemadura con fuego en el 40% de superficie corporal. Examen: PA: 90/60mmHg, FC: 120X', Sat.O2 96%; quemadura de segundo y tercer grado en ambos miembros superiores, miembro inferior izquierdo, así como la tercera parte de cara y cuello. Según la fórmula de Parkland. ¿Cuál es el volumen de cristaloides en cc a trasfundir durante las primeras 8 horas?
+A. 4800
+B. 5000
+C. 4500
+D. 3600
+E. 5600
+Rpta: E
+
+
+# año: 2020
+
+36. Varón de 70kg, sufrió una quemadura por flama que abarcó la mayor parte de la región anterior del tronco. Examen: FV estables, lesiones ampulares que se extienden en cara anterior del tórax y abdomen. ¿Qué porcentaje de superficie corporal se encuentra quemada?
+A. 18%
+B. 9%
+C. 20%
+D. 36%
+E. 27%
+Rpta: A
+

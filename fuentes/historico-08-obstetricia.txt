@@ -1,0 +1,3145 @@
+// Banco histórico Obstetricia — solo preguntas con etiqueta
+// de examen oficial RM; origen: compilados QxMedic 2022 (Drive del usuario).
+// Clave extraída de la burbuja marcada del PDF (tools de esta rama).
+
+@ Gineco-Obstetricia / Obstetricia
+
+# año: 2000
+
+1. ¿Cuál de las medidas siguientes corresponde al diámetro bitrocantéreo promedio de un feto a término?
+A. 11 cm
+B. 10 cm
+C. 9.5 cm
+D. 8.0 cm
+E. 9 cm
+Rpta: C
+
+2. De los siguientes parámetros, ¿cuál no se considera en el registro del perfil biofísico fetal?
+A. Movimientos respiratorios
+B. Reactividad cardíaca
+C. Volumen del líquido amniótico
+D. Tono
+E. Movimientos intestinales
+Rpta: E
+
+3. La maniobra obstétrica que consiste en la flexión intensa de los muslos de la madre sobre su abdomen y que se puede emplear en la distocia de hombros en el parto podálico, se denomina…
+A. Bracht
+B. Gabbe
+C. Woods
+D. Benedetti
+E. Mc. Roberts
+Rpta: E
+
+4. ¿En qué parte anatómica de la pelvis femenina se basa la clasificación de CALD-WELL Y MOLOY?
+A. Diámetro biciático
+B. Estrecho inferior
+C. Plano medio
+D. Paredes laterales
+E. Estrecho superior
+Rpta: E
+
+5. ¿Cuál de las siguientes no es causa de distocia del canal blando del parto?
+A. Septum vaginal circular
+B. Estenosis vaginal
+C. Leiomioma cervical
+D. Condilomas acuminados gigantes
+E. Displasia severa del cuello uterino
+Rpta: E
+
+6. El antibiótico de elección para el tratamiento de infección urinaria en gestante es…
+A. Ceftriaxona
+B. Nitrofurantoína
+C. Ampicilina
+D. Gentamicina
+E. Norfloxacina
+Rpta: B
+
+7. En el absceso mamario puerperal, el germen más frecuentemente encontrado es…
+A. Bacteroides spp
+B. Streptococcus pyogenes
+C. Escherichia coli
+D. Pneunococcus
+E. Staphylococcus aureus
+Rpta: E
+
+8. El factor predisponente no asociado a la etiología de la placenta previa es…
+A. Endometritis anterior
+B. Multiparidad
+C. Edad materna avanzada
+D. Cicatriz operatoria uterina previa
+E. Mola hidatiforme
+Rpta: E
+
+9. El recién nacido pretérmino es definido como el que tiene…
+A. Peso al nacer menor de 2,500 g
+B. Peso al nacer de 1,000 g
+C. Edad gestacional menor de 37 semanas
+D. Peso al nacer menos de 1,500 g
+E. Edad gestacional menor de 28 semanas
+Rpta: C
+
+10. ¿Qué tipo de gemelos da origen a la partición del escudo embrionario más allá de los 12 días?
+A. Biamniótico - monocoriónico
+B. Monoamniótico - bicoriónico
+C. Monoamniótico - monocoriónico
+D. Biamniótico - bicoriónico
+E. Monstruos dobles
+Rpta: E
+
+11. Con relación a la etiología del retardo de crecimiento intrauterino, señale el factor más frecuente…
+A. Tabaquismo
+B. Rubéola
+C. Alcoholismo
+D. Drogadicción
+E. Enfermedad hipertensiva
+Rpta: E
+
+12. El parámetro ecográfico más útil para identificar el retardo de crecimiento intrauterino es…
+A. La longitud del fémur
+B. El diámetro biparietal
+C. La circunferencia cefálica
+D. El cociente circunferencia cefálica y abdominal
+E. La longitud del húmero
+Rpta: D
+
+
+# año: 2001
+
+13. De acuerdo con las maniobras de Leopold, la relación que existe entre el dorso fetal con los flancos maternos se denomina…
+A. Presentación fetal
+B. Situación fetal
+C. Actitud fetal
+D. Posición fetal
+E. Rotación interna
+Rpta: D
+
+14. De acuerdo con el gráfico, de una mujer en trabajo de parto, el diagnóstico de variedad de posición sería…
+A. Occipito iliaca anterior
+B. Occipito iliaca sacra
+C. Occipito iliaca anteroposterior
+D. Occipito 3
+E. Occipito 12
+Rpta: D
+
+15. Primigesta de 39 semanas en trabajo de parto, con contracciones cada 2 minutos de 30 mm Hg de intensidad, cuello con 80% de incorporación. ¿Señale usted el valor de la actividad uterina?
+A. 180 UM
+B. 80 UM
+C. 120 UM
+D. 150 UM
+E. 200 UM
+Rpta: D
+
+16. Paciente de 27 años, con gestación de 12 semanas, que refiere dolor tipo cólico en hipogastrio; pérdida de líquido claro y por momentos escaso sangrado transvaginal, la especuloscopía muestra salida de líquido serohemático transcervical, al tacto: cérvix dilatado: 2 cm. Útero compatible con la amenorrea. El diagnóstico probable es...
+A. Enfermedad trofoblástica gestacional
+B. Amenaza de aborto
+C. Aborto incompleto
+D. Aborto frustro
+E. Aborto inevitable
+Rpta: E
+
+17. En la enfermedad trofoblástica gestacional. NO SE OBSERVA…
+A. Preeclampsia
+B. Altura uterina mayor que la correspondiente a la edad gestacional
+C. Hemorragia del primer trimestre
+D. Hipotiroidismo
+E. Náuseas y vómitos
+Rpta: D
+
+18. La triada responsable de la mayoría de las muertes maternas a nivel mundial, está conformada por:
+A. Hemorragia, infección, embolia de líquido amniótico
+B. Hemorragia, hipertensión, embolia de líquido amniótico
+C. Hipertensión, infección, embolia de líquido amniótico
+D. Hemorragia, hipertensión, infección
+E. Embolia de líquido amniótico, hipertensión, embarazo ectópico
+Rpta: D
+
+19. Actualmente la tasa de mortalidad materna en el Perú es de 261 muertes maternas por cada…
+A. 100,000 gestaciones
+B. 1,000 nacidos vivos
+C. 10,000 nacidos vivos
+D. 100,000 nacidos vivos
+E. 10,000 gestaciones
+Rpta: D
+
+20. El recién nacido post término es definido como el que tiene…
+A. Edad gestacional mayor de 38 semanas.
+B. Edad gestacional mayor de 40 semanas
+C. Peso al nacer mayor de 4000 g
+D. Peso al nacer mayor de 4500 g.
+E. Edad gestacional de 42 semanas o más
+Rpta: E
+
+
+# año: 2002
+
+21. La penetración de espermatozoide a la zona pelúcida se debe a…
+A. Liberación de enzimas acrosómicas
+B. Enzimas proteolíticas y lipolíticas
+C. Reacción cortical
+D. Activación metabólica de óvulo
+E. Hialuronidasa
+Rpta: A
+
+22. La placenta que tiene uno o más lóbulos accesorios se denomina…
+A. Extracorial
+B. Fenestrada
+C. Membranácea
+D. Succenturiata
+E. Circunvalata
+Rpta: D
+
+23. Uno de los siguientes parámetros no se utiliza en la evaluación del perfil biofísico fetal ecográfico…
+A. Movimientos respiratorios
+B. Reactividad cardíaca
+C. Tono fetal
+D. Posición fetal
+E. Madurez placentaria
+Rpta: D
+
+24. Multigesta de 36 semanas, en inicio de trabajo de parto; al tacto se encuentra incorporación cervical 90% dilatación 2 cm, membranas íntegras, presentación alta, cordón umbilical por delante de la presentación. Latidos fetales irregulares. El diagnóstico es...
+A. Prolapso de cordón
+B. Laterocidencia de cordón
+C. Dilatación estacionaria
+D. Procúbito de cordón
+E. Procidencia de cordón
+Rpta: D
+
+25. Al tacto vaginal, en una presentación de frente NO se palpa…
+A. Base de la nariz
+B. Arcos supraorbitarios
+C. Suturas frontales
+D. Fontanela lambdoidea
+E. Fontanela bregmática
+Rpta: D
+
+26. La injuria de las células endoteliales en la preeclampsia condiciona la síntesis de sustancias activas, que aumentan o disminuyen la vasoconstricción, esta última función es por:
+A. Proteína C
+B. Endotelina
+C. Plasminógeno tisular activo
+D. Antitrombina III
+E. Prostaciclina
+Rpta: E
+
+27. El mayor porcentaje de las molas completas presentan…
+A. Número tetraploide de cromosomas
+B. Número haploide de cromosomas
+C. Número triploide de cromosomas
+D. Diandría
+E. Número diploide de cromosomas
+Rpta: E
+
+28. La causa más común de rotura uterina es…
+A. Estimulación uterina excesiva con oxitocina
+B. Legrado uterino previo
+C. Perforación uterina previa
+D. Cicatriz de operación cesárea previa
+E. Trabajo en parto prolongado
+Rpta: D
+
+29. Mujer de 30 años, con 38 semanas de gestación por fecha de última regla, en fase activa de trabajo de parto. Presenta súbitamente dolor abdominal, desaparición de las contracciones uterinas y elevación de la presentación fetal. El diagnóstico más probable es...
+A. Rotura del seno marginal
+B. Desprendimiento prematuro de placenta
+C. Placenta previa
+D. Rotura uterina
+E. Vasa previa
+Rpta: D
+
+
+# año: 2003
+
+30. Señale qué cambios ocurren en el embarazo normal… 1. Aumento del tamaño renal. 2. Dilatación ureteral. 3. Aumento del índice de filtración glomerular. 4. Aumento del índice del flujo plasmático o renal. 5. Pronunciada proteinuria. 6. Aumento en el valor de la creatinina sérica. 7. Aumento de la excreción renal de aminoácidos y vitaminas hidrosolubles.
+A. 3, 4, 5, 6, 7
+B. 2, 3, 4, 5, 6
+C. 1, 2, 3, 4, 6
+D. 1, 2, 3, 4, 7
+E. 1, 2, 3, 5, 6
+Rpta: D
+
+31. La tercera maniobra de Leopold, en el control prenatal nos permite establecer…
+A. La actitud fetal
+B. La situación fetal
+C. El encajamiento fetal
+D. El polo de presentación fetal
+E. La posición fetal
+Rpta: D
+
+32. ¿Cuál es la localización más frecuente del embarazo ectópico tubárico?
+A. Ístmica
+B. Cornual
+C. Fímbrica
+D. Ampular
+E. Intersticial
+Rpta: D
+
+33. Señale la causa más frecuente de la hemorragia puerperal temprana…
+A. Retención de restos placentarios
+B. Trastornos de coagulación
+C. Laceración de cuello-útero-vagina
+D. Atonía uterina
+E. Ruptura uterina
+Rpta: D
+
+34. Los desgarros perineales del tercer grado comprometen.
+A. Mucosa rectal exponiendo la luz rectal
+B. Horquilla, piel perineal y mucosa vaginal
+C. Piel, mucosa vaginal, aponeurosis y músculos del cuerpo perineal
+D. Piel, mucosa vaginal, cuerpo perineal y esfínter anal
+E. Piel perineal y mucosa vaginal
+Rpta: D
+
+35. Durante los últimos años, la teoría más aceptada en cuanto a la causa del trabajo de parto pretérmino es:
+A. Embarazo múltiple
+B. Malformaciones uterinas
+C. Tumoraciones y gestación
+D. Infección intrauterina
+E. Polihidramnios agudo
+Rpta: D
+
+36. Anomalía congénita asociada con oligohidramnios…
+A. Espina bífida
+B. Atresia esofágica
+C. Anencefalia
+D. Displasia renal
+E. Hidrops fetalis
+Rpta: D
+
+
+# año: 2004
+
+37. En un embarazo, los niveles de gonadotrofina coriónica humana (HCG) en sangre son dosables a los … luego de la ovulación
+A. 10 a 11 días
+B. 6 a 7 días
+C. 4 a 5 días
+D. 8 a 9 días
+E. 12 a 13 días
+Rpta: D
+
+38. Con relación a la atención de la gestante. ¿Cuál de las siguientes afirmaciones es correcta?
+A. El control prenatal ayuda a la vigilancia de la embarazada y del feto.
+B. Toda mujer que ha tenido una cesárea debe ser intervenida quirúrgicamente con una nueva cesárea en su segundo parto.
+C. Con el riesgo obstétrico, debe tener un parto domiciliario.
+D. La primera consulta de la gestante debe realizarla la Obstetriz.
+E. La atención de parto institucional no es necesario en mujeres multíparas.
+Rpta: A
+
+39. El mielomeningocele podría prevenirse administrando a la madre antes del embarazo y en los primeros meses de este…
+A. Ácido nicotínico
+B. Cianocobalamina
+C. Riboflavina
+D. Piridoxina
+E. Ácido fólico
+Rpta: E
+
+40. En el sufrimiento fetal agudo se evidencia lo siguiente. Excepto…
+A. Disminución de movimientos fetales
+B. Líquido meconial espeso
+C. Bradicardia fetal
+D. pH de 7.8 en la arteria umbilical
+E. Desaceleraciones tardías
+Rpta: D
+
+41. En el asinclitismo anterior, la sutura…
+A. Bregmática se acerca al pubis
+B. Sagital se aleja del sacro
+C. Sagital se acerca al pubis
+D. Sagital se aleja del pubis
+E. Bregmática se aleja del pubis
+Rpta: D
+
+42. En la presentación de cara, la cabeza está hiperextendida de modo que el occipucio se encuentra en contacto con el dorso del feto y lo que se presenta es el mentón. En una variedad de posición mento-ilíaca derecha posterior el dorso del feto, se encuentra en posición...
+A. Anterior
+B. Superior
+C. Derecha
+D. Izquierda
+E. Posterior
+Rpta: D
+
+43. Primigesta de 20 años, raza negra, 38 semanas de gestación, presenta edema de cara y miembro inferiores, presión arterial: 160/100. Pálida, ictérica, equimosis en brazos, proteinuria de 2 g en 24 horas, creatinina: 4 mg%, HB: 5 g/dL, reticulocitos: 12% lámina periférica: abundantes esquistocitos, plaquetas: 13,000, TGO: 290 UI, TGP: 390 Ul, bilirrubinas: 10 mg%, indirecta: 5 mg%, prueba de Coombs: negativa. ¿Cuál es su posibilidad diagnóstica?
+A. Anemia por insuficiencia renal
+B. Síndrome de HELLP
+C. Anemia hemolítica autoinmune
+D. Anemia hemolítica por hemoglobinopatía S
+E. Hemoglobinuria paroxística nocturna
+Rpta: B
+
+44. Un gestante de 12 semanas con dilatación cervical y rotura de membranas. El diagnóstico es…
+A. Amenaza de aborto
+B. Aborto frustro
+C. Aborto completo
+D. Aborto inminente
+E. Aborto inevitable
+Rpta: E
+
+45. De los siguientes hallazgos al examen pélvico: ¿Cuáles se asocian más frecuentemente a embarazo ectópico? 1. Útero aumentado de consistencia. 2. Dolor a la movilidad del cuello uterino. 3. Fondo de saco normal. 4. Hipersensibilidad a la palpación de anexo. 5. Tumoración anexial.
+A. 1, 3 y 4
+B. 1, 3 y 5
+C. 2, 3 y 5
+D. 2, 4 y 5
+E. 3, 4 y 5
+Rpta: D
+
+46. Señale lo incorrecto con relación a la mola parcial…
+A. Son menos frecuentes las vesículas
+B. El cuadro clínico se inicia a las 8 - 12 semanas
+C. Es más probable la toxemia
+D. son menos frecuentes los quistes luteínicos
+E. Hay dotación diploide de cromosomas
+Rpta: E
+
+47. Se asocia con mayor frecuencia al desprendimiento prematuro de placenta…
+A. Miomatosis uterina
+B. Rotura prematura de membranas
+C. Traumatismo abdominal
+D. Estados hipertensivos del embarazo
+E. Trombofilia
+Rpta: D
+
+48. El oligohidramnios está asociado a…
+A. Isoinmunización Rh
+B. Trisomía 18
+C. Anencefalia
+D. Atresia duodenal
+E. Hipoplasia pulmonar
+Rpta: E
+
+
+# año: 2005
+
+49. Señale cuáles son los signos de probabilidades de embarazo: (1) Chadwick. (2) Aumento del tamaño del abdomen. (3) Hegar. (4) Contracciones de Braxton-Hicks. (5) Peloteo (6) Estrías abdominales. (7) Gonadotrofinas coriónicas. (8) Auscultación de latidos con Doppler.
+A. 1, 2, 3, 5, 8
+B. 3, 4, 5, 6, 7
+C. 1, 3, 5, 6, 7
+D. 1, 2, 3, 4, 5, 7
+E. 2, 4, 6, 7, 8
+Rpta: D
+
+50. Del siguiente listado. ¿Cuáles se deben realizar en el primer control prenatal? (1) Evaluación de riesgo obstétrico. (2) Pecha estimada de parto. (3) Solicitar alfa-fetoproteínas. (4) Examen físico general. (5) Solicitud de serología RPR/VIH. (6) Solicitar tolerancia a la glucosa. (7) Solicitar test de Coombs. (8) Educación de paciente.
+A. 2, 4, 5, 6, 7
+B. 3, 4, 5, 6, 8
+C. 1, 2, 3, 4, 5
+D. 1, 2, 4, 5, 8
+E. 1, 2, 5, 6, 8
+Rpta: D
+
+51. ¿En qué mecanismos del trabajo de parto el diámetro occipitofrontal es reemplazado por el diámetro suboccipito-bregmático?
+A. Descenso
+B. Expulsión
+C. Rotación interna
+D. Flexión
+E. Extensión
+Rpta: D
+
+52. La episiotomía restrictiva se asocia con:
+A. Mayor incidencia de traumatismo perineal anterior
+B. Mayor incontinencia fecal y flatulencia
+C. Menor incidencia de traumatismo perianal posterior
+D. Mayor incidencia de desgarro de tercer y cuarto grado
+E. Mayor dolor perineal
+Rpta: C
+
+53. Primigesta a término en trabajo de parto, feto en presentación cefálica, ponderado fetal 3.800 gramos y 148 latidos por minuto. Tacto vaginal: 4 cm. de dilatación, membrana íntegra con presentación que se ilustra en el gráfico. ¿Cuál es la conducta más apropiada?
+A. Amniotomía y rotación manual de la cabeza
+B. Conversión manual a presentación de vértex
+C. Esperar dilatación completa y usar fórceps
+D. Cesárea segmentaria
+E. Realizar versión podálica y gran extracción
+Rpta: D
+
+54. Primigesta de 16 de edad, sin control prenatal, ingresa en trabajo de parto, refiere cefalea, visión borrosa y contracciones uterinas. Al examen se encuentra PA: 160/90 mmHg, edema, albuminuria (+++). El diagnóstico es…
+A. Hipertensión arterial crónica
+B. Preeclampsia leve
+C. Eclampsia
+D. Preeclampsia severa
+E. Gestación más insuficiencia renal crónica
+Rpta: D
+
+55. De los siguientes síntomas y signos que caracterizan a la mola hidatiforme. ¿Cuál es el menos frecuente?
+A. Hiperémesis gravídica severa
+B. Expulsión de vesículas
+C. Hemorragia de la primera mitad del embarazo
+D. Toxemia
+E. Altura uterina mayor
+Rpta: D
+
+56. Hallazgos más frecuentes en el desprendimiento prematuro de placenta…
+A. Sufrimiento fetal e hipertonía
+B. Dolor abdominal y sufrimiento fetal
+C. Ausencia de latido fetal y sangrado vaginal
+D. Hipertonía uterina y sangrado vaginal
+E. Sangrado vaginal y dolor abdominal
+Rpta: E
+
+57. Es característica de la muerte materna en el Perú…
+A. Las mujeres del área rural tienen una probabilidad dos veces mayor que la urbana
+B. Tasa alta de mortalidad de 98 por 100.000 nacidos vivos.
+C. Las mujeres que no reciben control prenatal tienen igual mortalidad que las controladas
+D. La primera causa son las infecciones
+E. La tasa más alta corresponde al grupo de 30 a 34 años
+Rpta: A
+
+58. Segundigesta nulípara de 41 años y 39 semanas de gestión por última regla, con control prenatal. Acude a Emergencia refiriendo pérdida de líquido y contracciones espaciadas. Al examen: feto en LCD, LF 134 por minuto. Ponderado fetal 3.400 gramos. Se observa flujo vaginal claro con olor a lejía. La conducta más adecuada es...
+A. Hospitalizar a la paciente y programarla para cesárea electiva, iniciar antibióticos de amplio espectro.
+B. Hospitalizar, iniciar antibióticos, madurar cuello con misoprostol, luego inducción con oxitocina por 6 horas.
+C. Observar a la paciente en emergencia por dos horas y de no evidenciar líquido amniótico dar de alta. Dar algún tratamiento para inducir el parto.
+D. Hospitalización, confirmar la RPM, descartar infección, pruebas de bienestar fetal, antibióticos y favorecer el parto por las vías más adecuada.
+E. Hospitalizar a la paciente en piso, indicar estimulación de pezones y favorecer parto espontáneo. Hacer pruebas de bienestar fetal.
+Rpta: D
+
+59. Gestante en la décimo cuarta semana, desde hace semanas presenta náuseas y vómitos persistentes sin respuesta al dimenhidrinato, ha recibido en los últimos 15 días sueros glucosados por vía EV. Actualmente presenta edema de miembros inferiores, taquicardia, diplopía, dificultad para la marcha, nistagmo y alteraciones mentales, PA: 100/70; pulso: 115 por minuto. Análisis: Hb: 9 g%, Na: 130 mEq/L, bilirrubina total: 2 mg%, bilirrubina directa: 1,4 mg%. ¿Cuál es la posibilidad diagnóstica?
+A. Encefalopatía hepática
+B. Encefalopatía de Wernicke
+C. Preeclampsia severa
+D. Síndrome de HELLP
+E. Hipertiroidismo de la gestante
+Rpta: B
+
+60. ¿Cuál de los siguientes eventos es poco probable que ocurra en el trabajo de parto prolongado?
+A. Caput succedaneum del recién nacido.
+B. Anillo de retracción patológico.
+C. Infección durante el parto.
+D. Ruptura uterina
+E. Embolia de líquido amniótico.
+Rpta: E
+
+
+# año: 2006
+
+61. En una gestante de 35 semanas, el estudio ecográfico reveló feto anencefálico. ¿En qué semana del desarrollo fetal se originó la anomalía?
+A. Cuarta
+B. Segunda
+C. Tercera
+D. Quinta
+E. Sexta
+Rpta: A
+
+62. Puérpera de 15 días, posparto eutócico. Llama al médico por presentar secreción vaginal serosanguinolenta. ¿Cuál es su apreciación?
+A. Requiere cultivo de secreción vaginal
+B. Debe iniciar antibioticoterapia
+C. Es una endometritis
+D. Es una vaginosis bacteriana
+E. Está dentro de lo normal
+Rpta: E
+
+63. Gestante de 30 semanas, con altura uterina de 33 cm. De las siguientes entidades: (1) Embarazo múltiple. (2) Feto en transversa. (3) Diabetes gestacional. (4) Restricción del crecimiento intrauterino. (5) Polihidramnios. ¿Cuáles son los diagnósticos más probables?
+A. 3, 4 y 5
+B. 1, 3 y 4
+C. 2, 3 y 4
+D. 2, 4 y 5
+E. 1, 3 y 5
+Rpta: E
+
+64. ¿Qué maniobra obstétrica permite comprobar el encajamiento de la presentación fetal?
+A. Tercera maniobra de Leopold
+B. Primera maniobra de Leopold
+C. Segunda maniobra de Leopold
+D. Cuarta maniobra de Leopold
+E. Peloteo
+Rpta: D
+
+65. La fecha probable de parto se calcula sumando …. días al primer día de la fecha de la última regla y se resta …. Meses:
+A. 7 -- 7
+B. 10 -- 7
+C. 10 -- 11
+D. 5 -- 3
+E. 7 -- 3
+Rpta: E
+
+66. Gestante a término de 35 años, acude a Emergencia por contracciones uterinas cada 3 minutos y sangrado vaginal de 10 cc. PA: 120/70; P: 84 x'; FR: 16 x'. Ecografía del día informa: feto único en longitudinal cefálica izquierda, placenta previa marginal. Latidos fetales: 148 x'. Se indica vía, análisis y se realiza TV en condiciones de operabilidad: incorporación 90%, dilatación 8cm, membranas íntegras. altura de la presentación C-0, variedad de posición OIIA, pelvis ginecoide. ¿Cuál es la conducta a seguir?
+A. Transfusión de sangre
+B. Acentuación del trabajo de parto
+C. Parto instrumentado
+D. Preparar para cesárea inmediata
+E. Esperar trabajo de parto espontáneo
+Rpta: E
+
+67. La denominación sinclitismo y asinclitismo se refiere a la relación entre…
+A. La sutura sagital y las espinas ciáticas
+B. La sutura interparietal y las tuberosidades izquierdas
+C. La sutura metópica y promontorio
+D. La sutura occipital y el promontorio
+E. La sutura sagital con el promontorio y el pubis
+Rpta: E
+
+68. El prolapso de cordón umbilical es menos frecuente en…
+A. Presentación pelviana con protrusión de pie
+B. Feto en situación transversa
+C. Parto prematuro
+D. Polihidramnios
+E. Presentación de vértex
+Rpta: E
+
+69. Primigesta a término en trabajo de parto, dilatación 7 cm presentación en C-4, membranas íntegras y prominentes conjugado diagonal 10,5 cm. Ponderado fetal 3.400 g. Señale el diagnóstico:
+A. Estrechez pélvica y prolapso de cordón
+B. Desproporción cefalopélvica por macrosomía fetal
+C. Desproporción cefalopélvica y procúbito de cordón
+D. Estrechez pélvica y Procúbito de cordón
+E. Estrechez pélvica
+Rpta: E
+
+70. Primigesta con 32 semanas de gestación por última regla, acude a Emergencia por dolor en epigástrico e hipocondrio derecho. PA: 180/100 mmHg, proteinuria ++; Tacto vaginal: cérvix posterior, orificio externo cerrado, pelvis ginecoide. El diagnóstico más probable es...
+A. Preeclampsia superpuesta e hipertensión crónica
+B. Preeclampsia severa y colecistitis
+C. Preeclampsia severa y DPP
+D. Preeclampsia severa y trabajo de parto
+E. Preeclampsia severa
+Rpta: E
+
+71. Mujer de 23 años, gestante a término, presenta edema de miembros inferiores, ictericia de piel y mucosas, equimosis en abdomen y miembros, epistaxis, sangrado de encías y oliguria. PA: 160/100 mmHg. Leucocitos: 15.000. Plaquetas: 10.000. Hb: 7g%. Reticulocitos: 11%. Bilirrubinas: 12 mg%. Indirecta 7 mg%. TGO: 190 U, TGP: 180 U. Creatinina: 6 mg%. Lámina periférica: abundantes esquistocitos, test de Coombs (-). ¿Cuál es la primera posibilidad diagnóstica?
+A. Púrpura trombótica trombocitopénica
+B. Púrpura Trombocitopénica idiopática
+C. Insuficiencia hepática aguda por hepatitis viral
+D. Síndrome de Evans
+E. Síndrome de Hellp
+Rpta: E
+
+72. El factor de riesgo más frecuente para embarazo ectópico es…
+A. Uso de anticonceptivos combinados
+B. Anovulación
+C. Antecedente de cesárea
+D. Gran Multiparidad
+E. Enfermedad inflamatoria pélvica
+Rpta: E
+
+73. El factor que con más frecuencia se asocia al desprendimiento prematuro de placenta es…
+A. Hipertensión maligna
+B. Edad materna avanzada
+C. Idiopático
+D. Multiparidad
+E. Traumatismo
+Rpta: C
+
+74. Se puede presentar útero de Couvelaire en…
+A. Placenta previa
+B. Acretismo placentario
+C. Placenta circunvalata
+D. Desprendimiento prematuro de placenta
+E. Rotura uterina
+Rpta: D
+
+75. Multípara con gestación de 38 semanas, que ingresa a emergencia, referida de un centro de salud, en trabajo de parto. Examen: dolor abdominal intenso, sangrado vaginal, taquicardia, polipnea, hipotensión, ausencia de latidos fetales, cese de dinámica uterina y fácil palpación de partes fetales. Señale la primera posibilidad diagnóstica:
+A. Inminencia de rotura uterina
+B. Abruptio placentae
+C. Feto muerto por desprendimiento prematuro de placenta
+D. Rotura uterina
+E. Placenta previa con muerte fetal
+Rpta: D
+
+76. Puérpera de parto gemelar que presenta sangrado vaginal profuso luego del alumbramiento. El diagnóstico más probable es…
+A. Ruptura uterina
+B. Coagulopatía
+C. Laceración de cuello uterino
+D. Retención de restos placentarios
+E. Atonía uterina
+Rpta: E
+
+77. El tratamiento inicial de la hemorragia posparto tardía es…
+A. Observación
+B. Curetaje uterino rápido
+C. Histerectomía
+D. Administración de oxitócicos por vía parenteral
+E. Taponamiento uterino
+Rpta: D
+
+78. La restricción del crecimiento intrauterino simétrico está asociada a…
+A. Malnutrición materna grave crónica
+B. Alteraciones cromosómicas
+C. Infección congénita por rubéola
+D. Insuficiencia placentaria
+E. Tabaquismo materno
+Rpta: B
+
+79. Gestante de 22 años, con 18 semanas de gestación por FUR, grupo sanguíneo A, factor Rh negativo. Antecedente de un parto eutócico, donde recibió inmunoglobulina Anti D. El embarazo actual es de su segundo compromiso. ¿Cuál es la conducta adecuada?
+A. Test de Liley
+B. Esperar porque no hay problema.
+C. Inmunoglobulina anti-D a las 26 y 32 semanas
+D. Inmunoglobulina anti-D dosis única
+E. Tipificación sanguínea de la pareja
+Rpta: E
+
+
+# año: 2007
+
+80. Ante el hallazgo solamente de una vena y una arteria al seccionar el cordón umbilical de un RN. ¿Qué procedimiento es el indicado?
+A. Urocultivo
+B. Electroforesis de hemoglobina
+C. Radiografía de tórax
+D. Radiografía simple de abdomen
+E. Ecografía abdominal
+Rpta: E
+
+81. Con la segunda maniobra de Leopold se diagnostica la…
+A. Situación fetal
+B. Actitud fetal
+C. Variedad de presentación fetal
+D. Posición fetal
+E. Presentación fetal
+Rpta: D
+
+82. La episiotomía medio-lateral es mejor que la mediana por…
+A. Mejor cicatrización
+B. Dolor mínimo
+C. Fácil de reparar
+D. Posibilidad de ampliarla
+E. Menor sangrado
+Rpta: D
+
+83. Al desprenderse la placenta, la hemostasia del sitio de implantación depende principalmente de…
+A. La fibrinogenemia
+B. El recuento de plaquetas
+C. La contracción miometrial
+D. La volemia
+E. Los factores de la coagulación
+Rpta: C
+
+84. ¿Cuál aseveración relacionada con el trabajo de parto precipitado es la correcta?
+A. Las contracciones desordenadas con períodos breves de relajación no afectan significativamente el riesgo uterino.
+B. Con frecuencia podemos asistir a una embolia de líquido amniótico
+C. Es raro que después del parto se presente atonía uterina y hemorragia
+D. Dilatación de 5cm/h o más en nulíparas y 10 cm/h en multíparas
+E. Los efectos maternos son graves si el cuello está significativamente incorporado y el periné y vagina relajados.
+Rpta: D
+
+85. Primigesta en trabajo de parto, 6 cm de dilatación con membranas íntegras prominentes. C-4. Se tacta cordón; conjugado diagonal 10,5 cm; ponderado fetal 3.500 g. ¿Cuál es su diagnóstico?
+A. Estrechez pelviana y deflexión II
+B. Desproporción cefalopélvica por macrosomía fetal
+C. Desproporción cefalopélvica y prolapso de cordón
+D. Estrechez pelviana y Procúbito de cordón
+E. Estrechez pelviana y prolapso de cordón
+Rpta: D
+
+86. Gestante de 38 años, G5 P3012, con 37,5 semanas, portadora de un mioma subseroso de 8 cm, en cara anteroinferior del cuello uterino, sin molestias. ¿Cuál sería el manejo apropiado?
+A. Cesárea seguida de miomectomía
+B. Cesárea segmentaria
+C. Cesárea seguida de histerectomía
+D. Control y evaluación semanal
+E. Laparotomía con miomectomía
+Rpta: B
+
+87. Puérpera de 49 horas, Cesareada por RPM de 21 horas, inducción fallida y trabajo de parto prolongado. Al examen: temperatura de 39.3ºC, taquicardia, sudoración profusa e hipotensión. ¿Cuál es la presunción diagnóstica más probable?
+A. Pielonefritis
+B. Endometritis granulomatosa
+C. Infección de herida operatoria
+D. Sepsis
+E. Tromboflebitis
+Rpta: D
+
+88. Adolescente de 15 años, con 32 semanas de gestación, sin CPN, acude a emergencia por dolor epigástrico y cefalea. Al examen impresiona como embarazo de 6 meses por altura uterina. PA: 160/110 mmHg. Proteinuria (+++). El diagnóstico más probable es…
+A. Preeclampsia superpuesta
+B. Eclampsia
+C. Hipertensión transitoria
+D. Preeclampsia severa
+E. Síndrome HELLP
+Rpta: D
+
+89. En la etiología del aborto espontáneo, el factor responsable de más de 60% de los casos es:
+A. Metabólico
+B. Anatómico materno
+C. Infeccioso
+D. Inmunológico
+E. Ovular
+Rpta: E
+
+90. Al realizar un legrado uterino por aborto incompleto se produce una perforación uterina con cureta cortante. ¿Cuál es la conducta a seguir?
+A. Observación
+B. Administrar analgésicos
+C. Control de funciones vitales
+D. Laparotomía exploratoria
+E. Transfundir sangre
+Rpta: C
+
+91. Gestante de 27 años, con 30 semanas por última regla, G4, P 2012, cesareada anterior 2 veces. Refiere sangrado en regular cantidad sin contracciones. El diagnóstico más probable es…
+A. Rotura del seno marginal
+B. Desprendimiento prematuro de placenta
+C. Placenta acreta
+D. Placenta previa
+E. Rotura uterina
+Rpta: D
+
+92. Gestante a término con sangrado vaginal, en quién se ha descartado las principales causas de hemorragia del tercer trimestre. ¿Cuál sería la indicación más apropiada?
+A. Observación
+B. Administración de tocolíticos
+C. Cesárea
+D. Inducción del trabajo de parto.
+E. Transfusión de sangre
+Rpta: C
+
+93. Con relación al desprendimiento prematuro de la placenta, de los siguientes, el factor predisponente más frecuente es…
+A. Traumatismo externo
+B. Consumo de cocaína
+C. Hábito de fumar
+D. Preeclampsia
+E. Trombofilia
+Rpta: D
+
+94. ¿Cuáles son los signos y síntomas de la ruptura uterina consumada?
+A. Sangrado vaginal, crecimiento uterino, hipertonía
+B. Acinturamiento del útero, dinámica uterina intensa, sufrimiento fetal agudo
+C. Descenso del útero, sangrado silencioso, dinámica uterina irregular
+D. Cese de contracciones uterinas, palpación fetal fácil, sufrimiento fetal agudo
+E. Tono uterino aumentado, sangrado escaso, taquicardia, hipotensión
+Rpta: D
+
+95. ¿Cuál es la causa de hemorragia de origen fetal en la segunda mitad del embarazo?
+A. Placenta previa
+B. Desprendimiento prematuro de placenta
+C. Placenta circunvalata
+D. Vasa previa
+E. Rotura uterina
+Rpta: D
+
+96. Gestante de 32 semanas, con polihidramnios de instalación rápida, presenta disnea, dolor abdominal y dificultad para caminar. ¿Cuál es el tratamiento indicado?
+A. Indometacina
+B. Amniotomía
+C. Diuréticos
+D. Amniocentesis
+E. Reposo en cama
+Rpta: D
+
+97. ¿Cuál de los siguientes signos y síntomas NO corresponde al cuadro de embolia de líquido amniótico?
+A. Disnea
+B. Cianosis
+C. Hipertermia
+D. Dolor torácico
+E. Hipotensión arterial
+Rpta: C
+
+
+# año: 2009
+
+98. ¿Cuál de los siguientes se originan a partir del trofoblasto?
+A. Placenta
+B. Epidermis cutánea
+C. Alantoides
+D. Saco vitelino
+E. Óvulo
+Rpta: A
+
+99. El volumen promedio de líquido amniótico en una gestante a término es:
+A. 300 ml
+B. 250 ml
+C. 500 ml
+D. 1000 ml
+E. 800 ml
+Rpta: D
+
+100. ¿Cuál es la fisiología de descenso de la presión arterial en el embarazo?
+A. Baja de presión por hipovolemia fisiológica
+B. Baja de la presión por vasodilatación generalizada
+C. Baja de la presión arterial con aumento de angiotensina
+D. Baja de la presión arterial sin aumento de angiotensina
+E. Baja de presión por sangrado oculto
+Rpta: D
+
+101. La tercera maniobra de Leopold permite establecer…
+A. Posición
+B. Encajamiento
+C. Actitud
+D. Presentación
+E. Situación
+Rpta: D
+
+102. ¿Qué es el encajamiento del feto?
+A. Cuando el diámetro fronto-occipital del feto llega a la pelvis
+B. Cuando el diámetro biparietal del feto se dirige a la pelvis
+C. Cuando el diámetro biparietal del feto ha superado el estrecho superior de la pelvis.
+D. Cuando el diámetro biparietal del feto se atraviesa el cérvix uterino
+E. Cuando el diámetro fronto-occipital del feto ha superado el estrecho superior de la pelvis
+Rpta: C
+
+103. Signo inmediato que indica desprendimiento de la placenta:
+A. Elevación del útero
+B. Dolor intenso
+C. Palpación de partes fetales
+D. Sangrado rojo intenso indoloro
+E. Fiebre materna y bradicardia fetal
+Rpta: A
+
+104. La complicación hematológica más frecuente en el hijo de madre diabética es:
+A. Plaquetopenia
+B. Anemia
+C. Policitemia
+D. Hipoglucemia
+E. Hipoglicemia
+Rpta: C
+
+105. La contraindicación absoluta para lactancia materna…
+A. Infección materna por VIH
+B. Infección materna por Hepatitis B
+C. Infección materna por TBC
+D. Infección, materna por Hepatitis C
+E. Infección materna por herpes
+Rpta: A
+
+106. ¿Cuál es el antirretroviral que está totalmente contraindicado en gestantes con VIH-SIDA en el I trimestre?
+A. Zidovudina
+B. Nevirapina
+C. Epivir
+D. Efavirenz
+E. Lamivudina/Zidovudina
+Rpta: D
+
+107. Tratamiento antibiótico de elección para la pielonefritis durante el embarazo:
+A. Nitrofurantoína
+B. Ceftriaxona
+C. Amikacina
+D. Gentamicina
+E. Fosfomicina trometamol
+Rpta: B
+
+108. Puérpera en el 6to día post parto, actualmente con fiebre, dolor abdominal, loquios purulentos y fétidos, útero involucionado de 17 cm. ¿Cuál es el diagnóstico más probable?
+A. Vaginosis bacteriana
+B. Endometriosis
+C. Endometritis
+D. Tricomoniasis
+E. Clamidiasis
+Rpta: C
+
+109. ¿Cuál es el régimen antibiótico más efectivo para el tratamiento de la endometritis puerperal?
+A. Clindamicina + Ciprofloxacino
+B. Ciprofloxacino + Metronidazol
+C. Clindamicina y Gentamicina
+D. Ceftriaxona + Clindamicina
+E. Doxiciclina + Rifampicina
+Rpta: C
+
+110. De los siguientes hallazgos, no se encuentran en preeclampsia severa…
+A. Cefalea intensa con escotomas
+B. Presión arterial sistólica mayor a 160 mmHg
+C. Elevación de las transaminasas
+D. Hemodilución
+E. Dolor abdominal epigástrico
+Rpta: D
+
+111. El factor de riesgo más frecuente para el embarazo ectópico es:
+A. Enfermedad inflamatoria pélvica
+B. Anovulación
+C. Antecedentes de cesárea
+D. Gran Multiparidad
+E. Uso de anticonceptivos combinados
+Rpta: A
+
+112. ¿Cuál de los siguientes procedimientos tiene mínima importancia para el diagnóstico de embarazo ectópico?
+A. Culdoscopía
+B. Colpoceliocentesis
+C. Colposcopía
+D. Colpotomía
+E. Culdocentesis
+Rpta: C
+
+113. ¿Cuál de los siguientes factores de riesgo no se asocia a la placenta previa?
+A. Edad avanzada
+B. Multiparidad
+C. Nuliparidad
+D. Cicatriz operatoria uterina previa
+E. Endometritis anterior
+Rpta: C
+
+114. ¿Cuál es la causa más frecuente de muerte materna en el Perú?
+A. Hemorragia
+B. Rotura de aneurisma cerebral
+C. Infecciones
+D. Hipertensión inducida por el embarazo
+E. Insuficiencia respiratoria
+Rpta: A
+
+115. ¿Cuál es el examen auxiliar más utilizado para evaluar la restricción del crecimiento intrauterino?
+A. Ecografía
+B. Resonancia magnética
+C. Tomografía
+D. Radiografía
+E. Gammagrafía
+Rpta: A
+
+116. En una gestante de 20 semanas diagnosticada de hipertiroidismo por enfermedad de Graves-Basedow, ¿Cuál sería el tratamiento más adecuado?
+A. Observación
+B. Antitiroideos de dosis altas
+C. Ablación quirúrgica
+D. Ablación por Yodo radiactivo
+E. Antitiroideos a dosis bajas
+Rpta: E
+
+117. Fármaco de elección para el tratamiento del hipertiroidismo diagnosticado durante el embarazo…
+A. Levotiroxina
+B. Tiroidectomía subtotal
+C. Yodo Radioactivo
+D. Propiltiouracilo
+E. Propanolol
+Rpta: D
+
+118. En una gestante con diagnóstico de Sífilis. ¿Qué antibiótico prescribiría?
+A. Azitromicina
+B. Ceftriaxona
+C. Amikacina
+D. Clindamicina
+E. Penicilina
+Rpta: E
+
+119. Mujer de 25 años con gestación de 20 semanas. Refiere contacto con familiar sospecha de rubéola. ¿Qué acciones tomaría?
+A. Observación y seguimiento
+B. Aplicación de vacuna de virus vivo atenuado
+C. Aborto terapéutico
+D. Aplicación de vacuna y suero hiperinmune
+E. Aplicación de suero hiperinmune
+Rpta: E
+
+
+# año: 2010
+
+120. Al momento de la implantación, el producto se encuentra en estadio de:
+A. Cigoto
+B. Blastocisto
+C. Mórula
+D. Gástrula
+E. Embrión
+Rpta: B
+
+121. De los siguientes medicamentos, ¿Cuál inhibe las contracciones uterinas?
+A. LH
+B. Estrógenos
+C. Andrógenos
+D. FSH
+E. Progesterona
+Rpta: E
+
+122. ¿Cuál es el tipo de placentación en la especie humana?
+A. Hemocorial
+B. Endoteliocorial
+C. Epiteliocorial
+D. Coriocorial
+E. Todos se pueden dar
+Rpta: A
+
+123. La maniobra que permite al médico controlar el parto de la cabeza y que favorece su extensión es la maniobra de:
+A. Mc Burney
+B. Pinard
+C. Dandy
+D. Mc Robert
+E. Ritgen
+Rpta: E
+
+124. Durante el parto en presentación de cara. ¿Cuál es el diámetro que ofrece la cabeza fetal a la pelvis materna?
+A. Diámetro escapulohumeral
+B. Diámetro transversal
+C. Diámetro Occipito-bregmático
+D. Diámetro naso frontal
+E. Diámetro submento-bregmático
+Rpta: E
+
+125. La Maniobra de Mauriceau se usa en…
+A. Desproporción céfalo pélvica
+B. Parto por cesárea
+C. Parto gemelar
+D. Parto podálico
+E. Parto prolongado
+Rpta: D
+
+126. Mejor forma de evitar la transmisión vertical del VIH:
+A. Evitar lactancia materna
+B. Tratamiento antirretroviral
+C. Parto vaginal
+D. Inducción del parto
+E. Cesárea
+Rpta: E
+
+127. Gestante de 16 semanas que acude por eliminar líquido amniótico. Al examen se verifica, efectivamente, la pérdida de líquido amniótico y dilatación del orificio cervical externo de 2 cm. ¿Cuál es el diagnóstico más probable?
+A. Aborto inminente
+B. Aborto inevitable
+C. Amenaza de aborto
+D. Aborto frustro
+E. Aborto retenido
+Rpta: B
+
+128. Paciente de 23 años, con gestación de 15 semanas. Presenta sangrado vaginal escaso. Cérvix blando, cerrado. ¿Cuál es su diagnóstico?
+A. Aborto retenido
+B. Aborto en curso
+C. Embarazo ectópico
+D. Embarazo molar
+E. Amenaza de aborto
+Rpta: E
+
+129. Mujer de 19 años, con FUR hace 5 semanas. Presenta sangrado vaginal escaso. ¿Qué actitud es la más recomendable en esta paciente?
+A. Implantar un DIU
+B. Observar
+C. Controlar en 4 semanas más
+D. Dosar HCG (Confirmar gestación)
+E. Anticonceptivos orales
+Rpta: D
+
+130. Localización más frecuente de embarazo ectópico es…
+A. Cervical
+B. Tubárico
+C. Ovárico
+D. Endometrial
+E. Ampular
+Rpta: E
+
+131. Paciente de 14 años, sin antecedente de relaciones sexuales, con FUR hace 10 días. Refiere dolor en hipocondrio izquierdo tipo cólico. Al examen físico: hipocondrio izquierdo doloroso a la palpación superficial, lado derecho normal. ¿Cuál es el diagnóstico más probable?
+A. Enfermedad inflamatoria Pélvica
+B. Apendicitis aguda
+C. Embarazo ectópico
+D. Ovario poliquístico
+E. Quiste de ovario
+Rpta: C
+
+132. El dato clínico más frecuente en pacientes con un embarazo ectópico es…
+A. Sangrado vaginal
+B. Dolor abdominal
+C. Fiebre
+D. Anemia aguda
+E. Shock
+Rpta: B
+
+133. Gestante de 13 semanas por FUR, que presenta desde la quinta semana de embarazo, náuseas y vómitos. Se detecta un ligero aumento de la PA y proteinuria, el fondo uterino llega a nivel del ombligo, el útero está relajado y no se constatan contracciones. ¿Cuál es el diagnóstico presuntivo?
+A. Embarazo ectópico
+B. Embarazo normal
+C. Embarazo gemelar
+D. Embarazo molar
+E. Emesis gravídica
+Rpta: D
+
+134. Causa más frecuente de sufrimiento fetal agudo (SFA) severo:
+A. HELP
+B. Sepsis
+C. Hipoxia
+D. Ruptura de membranas
+E. Desprendimiento prematuro de placenta
+Rpta: E
+
+135. Causa de muerte materna más frecuente en el Perú…
+A. Desnutrición
+B. Tuberculosis
+C. Hipertensión arterial
+D. Accidentes de tránsito
+E. Hemorragia
+Rpta: E
+
+
+# año: 2011
+
+136. ¿Cuál es el método más precoz de diagnóstico de embarazo utilizando la subunidad beta de la hormona gonadotropina humana?
+A. Al 2do día de la implantación
+B. Al 1er día de la concepción
+C. Al 1er día del día que le toca su menstruación
+D. Después del primer mes de embarazo
+E. Al 5to día del día que le tocaba su menstruación
+Rpta: A
+
+137. ¿Qué valora la Segunda Maniobra de Leopold?
+A. Posición
+B. Situación
+C. Presentación
+D. Altura
+E. Actitud
+Rpta: A
+
+138. Paciente de 39 semanas de gestación, que tiene antecedentes de 1 aborto, un embarazo múltiple con parto vaginal sin complicaciones, ¿Cuál es su fórmula obstétrica para Paridad?
+A. 1001
+B. 1011
+C. 2012
+D. 1012
+E. 112
+Rpta: C
+
+139. En la presentación cefálica de sincipucio, cuál es el punto de referencia de la cabeza fetal:
+A. Bregma
+B. Nariz
+C. Fontanela posterior
+D. Mentón
+E. Occipucio
+Rpta: A
+
+140. ¿Cuál de las siguientes patologías es indicación absoluta de cesárea?
+A. Preeclampsia
+B. Anomalías fetales
+C. Placenta previa central
+D. Embarazo múltiple
+E. Cesareada anterior
+Rpta: C
+
+141. Paciente en tratamiento antituberculoso, que tiene un recién nacido diagnosticado con sordera congénita. ¿De los siguientes fármacos cuál está relacionado con esta patología?
+A. Doxiciclina
+B. Amikacina
+C. Estreptomicina
+D. Isoniacida
+E. Rifampicina
+Rpta: C
+
+142. Es una contraindicación absoluta de la lactancia materna:
+A. VIH
+B. Tuberculosis
+C. Mastitis
+D. Tifoidea
+E. Cardiopatía descompensada
+Rpta: A
+
+143. Cuál sería el Tratamiento de elección en la ITU en una gestante en 3er Trimestre:
+A. Nitrofurantoina
+B. Cefalosporina
+C. Sulfa
+D. Penicilina
+E. Metronidazol
+Rpta: B
+
+144. Paciente post cesareada por desproporción céfalo pélvica, que al segundo día post parto presenta loquios malolientes, subinvolución uterina y fiebre. ¿Cuál es el diagnóstico más probable?
+A. Mastitis
+B. Endometritis
+C. Infección de Herida Operatoria
+D. Endometriosis
+E. Sepsis
+Rpta: B
+
+145. El factor predisponente más frecuente (o más importante) para preeclampsia es:
+A. Hipertensión arterial crónica
+B. Diabetes mellitus
+C. Placenta previa
+D. Mola hidatiforme
+E. Vasculopatía crónica
+Rpta: E
+
+146. Gestante de 37 semanas, refiere cefalea, escotomas, acúfenos, PA: 160/100, proteínas cualitativas 3(+), no trabajo de parto, usted se encuentra en un puesto de salud. ¿Cuál es la conducta más adecuada a seguir?
+A. Observación más control de PA c/2hrs
+B. Inducción de parto
+C. Colocar vía EV más referencia
+D. Transferencia inmediata
+E. Cesárea
+Rpta: C
+
+147. Paciente de menos de 12 semanas de gestación, que presenta dolor abdominal bajo, sangrado y a las especuloscopía se encuentra oci abierto con pérdida de líquido ¿cuál sería el diagnóstico?
+A. Aborto completo
+B. Aborto inevitable
+C. Aborto incompleto
+D. Amenaza de aborto
+E. Embarazo ectópico
+Rpta: B
+
+148. Multigesta de 10 semanas con sangrado vaginal y dolor abdominal, altura uterina 18 cm orificio cervical entreabierto, ecografía con útero con vesículas con feto no viable. ¿Cuál es el diagnóstico?
+A. Mola completa
+B. Mola parcial
+C. Mola hidatiforme
+D. Degeneración hidrópica
+E. Mola invasiva
+Rpta: B
+
+149. Gestante de 34 semanas de gestación, con antecedente de aborto hace 18 meses y antecedente de legrado uterino. Presenta sangrado rojo vivo, sin contracciones uterinas, sin dolor. FCF=158 LCF por minuto. Nos encontramos ante un caso de…
+A. Placenta previa
+B. Abruptio placentae
+C. Desprendimiento prematuro de placenta
+D. Rotura placentaria
+E. Rotura Vasa Previa
+Rpta: A
+
+150. Gestante de 38 semanas que presenta dolor suprapúbico que no cede al calmar las contracciones, al examen se palpa anillo de contracción, tiene una altura uterina de 34 cm. El diagnóstico más probable es:
+A. Abruptio placentae
+B. Desprendimiento prematuro de placenta
+C. Placenta previa
+D. Rotura uterina inminente
+E. Vasa previa
+Rpta: D
+
+151. Gestante multípara, con antecedente de 7 embarazos previos que durante el posparto inmediato presenta sangrado, útero a nivel de ombligo, que disminuye ligeramente con masaje uterino. ¿Cuál es el Diagnóstico probable?
+A. Retención de restos
+B. Atonía uterina
+C. Retención de lóbulo placentario
+D. Rotura uterina
+E. Desgarro cervical
+Rpta: B
+
+152. Causa más frecuente de parto pretérmino:
+A. Oligohidramnios
+B. Diabetes mellitus
+C. Parto pretérmino anterior
+D. Polihidramnios
+E. Preeclampsia
+Rpta: C
+
+153. Causa más frecuente de embarazo postérmino:
+A. Polihidramnios
+B. Error en el cálculo de edad gestacional
+C. Oligohidramnios
+D. RPM
+E. Tabaco
+Rpta: B
+
+154. La vaginosis bacteriana se asocia a:
+A. Rotura prematura de membrana
+B. Parto inmaduro
+C. Parto postérmino
+D. Preeclampsia
+E. Macrosomía
+Rpta: A
+
+155. ¿Qué antibióticos están contraindicados en el primer trimestre de la gestación?
+A. Ampicilina
+B. Cefalosporina
+C. Metronidazol
+D. Nitrofurantoína
+E. Amoxicilina
+Rpta: C
+
+
+# año: 2012
+
+156. ¿Cuál de las siguientes alternativas es un cambio fisiológico en la gestante?
+A. Incremento del peristaltismo intestinal
+B. Disminución de la filtración glomerular
+C. Aumento de la frecuencia cardiaca en 10 latidos x min.
+D. Disminución del tamaño de la hipófisis
+E. Aumento del volumen residual pulmonar
+Rpta: C
+
+157. ¿Qué tipo de inmunidad confiere el traspaso de anticuerpos maternos hacia el feto?
+A. Activa artificial
+B. Activa natural
+C. Primaria
+D. Pasiva artificial
+E. Pasiva natural
+Rpta: E
+
+158. Según normas del MINSA, el "control prenatal reenfocado" considera…
+A. dosaje de fibronectina
+B. identificación de violencia familiar
+C. ecografía Doppler del primer trimestre
+D. perfil biofísico a las 24 horas semanas
+E. test no estresante a las 25 semanas
+Rpta: B
+
+159. ¿Cuál es el predictor de cromosomopatía en el primer trimestre del embarazo?
+A. Hipoplasia del hueso nasal
+B. Fémur corto
+C. Quiste del plexo coroideo
+D. Onfalocele
+E. Signo de la banana
+Rpta: A
+
+160. De los parámetros considerados en el perfil biofísico fetal, ¿cuál es el primero en aparecer durante la vida intrauterina?
+A. Tono fetal
+B. Movimientos corporales gruesos
+C. Reactividad cardíaca
+D. Movimientos de la cabeza
+E. Deglución de líquido amniótico
+Rpta: A
+
+161. Al tacto vaginal. ¿Cuál es el punto de referencia en la presentación de cara del feto?
+A. Frente
+B. Occipucio
+C. Bregma
+D. Mentón
+E. Nariz
+Rpta: D
+
+162. ¿En cuál de las siguientes alternativas es menos probable el parto vaginal?
+A. Presentación de frente
+B. Presentación de cara mentó anterior
+C. Asinclitismo posterior
+D. Presentación compuesta
+E. Posición occipital posterior
+Rpta: A
+
+163. Gestante de 37 semanas con dolor en epigastrio, PA: 140/90 mmHg, albuminuria (+), ponderado fetal 1500gr. ¿Cuál es el diagnóstico más probable?
+A. Preeclampsia severa
+B. Preeclampsia leve
+C. Hipertensión gestacional severa
+D. Hipertensión gestacional leve
+E. Preeclampsia sobreagregada
+Rpta: A
+
+164. ¿Cuál de las siguientes alternativas es criterio para considerar síndrome de HELLP?
+A. Transaminasas menores de 50 mg/dL
+B. LDH mayor de 600 UI/L
+C. Plaquetas mayores de 160 000 mm3
+D. Cefalea global intensa
+E. Hematuria
+Rpta: B
+
+165. Gestante de 38 semanas con PA: 160/110 mmHg y Albuminuria (+++). ¿Cuál es la alternativa terapéutica más apropiada?
+A. Sulfato de magnesio 6 gr EV en bolo y 2 gr EV x hora
+B. Betametasona 12 mg EV c/12 horas
+C. Misoprostol 200 ug vía vaginal c/6 horas
+D. Sulfato de magnesio 2 gr IM en cada glúteo
+E. Sulfato de magnesio 1 gr EV en bolo y 1 gr EV x hora
+Rpta: A
+
+166. ¿Cuál es el primer signo que aparece en la intoxicación por sulfato de magnesio en gestantes?
+A. Arreflexia osteotendinosa
+B. Bradicardia
+C. Miosis pupilar
+D. Diaforesis
+E. Relajación esfinteriana
+Rpta: A
+
+167. Gestante de 18 semanas, acude por pérdida de líquido amniótico, sin contracciones uterinas. Antecedente de 2 partos inmaduros a las 27 y 25 semanas, precedidos de rotura de membrana sin contracción uterina. El diagnóstico más probable es:
+A. Útero arcuato
+B. Hipoplasia uterina
+C. Incompetencia cervical
+D. Útero bicorne
+E. Miomatosis uterina
+Rpta: C
+
+168. Mujer de 5 semanas de amenorrea. Al examen: funciones vitales normales, abdomen blando, leve dolor en hipogastrio, no rebote. Examen pélvico: cérvix blando, orificio externo cerrado, útero de 7 cm. no doloroso. BHCG: 2500 UI. Ecografía: endometrio homogéneo de 8 mm. ¿Cuál es el diagnóstico más probable?
+A. Aborto completo
+B. Embarazo ectópico complicado
+C. Amenaza de aborto
+D. Embarazo ectópico no complicado
+E. Retención de restos post aborto
+Rpta: D
+
+169. Gestante de 30 semanas, mientras dormía presenta sangrado vaginal de aproximadamente 30 cc., rojo rutilante. Movimientos fetales disminuidos. No presenta contracciones uterinas. ¿Cuál es el diagnóstico más probable?
+A. Rotura del seno marginal
+B. Placenta previa
+C. Abruptio placentae
+D. Vasa previa
+E. Rotura uterina
+Rpta: B
+
+170. ¿Cuál es el comportamiento de la vellosidad en la placenta increta?
+A. Invade al músculo vesical
+B. Está adherida al miometrio
+C. Atraviesa el miometrio y llega a la serosa
+D. Invade a la serosa vesical
+E. Se introduce en el miometrio, pero no lo atraviesa
+Rpta: E
+
+171. Paciente de 32 semanas de gestación, presenta hemorragia vaginal oscura y escasa, útero hipertónico y ausencia de latidos fetales. ¿Cuál es el diagnóstico más probable?
+A. Rotura de vasa previa
+B. Rotura uterina
+C. Placenta previa
+D. Desprendimiento prematuro de placenta
+E. Placenta de inserción baja
+Rpta: D
+
+172. Con relación a la hemorragia post parto señale lo correcto:
+A. El misoprostol es el tratamiento de elección
+B. La causa más frecuente es acretismo placentario
+C. Debe calcularse la pérdida sanguínea
+D. Debe indicarse histerectomía subtotal lo más pronto posible
+E. La comprensión de la Aorta está contraindicada
+Rpta: C
+
+173. En el Perú la causa más frecuente de muerte materna indirecta es:
+A. TBC
+B. Aborto
+C. Nefropatía
+D. Hemorragia post parto
+E. Preeclampsia
+Rpta: A
+
+174. En el análisis de la mortalidad materna según la OMS, la "tercera demora" consiste en…
+A. falta de capacidad resolutiva
+B. llegar al establecimiento de salud
+C. reconocer los síntomas
+D. tomar la decisión
+E. empoderar a la mujer
+Rpta: B
+
+175. ¿Cuál de las siguientes infecciones causa con más frecuencia parto pretérmino?
+A. Vaginosis bacteriana
+B. Sífilis
+C. Gonorrea
+D. Vaginitis trichomoniásica
+E. Listeriosis
+Rpta: A
+
+176. Una de las siguientes drogas NO se utiliza como tocolíticos:
+A. Atosibán
+B. Hidroclorotiazida
+C. Alcohol
+D. Indometacina
+E. Sulfato de magnesio
+Rpta: B
+
+177. La presentación más frecuente en el embarazo gemelar es:
+A. Transversa - Transversa
+B. Cefálica - Transversa
+C. Podálica - Podálica
+D. Cefálica - Podálica
+E. Cefálica - Cefálica
+Rpta: E
+
+178. La visualización ecográfica del signo "T invertida" en la membrana amniótica, es indicativo de embarazo…
+A. monocoriónico
+B. bicoriónico
+C. Bicigótico
+D. ectópico
+E. frustro
+Rpta: A
+
+179. Gestante de 34 semanas por última regla confiable. Actualmente tiene altura uterina de 28cm, ecografía reciente: gestación de 33 semanas por diámetro biparietal, longitud de fémur y 29 semanas por circunferencia abdominal. El diagnóstico más probable es:
+A. RCIU asimétrico
+B. RCIU simétrico
+C. Pequeño constitucional
+D. RCIU dismórfico
+E. Pequeño normal
+Rpta: A
+
+180. Gestante de 29 semanas acude por pérdida evidente del líquido amniótico. Tº 36. 8º C, FC: 70x, FCF: 140x. Sin dinámica uterina. ¿Cuál es la actitud terapéutica?
+A. Maduración cervical
+B. Antibioticoterapia
+C. Administrar nifedipino
+D. Indicar cesárea
+E. Reevaluación en 48 horas
+Rpta: B
+
+181. El manejo más adecuado en gestante Rh negativo es…
+A. tratar el oligohidramnios con amnioinfusión
+B. Doppler de la arteria uterina para evaluar la anemia fetal
+C. administrar la vacuna anti-D a las 72 horas post parto en madre sensibilizada
+D. administrar la vacuna anti-D a las 28 semanas en la no sensibilizada
+E. administrar la vacuna anti-D hecho el diagnóstico de embarazo
+Rpta: D
+
+182. ¿Con qué patología neonatal se asocia el polihidramnios?
+A. Agenesia renal
+B. Anencefalia
+C. Hipoplasia pulmonar
+D. Atresia uretral
+E. Amnios nodoso
+Rpta: B
+
+
+# año: 2013
+
+183. ¿Cómo se denomina al signo que se presenta durante el embarazo, cuando la mucosa vaginal cambia a color azulado oscuro?
+A. Chadwick
+B. Hegar
+C. Piskasek
+D. Goodell
+E. Kaplinsky
+Rpta: A
+
+184. En un embarazo normal, el incremento del volumen sanguíneo está dado a expensas de:
+A. Plaquetas
+B. Más eritrocitos que plasma
+C. Eritrocitos
+D. Más plasma que eritrocitos
+E. Glóbulos blancos y eritrocitos
+Rpta: D
+
+185. En un embarazo a término, cuando se identifica la cabeza fetal. ¿Qué maniobra de Leopold se realiza?
+A. Cuarta
+B. Primera
+C. Segunda
+D. Tercera
+E. quinta
+Rpta: D
+
+186. Mujer de 26 años, acude a control prenatal. Nulípara con antecedentes de un embarazo molar hace 14 meses y embarazo ectópico hace 3 años. Actualmente presenta gestación de 23 semanas con estudio ecográfico que revela embarazo gemelar. ¿Cuál es su fórmula obstétrica actual?
+A. G2 P0010
+B. G3 P0020
+C. G3 P0010
+D. G4 P0120
+E. G4 P0020
+Rpta: B
+
+187. Si usted está controlando una gestante en labor de parto y detecta desaceleraciones tardías persistentes. ¿Cuál es la conducta a seguir?
+A. Observación
+B. Cesárea
+C. Monitoreo fetal
+D. Estimulación de trabajo de parto
+E. Analgesia
+Rpta: B
+
+188. En el examen obstétrico de una gestante a término. ¿Cuál es el punto de referencia para la presentación de vértice?
+A. El acromion
+B. La fontanela anterior
+C. Los orificios nasales
+D. La fontanela posterior
+E. La frente
+Rpta: D
+
+189. En una deflexión de II Grado. ¿Cuáles son las estructuras anatómicas palpables del tacto vaginal?
+A. Sutura frontal y lambdoidea
+B. Arcos supraorbitarios y mentón
+C. Dorso de la nariz y sutura bregmática
+D. Fontanela anterior y occipucio
+E. Dorso de la nariz y fontanela lambdoidea
+Rpta: C
+
+190. ¿Cuál es la medida más efectiva para reducir el riesgo de infección uterina por cesárea?
+A. Reducción del tiempo operatorio
+B. Lavado adecuado de manos
+C. Profilaxis antibiótica
+D. Habilidad y destreza del cirujano
+E. Oxitócicos en el perioperatorio
+Rpta: C
+
+191. El manejo inadecuado de la bacteriuria asintomática en una gestante predispone a:
+A. Anemia crónica
+B. Enfermedad inflamatoria pélvica
+C. Disminución de la función renal
+D. Vaginosis bacteriana
+E. Pielonefritis aguda
+Rpta: E
+
+192. ¿Cuál es el criterio para hacer el diagnóstico de preeclampsia?
+A. Plaquetas de 150000/mm3
+B. Proteinuria > 0.3 g/24 horas
+C. Convulsiones
+D. Creatinina sérica de 0.9 mg/dL
+E. PA>=130/85 mmHg
+Rpta: B
+
+193. Multigesta de 40 años con 38 semanas de gestación, G5 P3104, refiere cefalea global intensa, dolor abdominal y hemorragia vaginal escasa. Antecedente: Desprendimiento prematuro de placenta en su última gestación, hipertensión arterial crónica y tabaquismo. Al examen físico: PA: 180/110 mmHg e hipersensibilidad uterina. Proteinuria cualitativa 3+. ¿Cuál es el diagnóstico?
+A. Síndrome de HELLP
+B. Hipertensión arterial crónica
+C. Preeclampsia leve
+D. Eclampsia
+E. Preeclampsia severa
+Rpta: E
+
+194. Gestante de 19 semanas, presenta pérdida de líquido amniótico, comprobada a la especuloscopía, sin fiebre ni otras manifestaciones clínicas. ¿Cuál es el diagnóstico más probable?
+A. Aborto inevitable
+B. Aborto incompleto
+C. Amenaza de parto
+D. Desprendimiento placentario
+E. Placenta previa
+Rpta: A
+
+195. ¿La expulsión parcial de restos ovulares del útero se denomina aborto…?
+A. incompleto
+B. en curso
+C. retenido
+D. frustro
+E. inminente
+Rpta: A
+
+196. ¿Cuál es la estructura anatómica donde anida el embarazo ectópico con mayor frecuencia?
+A. Ovario
+B. Fimbria
+C. Istmo
+D. Intersticio
+E. Ámpula
+Rpta: E
+
+197. Mujer de 27 años con vida sexual activa sin protección, acude a emergencia por dolor en zona de hipogastrio, tipo cólico persistente y refiere sangrado vaginal escaso. FUR: hace 8 semanas. Niega alza térmica. ¿Cuál es el diagnóstico más probable?
+A. Infección urinaria
+B. Aborto incompleto
+C. Embarazo molar
+D. Embarazo ectópico.
+E. Enfermedad inflamatoria pélvica
+Rpta: D
+
+198. Paciente de 38 años de 12 semanas de gestación acude por presentar sangrado vaginal abundante, náuseas y vómitos persistentes. Al examen: altura uterina 22 cm. Especuloscopía: sangrado vaginal activo que viene de cavidad uterina. ¿Cuál es el diagnóstico?
+A. Mola hidatiforme
+B. Amenaza de aborto
+C. Aborto provocado
+D. Hiperémesis gravídica
+E. Mioma subseroso
+Rpta: A
+
+199. Se define como parto prematuro aquel que ocurre antes de completar las …. semanas de edad gestacional.
+A. 30
+B. 28
+C. 37
+D. 32
+E. 42
+Rpta: C
+
+
+# año: 2014
+
+200. Después de la ovulación ¿Hasta cuánto tiempo puede ocurrir la fecundación?
+A. Máximo 1 día
+B. Máximo 1 semana
+C. 3 días
+D. 4 días
+E. 5 días
+Rpta: A
+
+201. ¿A partir de qué semana del embarazo la insulina fetal es la principal generadora de crecimiento?
+A. 12
+B. 16
+C. Mayor a 20
+D. 28
+E. 8
+Rpta: C
+
+202. En la mujer embarazada. ¿Cuál es el requerimiento de ácido fólico en ug/día?
+A. 200
+B. 400
+C. 500
+D. 100
+E. 300
+Rpta: B
+
+203. ¿Cuál es la maniobra de Leopold que determina la presentación fetal?
+A. Tercera
+B. Primera
+C. Segunda
+D. Cuarta
+E. Quinta
+Rpta: A
+
+204. Adolescente de 15 años, G1P0, acude a su primer control prenatal. Al examen preferencial se palpa el útero a nivel de las crestas iliacas. ¿Cuál es la mejor alternativa para determinar la edad gestacional?
+A. Ecografía del primer trimestre
+B. Percepción de movimientos fetales
+C. Dimensiones uterinas
+D. Regla de Naegele
+E. Latidos cardiacos fetales con Ecografía Doppler
+Rpta: A
+
+205. En el control prenatal de un gestante. ¿Cuál es el examen más adecuado para el diagnóstico del Síndrome de Down?
+A. Concentraciones altas de AFP sérica materna
+B. Concentraciones séricas bajas de HCG
+C. Translucencia nucal a las 18 semanas
+D. Notch Protosistólico
+E. Translucencia nucal entre 11-14 semanas
+Rpta: E
+
+206. En relación con el monitoreo electrónico fetal intraparto, según el Colegio Americano de Ginecología Obstetricia (ACOG) ¿Cuándo existe riesgo de óbito fetal, en la categoría III (trazado anormal)?
+A. Patrón sinusoidal
+B. Presencia de Dips III con variabilidad mínima
+C. Ausencia de variabilidad latido a latido con taquicardia
+D. Patrón saltatorio
+E. Presencia de variabilidad latido a latido con taquicardia
+Rpta: A
+
+207. En el trabajo de parto de una gestante, luego del tacto vaginal se evidencia a la palpación la pirámide nasal centrada del feto. ¿Cuál es la presentación fetal?
+A. Vértex
+B. Cara
+C. Mentón
+D. Cefálica
+E. Frente
+Rpta: E
+
+208. En la distocia de hombros, ¿Cómo se denomina a la maniobra que consiste en recolocar la cabeza fetal en el interior de la pelvis?
+A. Rubín
+B. Zavanelli
+C. Woods
+D. Mc Roberts
+E. Hibbard
+Rpta: B
+
+209. Primigesta a término con feto en podálica. ¿Cuál es la conducta a seguir?
+A. Inducción
+B. Acentuación
+C. Parto vaginal
+D. Expectante
+E. Cesárea
+Rpta: E
+
+210. ¿Cuál es la complicación más frecuente en una gestante con presentación pélvica persistente?
+A. Desprendimiento prematuro de placenta
+B. Ruptura uterina
+C. Prolapso de cordón
+D. Atonía uterina
+E. Hipotonía Uterina
+Rpta: C
+
+211. Mujer de 39 semanas de gestación con feto en presentación cefálica. Ingresa a sala de partos con 5 de dilatación, luego de 3 horas es reevaluada y continúa en 5 de dilatación, la dinámica uterina reporta 3 contracciones en 10 minutos de buena intensidad y 60 segundos de duración con buena relajación en el mismo período, los latidos fetales se mantienen en rango normal. ¿Cuál es la conducta a seguir?
+A. Sedación por dos horas y estimulación con oxitocina
+B. Estimulación con oxitocina
+C. Misoprostol
+D. Hidratación y sedación
+E. Cesárea
+Rpta: E
+
+212. Recién nacido (RN) hijo de madre infectada por VIH, que no recibió tratamiento antirretroviral (ARV). ¿Cuál es la profilaxis de la transmisión madre - niño del VIH?
+A. Zidovudina en el RN durante las 3 semanas de vida
+B. Suspender la lactancia materna
+C. ARV en el RN dentro de las primeras 48 horas de vida
+D. Indicación de lactancia materna
+E. Lamivudina en el RN por 3 días
+Rpta: B
+
+213. Gestante de 28 años, con diagnóstico de epilepsia sintomática, sin tratamiento, G2 P1001 ¿Cuál es la complicación más frecuente que puede presentar el feto?
+A. Trastornos convulsivos
+B. Restricción del crecimiento intrauterino
+C. Malformación congénita
+D. Muerte perinatal
+E. Sufrimiento fetal
+Rpta: B
+
+214. ¿Cuál es el agente que con más frecuencia produce shock séptico relacionado con la gestación?
+A. Escherichia coli
+B. Clostridium difficile
+C. Pseudomona aeruginosa
+D. Chlamydia trachomatis
+E. Klebsiella sp
+Rpta: A
+
+215. ¿Cuál es el antibiótico que se indica en una infección urinaria de una gestante con urocultivo positivo?
+A. Tetraciclina
+B. Nitrofurantoina
+C. Gentamicina
+D. Cloranfenicol
+E. Metronidazol
+Rpta: B
+
+216. Las pacientes con preeclampsia severa tienen disminución…
+A. del volumen plasmático
+B. de las pruebas séricas hepáticas
+C. del ácido úrico
+D. del sodio corporal total
+E. de las aminas presoras
+Rpta: A
+
+217. Segundigesta de 25 años con 26 semanas de gestación y antecedente de preeclampsia en su primer embarazo. Actualmente normotensa y examen clínico normal para su tiempo de gestación. ¿Qué examen auxiliar predice la posibilidad de un nuevo cuadro de preeclampsia?
+A. Doppler de las arterias uterinas
+B. Perfil de coagulación
+C. Proteinuria de 24 horas
+D. Creatinina sérica
+E. Perfil biofísico fetal
+Rpta: A
+
+218. Primigesta de 39 semanas de gestación acude a emergencia por cefalea, dolor en epigastrio hace dos días. Tiene 5 controles prenatales, presentando elevación de la presión arterial en su último control. Examen físico: PA: 140/110 mm Hg; FC: 85 x'; T: 37ºC. ¿Cuál es el diagnóstico más probable?
+A. Hipertensión arterial
+B. Hipertensión crónica
+C. Hipertensión gestacional
+D. Eclampsia
+E. Preeclampsia severa
+Rpta: E
+
+219. Mujer de 32 años con 38 semanas de gestación con cefalea y trastornos visuales, sin contracciones uterinas. G6 P5005. Examen: PA 152/112 mmHg en dos controles de 6 horas de intervalo. Proteinuria 2+, oliguria, creatinina sérica elevada, trombocitopenia. FCF 136 x', feto vivo, no trabajo de parto. ¿Cuál es el diagnóstico más probable?
+A. Preeclampsia sobreimpuesta
+B. Eclampsia
+C. Hipertensión gestacional
+D. Hipertensión crónica
+E. Preeclampsia severa
+Rpta: E
+
+220. Primigesta añosa de 34 semanas de gestación no controlada, acude por presentar cefalea, tinnitus, dolor epigástrico. Examen físico: PA: 150/90 mm Hg, FC: 90 x', FR: 20 x', T: 36. 5º C, edema en miembros inferiores. Altura uterina: 30 cm, Feto LCI, FCF: 140 x'. Exámenes de Laboratorio: Hb: 10 g/dL, plaquetas 110,000/mm3, Creatinina: 1 mg/dL, TGO: 70 UI/L, LDH: 1200 UI/L, Bilirrubina: 1.4 mg/dL a predominio indirecto. ¿Cuál es el diagnóstico más probable?
+A. Síndrome HELLP
+B. Preeclampsia severa
+C. Hipertensión gestacional
+D. Hipertensión crónica
+E. Eclampsia
+Rpta: A
+
+221. ¿Cuál de los siguientes fármacos antihipertensivos está contraindicado en el embarazo?
+A. Alfa metil dopa
+B. Inhibidor de canal de calcio
+C. Inhibidor ECA
+D. Labetalol
+E. hidralazina
+Rpta: C
+
+222. Mujer de 37 años y 36 semanas de gestación con antecedentes de hipertensión arterial crónica en tratamiento irregular. Acude al Centro de Salud por cefalea. Examen: PA: 155/95 mmHg. Si decide iniciar terapia antihipertensiva. ¿Cuál es el fármaco de primera elección?
+A. Nifedipino
+B. Alfa metil dopa
+C. Captopril
+D. Atenolol
+E. Hidroclorotiazida
+Rpta: B
+
+223. ¿Cuál es el tratamiento de elección para eclampsia?
+A. Hidroclorotiazida
+B. Fenobarbital
+C. Alfa metil dopa
+D. Nifedipino
+E. Sulfato de magnesio
+Rpta: E
+
+224. Gestante de 8 semanas acude por sangrado vaginal profuso desde hace 3 horas, acompañado de dolor abdominal intenso. Examen físico: PA: 80/60 mmHg, FC: 98 x', FR: 18 x'. Especuloscopía: cérvix con sangrado y coágulos abundantes. Tacto vaginal: orificio externo e interno abiertos. ¿Cuál es el diagnóstico más probable?
+A. Amenaza de aborto
+B. Aborto frustro
+C. Aborto inminente
+D. Aborto incompleto
+E. Aborto diferido
+Rpta: D
+
+225. ¿Cómo se denomina la protrusión de las bolsas amnióticas a través del cérvix uterino?
+A. Aborto inminente
+B. Aborto inevitable
+C. Amenaza de aborto
+D. Aborto incompleto
+E. Aborto completo
+Rpta: A
+
+226. ¿Cuál es el signo principal para el diagnóstico de amenaza de aborto?
+A. Protrusión de membranas ovulares
+B. Sangrado vaginal
+C. Dilatación cervical
+D. Dinámica uterina
+E. Pérdida de líquido amniótico
+Rpta: B
+
+227. Mujer de 30 años acude a Emergencia por debilidad general y sangrado genital escaso desde hace 10 días. Amenorrea de 8 semanas, con HCG-B (+). Examen físico: PA 80/40 mm Hg, FC 102 x', FR 32 x', T 36ºC. Abdomen doloroso a la palpación superficial y profunda, tacto vaginal: útero 8 cm, orifico cervical externo entreabierto con sangrado escaso. ¿Cuál es el diagnóstico más probable?
+A. Mola hidatiforme
+B. Embarazo ectópico.
+C. Aborto incompleto
+D. Amenaza de aborto
+E. Hemorragia uterina disfuncional
+Rpta: B
+
+228. Mujer de 30 años acude por debilidad general y sangrado genital escaso desde hace 10 días. Retraso menstrual de 8 semanas, con ßHCG (+). Examen: PA: 80/40 mmHg, FC: 102 x', FR: 32x', Tº: 36º C. Abdomen doloroso a la palpación superficial y profunda. Tacto Vaginal: útero 8 cm, orificio cervical externo: entreabierto con sangrado escaso. ¿Cuál es el diagnóstico más probable?
+A. Mola hidatiforme
+B. Hemorragia uterina disfuncional
+C. Aborto incompleto
+D. Amenaza de aborto
+E. Embarazo ectópico.
+Rpta: E
+
+229. ¿Cuál de los siguientes hallazgos anatomopatológicos excluye la necesidad de laparoscopía para descartar embarazo ectópico?
+A. Patrón de endometrio hipersecretor
+B. Fenómeno Arias Stella
+C. Presencia de decidua
+D. Endometrio proliferativo
+E. Decidua sin vellosidades coriales
+Rpta: D
+
+230. Mujer con 12 semanas de gestación, G: 1 P: 0000. Acude a Emergencia por presentar sangrado vaginal desde hace 5 h. Examen físico: PA: 120/70 mmHg, FC: 80 x', FR: 18 x', T: 37º C, AU: 18 cm, HCG-B: 200,000 mUl/ml. Ecografía: útero con imágenes en panal de abeja. ¿Cuál es el diagnóstico más probable?
+A. Mioma diferenciado y gestación
+B. Aborto frustro
+C. Aborto incompleto
+D. Mola hidatiforme
+E. Embarazo gemelar
+Rpta: D
+
+231. ¿Cuál es el signo o síntoma característico y seguro de la placenta previa?
+A. Líquido amniótico verdoso
+B. Ausencia de latidos fetales
+C. Hipertonía uterina
+D. Dolor
+E. Sangrado vaginal
+Rpta: C
+
+232. Mujer gestante de 34 semanas que presenta inmediatamente después del acto sexual, sangrado genital moderado sin dolor uterino ni contracciones. ¿Cuál es el diagnóstico más probable?
+A. Cervicitis aguda
+B. Placenta acreta
+C. Desprendimiento prematuro de placenta
+D. Inserción velamentosa del cordón
+E. Placenta previa
+Rpta: E
+
+233. Multípara con 35 semanas de gestación, con control prenatal normal, y que despierta por la noche con pérdida sanguínea vaginal mínima, sin dolor y ausencia de contracciones. ¿Cuál es la primera conducta a seguir?
+A. Examen pélvico vaginal con guantes estériles
+B. Taponamiento vaginal y control del producto
+C. Hospitalización y solicitar ecografía
+D. Examen pélvico rectal con cuidado
+E. Observación en domicilio si reside cerca al Establecimiento
+Rpta: C
+
+234. Primigesta de 25 años con 31 semanas de embarazo y CPN irregular, refiere cefalea leve y mareos ocasionales. Sufre traumatismo directo hace 24 horas, seguido de dolor abdominal y sangrado vaginal oscuro escaso, al intensificarse los síntomas acude por Emergencia. Examen físico: PA 120/80 mm Hg, abdomen distendido y contracciones uterinas esporádicas. ¿Cuál es el diagnóstico más probable?
+A. Placenta previa
+B. Abrupto placentario
+C. Amenaza de parto pretérmino
+D. Rotura uterina
+E. Rotura del seno marginal
+Rpta: B
+
+235. Gestante de 38 semanas, acude a Emergencia por presentar dolor abdominal intenso hace 4 horas acompañado de sangrado vaginal rojo vinoso. Examen físico: PA: 140/90 mmHg, LCF: 128 x', AU: 37 cm, hipertonía uterina y se confirma sangrado de cavidad uterina. ¿Cuál es el diagnóstico más probable?
+A. Placenta previa
+B. Inversión uterina
+C. Desprendimiento prematuro de placenta
+D. Ruptura uterina
+E. Vasa previa
+Rpta: C
+
+236. Paciente de 33 años G: 4, P: 4004, antecedente de cesárea transversa baja previa por presentación podálica. Llega en expulsivo, se produce parto transvaginal sin complicación con RN de 4,508 g. Alumbramiento espontáneo y completo. Luego se presenta hemorragia transvaginal profusa de aproximadamente 900 mL. ¿Cuál es el diagnóstico más probable?
+A. Atonía uterina
+B. Vasa previa
+C. Laceración cervical
+D. Inversión uterina
+E. Laceración vaginal
+Rpta: A
+
+237. ¿Cuál es la complicación más severa en el puerperio inmediato?
+A. Laceración de cérvix
+B. Endometritis
+C. Retención de restos placentarios
+D. Atonía uterina
+E. Infección urinaria
+Rpta: D
+
+238. En el post parto de una multípara. ¿Cuál es la complicación más frecuente?
+A. Desgarro cervical
+B. Ruptura uterina
+C. Desprendimiento prematuro de placenta
+D. Vasa previa
+E. Hipotonía uterina
+Rpta: E
+
+239. ¿Cuál es la causa más frecuente de muertes maternas en zonas urbanas del Perú?
+A. Aborto séptico
+B. Hemorragia puerperal
+C. Complicaciones quirúrgicas obstétricas
+D. Preeclampsia-eclampsia
+E. Tuberculosis multidrogorresistente
+Rpta: D
+
+240. Mujer de 37 años de gestación sufre accidente de tránsito. Llega cadáver al hospital. ¿Qué tipo de muerte materna se produjo?
+A. Gestacional
+B. Indirecta
+C. Inmediata
+D. Mediata
+E. Directa
+Rpta: B
+
+241. ¿Cuál de las siguientes definiciones corresponde a la ruptura prematura de membranas (RPM)?
+A. Ruptura en cualquier momento antes del parto.
+B. Se rompe las membranas antes de 1 cm de dilatación
+C. Ruptura antes del inicio del trabajo de parto (hasta 1 hora antes).
+D. Se rompen las membranas antes de los 2 cm de dilatación
+E. Ruptura de membranas 24 horas antes de la etapa de la máxima aceleración del parto
+Rpta: C
+
+242. Mujer de 28 años y 32 semanas de gestación con pérdida de líquido en moderada cantidad por vía vaginal. Examen: feto en cefálica. LCF: presentes, contracciones uterinas aisladas. Tacto vaginal cuello cerrado con evidencia de pérdida de líquido. ¿Cuál es el diagnóstico más probable?
+A. Malformación congénita
+B. Ruptura prematura de membranas
+C. Trabajo de parto prematuro
+D. Corioamnionitis
+E. Incontinencia urinaria
+Rpta: B
+
+243. En la primera consulta a todas las embarazadas se les determina el grupo sanguíneo y factor Rh. Si la paciente es Rh negativo. El estudio de Coombs indirecto se repetirá en la semana:
+A. 24
+B. 29
+C. 20
+D. 18
+E. 33
+Rpta: A
+
+244. ¿Cuál es el fármaco de elección en el tratamiento de hipertiroidismo en gestantes?
+A. Tiocianato
+B. Propanolol
+C. Perclorato de potasio
+D. Propiltiourcilo
+E. Lugol
+Rpta: D
+
+
+# año: 2015
+
+245. Con respecto a la fase 2 de la fecundación: ¿Qué sucede cuando el espermatozoide entra en contacto con el óvulo?
+A. Ocurre la primera división meiótica
+B. La acrosina impide que los espermatozoides penetren la zona pelúcida
+C. La tripsina disminuye la permeabilidad de la zona pelúcida
+D. Las enzimas lisosómicas permiten la penetración de varios espermatozoides
+E. Cambia la permeabilidad de la zona pelúcida
+Rpta: E
+
+246. Gestante de 30 años, con 38 semanas, acude a control prenatal. Al Examen físico: Talla: 1.60 m, ganancia de peso: 12 Kg. (basal 60 kg.). El aumento de peso adecuado se debe al feto y principalmente…
+A. Al útero
+B. A las mamas
+C. Al volumen sanguíneo
+D. A la placenta
+E. Al líquido amniótico
+Rpta: C
+
+247. Gestante de 32 años, G3 P2002, con 30 semanas, asintomática, acude a control prenatal en forma regular. Antecedentes: partos eutócicos. Al Examen físico: PA: 120/80 mm Hg, T: 36. 7º C, talla: 1.60 m, peso basal: 52 Kg, y el actual 60 Kg, altura uterina: 30 cm, RPR y prueba para hepatitis B: negativos, no tiene inmunidad para rubeola, Hb: 11 gr, grupo sanguíneo: O (+). ¿Qué plan se debería seguir?
+A. Administrar 300 microgramos de inmunoglobulina anti-D
+B. Control dentro de 2 semanas
+C. Test de tolerancia a la glucosa de 50 g
+D. Prueba de anticuerpos para rubeola
+E. Derivar a un servicio mayor complejidad
+Rpta: B
+
+248. Gestante de 20 años, que acude a su control prenatal con una gestación de 5 semanas por FUR confiable. Refiere antecedente de un hijo con defecto del tubo neutral. ¿Cuál es la dosis de ácido fólico en mg, recomendado como componente nutricional?
+A. 12
+B. 4
+C. 8
+D. 6
+E. 10
+Rpta: B
+
+249. La ingesta preconcepcional de ácido fólico reduce el riesgo de defectos:
+A. Cardiacos
+B. Del tubo neural
+C. Del tubo digestivo
+D. Óseos
+E. En la migración de células germinales
+Rpta: B
+
+250. El suplemento de folatos antes de la concepción reduce la incidencia de:
+A. Trastornos metabólicos
+B. Hipotiroidismo congénito
+C. Espina bífida
+D. Macrosomía
+E. Fisura palatina y labio leporino
+Rpta: C
+
+251. ¿Cuántas Kcal/día adicional requiere la mujer durante el embarazo, para mantener la homeostasis metabólica?
+A. 200
+B. 300
+C. 100
+D. 500
+E. 400
+Rpta: B
+
+252. En el embarazo normal, la altura del fondo uterino en centímetros guarda una relación cercana con la edad gestacional entre las semanas:
+A. 20-34
+B. 13-19
+C. 35-36
+D. 37-38
+E. 39-42
+Rpta: A
+
+253. Gestante de 34 semanas. Antecedente de 02 partos de 39 semanas, 01 parto gemelar de 33 semanas, 01 embarazo ectópico, teniendo todos sus hijos vivos. ¿Cuál es su fórmula obstétrica actual?
+A. G: 4, P: 2212
+B. G:6, P: 4014
+C. G:4, P:2214
+D. G:5, P: 2214
+E. G: 5, P: 4014
+Rpta: D
+
+254. En la regla de Naegele que se utiliza para calcular la fecha probable del parto, al primer día de la fecha de la última menstruación (FUM) se le agrega… días y se resta … meses.
+A. 7 -- 3
+B. 12 -- 3
+C. 10 -- 3
+D. 7 -- 4
+E. 8 -- 4
+Rpta: A
+
+255. Gestante de 25 años, con 38 semanas de gestación, concurre por presentar contracciones uterinas regulares desde hace 2 horas, no refiere pérdida de líquido amniótico. Al examen obstétrico: dilatación: 2 cm, borrado, altura de presentación: 0. Monitoreo electrónico: línea de base de 145 latidos por min., sin desaceleraciones. ¿Cuál es la indicación?
+A. Terminar el parto por cesárea
+B. Caminar durante 2 horas y regresar para reevaluación
+C. Suministrarle un analgésico
+D. Masaje del fondo uterino
+E. Estimulación con oxitocina
+Rpta: B
+
+256. Gestante de 39 semanas en fase activa de trabajo de parto. Feto en presentación cefálica con deflexión y punto de referencia nasal. ¿Cuántos centímetros mide el diámetro que se presenta?
+A. 10
+B. 12
+C. 9.5
+D. 13.5
+E. 11
+Rpta: D
+
+257. Con relación a VIH y gestación. ¿A partir de qué semana se recomienda la administración de antirretrovirales?
+A. 34
+B. 8
+C. 20
+D. 28
+E. 14
+Rpta: E
+
+258. Gestante de 35 semanas. Hace tres días refiere prurito intenso a predominio palmar y plantar, sobre todo en las noches. No presenta lesiones dérmicas. ¿Cuá es el diagnóstico más probable?
+A. Hígado graso
+B. Acarosis
+C. Colestasis gestacional
+D. Dermatitis atópica
+E. Cirrosis hepática
+Rpta: C
+
+259. Gestante de 27 semanas, acude a la Emergencia por presentar escalofríos, fiebre, náuseas y molestias urinarias. Al Examen clínico: dolor lumbar, T. 38º C. ¿Cuál es el diagnóstico más probable?
+A. Apendicitis aguda
+B. Cistitis
+C. Corioamnionitis
+D. Litiasis renal
+E. Pielonefritis aguda
+Rpta: E
+
+260. En una gestante con bacteriuria asintomática. ¿A qué se debe la ausencia de disuria?
+A. Aumento de flujo renal
+B. Alcalinidad urinaria
+C. Comprensión vesical
+D. Incapacidad microbiana
+E. Relajación del músculo liso
+Rpta: E
+
+261. ¿Cuál de los siguientes eventos es factor de riesgo para el desarrollo de fiebre puerperal?
+A. Aumento de peso materno en el percentil 30
+B. Ruptura de membranas mayor de 24 horas
+C. Ganancia de peso del feto en el percentil 20
+D. Pérdida sanguínea menor de 500 ml en el post parto
+E. Control prenatal adecuado
+Rpta: B
+
+262. Mujer de 20 años, con cesárea por inducción fallida. Al tercer día de puerperio presenta malestar general, fiebre y loquios fétidos. Al Examen clínico: T: 39º C, útero su involucionado y doloroso a la palpación, secreción fétida. ¿Cuál es el diagnóstico más probable?
+A. Absceso de pared abdominal
+B. Dehiscencia de la histerorrafia
+C. Endometritis puerperal
+D. Retención de restos placentarios
+E. Necrosis isquémica de mioma uterino
+Rpta: C
+
+263. Con relación a los factores epidemiológicos y/o clínicos de la mastitis puerperal se puede afirmar que:
+A. La incidencia puede llegar al 20% de las mujeres en esta etapa
+B. La principal manifestación es fiebre mayor de 39ºC.
+C. Se inicia principalmente a la tercera o cuarta semana de puerperio
+D. El cuadro clínico generalmente se inicia entre el día 4 o 5 del puerperio
+E. El germen más frecuentemente asociado es St. Viridans
+Rpta: C
+
+264. Puérpera de 5 días, refiere mastalgia y herida en el pezón de la mama derecha. Antecedente de cáncer de mama en madre y hermanas. Examen: tumor, calor, rubor y dolor en cuadrante supero externo de mama derecha. ¿Cuál es el diagnóstico más probable?
+A. Cáncer ductal
+B. Mastitis infecciosa
+C. Cáncer lobulillar
+D. Enfermedad de Paget
+E. Papiloma intraductal
+Rpta: B
+
+265. ¿Cuáles son los eventos en la fisiopatología de la preeclampsia relacionados con la placentación?
+A. Lesión endotelial y alto flujo en las arterias espirales
+B. Engrosamiento de la íntima y baja resistencia de las arterias espirales
+C. Insudación del plasma y proliferación de células de miointima
+D. Isquemia placentaria y alto flujo en arterias espirales
+E. Capa muscular ausente y lumen dilatado.
+Rpta: C
+
+266. Gestante de 35 años semanas, con control prenatal a las 12 semanas teniendo PA: 110/70 mm Hg. Acude por presentar cefalea tipo latido, visión borrosa y con PA: 140/90 mmHg, que se confirma 6 horas después; proteinuria: 300 mg en muestra al azar y recuento de plaquetas: 200,000. ¿Cuál es el diagnóstico más probable?
+A. Preeclampsia severa
+B. Hipertensión crónica
+C. Síndrome de HELLP
+D. Preeclampsia leve
+E. Hipertensión gestacional
+Rpta: A
+
+267. Gestante de 30 semanas, presenta cefalea intensa y epigastralgia. PA: 140/90 mm Hg recurrente. Laboratorio: albuminuria cualitativa (++). ¿Cuál es el diagnóstico?
+A. Hipertensión crónica
+B. Preeclampsia leve
+C. Preeclampsia severa
+D. Preeclampsia atípica
+E. Hipertensión gestacional
+Rpta: C
+
+268. Gestante de 20 años, sin antecedentes de hipertensión arterial, con 40 semanas de gestación, es llevada a Emergencia por sufrir desmayo en su casa. Al Examen Físico: confusa, PA: 150/100 mmHg, pulso: 90 x', FCF: ausente, abdomen blando, tono uterino aumentado; proteinuria positiva. ¿Cuál es el diagnóstico más probable asociado al óbito fetal?
+A. Preeclampsia severa I
+B. Rotura uterina
+C. Eclampsia
+D. Preeclampsia leve
+E. Síndrome HELLP
+Rpta: C
+
+269. Gestante de 35 semanas con preeclampsia severa. ¿Cuál es la conducta a seguir?
+A. Maduración pulmonar fetal y observación expectante
+B. Corticoide para maduración pulmonar fetal + observación expectante
+C. Maduración pulmonar y sulfato de magnesio
+D. Observación expectante y sulfato de magnesio
+E. Terminación inmediata de la gestación + sulfato de magnesio
+Rpta: E
+
+270. Gestante de 7 semanas de amenorrea por FUR confiable. Ecografía transvaginal: saco gestacional de 20 mm con ausencia de embrión. Se diagnostica gestación anembrionada. ¿Cuál es la conducta indicada?
+A. Legrado uterino
+B. Aspiración manual endouterina
+C. Ecografía transvaginal en 15 días
+D. Administrar Progesterona
+E. Solicitar Beta HCG control
+Rpta: B
+
+271. Mujer de 25 años con 16 semanas de gestación, que consulta por dolor abdominal tipo cólico y sangrado vaginal escaso. Al tacto: cérvix blando cerrado, tamaño uterino corresponde a la edad gestacional. ¿Cuál es el tratamiento farmacológico que acompaña al reposo?
+A. Oxitócicos
+B. Progesterona
+C. Analgésicos
+D. Tocolíticos
+E. Antiespasmódicos
+Rpta: E
+
+272. ¿Cuál de las siguientes alternativas NO es un factor de riesgo para embarazo ectópico?
+A. Edad adulta
+B. Cesárea previa
+C. Legrados uterinos
+D. Fumadora
+E. Duchas vaginales
+Rpta: A
+
+273. Mujer de 25 años con amenorrea de 8 semanas, que desde hace 8 horas presenta dolor en FID muy intenso y de inicio brusco, continuo y con compromiso del estado general. Al examen de abdomen: signos peritoneales. Laboratorio: 12,000 Hb 8 gr/dl. ¿Cuál es el diagnóstico más probable?
+A. Embarazo ectópico roto
+B. Quiste de ovario a pedículo torcido
+C. Apendicitis aguda complicada
+D. Enfermedad inflamatoria pélvica
+E. Vólvulo de ciego
+Rpta: A
+
+274. Mujer de 35 años, con dolor pélvico y sangrado vaginal, luego de tres semanas de retraso menstrual. Antecedente: fumadora, G:4, P:2022, régimen catamenial regular, no anticonceptivos, Cesareada 2 veces, dos legrados uterinos por aborto incompleto. Se aplica duchas vaginales. Examen: vagina con sangre rojo vino escasa que fluye por orificio cervical, útero AVF ligeramente aumentado de tamaño y de consistencia blanda, anexos no dolorosos, subunidad BHCG: 12,000mUI/ml, ecografía: saco gestacional con embrión activo a 2 cm de orificio cervical externo. Control BHCG a las 48 horas: 15,000 mUI/ml. De favorecer la continuación del embarazo. ¿Cuál sería la compilación a la que se expone a la paciente?
+A. Rotura uterina
+B. Placenta previa
+C. Acretismo placentario
+D. Vasa previa
+E. Abruptio placentae
+Rpta: C
+
+275. Gestante de 32 semanas, con antecedentes de tres cesáreas previas. Ecografía: placenta previa total. ¿Cuál sería el mayor riesgo al que se enfrenta este paciente?
+A. Desprendimiento prematuro de placenta
+B. Acretismo placentario
+C. Vasa previa
+D. Rotura uterina
+E. Rotura prematura de membranas
+Rpta: B
+
+276. Gestante de 40 semanas, inducida con Misoprostol debido a ruptura prematura de membranas ovulares con ginecocracia de aproximadamente 20 cc., PA: 120/80 mm Hg, FCF: 140x', hipersensibilidad uterina, no desaceleraciones ni taquicardia fetal, ¿Cuál es el diagnóstico más probable?
+A. Desprendimiento prematuro de placenta
+B. Inicio de trabajo de parto
+C. Rotura de la baza previa
+D. Placenta previa
+E. Acretismo placentario
+Rpta: A
+
+277. Gestante de 38 semanas, acude a emergencia por presentar desde hace 3 horas dolor abdominal intenso y sangrado vaginal rojo rutilante. Antecedente de preeclampsia en el parto anterior. Al examen: hipertonía uterina y LCF: 128 x min, al tacto vaginal no cambios cervicales. ¿Cuál es el diagnóstico más probable?
+A. Rotura uterina
+B. Ruptura prematura de membranas
+C. Placenta previa
+D. Desprendimiento prematuro de placenta
+E. Pródromos de trabajo de parto
+Rpta: D
+
+278. Gestante de 33 semanas, acude por presentar sangrado vaginal rojo rutilante, dolor tipo contráctil y disminución de movimientos fetales. Al examen presenta tono uterino aumentado y LCF: 100 x min. ¿Cuál es el diagnóstico más probable?
+A. Rotura del seno marginal
+B. Placenta previa
+C. Vasa previa
+D. Desprendimiento prematuro de placenta
+E. Rotura uterina
+Rpta: D
+
+279. ¿Cuál es la causa más frecuente de hemorragia post parto?
+A. Inversión uterina
+B. Rotura uterina
+C. Desgarro vaginal
+D. Laceración cervical
+E. Atonía uterina
+Rpta: E
+
+280. ¿Cuál es la segunda causa de muerte materna en el Perú?
+A. Hemorragia
+B. Preeclampsia
+C. Sepsis
+D. Aborto
+E. Tuberculosis
+Rpta: B
+
+281. Gestante de 35 años, G3 P0212, EG:16 semanas por FUR confiable, quién acude al Puesto de Salud para atención prenatal. ¿Cuál es el factor de riesgo más importante para transferencia de atención por el especialista?
+A. Parto prematuro previo
+B. Multiparidad
+C. Antecedente de aborto
+D. Muerte neonatal previa
+E. Gestante añosa
+Rpta: A
+
+282. Gestante de 41 semanas. Al tacto: cérvix blando, de posición central, 2 cm de longitud, borramiento: 70%, dilatación: 1 cm, altura de presentación: fuera de pelvis. ¿Cuál es el valor del índice de Bishop para valorar el grado de maduración cervical?
+A. 7
+B. 6
+C. 5
+D. 8
+E. 4
+Rpta: B
+
+283. Primigesta de 41 semanas por FUR confiable, acude a Emergencia por prolongación de la fecha de parto. Perfil Biofísico ecográfico: 8/10 a expensas de líquido amniótico; índice de líquido amniótico 4.1 cm con NST reactivo. ¿Cuál es el tratamiento a seguir?
+A. Vigilancia fetal en 72 horas
+B. Cesárea de emergencia
+C. Inducción del parto
+D. Seguimiento hasta las 42 semanas
+E. Vigilancia del volumen de líquido amniótico en 72 horas
+Rpta: C
+
+284. Gestante con embarazo doble de 8 semanas. Ecográficamente se diagnostica gestación biamniótico monocoriónico. ¿Cuál de las complicaciones propias del embarazo gemelar se espera encontrar con mayor frecuencia?
+A. Restricción del crecimiento fetal
+B. Síndrome de transfusión gemelo-gemelo
+C. Gemelos unidos
+D. Gemelos discordantes
+E. Parto prematuro
+Rpta: B
+
+285. De los siguientes factores conocidos como responsables de retardo de crecimiento intrauterino. ¿Cuál está relacionado con el tipo I?
+A. Toxemias del tercer trimestre
+B. Hipertensión arterial materna
+C. Desprendimiento prematuro de placenta
+D. Placenta previa
+E. Genéticos
+Rpta: E
+
+286. Gestante de 30 semanas por FUR, presenta rotura de membranas desde hace tres días. Funciones vitales normales. LCF: 145 x min. No tiene dinámica uterina. ¿Cuál es la indicación más apropiada para evitar complicaciones?
+A. Tacto vaginal cada 8 horas
+B. Inducir el parto
+C. Realizar una cesárea
+D. Ecografía Doppler
+E. Antibioticoterapia
+Rpta: E
+
+287. Primigesta de 22 semanas, Rh negativo no sensibilizada. ¿Cuál de las siguientes acciones sería la más adecuada a realizar durante el control prenatal?
+A. Aplicar Test de Liley en líquido amniótico
+B. Administrar inmunoglobulina anti-D en la semana 28.
+C. Aplicar Test de Coombs semanal
+D. Realizar Doppler de la arteria umbilical
+E. Realizar Doppler de la arteria cerebral media
+Rpta: B
+
+288. Gestante de 10 semanas, presenta náuseas, vómitos y no tolera la vía oral. Su peso habitual era 70 kg y ahora es 60. Al examen presenta piel y mucosas secas. ¿Cuál de los siguientes exámenes sería el más importante para confirmar su sospecha diagnóstica?
+A. Cuerpos cetónicos en orina
+B. Hemograma
+C. Transaminasas
+D. Urocultivo
+E. Hematocrito
+Rpta: A
+
+289. ¿Cuál de las siguientes patologías es causa de oligohidramnios?
+A. Atresia duodenal
+B. Diabetes mellitus
+C. Isoinmunización Rh
+D. Agenesia renal
+E. Espina bífida
+Rpta: D
+
+
+# año: 2016
+
+290. ¿En qué etapa del desarrollo gestacional se produce la implantación endometrial?
+A. Blastómero
+B. Ovocito maduro
+C. Mórula
+D. Blastocisto
+E. Cigoto
+Rpta: D
+
+291. ¿Cuál de las siguientes alternativas es función del lactógeno placentario humano?
+A. Promover el paso de la glucosa al feto.
+B. Mantener el cuerpo lúteo.
+C. Disminuir la motilidad del músculo liso masculina
+D. Ejercer acción inmunosupresora
+E. Estimular la diferenciación sexual
+Rpta: A
+
+292. Al final del embarazo. ¿Qué porcentaje de gasto cardíaco está destinado al útero?
+A. 30%
+B. 10%
+C. 20%
+D. 25%
+E. 15%
+Rpta: E
+
+293. Durante el trabajo de parto, la presentación más común es la variedad occipito iliaca…
+A. Izquierda anterior
+B. Derecha posterior
+C. Izquierda posterior
+D. Derecha anterior
+E. Transversa derecha
+Rpta: A
+
+294. Gestante de 25 años, con embarazo a término, feto vivo, ponderado fetal 3800 g, presenta contracciones uterinas irregulares durante 3 días; los tactos vaginales repetidos en periodos de 6 horas demuestran que la dilatación cervical no se ha iniciado. ¿Qué tipo de dinámica uterina presenta?
+A. Inercia verdadera
+B. Hipodinamia secundaria
+C. Hipodinamia primaria
+D. Inercia mixta
+E. Hipo inercia
+Rpta: C
+
+295. En una deflexión de III Grado. ¿Cuáles son las estructuras anatómicas palpables al tacto vaginal?
+A. Arcos supraorbitarios y mentón
+B. Sutura frontal y lambdoidea
+C. Dorso de la nariz y sutura bregmática
+D. Fontanela anterior y borde orbitario
+E. Dorso de la nariz y fontanela lambdoidea
+Rpta: A
+
+296. ¿Cuál de las siguientes alternativas es indicación absoluta de cesárea?
+A. Macrosomía fetal
+B. Cesárea anterior
+C. Miomatosis múltiple
+D. Condilomatosis perineal
+E. Cesare anterior dos veces
+Rpta: E
+
+297. Durante el control prenatal, una gestante diagnosticada de VIH por primera vez. ¿En qué semana de edad gestacional se inicia la terapia antirretroviral triple?
+A. 10
+B. 14
+C. 7
+D. 20
+E. 22
+Rpta: B
+
+298. En una paciente con infección por VIH. ¿En qué caso podría darse parto vaginal?
+A. Ruptura de membrana mayor de 8 horas
+B. Dilatación más de 4 cm
+C. Paciente que inicia TARGA
+D. Paciente con control prenatal irregular
+E. Multigesta diagnosticada de VIH en trabajo de parto
+Rpta: B
+
+299. La bacteriuria asintomática en gestantes predispone a…
+A. Litiasis renal
+B. Hidronefrosis
+C. Insuficiencia renal
+D. Pielonefritis aguda
+E. Hipermotilidad uretral
+Rpta: D
+
+300. El agente que con más frecuencia produce shock séptico, de punto de partida urinario, relacionado con la gestación, es:
+A. Clostridium perfringes
+B. Pseudomonas sp
+C. Chlamydia trachomatis
+D. Klebsiella sp
+E. Escherichia coli
+Rpta: E
+
+301. En una paciente en tratamiento por endometritis puerperal. ¿Cuántas horas debe permanecer afebril para suspender dicho tratamiento?
+A. 24 a 48
+B. 8 a 12
+C. 72 a 96
+D. 4 a 6
+E. 12 a 20
+Rpta: A
+
+302. Gestante de 38 semanas por FUR, G6 P5005, acude a emergencia por cefalea, trastornos visuales y oliguria. Examen: no trabajo de parto, FCF: 136 X', PA: 152/112 mmHg en dos controles de 6 horas de intervalo. Trombocitopenia, proteinuria 2+ y creatinina sérica elevada. ¿Cuál es el diagnóstico?
+A. Hipertensión crónica
+B. Hipertensión gestacional
+C. Preeclampsia con signos de severidad
+D. Eclampsia
+E. Preeclampsia sobreimpuesta
+Rpta: C
+
+303. ¿Cuál de las siguientes alternativas, es la manifestación clínica característica de la eclampsia?
+A. Crisis psicógenas
+B. Convulsiones complejas
+C. Convulsiones tonicoclónicas generalizadas
+D. Convulsiones parciales
+E. Convulsiones tonicoclónicas postulares
+Rpta: C
+
+304. En una paciente con historia previa de preeclampsia con signos de severidad. ¿Cuál de los siguientes fármacos es utilizado para prevenir y/o disminuir la severidad de la preeclampsia en el embarazo actual?
+A. Aspirina 80 mg.
+B. Nifedipino 10 mg
+C. Metildopa 1 g
+D. Hidralazina 50 mg
+E. Sulfato de magnesio
+Rpta: A
+
+305. ¿En cuál de las siguientes patologías maternas aumenta la frecuencia de aborto espontáneo?
+A. Hipertiroidismo
+B. Tuberculosis pulmonar
+C. Hipertensión arterial
+D. Diabetes tipo I
+E. Asma Bronquial
+Rpta: D
+
+306. ¿Cuál es la etiología más frecuente del aborto espontáneo?
+A. Cromosómicas
+B. Constitucionales
+C. Infecciones
+D. Ambientales
+E. Endometriales
+Rpta: A
+
+307. La rotura prematura de las membranas se produce…
+A. Durante el trabajo de parto
+B. Al inicio del trabajo de parto
+C. Antes del comienzo del trabajo de parto
+D. En la primera mitad del embarazo
+E. Antes que la dilatación llegue a los 10 cm.
+Rpta: C
+
+308. Gestante de 33 años, G4 P2012, de 34 semanas por FUR acude a su primer control. Tiene grupo y factor O negativo y Coombs indirecto positivo, nunca se ha colocado la inmunoglobulina anti D. Para determinar la anemia fetal por ecografía el parámetro a evaluar es la velocidad de...
+A. La arteria umbilical
+B. La arteria cerebral media
+C. Las arterias uterinas
+D. El ductus venoso
+E. Las arterias mesentéricas
+Rpta: B
+
+
+# año: 2017
+
+309. Gestante de 9 semanas, asintomática, presenta secreción vaginal de consistencia fluida, color blanco, localizada en las zonas declives de la vagina (fórnix posterior). ¿Cuál es el diagnóstico?
+A. Vaginosis bacteriana
+B. Candidiasis vaginal
+C. Gestante normal
+D. Infección por HIV
+E. Tricomoniasis
+Rpta: C
+
+310. Gestante a término con feto grande que en el periodo expulsivo presenta distocia de hombros. ¿Cuál es la medida inicial a seguir?
+A. Presión intensa de fondo uterino
+B. Fractura de clavículas
+C. Contra rotación del hombro anterior
+D. Tracción enérgica de cabeza fetal
+E. Hiperflexión de muslos maternos
+Rpta: E
+
+311. Primigesta de 38 semanas de gestación, llega a emergencia en fase activa de parto, durante cinco horas. Examen: FCF: 148 X’, ruptura de membranas con líquido amniótico verde fluido, contracciones uterinas: 1 cada 5 minutos y 30 segundos de duración; tacto vaginal: D: 5cm, AP: -3. Pelvis límite, ponderado fetal por ecografía: 3700 g. ¿Cuál es la conducta a seguir?
+A. Programar para cesárea
+B. Continuar trabajo de parto
+C. Acentuación de trabajo de parto
+D. Repetir ecografía obstétrica
+E. Inducción de trabajo de parto
+Rpta: A
+
+312. ¿Cuál es la medida más efectiva para reducir el riesgo de infección uterina luego de una cesárea?
+A. Oxitócicos en el perioperatorio
+B. Rasurado perineal
+C. Reducción del tiempo operatorio
+D. Habilidad y destreza del cirujano
+E. Cefazolina 2 gr ev antes de la cirugía
+Rpta: E
+
+313. En una gestante con diagnóstico de VIH en TARGA, el parto por cesárea se realizará cuando…
+A. la gestación es un óbito fetal.
+B. la dilatación cervical es mayor de 4 cm.
+C. la ruptura prematura de membranas es mayor de cuatro horas.
+D. la gestación es a término y sin control prenatal.
+E. llega en periodo expulsivo y con control prenatal.
+Rpta: D
+
+314. ¿En cuál de las siguientes condiciones aumenta la transmisión vertical de VIH?
+A. RPM más de 4 horas
+B. Niveles elevados de CD4
+C. Paciente en tratamiento TARGA
+D. Parto por cesárea
+E. Carga viral disminuida
+Rpta: A
+
+315. Gestante con VIH positivo diagnosticada durante el control prenatal. La terapia antirretroviral triple se debe iniciar desde las ……. semanas.
+A. 12
+B. 14
+C. 10
+D. 11
+E. 13
+Rpta: B
+
+316. Gestante de 32 semanas, acude a consulta externa por: disuria, polaquiuria y tenesmo vesical; niega alza térmica. Examen general y obstétrico normal. ¿Cuál es el tratamiento más adecuado?
+A. Cefuroxima
+B. Nitrofurantoina
+C. Amikacina
+D. Gentamicina
+E. Clindamicina
+Rpta: A
+
+317. Mujer con antecedente de cesárea hace 4 días. Presenta sensación febril confirmada (39°C), taquicardia, sangrado genital con mal olor, dolor y subinvolución uterina, el diagnóstico es endometritis puerperal. ¿Cuál es el tratamiento apropiado?
+A. Amikacina – cefuroxima - penicilina
+B. Penicilina sódica – metronidazol - doxiciclina
+C. Gentamicina – norfloxacino - clindamicina
+D. Ciprofloxacino – clindamicina - penicilina
+E. Clindamicina – gentamicina - ampicilina
+Rpta: E
+
+318. ¿Cuál es la alteración central en la fisiopatología de los trastornos hipertensivos del embarazo?
+A. Trastorno genético, inmunológico o inflamatorio
+B. Reducción de la perfusión uteroplacentaria
+C. Enfermedad vascular materna
+D. Falla de la anidación del cigoto
+E. Excesivo trofoblasto gestacional
+Rpta: B
+
+319. Primigesta de 35 semanas de gestación que presenta convulsiones por eclampsia. Luego del manejo de las convulsiones. ¿Cuál es la conducta a seguir?
+A. Evitar nueva convulsión con SO4Mg y culminar gestación
+B. Antihipertensivos y mantener la presión en 120/70mmHg
+C. Maduración cervical y programar para cesárea en 72 horas
+D. Sulfato de magnesio 4 g IM por 24 horas
+E. Control de presión arterial cada 6 horas hasta las 37 semanas
+Rpta: A
+
+320. La mayoría de los abortos espontáneos en el primer trimestre se presentan por anomalías cromosómicas. ¿Cuál de las siguientes anomalías es la más frecuente?
+A. Trisomía autosómica
+B. Translocación equilibrada
+C. Monosomía 45X
+D. Triploidía
+E. Mosaicismo
+Rpta: A
+
+321. Gestante de 11 semanas, acude a emergencia por presentar sangrado vaginal activo y dolor. Especuloscopía: membranas amnióticas que protruyen por cérvix. ¿Cuál es el tipo de aborto?
+A. Incompleto
+B. Inevitable
+C. Completo
+D. Frustro
+E. Inminente
+Rpta: E
+
+322. Paciente hemodinámicamente estable, con diagnóstico de aborto incompleto y 10 semanas de gestación por fecha de última regla. ¿Cuál es el manejo más adecuado?
+A. Aspiración manual endouterina
+B. Legrado uterino
+C. Histeroscopía
+D. Histerosonografía
+E. Revisión instrumentada
+Rpta: A
+
+323. Paciente de 34 años, antecedente de un aborto fetal hace dos años con diagnóstico actual de mola hidatiforme persistente. El tratamiento consiste en vaciamiento uterino y terapia profiláctica con…
+A. misoprostol.
+B. sulfato ferroso.
+C. carbonato de calcio.
+D. metotrexate.
+E. vincristina.
+Rpta: D
+
+324. ¿Cuál es el medicamento inicial en el manejo de atonía uterina?
+A. Oxitocina
+B. Ergometrina
+C. Misoprostol
+D. Gentamicina
+E. Clindamicina
+Rpta: A
+
+325. Puérpera inmediata con diagnóstico de macrosomía fetal. Durante la revisión del canal vaginal se evidencia: desgarro que compromete mucosa, submucosa vaginal; cuerpo perineal y esfínter anal. ¿Cuál es el grado de desgarro vaginal?
+A. I
+B. II
+C. III
+D. IV
+E. 0
+Rpta: C
+
+326. Mujer de 27 años, G2P1001, con gestación de 31 semanas acude a control prenatal rutinario. Su embarazo ha transcurrido sin complicaciones, con antecedente de miomas subserosos diagnosticados en ecografías previas y un solo feto activo. Examen: altura uterina de 38 cm. ¿Cuál es la complicación más probable asociada a la presencia de miomas?
+A. Polihidramnios
+B. Placenta previa
+C. Parto pretérmino
+D. Hipertensión gestacional
+E. Rotura prematura de membranas
+Rpta: C
+
+327. Primigesta de 39 años con 41 semanas de gestación por ecografía del primer trimestre. Acude a emergencia por su edad gestacional, niega dolor y contracciones. Refiere movimientos fetales presentes, se realiza test no estresante el que se muestra reactivo y una ecografía con ILA normal, decidiéndose maduración cervical con misoprostol. ¿Cuál es la dosis en microgramos por vía intravaginal recomendada por la OMS?
+A. 50 cada 2 horas
+B. 25 cada 2 horas
+C. 25 cada 6 horas
+D. 50 cada 6 horas
+E. 25 cada 4 horas
+Rpta: C
+
+328. Mujer de 25 años alcohólica crónica, refiere retraso menstrual de 3 semanas. Prueba de embarazo (+). Además de hipoplasia maxilar. ¿Qué otro efecto en el producto se puede presentar por el consumo de alcohol durante la gestación?
+A. Sordera
+B. Gastrosquisis
+C. Focomelia
+D. Retardo mental
+E. Glaucoma
+Rpta: D
+
+
+# año: 2018
+
+329. En el proceso de fecundación. ¿Cuándo se induce la reacción acrosomal?
+A. Luego que el espermatozoide penetra la zona pelúcida
+B. Después de la formación del pronúcleo masculino
+C. Con la aparición del segundo corpúsculo polar
+D. Después de la reanudación de la segunda división meiótica
+E. Al momento de formarse el pronúcleo femenino
+Rpta: A
+
+330. ¿Cuál es la principal acción del lactógeno placentario humano durante el embarazo?
+A. Antagonizar la acción de la insulina
+B. Actividad autoinmune
+C. Relajar el músculo liso
+D. Mantener el cuerpo lúteo
+E. Disminuir el flujo sanguíneo del útero
+Rpta: A
+
+331. Gestante de 30 semanas, acude por aumento de volumen de miembros inferiores que cede parcialmente al reposo. Sin antecedentes de importancia. ¿Por qué se produce este cambio?
+A. Compresión de la vena cava inferior
+B. Disminución del volumen sanguíneo
+C. Aumento de la presión arterial
+D. Aumento del gasto cardiaco
+E. Disminución de la presión venosa
+Rpta: A
+
+332. Gestante a término, G3 P2002, con contracciones frecuentes e intensas asociadas a sensación de pujo. Tacto vaginal dilatación de 10 cm. ¿Cuál es el tiempo máximo que se espera para el nacimiento del bebé?
+A. 3 horas
+B. 15 minutos
+C. 4 horas
+D. 1 hora
+E. 30 minutos
+Rpta: D
+
+333. ¿Cuál de las siguientes alternativas es característica de la episiotomía medio lateral?
+A. Debe realizarse en ángulo de 45 a 60 grados
+B. Se realiza antes de la coronación de la cabeza
+C. Presenta menos dolor
+D. Presenta mayor extensión al recto
+E. Presenta menos sangrado
+Rpta: A
+
+334. ¿Cuál de los siguientes fármacos puede ser usado como uterotónico en el manejo del alumbramiento?
+A. Oxitocina
+B. Levonorgestrel
+C. Terbutalina
+D. Progesterona
+E. Atosibán
+Rpta: A
+
+335. Gestante en sala de expulsivo, luego de salida de la cabeza fetal, al realizar las maniobras de tracción de rutina se evidencia impactación de hombro anterior a nivel de sínfisis púbica materna. ¿Cuál es el factor de riesgo para el evento descrito?
+A. Diabetes materna
+B. Parto precipitado
+C. Desnutrición materna
+D. Nuliparidad
+E. Gestación pretérmino
+Rpta: A
+
+336. Gestante de 22 semanas, obesa, con antecedentes de macrosomía fetal. Glucosa basal: 100 mg/dl. ¿Qué se debe hacer según la norma técnica de atención prenatal?
+A. Realizar prueba de tolerancia a la glucosa
+B. Iniciar tratamiento con insulina
+C. Repetir glucosa basal
+D. Derivar a endocrinología
+E. Monitoreo seriado de glucosa
+Rpta: B
+
+337. ¿Cuál de las siguientes acciones es correcta en una gestante con tratamiento para tuberculosis pulmonar?
+A. Evitar el contacto precoz
+B. Indicar cesárea
+C. Administrar piridoxina
+D. Incluir estreptomicina
+E. Contraindicar lactancia materna
+Rpta: C
+
+338. ¿Cuál de las siguientes condiciones aumenta el riesgo de transmisión vertical de VIH?
+A. Ruptura de membranas mayor de 4 horas
+B. Profilaxis antirretroviral antes del parto
+C. Tratamiento antirretroviral
+D. Pinzamiento del cordón umbilical sin ordeñar
+E. Carga viral indetectable
+Rpta: A
+
+339. ¿Cuál es el riesgo en una gestante, que en control prenatal se diagnostica bacteriuria asintomática y no recibe tratamiento?
+A. Pielonefritis
+B. Cistitis
+C. Uretritis
+D. Salpingitis
+E. Trigonitis
+Rpta: A
+
+340. Puérpera de 7 días, de parto complicado por corioamnionitis, refiere cefalea y dolor en hipogastrio desde hace 3 días. Examen: PA 120/70 mmHg, FC: 90X', Tº 38.5 °C. Especuloscopía: secreción de color rosado con mal olor. Tacto vaginal: orificios externos abiertos y dolor a la movilización del útero. ¿Cuál es el diagnóstico más probable?
+A. Endometritis
+B. Infección perineal
+C. Salpingitis
+D. Tromboflebitis pélvica
+E. Flemón parametrial
+Rpta: A
+
+341. ¿Cuál es el microorganismo que se aísla con mayor frecuencia en la mastitis puerperal?
+A. Staphylococcus aureus
+B. Streptococcus sp
+C. Proteus mirabilis
+D. Enterococcus faecalis
+E. Klebsiella pneumoniae
+Rpta: A
+
+342. Gestante de 18 semanas por FUR, acude por cefalea y malestar general. Se evidencia en la ficha perinatal, presión arterial elevada en su último control. Examen: PA: 120/90 mmHg, LCF: 144X', AU: 16 cm. Ecografía: gestación única activa de 18 semana. ¿Cuál es el diagnóstico?
+A. Hipertensión arterial crónica
+B. Síndrome de preeclampsia
+C. Hipertensión gestacional
+D. Eclampsia
+E. Preeclampsia superpuesta a hipertensión crónica
+Rpta: A
+
+343. Gestante de 33 semanas, acude por cefalea intensa. Examen: PA: 170/110 mmHg, AU: 28 cm, movimientos fetales presentes, latidos fetales 136 X'. ¿Cuál es el diagnóstico más probable)
+A. Preeclampsia con signos de severidad
+B. Preeclampsia sobreimpuesta
+C. Hipertensión gestacional
+D. Hipertensión arterial crónica
+E. Preeclampsia sin signos de severidad
+Rpta: A
+
+344. ¿Cuál de los siguientes fármacos está contraindicado en la gestante hipertensa?
+A. Inhibidores de enzima de conversión de angiotensina II
+B. Simpaticolíticos con acción central
+C. Antagonistas de los canales de calcio
+D. Vasodilatadores directos
+E. Antagonistas alfa selectivos
+Rpta: A
+
+345. Multigesta de 36 semanas, G5 P2022, asintomática con diagnóstico de placenta previa que se extiende anteriormente sobre un segmento uterino. Antecedente: 2 cesáreas previas. ¿Cuál es la complicación más frecuente?
+A. Acretismo placentario
+B. Ruptura uterina
+C. Vasa previa
+D. Inversión uterina
+E. Desprendimiento prematuro de placenta
+Rpta: A
+
+346. Gestante a término, acude por presentar contracciones uterinas esporádicas, hace una hora repentinamente dolor intenso en abdomen. Examen: PA: 90/60mmHg, FC: 90X', FR: 18X', AU: 34 cm, LCF: 110X' abdomen: hipersensibilidad e incremento del tono uterino y evidencia sangrado vaginal. ¿Cuál es el diagnóstico más probable?
+A. Desprendimiento prematuro de placenta
+B. Ruptura uterina
+C. Ruptura del seno marginal
+D. Placenta previa
+E. Vasa previa
+Rpta: A
+
+347. Gran multigesta a término, sin control prenatal, acude por contracciones uterinas. Al examen: LCF: 140X', contracciones uterinas 3 en 10 minutos con dilatación completa, luego de parto fallece por presentar atonía uterina. ¿Cuál es el tipo de muerte materna?
+A. Directa
+B. Indirecta
+C. Tardía
+D. Temprana
+E. Extrema
+Rpta: A
+
+348. La razón de la muerte materna se determina entre número de defunciones maternas como numerador y número de nacidos vivos como denominador por…
+A. 100 000
+B. 50 000
+C. 10 000
+D. 150 000
+E. 1000
+Rpta: A
+
+349. Gestante de 31 semanas, ingresa a emergencia por presentar desde hace 8 horas contracciones uterinas de regular intensidad y frecuencia. ¿En qué caso está contraindicado el uso de tocolíticos?
+A. Corioamnionitis
+B. Restricción del crecimiento fetal
+C. Placenta previa
+D. Ruptura prematura de membranas
+E. Dilatación cervical de 1cm
+Rpta: A
+
+350. Primigesta de 42 semanas acude por contracciones uterinas esporádicas y pérdida del tapón mucoso, sin signos de alarma. Examen: PA 90/60 mmHg, altura uterina: 33 cm, longitudinal cefálico derecho, latidos fetales: 142X', test no estresante reactivo, al tacto vaginal no cambios cervicales y pelvis ginecoide. ¿Cuál es la conducta a seguir?
+A. Inducción de trabajo de parto
+B. Ruptura de membranas
+C. Observación hospitalizada
+D. Observación ambulatoria
+E. Parto por cesárea
+Rpta: A
+
+351. Gestante O Rh (-) con pareja O Rh (+), no sensibilizada. ¿Entre qué edad gestacional en semanas, debe recibir la inmunoglobulina anti-D?
+A. 28 y 32
+B. 22 y 26
+C. 34 y 38
+D. 36 y 38
+E. 18 y 22
+Rpta: A
+
+352. Gestante de 10 semanas, traída por intolerancia oral, confusión y dificultad para deambular. Examen: deshidratada, adelgazada y con nistagmos bilateral. ¿Cuál es la causa más probable?
+A. Déficit de tiamina
+B. Hiponatremia
+C. Déficit de vitamina K
+D. Hiperkalemia
+E. Hiperalimentación
+Rpta: A
+
+
+# año: 2019
+
+353. ¿Cuál de las siguientes alternativas constituye un cambio fisiológico en el embarazo?
+A. Aumento de la creatinina en sangre
+B. Aumento del volumen eritrocitario
+C. Disminución de la frecuencia cardíaca
+D. Disminución del volumen plasmático
+E. Incremento del peristaltismo intestinal
+Rpta: B
+
+354. ¿Cuál debe ser la velocidad de dilatación, en cm/h, durante la fase activa del trabajo de parto según el partograma de la OMS?
+A. 1.5
+B. 1
+C. 1.2
+D. 0.5
+E. 2
+Rpta: B
+
+355. La maniobra de tracción y contratracción durante el manejo activo del tercer periodo del trabajo de parto, se realiza para disminuir la posibilidad de...
+A. ruptura uterina
+B. inversión uterina
+C. retención placentaria
+D. disociación de membranas
+E. atonía uterina
+Rpta: B
+
+356. Primigesta en trabajo de parto. TV: Persiste con dilatación de 5 cm por más de 3 horas, palpándose los arcos supraciliares del feto. ¿Cuál es el diagnóstico?
+A. Presentación compuesta
+B. Deflexión de I grado
+C. Presentación bregmática
+D. Deflexión de II grado
+E. Deflexión de III grado
+Rpta: D
+
+357. ¿Cuáles son las malformaciones congénitas que se presentan con mayor frecuencia en hijos de madres diabéticas?
+A. Osteomusculares
+B. Cardiovasculares
+C. Del sistema nervioso central
+D. Gastrointestinales
+E. Urogenitales
+Rpta: B
+
+358. Gestante de 30 años, con diagnóstico de tuberculosis pulmonar. En caso de no usar pirazinamida. ¿Cuál es el esquema terapéutico recomendado?
+A. Dos meses de isoniazida y 7 meses de isoniazida y rifampicina
+B. Dos meses de isoniazida y etambutol y 7 meses de rifampicina
+C. Dos meses de isoniazida, rifampicina, etambutol y 7 meses de isoniazida
+D. Dos meses de isoniazida, rifampicina y etambutol y 7 meses de isoniazida y rifampicina
+E. Dos meses de isoniazida y rifampicina y 7 meses de isoniazida
+Rpta: D
+
+359. Primigesta de 21 años a término, sin control prenatal, ingresa en trabajo de parto con dilatación de 3 cm, se realiza prueba rápida de VIH que resulta positiva por lo que se indica terapia antirretroviral. ¿Cuál es la conducta a seguir?
+A. Tocólisis
+B. Parto por cesárea
+C. Chance vaginal espontánea
+D. Acentuación con oxitocina
+E. Ruptura artificial de membranas
+Rpta: B
+
+360. ¿Cuál de los siguientes enunciados describe el escenario II de las gestantes con VIH, según la norma técnica del Minsa para la profilaxis de la transmisión vertical del VIH?
+A. Gestante que estuvo recibiendo TARGA antes del embarazo
+B. Gestante VIH negativa con pareja VIH positivo
+C. Gestante con diagnóstico anterior que no recibió TARGA
+D. Gestante VIH que se le diagnostica la infección durante el control prenatal
+E. Gestante VIH diagnosticada por primera vez durante la labor de parto
+Rpta: A
+
+361. Gestante de 36 semanas, G3P2002, con pérdida de líquido amniótico, desde hace 3 días, acude por presentar dolor abdominal. Examen: PA: 90/60 mmHg, FC: 101X', T°: 38.5°C, hipersensibilidad y dolor a la palpación de fondo uterino, contracciones uterinas esporádicas, latidos fetales 161X', TV: cérvix blando, dehiscente, se evidencia salida de líquido amniótico escaso sin mal olor. Laboratorio: leucocitosis y examen de orina normal. Se inicia antibioticoterapia de amplio espectro. ¿Cuál es la conducta a seguir?
+A. Cesárea de emergencia
+B. Corticoterapia
+C. Tocólisis
+D. Observación
+E. Inducción del parto
+Rpta: E
+
+362. ¿Cuál es el factor de riesgo más importante para infección puerperal?
+A. Parto por cesárea
+B. Trabajo de parto prolongado
+C. Obesidad
+D. Número de tactos vaginales
+E. Líquido meconial
+Rpta: A
+
+363. Gestante de 37 semanas, sin antecedentes, control prenatal adecuado; referida de centro de salud por presentar hipertensión. Al momento, asintomática. Examen: PA: 150/100mmHg, examen obstétrico normal. Laboratorio: proteínas en orina (-), Hb: 12g/dl, leucocitos: 8900/µl, plaquetas: 9500/µl, frotis de sangre periférica normal, creatinina: 1.2 mg/dl, TGO: 67 UI/L, glucosa:88mg/dl, DHL: 250mg/dl. ¿Cuál es el diagnóstico más probable?
+A. Preeclampsia con criterios de severidad
+B. Hipertensión gestacional
+C. Hipertensión crónica
+D. Hipertensión de bata blanca
+E. Preeclampsia sin criterios de severidad
+Rpta: A
+
+364. ¿Cuál es la localización del embarazo ectópico, que, si no es diagnosticado, se suele romper después de 8 a 16 semanas de amenorrea?
+A. Abdominal
+B. Ístmico
+C. Ampular
+D. Ovárico
+E. Intersticial
+Rpta: E
+
+365. Gestante a término con control prenatal adecuado, en fase activa de trabajo de parto, contracciones uterinas frecuentes y de buena intensidad. Presenta ruptura espontánea de membranas, luego de lo cual súbitamente se nota sangrado vaginal rojo rutilante en regular cantidad y desaceleraciones marcadas de la frecuencia cardiaca fetal. ¿Cuál es el diagnóstico más probable?
+A. Ruptura uterina
+B. Placenta acreta
+C. Desprendimiento prematuro de placenta
+D. Placenta previa
+E. Vasa previa
+Rpta: E
+
+366. Mujer de 35 semanas de gestación, con diagnóstico de estenosis mitral que se agrava en el embarazo y fallece luego de la cesárea, constituye un caso de...
+A. muerte relacionada con el embarazo
+B. muerte no obstétrica
+C. muerte materna directa
+D. muerte materna indirecta
+E. muerte obstétrica incidental
+Rpta: D
+
+367. Gestante de 33 semanas llega por dolor y contracciones. Examen: 2 contracciones uterinas en 10 minutos, latidos fetales normales. TV: cérvix anterior, acortado y reblandecido, no sangrado. ¿Cuál es la conducta a seguir?
+A. Progesterona micronizada vía vaginal
+B. Antibioticoterapia de amplio espectro
+C. Sulfato de magnesio vía endovenosa
+D. Maduración pulmonar con corticoides
+E. Reposo absoluto y monitoreo
+Rpta: D
+
+368. ¿Cuál es la conducta a seguir en una paciente con 42 semanas de gestación, sin complicaciones materno-fetales y un score de Bishop de 3?
+A. Maduración cervical
+B. Amniorrexis
+C. Cesárea electiva
+D. Inducción con oxitocina
+E. Dilatación cervical con sonda
+Rpta: A
+
+369. Gestante de 22 semanas con embarazo gemelar monocoriónico diamniótico. Ecografía obstétrica: feto 1: peso 600g, edematoso, con polihidramnios; feto 2: peso 400g, no se visualiza vejiga fetal, con oligohidramnios. ¿Cuál es el diagnóstico más probable?
+A. RCIU selectivo
+B. Discordancia fetal ecográfica
+C. Síndrome de transfusión feto fetal
+D. Perfusión arterial en reversa
+E. Secuencia anemia - policitemia
+Rpta: C
+
+370. ¿Cuál de las siguientes vacunas debe recibir la mujer en cada embarazo?
+A. Varicela
+B. dTpa
+C. Triple vírica
+D. Hepatitis B
+E. Tétanos
+Rpta: B
+
+
+# año: 2020
+
+371. Gestante de 20 semanas en control prenatal, asintomática. Ecografía control: gestación normal corresponde a edad gestacional, presencia de tumoración uterina de 5 cm en región lateral del segmento, compatible con mioma intramural. ¿Cuál es la conducta a seguir?
+A. Tratamiento con análogos del GnRH
+B. Miomectomía semana 34
+C. Observación y seguimiento
+D. Miomectomía cuanto antes
+E. Cesárea semana 38
+Rpta: C
+
+372. Mujer de 40 semanas de gestación en trabajo de parto con 6cm de dilatación. Presenta patrón fetal desacelerativo en registro carfiolográfico por lo que se decide realizar microtoma de sangre fetal para valorar bienestar fetal; si el resultado del pH es 7.22. ¿Cuál es la conducta a seguir?
+A. Cesárea urgente por acidosis grave
+B. Valor en límites normales, dejar evolución natural de parto
+C. Repetir microtoma en 15-20 minutos por valor prepatológico
+D. Repetir por posible error en la obtención de la toma
+E. Repetir microtoma en 1-2 horas por acidosis moderada
+Rpta: C
+
+373. ¿Cuál es la patología más grave en los recién nacidos hijos de madre diabética?
+A. Síndrome de aspiración meconial
+B. Anemia
+C. Enfermedad de membrana hialina
+D. Sepsis
+E. Taquipnea transitoria
+Rpta: C
+
+374. Primigesta de 25 semanas en CPN. Sin antecedentes importantes. Examen físico: altura uterina 25 cm, LCF: 150X'. Ecografía morfológica: normal. Test de tolerancia a la glucosa (75g): basal 94 mg/dl, 1 hora: 190 mg/dl, 2 horas:170 mg/dl. ¿Cuál es el diagnóstico?
+A. Prediabetes
+B. Diabetes gestacional
+C. Hiperglicemia transitoria
+D. Diabetes juvenil
+E. Diabetes tipo I
+Rpta: B
+
+375. ¿Cuál es el factor de riesgo más importante para la endometritis puerperal?
+A. Tacto vaginal
+B. Parto por cesárea
+C. Embarazo gemelar
+D. Trabajo de parto prolongado
+E. Placenta previa
+Rpta: B
+
+376. Puérpera post cesárea en su tercer día de inducción fallida tras rotura de membranas de más de 24 horas, manifiesta malestar general. T°:38.5°C, Hb: 10 g/dl, útero subinvolucionado y doloroso a la palpación y loquios fétidos. ¿Cuál es el diagnóstico más probable?
+A. Dehiscencia de cicatriz operatoria
+B. Endometritis puerperal
+C. Retención de restos placentarios
+D. Pielonefritis
+E. Infección de herida operatoria
+Rpta: B
+
+377. Puérpera de 12 horas de parto vaginal domiciliario, presenta sensación de alza térmica. Examen físico: T°: 40°C, FC:100X', PA: 90/60mmHg; luce agudamente enferma. Tacto vaginal: útero puerperal doloroso, loquios sin mal olor. ¿cuál es el diagnóstico más probable?
+A. Pielonefritis
+B. Cistitis
+C. Neumonía
+D. Endometritis puerperal
+E. Vulvovaginitis
+Rpta: D
+
+378. Gestante de 8 semanas, con dolor abdominal tipo cólico y sangrado vaginal leve, rojo rutilante. Examen físico: PA: 120/60 mmHg, FC: 72 X'; tacto vaginal: tamaño uterino compatible con la edad gestacional, orificios cervicales cerrados, no masas anexiales ¿Cuál es el diagnóstico más probable?
+A. Aborto frustro
+B. Aborto completo
+C. Aborto incompleto
+D. Aborto en curso
+E. Amenaza de aborto
+Rpta: E
+
+379. Mujer de 25 años, 7 semanas de amenorrea, con sangrado vaginal escaso. Antecedente de enfermedad inflamatoria pélvica hace un año que requirió hospitalización. Ecografía: signos compatibles con embarazo ectópico no complicado. ¿Cuál es la localización más frecuente?
+A. Ovario
+B. Abdominal
+C. Cuello uterino
+D. Ligamento ancho
+E. Trompa uterina
+Rpta: E
+
+380. Mujer de 21 años, acude por amenorrea, poco sangrado vaginal y dolor abdominal. Examen: PA:100/50 mmHg, FC: 110X', T°: 37°C; región abdominal: muy sensible con rebote en cuadrante bajo izquierdo; Tacto vaginal: masa anexial izquierda, dolorosa de 4 cm. Hematocrito: 32%. ¿Cuál es la conducta a seguir?
+A. Tratamiento con metotrexate
+B. Indicación de cirugía
+C. Tratamiento con estrógenos
+D. Tratamiento con progesterona
+E. Observación
+Rpta: B
+
+381. Gestante de 33 años, con 34 semanas de gestación en control pre natal. Antecedente de dos cesáreas anteriores. Ecografía: feto en presentación cefálica y biometría normal, placenta anterior que cubre el orificio cervical interno. Con estas condiciones. ¿Para qué patología, se incrementa significativamente el riesgo?
+A. Acretismo placentario
+B. Retención de restos
+C. Rotura uterina
+D. Desgarro cervical
+E. Endometritis puerperal
+Rpta: A
+
+382. Mujer de 35 años, G5 P 5005, puérpera de 1 hora de parto vaginal de un recién nacido varón de 4,100 g, sin complicaciones aparentes; presenta repentinamente sangrado vaginal abundante. ¿Cuál es el diagnóstico más probable?
+A. Coagulopatía
+B. Retención de restos placentarios
+C. Desgarro vaginal
+D. Atonía uterina
+E. Rotura uterina
+Rpta: D
+
+383. Primípara Rh negativo con esposo Rh positivo y recién nacido Rh positivo. ¿Cuál es la conducta a seguir?
+A. No requiere vacunación hasta el próximo parto
+B. Vacunarla dentro de las 72 horas post parto
+C. Vacunarla en cualquier momento para evitar la sensibilización
+D. Vacunarla antes de cualquier cirugía
+E. Vacunarla al término del periodo puerperal
+Rpta: B
+
+384. Primigesta de 9 semanas con náuseas y vómitos que dificultan su nutrición, no ha perdido peso. Examen físico: PA:110/60 mmHg, FC: 78X', sin signos de deshidratación. Examen de orina: ausencia de cuerpos cetónicos. ¿Cuál es el tratamiento inicial?
+A. Piridoxina
+B. Prometazina
+C. Omeprazol
+D. Domperidona
+E. Metoclopramida
+Rpta: A
+
+385. Primigesta de 12 semanas, en su segundo control prenatal, han cedido las náuseas del embarazo, la ecografía control y sus análisis de rutina son normales; entre los cuidados que debe tener en su gestación se le recomienda colocarse la vacuna de dTpa...
+A. En el segundo trimestre
+B. Entre la semana 38 y 40
+C. Entre la semana 27 y 36
+D. Después del parto
+E. Inmediatamente
+Rpta: C
+

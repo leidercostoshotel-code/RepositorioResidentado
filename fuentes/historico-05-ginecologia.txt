@@ -1,0 +1,2705 @@
+// Banco histórico Ginecología — solo preguntas con etiqueta
+// de examen oficial RM; origen: compilados QxMedic 2022 (Drive del usuario).
+// Clave extraída de la burbuja marcada del PDF (tools de esta rama).
+
+@ Gineco-Obstetricia / Ginecología
+
+# año: 2000
+
+1. Los implantes Norplant se consideran efectivos durante un periodo máximo de…
+A. Cinco años
+B. Dos años
+C. Tres años
+D. Seis años
+E. Siete años
+Rpta: A
+
+2. Actualmente hay evidencia epidemiológica que indica que los contraceptivos orales reducen el riesgo relativo de cáncer de ovario en un…
+A. 50%
+B. 60%
+C. 30%
+D. 40%
+E. 10%
+Rpta: A
+
+3. ¿Cuál de los siguientes agentes no causa úlcera genital?.
+A. Neisseria gonorrhoeae
+B. Herpes simple
+C. Treponema pallidum
+D. Haemophilus ducreyri
+E. Chlamydia trachomatis
+Rpta: A
+
+4. ¿Cuál de las siguientes es una característica de los quistes del conducto de Gardner?
+A. Están tapizados por epitelio escamoso estratificado
+B. Son remanentes vestigiales del conducto de Müller
+C. Están localizados en la pared posterior de la vagina
+D. Están localizados en la pared anterior a la vagina
+E. Son remanentes vestigiales del conducto de Wolf
+Rpta: E
+
+
+# año: 2001
+
+5. La hormona liberadora de gonadotropina controla la síntesis y secreción de…
+A. LH y FSH
+B. Norepinefrina
+C. Dopamina
+D. Prolactina
+E. TSH
+Rpta: A
+
+6. En un ciclo menstrual de 30 días con una gráfica de temperatura basal considerada ovulatoria, la duración de la fase luteínica y secretoria será de …
+A. 30 días
+B. 21 ± 2 días
+C. 07 ± 3 días
+D. 18 ± 2 días
+E. 14 ± 2 días
+Rpta: E
+
+7. La hemorragia uterina disfuncional (HUD) se asocia con más frecuencia a:
+A. Lupus eritematoso sistémico
+B. Enfermedad de Von Willebrand
+C. Pólipo endometrial
+D. Cervicitis
+E. Anovulación crónica - hiperandrogenismo
+Rpta: E
+
+8. En el perfil de una paciente con distocia del segmento vaginal superior se encuentra…
+A. Uretrocele
+B. Desgarro perineal
+C. Histerocele
+D. Cistocele
+E. Rectocele
+Rpta: C
+
+9. En una mujer de 60 años, con última regla a los 48 años asintomática, y que en el examen ginecológico se encuentra en el anexo derecho un quiste de ovario de 6 cm x 6 cm. ¿El tratamiento indicado es?
+A. Antiinflamatorio
+B. Hormonal
+C. Radioterapia
+D. Quirúrgico
+E. Observación y control periódico
+Rpta: D
+
+10. En una paciente con bartolinitis aguda, el tratamiento de elección es…
+A. Observación
+B. Compresas heladas en área afectada
+C. Extirpación de la glándula
+D. Antibióticos locales y compresas heladas.
+E. Marsupialización de la glándula / Antibióticos sistémicos y drenaje del absceso
+Rpta: E
+
+
+# año: 2002
+
+11. Respecto del síndrome de feminización testicular. ¿Cuál de las siguientes afirmaciones es verdad?
+A. Los testículos secretan testosterona
+B. Hay caracteres masculinos secundarios.
+C. Presenta mamas bien desarrolladas
+D. Se debe a un gen localizado en el cromosoma Y
+E. Hay ausencia del tercio distal de la vagina
+Rpta: A
+
+12. De las siguientes causas de amenorrea. ¿Cuál de ellas presenta prueba de progesterona positiva?
+A. Ovario poliquístico
+B. Síndrome de Asherman-Fritsh
+C. Insuficiencia hipotalámico-hipofisiaria
+D. Prolactinoma hipofisiaria
+E. Insuficiencia ovárica
+Rpta: A
+
+13. De los siguientes factores uno no es de riesgo para cáncer endometrial…
+A. Multiparidad
+B. Menopausia tardía
+C. Obesidad
+D. Diabetes Mellitus
+E. Tratamiento con estrógenos sin oposición
+Rpta: A
+
+14. La terapia de elección en la vaginosis bacteriana es…
+A. Ampicilina 500 mg. cada 6 horas P.O. por 7 días
+B. Metronidazol 500 mg. cada 12 horas P.O. por 7 días
+C. Cefalexina o Cefradina 500 mg. P.O. cada 8 horas por 7 días
+D. Doxiciclina 100 mg. P.O. cada 12 horas por 7 días
+E. Fluconazol 150 mg. P.O. cada 7 días
+Rpta: B
+
+15. ¿Cuál es la causa clínica de dolor pélvico crónico?
+A. Relajación pélvica asintomática
+B. Desplazamiento del útero
+C. Síndrome premenstrual
+D. Enfermedad inflamatoria pélvica
+E. Quiste folicular
+Rpta: D
+
+
+# año: 2003
+
+16. La causa más frecuente del síndrome de Asherman es:
+A. Infección endouterina postaborto
+B. Infección endouterina postparto
+C. Miomectomía
+D. Tuberculosis genital
+E. Legrado uterino diagnóstico
+Rpta: A
+
+17. De los siguientes fármacos. ¿Cuál es el inductor de ovulación?
+A. Clomifeno
+B. Tamoxifeno
+C. Danazol
+D. Mifepristona
+E. Anastrozole
+Rpta: A
+
+18. La arteria uterina es rama de la…
+A. Aorta
+B. Femoral
+C. Iliaca externa
+D. Iliaca común
+E. Iliaca interna
+Rpta: E
+
+19. De los siguientes músculos, señale cuales forman el diafragma pélvico: 1. Coccígeo. 2. Obturador interno. 3. Perineal transverso profundo. 4. Elevador del ano. 5. Piramidal de la pelvis.
+A. 1 y 3
+B. 4 y 5
+C. 1 y 4
+D. 2 y 5
+E. 3 y 4
+Rpta: C
+
+20. Agente etiológico del Chancroide (chancro blando):
+A. Haemophilus vaginalis
+B. Haemophilus ducreyi
+C. Calymmabacterium granulomatosis
+D. Treponema pallidum
+E. Chlamydia trachomatis
+Rpta: B
+
+
+# año: 2004
+
+21. La hemorragia uterina anormal en la mujer peri menopaúsica, nos obliga a descartar en primer lugar:
+A. Amenaza de aborto
+B. Pólipo cervical sangrante
+C. Eritroplasia severa sangrante
+D. Mioma cervical abortado
+E. Cáncer de endometrio
+Rpta: E
+
+22. La indicación más frecuente de histerectomía es…
+A. Leiomioma
+B. Hemorragia uterina anormal
+C. Dolor pélvico crónico
+D. Cáncer invasivo
+E. Relajación pelviana
+Rpta: A
+
+23. Paciente con carcinoma más allá del cuello uterino sin extensión hasta la pared, no afección parametrial y compromiso del tercio superior de la vagina. ¿A qué estadio del cáncer de cérvix corresponde?
+A. Ia
+B. IIIa
+C. IIa
+D. Ib
+E. IIb
+Rpta: C
+
+24. De las siguientes bacterias. ¿Cuál no produce úlceras genitales en el hombre?.
+A. Treponema pallidum
+B. Chlamydia trachomatis
+C. Neisseria gonorrhoeae
+D. Haemophilus ducreyi
+E. Mycobacterium tuberculosis
+Rpta: C
+
+
+# año: 2005
+
+25. Adolescente de 15 años, refiere dolor abdominal bajo, de tipo cólico y periódico desde hace un año. Al examen caracteres sexuales secundarios normales, se palpa tumor en hipogastrio y por encima del pubis. ¿Cuál es el diagnóstico más probable?
+A. Himen imperforado
+B. Pubertad interrumpida
+C. Desarrollo puberal asincrónico
+D. Amenorrea primaria
+E. Síndrome de feminización testicular
+Rpta: A
+
+26. ¿En cuáles de las siguientes entidades nosológicas se ha demostrado que el uso de anticonceptivos orales disminuye su riesgo? (1) Cáncer de cérvix. (2) Cáncer de colon. (3) Cáncer de mama. (4) Enfermedad mamaria benigna. (5) Enfermedad inflamatoria pélvica. (6) Embarazo ectópico. (7) Cáncer de ovario.
+A. 2, 4, 5, 6, 7
+B. 1, 3, 4, 5, 6
+C. 1, 3, 4, 5, 7
+D. Todas
+E. 1, 3, 4, 6, 7
+Rpta: A
+
+27. La causa más frecuente de hemorragia uterina postmenopáusica es:
+A. Carcinoma endometrial
+B. Pólipos endometriales
+C. Terapia de reemplazo hormonal
+D. Hiperplasia endometrial
+E. Atrofia endometrial
+Rpta: E
+
+28. Mujer menopáusica con factores de riesgo positivos para cáncer de endometrio. Acude con sangrado uterino importante de inicio súbito; la primera medida a practicarse en consulta externa es…
+A. Dilatación y legrado
+B. Ecografía transvaginal
+C. Citología de Papanicolaou
+D. Histeroscopía
+E. Biopsia endometrial
+Rpta: E
+
+29. En el diagnóstico diferencial del dolor pélvico agudo, la enfermedad o disfunción ginecológica menos probable de considerar es:
+A. Degeneración de leiomioma
+B. Embarazo ectópico roto
+C. Enfermedad pélvica inflamatoria aguda
+D. Quiste ovárico funcional hemorrágico
+E. Endometriosis
+Rpta: E
+
+30. Paciente con perfil vaginal: 0-0-3-0-0. ¿A qué órgano corresponde la distopía?
+A. Vejiga
+B. Intestino
+C. Útero
+D. Uretra
+E. Recto
+Rpta: C
+
+31. Con relación al tratamiento de la neoplásica cervical intraepitelial, marca lo correcto: (1) La sección con asa de alambre debe efectuarse antes de identificar una lesión intraepitelial que requiere tratamiento. (2) El tratamiento con láser de Co2 permite controlar de manera precisa la profundidad y amplitud de la destrucción. (3) Uno de los criterios para utilizar crioterapia es que el legrado endocervical sea sospechoso, con afección de glándulas endocervicales. (4) Se ha demostrado que la crioterapia es un método eficaz de tratamiento con tasas de fracaso aceptables. (5) El cono frío tiene mejor conservación de los bordes.
+A. 3.4.2005
+B. 2.3.2005
+C. 2.4.2005
+D. 1.2.2003
+E. 1.3.2005
+Rpta: C
+
+32. Paciente mujer de 30 años, soltera sexualmente activa, cuya última relación sexual fue hace siete días. Consulta porque desde hace dos días nota "Herida" en genitales externos. Al examen se observa lesión ulcerativa, única, no dolorosa, de bordes indurados, no adenopatía inguinal. ¿Cuál es el diagnóstico más probable?
+A. Herpes genital
+B. Enfermedad de Behcet
+C. Chancroide
+D. Sífilis
+E. Linfogranuloma venéreo
+Rpta: D
+
+33. Paciente mujer de 30 años, soltera, sexualmente activa, cuya última relación sexual fue hace siete días. Consulta porque desde hace dos días nota "herida" en genitales externos. Al examen se observa lesión ulcerativa, única, no dolorosa, de bordes indurados, no adenopatía inguinal. ¿Cuál es el diagnostico más probable?
+A. Sífilis
+B. Herpes genital
+C. Chancroide
+D. Enfermedad de Behcet
+E. Linfogranuloma venéreo
+Rpta: A
+
+34. Respecto a la terapia de reemplazo hormonal (TRH) señale las afirmaciones CORRECTAS: (1) La dosis de estrógenos conjugados que se usa para el tratamiento de sustitución tiene un gran efecto negativo en la presión arterial. (2) los riesgos del tratamiento con estrógenos parecen estar relacionados con la dosis. (3) La valoración del endometrio es necesaria para el tratamiento pues se ha establecido con claridad que ocasiona hiperplasia endometrial. (4) Se incrementa el riesgo de tromboflebitis cuando se administra TRH. (5) El tratamiento con estrógenos ayuda a conservar el hueso y la integridad esquelética.
+A. 2--3--5
+B. 2--3--4
+C. 1--3--5
+D. 1--4--5
+E. 1--2--5
+Rpta: A
+
+
+# año: 2006
+
+35. El principal medio de soporte uterino son los ligamentos:
+A. Anchos o redondos
+B. Cardinales y úterosacros
+C. Infundibulopélvico y úterosacros
+D. Redondos y cardinales
+E. Úterosacros y redondos
+Rpta: B
+
+36. El mecanismo anticonceptivo predominante de la progesterona es…
+A. Aumento de la densidad del moco cervical
+B. Atrofia endometrial
+C. Aumento de FSH y LH
+D. Aumento del peristaltismo tubárico
+E. Disminución de prolactina
+Rpta: A
+
+37. Una paciente de 25 años acude al servicio de ginecología por presentar régimen catamenial de 3/40 días, sumándose dolor pélvico tipo cólico en el último periodo. ¿Cuál es el diagnostico?
+A. Hemorragia uterina anormal
+B. Amenorrea
+C. Dismenorrea primaria
+D. Endometriosis
+E. Oligomenorrea
+Rpta: E
+
+38. Mujer de 35 años, acude a consulta por menorragia de dos meses, sin otro antecedente de importancia. Examen clínico: pálida, peso 61 Kg., PA: 110/76, pulso 68 X'. Útero se palpa 2 cm por encima del pubis. Al examen pélvico: útero anterior con nódulos de 4 cm a nivel fúndico, anexos normales. Hemoglobina 9g%. ¿Cuál es el diagnóstico más probable?
+A. Leiomioma uterino
+B. Endometrioma
+C. Quiste ovárico
+D. Sarcoma uterino
+E. Teratoma
+Rpta: A
+
+39. Son criterios diagnósticos mayores del síndrome de ovarios poliquísticos
+A. Inicio premenárquico de hirsutismo - hiperandrogenismo
+B. Hirsutismo - anovulación intermitente
+C. Anovulación crónica - hiperandrogenismo
+D. Obesidad - aumento de la razón LH/FSH
+E. Resistencia a la insulina - anovulación crónica
+Rpta: C
+
+40. Al examen de una paciente se describen los siguientes datos en el perfil vaginal: cistocele de tercer grado, Uretrocele de segundo grado, no enterocele, histerocele de segundo grado, desgarro perineo-vaginal de segundo grado y rectocele de segundo grado. En este caso, la fórmula del perfil vaginal es:
+A. 2-2-3-0-2-2
+B. 2-2-0-2-3-2
+C. 2-3-2-0-2-2
+D. 2-3-2-0-2-3
+E. 3-2-0-2-2-2
+Rpta: C
+
+41. ¿Cuáles de los siguientes serotipos del papiloma virus humano tienen capacidad oncogénica?
+A. 16 y 18
+B. 1 y 2
+C. 12 y 20
+D. 3 y 5
+E. 6 y 11
+Rpta: A
+
+42. Gestante de 36 años, G: 4, P: 003, 20 semanas por última regla y altura uterina. PAP: lesión intraepitelial de alto grado, la colposcopía satisfactoria muestra epitelio acetoblanco y mosaico en el radio de las 12. ¿Cuál es el paso más apropiado a seguir?
+A. Conización con asa de alambre
+B. Cesárea-histerectomía a las 38 semanas
+C. Biopsia dirigida
+D. Electro cauterización
+E. Repetir PAP y colposcopía 45 días después del parto
+Rpta: C
+
+43. Si el informe de un PAP de cérvix señala que la muestra es inadecuada, se debe proceder a…
+A. Cono frío
+B. Biopsia cervical
+C. Repetir la toma de muestra
+D. Inspección visual con ácido acético y biopsia dirigida
+E. Toma de muestra bajo colposcopia
+Rpta: C
+
+44. La muestra para PAP procesada y almacenada adecuadamente puede durar hasta:
+A. 20 días
+B. 10 días
+C. 30 días
+D. 40 días
+E. 50 días
+Rpta: C
+
+45. En las lesiones premalignas de cérvix, es contraindicación el tratamiento con crioterapia en:
+A. Gestante de 15 semanas
+B. Cervicitis leve
+C. Lesión confinada al cérvix
+D. Gestante de 28 semanas
+E. Nuliparidad
+Rpta: D
+
+46. ¿Cuáles NO son factores de riesgo para cáncer de mama?
+A. Hábitos nocivos: ingesta elevada de grasa y café.
+B. Antecedentes de haber recibido radioterapia en el tórax u obesidad
+C. Diagnóstico anatomopatológico de displasia de mama o hiperplasia atípica
+D. Menarquía después de los 16, ciclos irregulares, menopausia antes de los 40.
+E. Primera gestación después de los 30 años nuligesta.
+Rpta: D
+
+47. Mujer de 25 años con tumoración mamaria bilobulada de 2,5 cm de diámetro, móvil, lisa, con consistencia de caucho. El diagnóstico más probable es…
+A. Enfermedad fibroquística
+B. Carcinoma
+C. Cistosarcoma Phyllodes
+D. Fibroadenoma
+E. Mastitis
+Rpta: D
+
+48. Mujer de 64 años, G: 1, P: 1001, menarquía: 10 años, FUR: 55 años, obesa, diabética e hipertensa desde hace 10 años. Acude por ginecorragia. Ecografía: endometrio 20 mm y volumen uterino 110 cc. PAP: AGUS. ¿Cuál es el diagnóstico más probable?
+A. Adenocarcinoma endometrioide
+B. Carcinoma a células claras
+C. Carcinoma indiferenciado
+D. Carcinoma mucinoso
+E. Carcinoma seroso papilar
+Rpta: A
+
+49. La presencia en la vulva de vesículas agrupadas y úlceras pequeñas orienta al diagnóstico de…
+A. Condiloma acuminado
+B. Chancroide
+C. Herpes genital
+D. Molusco contagioso
+E. Sífilis
+Rpta: C
+
+50. La presencia en la vulva de vesículas agrupadas y ulceras pequeñas orienta al diagnóstico de…
+A. Condiloma acuminado
+B. Herpes genital
+C. Chancroide
+D. Molusco contagioso
+E. Sífilis
+Rpta: B
+
+51. Paciente de 29 años que acude a Emergencia por haber sido víctima de violación sexual. Habiendo recibido recientemente vacunación completa para hepatitis B. ¿Cuál es la recomendación CORRECTA?
+A. Dos dosis de refuerzo + uso de inmunoglobulina
+B. Uso de inmunoglobulina
+C. No necesita refuerzo ni uso de inmunoglobulina
+D. Una dosis de refuerzo + uso de inmunoglobulina
+E. Una dosis de refuerzo
+Rpta: B
+
+52. Paciente de 29 que acude a Emergencia por haber sido víctima de violación sexual. Se encuentra con 16 semanas de gestación. El manejo preventivo contra ETS que se recomienda es:
+A. Ceftriaxona + penicilina benzatínica + ciprofloxacina
+B. Ceftriaxona + penicilina benzatínica + azitromicina
+C. Ceftriaxona + penicilina benzatínica + doxiciclina
+D. Ciprofloxacina + penicilina benzatínica + azitromicina
+E. Ciprofloxacina + penicilina benzatínica + doxiciclina
+Rpta: B
+
+
+# año: 2007
+
+53. Paciente con amenorrea primaria: test de progesterona negativo, test de estrógeno-progesterona positivo, FSH muy elevada, LH y prolactinas normales. ¿A qué patología corresponde el cuadro?
+A. Insuficiencia ovárica
+B. Insuficiencia hipotálamo hipofisaria
+C. Ovario poliquístico
+D. Prolactinoma
+E. Síndrome de Asherman
+Rpta: A
+
+54. ¿A qué síndrome corresponde el acuerdo clínico: amenorrea, anosmia, hipogonadismo, ataxia, cerebelosa y sordera nerviosa?
+A. Kallman
+B. Laurence - Bardet
+C. McCune - Albright
+D. Prader - Labrad - Will
+E. Swyer
+Rpta: A
+
+55. Paciente usuaria de DIU, asintomática, con ecografía que reporta gestación intraútero de 10 semanas. Cola de DIU visible al examen con espéculo. La conducta a seguir es…
+A. Retiro del DIU y observación
+B. Control de embarazo más antibiótico
+C. Control del embarazo más progesterona
+D. Retiro de DIU más antibióticos
+E. Retiro del DIU más progesterona
+Rpta: A
+
+56. Mujer de 30 años, G: 1 P: 1001, acude a planificación familiar solicitando un método seguro. Niega antecedentes de importancia. Presenta hipermenorrea con dismenorrea. Al examen pélvico se evidencia leve dolor a la movilización del útero. El resto del examen es normal. ¿Qué método anticonceptivo indicaría?
+A. Píldora
+B. Bloqueo tubárico
+C. Condón
+D. DIU
+E. Espermicidas
+Rpta: A
+
+57. ¿Qué tipo de endometrio se encuentra en la biopsia de la mujer con anovulación?
+A. Secretor
+B. Atrófico
+C. Mixto
+D. Quístico
+E. Proliferativo
+Rpta: E
+
+58. Mujer de 48 años de hemorragia uterina anormal y examen pélvico normal. ¿Cuál es la patología más importante a descartar?
+A. Pólipo endometrial
+B. Aborto
+C. Hemorragia anovulatoria
+D. Mioma uterino
+E. Adenocarcinoma endometrial
+Rpta: E
+
+59. De los siguientes fármacos. ¿Cuál no se utiliza para inducir la ovulación?
+A. Danazol
+B. Bromocriptina
+C. Clomifeno
+D. FSH
+E. GnRh
+Rpta: A
+
+60. ¿Cuál de las siguientes alternativas NO corresponde a endometriosis moderada a severa?
+A. Subfertilidad
+B. Dismenorrea secundaria
+C. Dispareunia
+D. Dolor pélvico crónico
+E. CA125 disminuido
+Rpta: E
+
+61. ¿Cuál de los tipos del virus del papiloma humano está asociado al carcinoma del cuello uterino?
+A. 16
+B. 6
+C. 11
+D. 42
+E. 44
+Rpta: A
+
+62. De las siguientes posibilidades. ¿Cuál de ellas NO es un factor con riesgo en el desarrollo de cáncer de cuello uterino?
+A. Inserción de DIU
+B. Infección por PVH
+C. Inicio precoz de relaciones sexuales
+D. Inmunosupresión
+E. Promiscuidad sexual
+Rpta: A
+
+63. Paciente a quien se realizó un cono frío, cuya anatomía patológica reporta carcinoma epidermoide invasor con menos de 5 mm de profundidad en el estroma. Según la clasificación de la FIGO corresponde al estadio:
+A. IB
+B. O
+C. IA
+D. IIA
+E. IIB
+Rpta: C
+
+64. En el examen clínico de mama de una paciente se encuentra un tumor que se clasifica como T2- N0. Está situación corresponde a:
+A. Tumor de 5 cm. con ganglios positivos
+B. Cualquier tamaño del tumor con dos ganglios positivos
+C. Tumor avanzado inoperable
+D. Tumor entre 2 a 5 cm. de diámetro, sin ganglios
+E. Tumor menor de 2 cm. de diámetro, sin ganglios
+Rpta: D
+
+65. ¿Cuál es el tumor de ovario considerado el más frecuente en la mujer joven?
+A. Tumor de Brenner
+B. Cistoadenocarcinoma
+C. Ginandroblastoma
+D. Quiste dermoide
+E. Tumor de seno endodérmico
+Rpta: D
+
+66. Señale la alternativa correcta con respecto a las infecciones de transmisión sexual que cursan con úlcera genital:
+A. Chancroide, herpes genital, condiloma acuminado
+B. Sífilis primario, herpes genital, Chancroide
+C. Chlamydia, herpes genital, Chancroide
+D. Herpes genital, Chancroide, gonorrea
+E. Sífilis primario, chlamydia, gonorrea
+Rpta: B
+
+67. Señale la alternativa correcta con respecto a las infecciones de transmisión sexual que cursan con úlceras genital:
+A. Chancroide, herpes genital, condiloma acuminado
+B. Chlamydia, herpes genital, cancroide
+C. Sífilis primaria, herpes genital, Chancroide
+D. Herpes genital, cancroide, gonorrea
+E. Sífilis primaria, chlamydia, gonorrea
+Rpta: C
+
+68. El cuadro clínico de herpes genital se caracteriza por…
+A. Erupción máculo papular que afecta solo genitales externos
+B. Lesiones papulomatosas confluentes, dolorosa y malolientes
+C. Vesículas rodeadas por inflamación difusa, dolor en genitales y disuria
+D. Úlceras genitales solitaria y adenitis regional
+E. Úlceras genitales acompañadas de bubón inguinal
+Rpta: C
+
+69. Varón de 25 años, refiere "herida" dolorosa en pena de 2 semanas de presentación, con antecedente de relación sexual 4 días antes de aparecer la lesión. Al examen se evidencia 3 lesiones ulcerativas dolorosas, de 5 mm de diámetro y bordes irregulares cubiertas de secreción purulenta en prepucio y glande; además inguinal derecha dolorosa a la palpación. ¿Cuál es su diagnóstico?.
+A. Herpes simple genital
+B. Chancro duro con sobreinfección bacteriana
+C. Donovanosis
+D. Chancroide
+E. Linfogranuloma venéreo
+Rpta: D
+
+70. Paciente de 18 años que después de 20 días de tener relaciones sexuales presenta en el surco balano prepucial lesión vesicular, ardor y prurito. El diagnóstico más probable es:
+A. Balanitis micótica
+B. Balanitis bacteriana
+C. Herpes genital
+D. Chancro blando
+E. Chancro duro
+Rpta: C
+
+71. De los siguientes. ¿Cuál es el factor más frecuente en la infertilidad femenina?
+A. Inmunitario
+B. Cervical
+C. Hormonal
+D. Tubo peritoneal
+E. Uterino
+Rpta: D
+
+72. ¿Cuál es el factor que evalúa el test de SIMS HUNNER?
+A. Uterino
+B. Ovárico
+C. Tubárico
+D. Cervical
+E. Vaginal
+Rpta: D
+
+73. ¿Cuál alternativa NO es útil para el diagnóstico de la ovulación?
+A. Monitoreo folicular
+B. Biopsia de endometrio
+C. Dosaje de progesterona sérica
+D. Dosaje de FSH
+E. Temperatura corporal basal
+Rpta: D
+
+74. ¿Cuál de los siguientes procedimientos diagnósticos es el menor usado en el estudio básico de la pareja infértil?
+A. Espermatograma
+B. Analítica hormonal
+C. Biopsia de endometrio
+D. Cariotipo
+E. Histerosalpingografía
+Rpta: C
+
+75. ¿Cuál es la mejor técnica para evaluar el factor tubárico?
+A. Histeroscopía
+B. Ecografía tridimensional
+C. Laparoscopía y cromotubación
+D. Histerosalpingografía
+E. Histerosonografía
+Rpta: D
+
+76. ¿En cuál entidad NO se utiliza como tratamiento los análogos de Gn-Rh?
+A. Menopausia
+B. Endometriosis
+C. Leiomioma
+D. Poliquistosis ovárica
+E. Pubertad precoz
+Rpta: A
+
+
+# año: 2009
+
+77. Las causas más probables de sangrado uterino y recurrente en una mujer en edad reproductiva son:
+A. Los traumatismos
+B. Los efectos colaterales de los anticonceptivos
+C. Los accidentes en un embarazo temprano
+D. Los miomas uterinos
+E. Los ciclos anovulatorios
+Rpta: E
+
+78. Multípara de 41 años, con ciclos menstruales y regulares. Hace 3 meses presenta menorragia, dismenorrea y dispareunia. Al examen: útero liso agradado. ¿Cuál es diagnóstico más probable?
+A. Endometritis
+B. Cáncer uterino
+C. Cáncer de cérvix
+D. Endometriosis
+E. Adenomiosis
+Rpta: E
+
+79. Mujer de 58 años, sin terapia de reemplazo hormonal, consulta por metrorragia de 4 meses de evolución. ¿Cuál es el examen más apropiado para confirmar el diagnóstico?
+A. Tomografía pélvica y dosaje hormonal
+B. Respuesta a los anovulatorios orales
+C. Ecografía transvaginal
+D. Legrado uterino
+E. Biopsia de endometrio
+Rpta: E
+
+80. ¿Cuál es el tipo de mioma más sangrante?
+A. Submucoso
+B. Subseroso
+C. Intramural
+D. En degeneración roja
+E. Seroso
+Rpta: A
+
+81. El tipo de sangrado más característico que producen los leiomiomas uterinos es:
+A. Hipermenorrea
+B. Oligomenorrea
+C. Polimenorrea
+D. Hemorragia uterina disfuncional
+E. Dismenorrea
+Rpta: A
+
+82. ¿Cómo se denomina al mioma que llega a separarse del útero y recibe aporte sanguíneo de los órganos vecinos?
+A. Adenomioma
+B. Mioma submucoso
+C. Mioma subseroso
+D. Mioma abortado
+E. Mioma parásito
+Rpta: E
+
+83. Mujer con infertilidad de hace 4 años, presenta oligomenorrea, dermatitis seborreica, obesidad y otros signos de androgenización. ¿Cuál es el diagnóstico más probable?
+A. Cáncer uterino
+B. Cáncer de ovario
+C. Ovario poliquístico
+D. Anovulación crónica
+E. Infertilidad secundaria
+Rpta: C
+
+84. ¿Cuál es el síntoma cardinal para el diagnóstico de endometriosis?
+A. Dolor en fosa iliaca izquierda
+B. Dismenorrea
+C. Disuria
+D. Polaquiuria
+E. Dolor pélvico
+Rpta: E
+
+85. El músculo elevador del ano está formado por:
+A. Bulbocavernoso y pubocoxígeo
+B. Isquiocavernoso y esfínter anal
+C. Pubocoxígeo e ileoxígeo
+D. Esfínter anal interno
+E. Esfínter anal externo
+Rpta: C
+
+86. El principal sostén del útero lo brindan los ligamentos:
+A. Parametrio y ligamento cardinal
+B. Ligamento ancho y redondo
+C. Ligamentos úterosacros y cardinales
+D. Ligamento cardinal y ligamento ancho
+E. Ligamento úterosacros y ligamento redondo
+Rpta: C
+
+87. ¿Cuáles son los serotipos de VPH que se asocia a cáncer de cérvix uterino?
+A. Serotipos 14 y 18
+B. Serotipos 11 y 12
+C. Serotipos 8 y 11
+D. Serotipos 19 y 32
+E. Serotipos 16 y 18
+Rpta: E
+
+88. ¿Cuál es la tumoración benigna más frecuente de la mama?
+A. Sarcoma
+B. Adenocarcinoma
+C. Leiomioma
+D. Fibroadenoma
+E. Fibrosarcoma
+Rpta: D
+
+89. La variante histológica más frecuente del cáncer de mama es:
+A. Carcinoma medular
+B. Carcinoma mucinoso
+C. Carcinoma lobulillar infiltrante
+D. Carcinoma ductal infiltrante
+E. Carcinoma apocrino
+Rpta: D
+
+90. Agente etiológico más frecuente de la enfermedad pélvica inflamatoria (EPI):
+A. Streptococcus agalactiae
+B. Chlamydia trachomatis
+C. Neisseria gonorroheae
+D. Staphylococcus aureus
+E. Enterococcus faecalis
+Rpta: B
+
+91. ¿Cuál es el agente causal que produce las típicas lesiones de "cérvix en fresa”?
+A. Tricomona vaginalis
+B. Neisseria gonorroheae
+C. Clamidia trachomatis
+D. Gardnerella vaginalis
+E. Cándida albicans
+Rpta: A
+
+92. Característica del flujo vaginal en pacientes con vaginosis bacteriana.
+A. Flujo grumoso, no adherente, con olor a pescado y causa prurito.
+B. Flujo grisáceo, homogéneo, adherente, fluido, con olor a pescado
+C. Flujo espumoso, heterogéneo, adherente y fluido
+D. Flujo grisáceo, homogéneo, adherente, fluido, sin mal olor
+E. Flujo verdoso, heterogéneo, no adherente, con olor a pescado.
+Rpta: B
+
+93. La detección de putresinas y cadaverinas en el flujo vaginal se relaciona mayormente con las infecciones vaginales producidas por:
+A. Gardnerella vaginalis
+B. Trichomonas vaginalis
+C. Candida albicans
+D. Mycoplasma ganitalum
+E. Clamidia trachomatis
+Rpta: A
+
+94. Indique qué hormona se eleva precozmente antes de la menopausia:
+A. FSH
+B. LH
+C. Oxitocina
+D. PRL
+E. TSH
+Rpta: A
+
+95. Desde el punto de vista embriológico, ¿qué es el conducto de Gardner?
+A. Remanente del conducto mesonéfrico de Wolf
+B. Remanente del conducto mesonéfrico de Müller
+C. Forma diferenciada de las células de Leydig
+D. Parte de la red de Haller
+E. El seno urogenital
+Rpta: A
+
+96. ¿Cuál es método más apropiado para el tratamiento del absceso Bartolino?
+A. Extirpación
+B. Punción y curaciones tópicas
+C. Incisión y drenaje
+D. Aspiración
+E. Marsupialización
+Rpta: E
+
+
+# año: 2010
+
+97. Mujer de 27 años, con antecedentes de 3 abortos provocados, el último hace 10 meses, complicado con endometritis, desde esa fecha no menstrua. Gonadotropinas hipofisarias y estrógeno normales. ¿Cuál es el diagnóstico más probable?
+A. Síndrome de Asherman
+B. Ovario poliquístico
+C. Síndrome de Sheehan
+D. Endometriosis
+E. Síndrome XXY
+Rpta: A
+
+98. El Nonoxinol 9 como espermicida tiene además la siguiente propiedad:
+A. Espesa el moco cervical
+B. Fluidifica el moco cervical
+C. Genera una barrera mecánica
+D. Tiene estrógenos
+E. Es ovulicida
+Rpta: A
+
+99. Mujer de 26 años, cuyo último parto fue hace 8 meses, actualmente dando de lactar. Presenta alergia al látex y un episodio de endometritis anterior. ¿Cuál es el método anticonceptivo de elección para esta paciente?
+A. Anticonceptivos orales
+B. DIU
+C. Preservativos
+D. Solo progestágenos
+E. Condón vaginal
+Rpta: D
+
+100. La secreción de progesterona por el ovario llega a su pico máximo durante el día …. del ciclo menstrual:
+A. 12
+B. 7
+C. 14
+D. 28
+E. 21
+Rpta: E
+
+101. Paciente adolescente de 16 años, cuya menarquía ocurrió a los 15 años. Acude a consulta por "irregularidad menstrual". El examen físico es negativo. ¿Cuál es la mejor conducta ante esta paciente?
+A. Anticonceptivos orales
+B. Actitud expectante
+C. Dosaje de FSH
+D. Ecografía pélvica
+E. Reemplazo hormonal
+Rpta: B
+
+102. Mujer postmenopáusica con diagnóstico de hiperplasia endometrial. El tratamiento más recomendable es:
+A. Moduladores estrogénicos
+B. Colposcopía
+C. Ooforectomía
+D. Conización
+E. Histerectomía
+Rpta: E
+
+103. ¿Qué tipo de mioma cursa con más ginecorragia?
+A. Submucoso
+B. Subseroso
+C. Transmural
+D. Mural
+E. Cervical
+Rpta: A
+
+104. Paciente mujer de 39 años, G2P0020, con mioma subseroso de 8 cm. ¿Cuál es la actitud terapéutica correcta?
+A. Miomectomía
+B. Histerectomía
+C. Quimioterapia
+D. Histerectomía + salpingo ooforectomía
+E. Radioterapia
+Rpta: A
+
+105. ¿Cuál de las siguientes estructuras anatómicas corresponde al músculo elevador del ano?
+A. Músculo isquiocavernoso
+B. Músculo iliocavernoso
+C. Músculo pubocoxígeo
+D. Músculo isquiocoxígeo
+E. Músculo Sacroileocoxígeo
+Rpta: C
+
+106. Según la clasificación POP-Q, si la altura de la vagina es 7 cm y el punto "C" se encuentra en +3. ¿Cuál es el grado de histerocele?
+A. I
+B. II
+C. III
+D. IV
+E. V
+Rpta: C
+
+107. ¿Cuál de los siguientes tumores benignos de mama es el más frecuente?
+A. Seroma
+B. Adenocarcinoma
+C. Lipoma
+D. Fibroadenoma
+E. Epitelioma
+Rpta: D
+
+108. Mujer de 54 años, G4P4003, con menstruaciones regulares y antecedentes de la hermana con cáncer de mama. El resultado de su mamografía se reporta como BIRADS 3. ¿Qué conducta debe seguir?
+A. Mastectomía parcial
+B. Radioterapia
+C. Mastectomía radical
+D. Control en 6 meses
+E. Quimioterapia
+Rpta: D
+
+109. ¿Cuál de los siguientes tumores benignos es de origen germinal?
+A. Adenocarcinoma
+B. Melanoma
+C. Coriocarcinoma
+D. Teratoma
+E. Adenoma
+Rpta: D
+
+110. Agente etiológico del chancroide es:
+A. Neisseria gonorrea
+B. Chlamydia trachomatis
+C. Treponema pallidum
+D. E. Coli
+E. Haemophilus Ducreyi
+Rpta: E
+
+111. Lesión ulcerada en genitales indurada y de bordes lisos no dolorosas:
+A. Chancro sifilítico
+B. Ulcera por herpes
+C. Chancroide
+D. Linfogranuloma venéreo
+E. Donovanosis
+Rpta: A
+
+112. Paciente varón de 19 años, que presenta vesículas ampollares muy dolorosas en genitales externos. ¿Cuál es el diagnóstico más probable?
+A. Sífilis primaria
+B. Herpes simple tipo 2 (VHS-2)
+C. Linfogranuloma venéreo
+D. Chancroide
+E. Donovanosis
+Rpta: B
+
+113. Mujer con secreción vaginal grisácea, abundante, fétida de pH>7. ¿Cuál es el diagnóstico más probable?
+A. Tricomoniasis
+B. Vaginosis bacteriana
+C. Enfermedad inflamatoria Pélvica (EPI)
+D. Candidiasis vaginal
+E. Neoplasia de cérvix
+Rpta: B
+
+114. La etiología bacteriana más frecuente de EPI:
+A. coli
+B. Enterococo
+C. Tricomonas
+D. Pseudomona aeruginosa
+E. Chlamydia trachomatis
+Rpta: E
+
+115. No corresponde a una complicación de la enfermedad pélvica inflamatoria…
+A. Trompas de Falopio obstruidas
+B. Absceso
+C. Cicatrices adherenciales
+D. Embarazo tubárico
+E. Hemorragia uterina disfuncional
+Rpta: E
+
+116. Paciente de 22 años, con FUR hace 6 días, llega a Emergencia presentando dolor en hipogastrio y fiebre. Al tacto vaginal se encuentra tumoración anexial bilateral. ¿Cuál es el diagnóstico?
+A. EPI
+B. Embarazo
+C. Embarazo ectópico
+D. Aborto en curso
+E. Absceso tubo - ovárico
+Rpta: E
+
+117. ¿Cuál dosaje hormonal es el mejor indicador del inicio de la menopausia?
+A. FSH
+B. LH
+C. GH
+D. TSH
+E. Estrógenos
+Rpta: A
+
+
+# año: 2011
+
+118. ¿Cuál es la causa más frecuente en amenorrea secundaria?
+A. Embarazo
+B. Hipotiroidismo
+C. Ovarios poliquísticos
+D. TBC genital
+E. Hiperprolactinemia
+Rpta: A
+
+119. El mejor método anticonceptivo recomendado para adolescentes sin pareja estable es:
+A. Preservativo
+B. Anticonceptivo oral combinado
+C. Anticonceptivo de depósito
+D. Anticonceptivo oral de emergencia
+E. T de cobre
+Rpta: A
+
+120. El efecto colateral más frecuente tras el uso de anticoncepción hormonal de depósito trimestral es:
+A. Alteraciones menstruales
+B. Náuseas y vómitos
+C. Cefalea
+D. Dismenorrea
+E. Cambios de ánimo
+Rpta: A
+
+121. Tratamiento a largo plazo de elección en Hemorragia Uterina Disfuncional:
+A. Estrógenos
+B. Estrógenos y progestágenos
+C. Progestágenos
+D. Histerosalpingografía
+E. Aspiración manual endouterina
+Rpta: B
+
+122. Paciente mujer de 49 años con diagnóstico confirmado de Hiperplasia endometrial. ¿Cuál es el tratamiento de elección?
+A. Dilatación y legrado
+B. Histerectomía
+C. Histeroscopía
+D. AMEU
+E. Biopsia
+Rpta: B
+
+123. ¿En qué distopia se ve afectado o compromete el segmento posterior del piso pélvico?
+A. Uretrocele
+B. Cistocele
+C. Rectocele
+D. Enterocele
+E. Desgarro perineal
+Rpta: C
+
+124. El piso pélvico está formado por:
+A. Músculo Pubococcigeo
+B. Músculo coccígeo
+C. Músculo elevador del ano
+D. Músculo cavernoso
+E. Músculo psoas iliaco
+Rpta: C
+
+125. Mujer de 45 años, presenta tumoración que protruye por genitales, a la maniobra de Valsalva predominada la salida de toda la pared anterior. ¿Cuál es el diagnóstico más probable?
+A. Rectocele
+B. Histerocele
+C. Cistocele
+D. Enterocele
+E. Uretrocele
+Rpta: C
+
+126. Mujer con PAP anormal, siguiente paso:
+A. Legrado uterino
+B. Histerectomía + Biopsia
+C. Colposcopía + Biopsia
+D. Hacer Tratamiento médico y repetir
+E. Conización de cérvix
+Rpta: C
+
+127. Mujer de 31 años que se queja de tumoración mamaria izquierda, al examen físico encuentra una masa bilobulada, móvil, lisa, no dolorosa, con consistencia de caucho. El diagnóstico más probable es:
+A. Cistosarcoma filoide
+B. Carcinoma epidermoide
+C. Enfermedad fibroquística
+D. Fibroadenoma
+E. Mastitis
+Rpta: D
+
+128. En una paciente con cáncer de mama, ¿su localización en qué cuadrante indicaría peor pronóstico o más grave?
+A. Supero Externo
+B. Lateral
+C. Medial
+D. Supero interno
+E. Areolar
+Rpta: D
+
+129. La lesión Premaligna relacionada con neoplasia de endometrio es…
+A. Hiperplasia Atípica
+B. Pólipo endometrial
+C. Papiloma virus
+D. Hiperplasia sin Atipia
+E. Adenomiosis
+Rpta: A
+
+130. ¿Cuál es la enfermedad de transmisión sexual que cursa con mayor dolor vulvar?
+A. Gonorrea
+B. Herpes genital
+C. Moniliasis
+D. Tricomoniasis
+E. Molusco contagioso
+Rpta: B
+
+131. ¿Cuál es el germen más frecuente de la enfermedad inflamatoria pélvica:
+A. Gardnerella vaginalis
+B. Gonococo
+C. Neisseria meningitidis
+D. Estreptococo pneumoniae
+E. Clamidia trachomatis
+Rpta: E
+
+132. Paciente de 19 años sexualmente activa, no usa métodos anticonceptivos. Hace dos semanas presenta flujo vaginal amarillo verdoso, hace 5 días aumenta con mal olor y prurito vulvar al tacto vaginal, dolor a la movilización de cérvix y anexos. ¿Cuál es el diagnóstico de esta paciente?
+A. Endometritis
+B. Endometriosis
+C. Dolor pélvico crónico
+D. Vulvaginitis
+E. Enfermedad inflamatoria pélvica
+Rpta: E
+
+133. Paciente varón que lleva 2 años intentando tener un hijo con su esposa, quien en estudios previos no presenta alteraciones anatómicas o funcionales. ¿Qué prueba debe solicitar de primera elección para estudiar la fertilidad del varón?
+A. Espermocultivo
+B. Examen físico
+C. Anticuerpo anti-espermatozoide
+D. Espermatograma
+E. Cariotipo
+Rpta: D
+
+
+# año: 2012
+
+134. Paciente de 16 años que nunca ha menstruado. Al examen: presencia de caracteres sexuales secundarios. ¿a qué tipo de amenorrea corresponde?
+A. Primaria
+B. Secundaria
+C. Fisiológica
+D. Hipofisiaria
+E. Hipotalámica
+Rpta: A
+
+135. ¿Cuál es la principal causa de amenorrea primaria?
+A. Síndrome de Turner
+B. Ovario poliquístico
+C. Disfunción tiroidea
+D. Insensibilidad a los andrógenos
+E. Ooforitis autoinmune
+Rpta: A
+
+136. ¿Cuáles son los hallazgos de laboratorio en el Síndrome de Ovario Poliquístico (SOP)?
+A. Niveles elevados de estrona
+B. Relación FSH/LH normal
+C. Andrógenos disminuidos
+D. Hipoprolactinemia
+E. Testosterona libre disminuida
+Rpta: A
+
+137. Mujer de 35 años que presenta dolor pélvico crónico, dispareunia y dismenorrea. ¿Cuál es el diagnóstico más probable?
+A. Embarazo ectópico no evolutivo
+B. TBC genital
+C. Síndrome disfórico
+D. Víctima de violencia
+E. Endometriosis
+Rpta: E
+
+138. Mujer de 55 años con tumoración que protruye por genitales externos. Al examen tiene una longitud de vagina de 7. El punto Ba es +6. Según la clasificación de prolapso de órganos pélvicos (POP-Q). ¿Cuál es el grado de distopia genital?
+A. I
+B. III
+C. IV
+D. II
+E. V
+Rpta: C
+
+139. ¿Cuál es la indicación en la LIE (lesión intraepitelial) de alto grado en el cérvix uterino?
+A. Electro cauterización
+B. Histerectomía abdominal
+C. Histerectomía vaginal
+D. Cono cervical
+E. Histerectomía ampliada a vagina
+Rpta: D
+
+140. Mujer de 65 años, con G: 0, P: 0 acude por presentar sangrado escaso y espontáneo por pezón de mama derecha, acompañado de dolor tipo hincada. ¿Cuál es el diagnóstico más probable?
+A. Carcinoma inflamatorio
+B. Mastopatía fibroquística
+C. Adenomatosis erosiva del pezón
+D. Papiloma intraductal
+E. Tumores filoides
+Rpta: D
+
+141. ¿Cuál de los siguientes tumores es productor de estrógenos?
+A. Tumor mucinoso de ovario
+B. Tumor de la célula de la teca
+C. Cistoadenoma de ovario
+D. Tumor de la célula de la granulosa
+E. Quiste para tubárico
+Rpta: D
+
+142. ¿Cuál es la estirpe histopatogénica del teratoma de ovario?
+A. Mesenquimal
+B. Epitelial
+C. Celómico
+D. Germinal
+E. Estromal
+Rpta: D
+
+143. Mujer con dolor y ardor en genitales. Al examen: lesiones ulcerativas profundas en sacabocado de bordes irregulares. El diagnóstico probable es:
+A. Chancroide
+B. Sífilis
+C. Herpes genital
+D. Chancro duro
+E. Donovanosis
+Rpta: A
+
+144. ¿Cuál de las siguientes pruebas hace el diagnóstico de Haemophilus ducreyi?
+A. Medio de cultivo de Tayer Martin
+B. Tinción de Gram del exudado
+C. Examen en campo oscuro
+D. Estudio en fresco
+E. Prueba serológica
+Rpta: B
+
+145. Mujer con dolor y ardor en genitales. Al examen: lesiones ulcerativas profundas en sacabocado de bordes irregulares. El diagnostico más probable es:
+A. Chancro duro
+B. Sífilis
+C. Herpes genital
+D. Donovanosis
+E. Chancroide
+Rpta: E
+
+146. ¿Cuál es la contraindicación absoluta para el tratamiento hormonal en post menopausia?
+A. Ginecorragia de origen desconocido
+B. Endometriosis
+C. Miomatosis uterina
+D. Hipertrigliceridemia
+E. Hipertensión arterial
+Rpta: A
+
+
+# año: 2013
+
+147. Mujer de 16 años, acude a emergencia por dolor abdominal intenso. Antecedente: Nunca presentó menstruación y tiene dolor episódico. Al examen: se evidencia tumoración que protruye por genitales de color rojo vinoso, muy sensible y de superficie lisa. ¿Cuál es el diagnóstico más probable?
+A. Hematometra
+B. Cáncer vulvar
+C. Mioma abortado
+D. Tumor de vejiga
+E. Trauma vesical
+Rpta: A
+
+148. El síndrome de Kallman se caracteriza por presentar amenorrea:
+A. Primaria que acompaña al hipogonadismo hipogonadotrófico
+B. Secundaria e hipogonadismo hipergonadotrófico
+C. Secundaria con ovarios normales y ausencia de GnRH
+D. Primaria con concentraciones normales de gonadotrofina
+E. Secundaria por ausencia de neuronas de GnRH
+Rpta: A
+
+149. Madre en lactancia materna exclusiva que no presenta menstruación. ¿Cuál es la causa de la amenorrea?
+A. Incremento de prolactina
+B. Disminución de la FSH
+C. Incremento de la FSH
+D. Disminución de LH
+E. Incremento de progesterona
+Rpta: A
+
+150. ¿Cuál es el mecanismo por el cual la T de cobre actúa como anticonceptivo?
+A. Producción de reacción inflamatoria en la cavidad uterina
+B. Inhibe la contracción del músculo liso uterino
+C. Disminuye la formación de prostaglandinas
+D. Bloquea la formación de un folículo dominante
+E. Produce espesamiento del moco cervical
+Rpta: A
+
+151. Paciente de 16 años con menarquia a los 12. Presenta sangrado vaginal que dura 7 días y ciclos de 20 días. ¿Cómo se denomina a esta alteración menstrual?
+A. Metrorragia
+B. Oligomenorrea
+C. Hipermenorrea
+D. Menorragia
+E. Polimenorrea
+Rpta: E
+
+152. ¿Cuál es el intervalo en días del ciclo menstrual normal?
+A. 17-32
+B. 18-35
+C. 21-40
+D. 20-30
+E. 21-35
+Rpta: E
+
+153. Adolescente de 13 años, ingresa a emergencia por sangrado vaginal en moderada cantidad desde hace 2 horas. No refiere relaciones sexuales. Menarquía hace 8 meses. Menstruaciones escasas e irregulares. Ecografía: útero de 7x4x3 cm y anexos normales. ¿Cuál es el diagnóstico más probable?
+A. Cuerpo extraño
+B. Vulvovaginitis
+C. Quiste de Naboth
+D. Uso de hormonas
+E. Anovulación
+Rpta: E
+
+154. ¿Cuál es el tipo de fibroma uterino que produce con más frecuencia hemorragia uterina anormal?
+A. Submucoso
+B. Intramural
+C. Subseroso
+D. Cervical
+E. Intraligamentario
+Rpta: A
+
+155. ¿Cuál es el diagnóstico diferencial de los pólipos cervicales?
+A. Mioma submucoso abortado
+B. Cáncer de cuello uterino
+C. Cáncer de endocérvix
+D. Cáncer de endometrio
+E. Lesiones granulomatosas de cérvix
+Rpta: A
+
+156. Nulípara de 28 años, casada hace 5 años, presenta oligomenorrea, vellosidad en la región de cara, espalda, acné y obesidad de desarrollo progresivo desde su menarquía. ¿Cuál es el diagnóstico más probable?
+A. Síndrome de Cushing
+B. Hiperandrogenismo por tumor virilizante
+C. Síndrome de ovario poliquístico
+D. Hipogonadismo hipogonadotrófico
+E. Poliquistosis ovárica
+Rpta: C
+
+157. ¿Cuál es el ligamento por donde discurre la arteria ovárica?
+A. Redondo
+B. Cardinal
+C. Infundíbulo pélvico
+D. Útero ovárico
+E. Útero sacro
+Rpta: C
+
+158. ¿Cuál es la estructura principal que brinda soporte al útero?
+A. Peritoneo
+B. Ligamentos anchos
+C. Diafragma pélvico
+D. Ligamento redondo
+E. Mesovario
+Rpta: C
+
+159. ¿Cuál de las siguientes alternativas constituye un factor de riesgo para cáncer de cérvix?
+A. Tabaquismo
+B. Baja paridad
+C. Alto nivel socioeconómico
+D. Compañero sexual único
+E. Inicio tardío de relaciones sexuales
+Rpta: A
+
+160. Gestante de 29 años y 10 semanas de gestación x FUR, P: 0010. Citología de cuello uterino: Células glandulares atípicas de significado incierto (ASGUS). ¿Cuál es la conducta a seguir?
+A. Determinar ADN-VPH
+B. Control citológico posparto
+C. Colposcopía
+D. Biopsia a cérvix
+E. Conización
+Rpta: C
+
+161. Mujer de 60 años acude a consulta por presentar secreción sanguinolenta espontánea por ambos pezones. ¿Cuál es el diagnóstico más probable?
+A. Adenomatosis erosiva
+B. Fibroadenoma de mama
+C. Absceso mamario
+D. Cáncer de mama
+E. Necrosis grasa
+Rpta: D
+
+162. Mujer de 20 años acude por presentar flujo vaginal abundante. Al examen con espéculo: flujo homogéneo amarillento. Test de amina positivo, pH 5.5, células clave negativo. ¿Cuál de los siguientes tratamientos es el más apropiado?
+A. Fluconazol 150 mg VO una semanal por un mes
+B. Nistatina 1 gr vaginal por 10 días
+C. Clotrimazol 100 mg vaginal diario por 7 días
+D. Azitromicina 1 gr VO diario por 3 días
+E. Metronidazol 500 mg VO dos veces al día por 7 días
+Rpta: E
+
+163. Mujer de 33 años, G:3 P: 3003, FUR: 10 días antes, hace una semana presenta dolor en abdomen inferior, que se incrementa con los días, además flujo vaginal que mancha la ropa interior. Al examen: flujo vaginal con secreción purulenta. Tacto vaginal: cérvix doloroso a la movilización. ¿Cuál es el agente causal más frecuente en esta patología?
+A. Anaeróbicos
+B. Mobiluncus
+C. Neisseria gonorrhoeae
+D. Streptococcus aureus
+E. Chlamydia trachomatis
+Rpta: E
+
+164. En una pareja joven que tiene acto sexual frecuente sin protección y que no logra concebir. ¿Después de qué tiempo se recomienda iniciar estudio por infertilidad?
+A. 8 meses
+B. 6 meses
+C. 2 años
+D. 1 año
+E. 3 años
+Rpta: D
+
+165. Pareja en edad reproductiva que consulta porque hace 2 meses intenta concebir sin lograrlo. El examen clínico de ambos es normal. ¿Cuál es la conducta más apropiada a seguir?
+A. Indicar inducción de ovulación e inseminación intrauterina
+B. Solicitar histerosalpingografía y pruebas de ovulación
+C. Estudio de cariotipo y prueba de ovulación
+D. Consejería sobre reproducción y reevaluación posterior
+E. Solicitar espermatograma y seguimiento de ovulación
+Rpta: D
+
+166. En la post menopausia ¿Cuál de las siguientes hormonas se encuentra aumentada?
+A. FSH
+B. TSH
+C. LH
+D. Progesterona
+E. Estradiol
+Rpta: A
+
+167. ¿Por qué el cuerpo uterino de la recién nacida es más grande que el de un infante?
+A. Durante el parto el útero sufre un cuadro inflamatorio
+B. Los ovarios fetales producen progestágenos que estimulan el crecimiento
+C. Porque nace edematosa
+D. Porque el orificio cervical interno todavía está cerrado
+E. Las hormonas maternas placentarias estimulan su crecimiento
+Rpta: E
+
+
+# año: 2014
+
+168. Adolescente de 13 años, ingresa a emergencia por retención urinaria, con historia de amenorrea primaria y dolor cíclico en hipogastrio. Examen: masa abdominal palpable. ¿Cuál es el diagnóstico más probable?
+A. Himen imperforado
+B. Duplicación de vagina
+C. Hipoplasia de vagina
+D. Quistes del conducto de Gartner
+E. Útero didelfo
+Rpta: A
+
+169. ¿Cuál de las siguientes patologías es contraindicación absoluta para el uso de la terapia de reemplazo hormonal vía oral?
+A. Enfermedad hepática aguda grave
+B. Mastopatía fibroquística avanzada
+C. Miomatosis uterina importante
+D. Hipertrigliceridemia familiar
+E. Epilepsia
+Rpta: A
+
+170. ¿Cómo se denomina al patrón menstrual de una mujer con periodos menstruales cada 19 a 20 días?
+A. Hipomenorrea
+B. Oligomenorrea
+C. Menorragia
+D. Hipermenorrea
+E. Polimenorrea
+Rpta: E
+
+171. ¿Cuál es la degeneración más frecuente de los fibromas durante la postmenopausia?
+A. Calcificación
+B. Quística
+C. Mixomatosa
+D. Roja
+E. Hialina
+Rpta: A
+
+172. ¿Cuál es el tumor ginecológico más frecuente que presenta sangrado vaginal persistente?
+A. Miomas submucosos
+B. Sarcoma bothroide
+C. Mioma subseroso
+D. Endometrioma
+E. Mioma intramural
+Rpta: A
+
+173. ¿Cuál de los siguientes procedimientos proporciona el diagnóstico más preciso de mioma subseroso?
+A. Ecografía transvaginal
+B. Resonancia magnética
+C. Histerografía
+D. Ecosonografía
+E. Tomografía axial computarizada
+Rpta: A
+
+174. ¿Cuál es la manifestación más frecuente en el síndrome de ovario poliquístico?
+A. Oligomenorrea
+B. Dismenorrea
+C. Hipermenorrea
+D. Dispareunia
+E. Disquecia
+Rpta: A
+
+175. ¿Cuál es la causa más común de dolor pélvico cíclico?
+A. Síndrome adherencial
+B. Adenomiosis
+C. Miomatosis
+D. Síndrome premenstrual
+E. Endometriosis
+Rpta: E
+
+176. ¿Cuál de las siguientes estructuras anatómicas se encuentra comprometida en el rectocele?
+A. Piramidal
+B. Bulbo cavernoso
+C. Elevador del ano
+D. Transverso del periné
+E. Esfínter anal
+Rpta: C
+
+177. ¿Cuál de las siguientes alternativas corresponde al músculo elevador del ano?
+A. Transverso profundo
+B. Piramidal
+C. Pubocoxígeo
+D. Íleo rectal
+E. Íleo cavernoso
+Rpta: C
+
+178. ¿Cuál es el ligamento que se compromete en el histerocele total del prolapso de órganos pélvicos?
+A. Redondo
+B. Uretropélvico
+C. Cardinal
+D. Pubouretral
+E. Púbico inferior
+Rpta: C
+
+179. Mujer de 45 años: G:5 P: 5005 de partos vaginales. Con incontinencia urinaria de esfuerzo y sensación de bulto en genitales. Según la clasificación de Prolapso de Órganos Pélvicos (POP. Q), la longitud total de vagina (LTV) es 7 cm, con el punto Ba es (+ 4) ¿Cuál es el estadío del cistocele?
+A. II
+B. V
+C. III
+D. IV
+E. I
+Rpta: C
+
+180. ¿Cuál es el serotipo más frecuente de papiloma virus humano que produce condiloma anogenital?
+A. 45
+B. 16
+C. 18
+D. 33
+E. 6
+Rpta: E
+
+181. Mujer de 25 años con flujo vaginal grisáceo y mal olor. Especuloscopía: Cérvix con lesión sangrante en radio 12 de 2 cm. de tamaño, bordes irregulares ¿Cuál es la conducta a seguir?
+A. Ecografía transvaginal
+B. Ecosonografía
+C. Colposcopía
+D. Papanicolau
+E. Histeroscopía
+Rpta: C
+
+182. Mujer de 62 años, presenta secreción sero sanguinolenta espontánea por ambos pezones. Examen: tumoración de 2 x 2 cm en mama derecha. ¿Cuál es el diagnóstico más probable?
+A. Fibroadenoma
+B. Mastopatía fibroquística
+C. Mastitis
+D. Cáncer de mama
+E. Quiste de mama derecha
+Rpta: D
+
+183. ¿cuál es el quiste anexial más frecuente?
+A. Cistoadenoma seroso
+B. Cistoadenoma mucinoso
+C. Tumor de Brenner
+D. Quiste folicular
+E. Endometrioma
+Rpta: D
+
+184. ¿Cuál es el tumor pélvico más frecuente de origen germinal?
+A. Tumor de Brenner
+B. Sertoli - Leydig
+C. Cistoadenoma
+D. Teratoma
+E. Tecoma
+Rpta: D
+
+185. En una evaluación ecográfica ginecológica, de un tumor ovárico de 3 x 4 cm de borde regular, hipos ecogénicos, homogéneos, avascular y de aspecto esmerilado. ¿Cuál es la tumoración ovárica más probable?
+A. Absceso
+B. Quiste mucinoso
+C. Cistoadenoma
+D. Endometrioma
+E. Mioma
+Rpta: D
+
+186. Mujer de 52 años con tumor sólido bilobulado en anexo derecho. ¿Cuál es la causa más probable?
+A. Endometrioma
+B. Quiste dermoide
+C. Cistoadenoma
+D. Cáncer de ovario
+E. Cáncer de trompa
+Rpta: D
+
+187. Mujer soltera de 21 años, nulípara, con aumento del volumen abdominal desde hace tres meses. Ex. Físico: tumoración abdominopélvica de 16 cm. de diámetro. Ecografía abdominal: Tumor sólido de ovario. ¿Cuál es el diagnóstico más probable?
+A. Fibroma de ovario
+B. Tumor de células granulosas
+C. Fibroma subseroso
+D. Disgerminoma
+E. Tumor de Brenner
+Rpta: D
+
+188. ¿Cuál es el agente etiológico del Chancroide (chancro blando)?
+A. Haemophilus vaginalis
+B. Chlamydia trachomatis
+C. Corynebacterium urealyticum
+D. Treponema pallidum
+E. Haemophilus Ducreyi
+Rpta: E
+
+189. ¿Cuál es el agente causal más frecuente de la enfermedad inflamatoria pélvica aguda?
+A. Mycoplasma vaginalis
+B. Chlamydia trachomatis
+C. Neisseria gonorrhoeae
+D. Klebsiella sp
+E. Linfogranuloma venéreo
+Rpta: B
+
+190. ¿Cuál es el agente causal de uretritis no gonocócica transmitida sexualmente?
+A. Neisseria meningitidis
+B. Microsporidios
+C. Adenovirus
+D. Bacilos gram negativos
+E. Chlamydia trachomatis
+Rpta: E
+
+191. Mujer de 28 años, soltera, sexualmente activa, sin atraso menstrual. Acude por secreción vaginal abundante, mal oliente, con prurito vulvar. Examen ginecológico: eritema vaginal en manchas y colpitis macular (cuello uterino en "fresa"). ¿Cuál es el agente etiológico más probable?
+A. Neisseria gonorrhoeae
+B. Trichomona vaginalis
+C. Candida albicans
+D. Chlamydia trachomatis
+E. Gardnerella vaginales
+Rpta: B
+
+192. Mujer de 25 años que acude a la consulta por presentar flujo vaginal abundante, espumoso, de color amarillento, con mal olor y prurito leve. ¿Cuál es el agente causal?
+A. Candida albicans
+B. Trichomona vaginalis
+C. Gardnerella vaginalis
+D. Chlamydia trachomatis
+E. Neisseria gonorrhoeae
+Rpta: B
+
+193. Preescolar de 3 años, es llevada a la consulta por presentar descarga vaginal verdosa. El examen de laboratorio de la descarga vaginal revela diplococos gram negativos intracelulares. ¿Cuál es el diagnóstico más probable?
+A. Infección del tracto urinario
+B. Abuso sexual
+C. Irritación vaginal
+D. Ropa íntima ajustada
+E. Diarreas a repetición
+Rpta: B
+
+194. ¿Cuál de los siguientes criterios se usa para establecer el diagnóstico de vaginosis bacteriana?
+A. Aumento de leucocitos, células Clue en frotis vaginal y pH < 4.5
+B. Disminución de leucocitos en secreción vaginal, pH vaginal < 4.5 y test de aminas positivo
+C. Test de aminas positivo, identificación de células guía y pH > 4.5.
+D. Secreción blanquecina adherente a la pared vaginal, pH vaginal < 4.5 y células guía
+E. pH vaginal < 4.5, test de aminas positivo e identificación de hifas
+Rpta: C
+
+195. Mujer de 34 años, acude por flujo vaginal abundante y maloliente. Especuloscopía: flujo verdoso y espumoso abundante, cérvix congestivo con aspecto de "fresa". Test de Aminas negativo. ¿Cuál es el tratamiento más adecuado?
+A. Itraconazol 300 mg vía oral c/6h por 7 días
+B. Clotrimazol 500 mg vía vaginal dosis única
+C. Clotrimazol 100 mg vía vaginal por 3 días
+D. Tinidazol 500 mg vía vaginal por 3 días
+E. Metronidazol 2 gr vía oral dosis única
+Rpta: E
+
+196. ¿Cuál es la vía de transmisión más frecuente para la enfermedad inflamatoria pélvica?
+A. Linfática
+B. Continuidad
+C. Hemática
+D. Sistemática
+E. Ascendente
+Rpta: E
+
+197. Mujer de 24 años, con dolor en hipogastrio desde hace 7 días posterior a una relación sexual. Examen: Vagina con abundante flujo grisáceo y mal olor. Tacto vaginal: Dolor a la movilización del cérvix y útero. ¿Cuál es el diagnóstico más probable?
+A. Vaginosis bacteriana
+B. Tricomoniasis
+C. Cervicitis crónica
+D. Moniliasis
+E. Enfermedad inflamatoria pélvica
+Rpta: E
+
+198. Mujer de 30 años sexualmente activa presenta fiebre, dolor hipogástrico y flujo vaginal. Examen físico: dolor a la palpación en el hipogastrio y a la movilización de cuello uterino. Ecografía transvaginal: tumoración de 8 cm en el anexo izquierdo. ¿Cuál es el estadio de la enfermedad inflamatoria pélvica?
+A. V
+B. I
+C. II
+D. IV
+E. III
+Rpta: E
+
+199. Mujer de 36 años, consulta porque no puede tener hijos desde hace 5 años. G:0; P:0000; FUR: Hace 1 semana, RC: 4-5/28-30 días. Antecedente de Tuberculosis pulmonar a los 23 años. ¿Cuál es el factor de su infertilidad?
+A. Endometrial
+B. Ovárico
+C. Uterino
+D. Tubárico
+E. Cervical
+Rpta: D
+
+200. Paciente de 34 años que acude a la consulta por infertilidad. Antecedente de embarazo ectópico complicado hace 2 años y enfermedad inflamatoria pélvica en 3 oportunidades. Sin método anticonceptivo. ¿Cuál es el examen inicial a solicitar?
+A. Histerosonografía
+B. Ecografía transvaginal
+C. Histeroscopia
+D. Histerosalpingografía
+E. Laparoscopía
+Rpta: D
+
+201. ¿Cuál es la hormona que predomina en la postmenopausia?
+A. Estrona
+B. Androstenediona
+C. Estradiol
+D. Estriol
+E. Dehidroepiandrosterona
+Rpta: A
+
+202. Mujer de 23 años, presenta dolor en zona de genitales que le impide la deambulación. Examen: tumoración de 4 x 3 cm, localizado en labio mayor derecho con signos de flogosis. ¿Cuál es el diagnóstico más frecuente?
+A. Forúnculo infectado
+B. Absceso de Garther
+C. Quiste de glándula de Skene
+D. Quiste de Naboth
+E. Absceso de quiste de Bartholino
+Rpta: E
+
+
+# año: 2015
+
+203. Adolescente de 16 años, que acude a consulta por presentar amenorrea primaria. Al Examen físico: desarrollo de caracteres sexuales secundarios normales para su edad y presencia de tabique y vagina doble. ¿En qué otro aparato se espera encontrar malformación concomitante?
+A. Urinario
+B. Óseo-muscular
+C. Cardiovascular
+D. Respiratorio
+E. Digestivo
+Rpta: A
+
+204. Mujer de 34 años nulípara no fumadora, acude a la consulta solicitando anticonceptivos orales combinados. ¿Cuál es su opinión al respecto?
+A. Es una buena candidata para usarlo.
+B. Hay riesgo incrementado de adquirir cáncer de ovario.
+C. Tiene un riesgo aumentado de cáncer de mama
+D. Tiene un riesgo alto de infarto de miocardio
+E. Tiene riesgo de tromboembolismo
+Rpta: A
+
+205. Respecto al mecanismo de acción de los Anticonceptivos orales (AOC) se puede afirmar que:
+A. La inhibición de la ovulación se debe al componente estrogénico y progesterónico.
+B. Actúan directamente en la hipófisis
+C. El pico de los estrógenos se produce de todas maneras
+D. Disminuyen la capacidad de la hipófisis de sintetizar GnRH
+E. La inhibición de la ovulación se debe al componente progestacional.
+Rpta: A
+
+206. Mujer de 34 años G6 P4024, último parto hace 4 años que refiere menstruaciones irregulares, insomnio y alteración de carácter. Acude a consulta porque desea método anticonceptivo. Luego de la consejería adecuada. ¿Cuál de los siguientes métodos recomendaría a la paciente?
+A. Anticonceptivos orales combinados
+B. Anticonceptivos orales progestinas
+C. DIU
+D. Método del ritmo
+E. Método de barrera
+Rpta: A
+
+207. Varón de 35 años a quien se le realizó ligadura y sección de los conductos deferentes. ¿Qué condición mínima debe cumplir para indicar Espermatograma de control y determinar azoospermia?
+A. Tener 20 eyaculaciones
+B. Tener 10 eyaculaciones
+C. Tener 5 eyaculaciones
+D. Luego de 1 semana
+E. Luego de 1 mes
+Rpta: A
+
+208. Mujer de 21 años con dolor abdominal tipo cólico, sudoración, taquicardia, náuseas y diarrea, estos síntomas son concomitantes con su menstruación. Ecografía transvaginal normal. ¿Cuál es el diagnóstico?
+A. Cuerpo lúteo roto
+B. Endometriosis
+C. Síndrome premenstrual
+D. Dismenorrea primaria
+E. Dismenorrea secundaria
+Rpta: D
+
+209. La 17-OH-progesterona es secretada fundamentalmente por:
+A. Células de la teca externa
+B. Células de la teca interna
+C. Células del tejido adiposo
+D. Glándula suprarrenal
+E. Células de la granulosa
+Rpta: B
+
+210. Paciente de 45 años que presenta menorragia, metrorragia y dismenorrea. Al Examen ginecológico: sangrado escaso a través de orificio cervical externo. ¿Cuál es el diagnóstico más probable?
+A. Hemorragia uterina disfuncional
+B. Cáncer de endometrio
+C. Leiomiomatosis uterina
+D. Enfermedad pélvica inflamatoria
+E. Pólipo endometrial
+Rpta: E
+
+211. Mujer de 40 años, sexualmente activa, que presenta menorragia y dolor pélvico crónico. Al Examen ginecológico: útero: 12 cm, no masas anexiales, sangrado escaso a través de orificio cervical externo. ¿Qué prueba diagnóstica está indicada como prueba inicial?
+A. Ecografía pélvica
+B. Beta HCG
+C. Histerosonografía
+D. Biopsia endometrial
+E. Ecografía transvaginal
+Rpta: E
+
+212. Mujer de 36 años, acude por presentar hipermenorreas y anemia. Tiene ecografía compatible con leiomioma uterino submucoso. ¿Cuál es el tratamiento más apropiado?
+A. Miomectomía convencional
+B. Histeroscopía quirúrgica
+C. Histerectomía total
+D. Histerectomía subtotal
+E. Legrado uterino
+Rpta: B
+
+213. Mujer de 48 años, que acude por hipermenorrea de 1 año de evolución. Al examen clínico: útero aumentado de consistencia y volumen comparable a gestación de 14 semanas. ¿Cuál es el diagnóstico más probable?
+A. Mioma intramural
+B. Mioma subseroso
+C. Mioma Intraligamentario
+D. Mioma submucoso
+E. Mioma cervical
+Rpta: A
+
+214. Mujer de 36 años, abortadora recurrente, acude para consejería preconcepcional. Dice tener ecografía compatible con leiomioma uterino. Si el leiomioma submucoso fuera el causante de las pérdidas recurrentes. ¿Cuál sería la alteración menstrual característica?
+A. Hipermenorreas
+B. Oligomenorreas
+C. Hipomenorreas
+D. Menstruación normal
+E. Proiomenorreas
+Rpta: A
+
+215. Mujer de 36 años, acude por sangrado abundante durante la menstruación. Refiere tener ecografía con diagnóstico de miomatosis uterina múltiple. ¿Cuál sería la localización, según la patología de la paciente?
+A. Submucoso
+B. Subseroso
+C. Intramural
+D. Intraligamentario
+E. Cervical
+Rpta: A
+
+216. Mujer de 23 años con diagnóstico de síndrome de ovario poliquístico, asociado a resistencia a la insulina. ¿Cuál de los siguientes resultados de laboratorio es más frecuente encontrar en este síndrome?
+A. Niveles de LH disminuidos
+B. Incremento de prolactina
+C. Incremento de testosterona libre
+D. Incremento de estriol
+E. Aumento de la dihidrotestosterona sulfato
+Rpta: C
+
+217. En la clasificación del prolapso de órganos pélvicos conocida como POPQ, el punto C corresponde a:
+A. Periné
+B. Vejiga
+C. Uretra
+D. Hiato genital
+E. Cérvix
+Rpta: E
+
+218. Mujer de 58 años, consulta por pérdida de orina desde hace 3 años, cada vez que tose, presenta estreñimiento crónico, dolor pélvico, incontinencia fecal, dispareunia. Al Examen ginecológico: pared anterior de la vagina protruye levemente por fuera del introito. ¿Cuál es el diagnóstico más probable?
+A. Prolapso genital + Incontinencia urinaria mixta
+B. Dolor pélvico crónico + prolapso genital
+C. Prolapso genital + Incontinencia urinaria de esfuerzo
+D. Solamente hay incontinencia fecal
+E. Prolapso genital + incontinencia urinaria de urgencia
+Rpta: C
+
+219. Mujer de 65 años con sensación de bulto en vagina. Al examen: pared anterior de vagina que protruye por fuera del introito, según la clasificación de prolapso de órganos pélvicos (POP-Q) tiene el punto Ba en +3 y una longitud de vagina de 6. ¿Cuál es el estado de la distopía genital del punto Ba?
+A. V
+B. II
+C. I
+D. IV
+E. III
+Rpta: E
+
+220. Respecto a la vacuna de Virus Papiloma Humano, se puede afirmar que:
+A. Tiene una eficacia del 85% para prevenir la infección persistente
+B. Se requieren 4 dosis de la vacuna bivalente
+C. La vacuna bivalente protege contra el cáncer cervicouterino
+D. La vacuna tetravalente requiere dosis de refuerzo al año de la primera dosis
+E. La vacuna no es eficaz para prevenir la persistencia de la infección por PVH.
+Rpta: C
+
+221. Mujer de 32 años. Hace tres meses presenta flujo vaginal abundante y a veces con rasgos de sangre. Al examen: cérvix con ulceraciones y epitelio blanco focal. PAP: lesión intraepitelial de alto grado. ¿Cuál es la conducta a seguir?
+A. Tratamiento de cervicitis y nuevo PAP
+B. Legrado fraccionado
+C. Colposcopía y biopsia
+D. Conización fría
+E. Inspección visual con ácido acético
+Rpta: C
+
+222. Mujer de 28 años, con PAP: L-SIL (NIC I). Se realiza colposcopía la cual fue satisfactoria y negativa. ¿Cuál es el próximo paso a seguir?
+A. Biopsia.
+B. Control en 03 meses
+C. Control en 06 meses
+D. Legrado endocervical
+E. Control en 01 año
+Rpta: C
+
+223. Mujer de 30 años consulta por dolor en las mamas cada vez que menstrua. Al Examen físico: no tumoraciones, ecografía de mama negativo. ¿Cuál es el diagnóstico más probable?
+A. Mastopatía fibroquística
+B. Mastodinia cíclica
+C. Fibroadenoma de mama
+D. Mastalgia cíclica
+E. Síndrome premenstrual
+Rpta: D
+
+224. Mujer de 52 años que acude a consulta externa y presenta tumoración de crecimiento rápido, lobulada de contorno abalonado y bien delimitado en mama izquierda de 6x5 cm localizado en cuadrante externo, radio 2-5, al examen: piel brillante y tensa, no adherencia y consistencia dura. No adenopatías. ¿Cuál es el diagnóstico más probable?
+A. Adenocarcinoma
+B. Mastopatía fibroquística
+C. Mastitis
+D. Tumor Phyllodes
+E. Lipoma
+Rpta: D
+
+225. Mujer de 32 años, G3 P3003, consulta por presentar secreción sanguinolenta por el pezón de la mama izquierda. Sin antecedente de cáncer de mama en la familia. Al examen físico: no se detecta ninguna tumoración. ¿Cuál es el diagnóstico más probable?
+A. Tumor Phyllodes
+B. Mastopatía fibroquística
+C. Fibroadenoma de mama
+D. Papiloma intraductal
+E. Carcinoma intraductal de la mama
+Rpta: D
+
+226. Mujer de 65 años que presenta una masa tumoral en la mama izquierda, fija a la pared torácica, y ganglios palpables en la región axilar ipsilateral. En la evaluación inicial de la paciente se debe incluir para el diagnóstico:
+A. Biopsia incisional
+B. Ultrasonido
+C. Aspiración con aguja fina
+D. Biopsia escisional
+E. Tomografía axial computarizada
+Rpta: C
+
+227. Mujer de 22 años, consulta por tumoración en mama derecha. Al Examen físico: nódulo de 2 cm, blando, móvil, no dolorosa en radio 9 de dicha mama. Ecografía. Mastopatía fibroquística. ¿Cuál es el tratamiento indicado?
+A. Evitar el consumo de chocolate
+B. Eliminar el consumo de café es muy efectivo
+C. Vitamina B6 100 mg / día
+D. Vitamina E 400 mg diarios por 6 meses
+E. Ácido fólico 8 mg una vez al día / 3 meses
+Rpta: D
+
+228. Mujer de 35 años, que acude por tumoración y dolor abdominal. Al Examen clínico: tumoración anexial derecho de 7 cm., ascitis y derrame pleural. No signos de malignidad en imágenes, ni laboratorio. ¿Cuál es el diagnóstico más probable?
+A. Endometrioma
+B. Quiste dermoide
+C. Cistoadenoma seroso
+D. Fibroma de ovario
+E. Cistoadenoma mucinoso
+Rpta: D
+
+229. Mujer de 23 años, G:0, P:0, presenta dolor intenso localizado en bajo vientre hace 2 horas. FUR: hace 6 semanas, con Beta-HCG negativa. Al examen palidez de piel y mucosa, PA: 90/60mmHg. FC: 100xmin, T: 36. 6º C, Abdomen: doloroso a la palpación profunda. Al tacto vaginal dolor intenso en fosa iliaca derecha se palpa pequeña tumoración de 3x2 cm. Ecografía: Imagen hipoecogénico de 3x2 cm en anexo derecho y líquido en cavidad con un halo radiante. ¿Cuál es el diagnóstico más probable?
+A. Endometrioma
+B. Embarazo ectópico
+C. Quiste a pedículo torcido
+D. Cuerpo lúteo hemorrágico
+E. Quiste seroso
+Rpta: D
+
+230. Escolar de 8 años, se le diagnostica por ecografía un quiste ovárico unilocular de 5 cm con tabique fino. ¿Cuál es la conducta a seguir?
+A. Observar 2 - 3 meses
+B. Anticonceptivos orales
+C. Cariotipo
+D. Gonadotrofina coriónica humana
+E. Alfafetoproteína
+Rpta: A
+
+231. Adolescente de 13 años, posmenárquica, que se le diagnostica por ecografía una tumoración sólida de 9 cm., en anexo derecho. ¿Cuál es la conducta a seguir?
+A. Marcadores tumorales
+B. Laparoscopia
+C. Observación
+D. Anticonceptivos orales
+E. Laparotomía
+Rpta: A
+
+232. Mujer de 45 años, con IMC de 35, el cual es un factor de riesgo para leiomiomatosis uterina, cáncer de endometrio y cáncer de mama, por la presencia de una enzima denominada:
+A. Aromatasa
+B. Lactasa
+C. Convertasa
+D. Fosfolipasa
+E. Lipasa
+Rpta: A
+
+233. El trastorno ginecológico más frecuente de la infancia es:
+A. Eritema vulvar
+B. Traumatismos genitales
+C. Himen imperforado
+D. Hemangioma
+E. Vulvovaginitis
+Rpta: E
+
+234. Mujer de 25 años, promiscua, presenta secreción vaginal en moderada cantidad, amarillenta y espumosa. Al examen: cérvix con lesiones eritemato puntiformes. ¿Cuál es el posible agente etiológico?
+A. Candida albicans
+B. Gardnerella
+C. Trichomona vaginalis
+D. Mobiluncus
+E. Herpes genital
+Rpta: C
+
+235. Varón de 20 años, que 7 días después de una relación sexual presenta en el pene múltiples úlceras, de diámetro variable, bordes irregulares, sangran fácilmente, blandas y dolorosas a la palpación. ¿Cuál es el diagnóstico más probable?
+A. Sífilis
+B. Chancroide
+C. Donovanosis
+D. Herpes
+E. Linfogranuloma venéreo
+Rpta: B
+
+236. Varón de 20 años, que 7 días después de una relación sexual presenta en el pene múltiples ulceras, de diámetro variable, bordes irregulares, sangran fácilmente, blandas y dolorosas a la palpación. ¿Cuál es el diagnostico más probable?
+A. Donovanosis
+B. Sífilis
+C. Chancroide
+D. Herpes
+E. Linfogranuloma venéreo
+Rpta: C
+
+237. Si una persona antes de orinar elimina pus por la uretra. ¿Cuál es el diagnóstico más probable?
+A. Gonorrea
+B. VIH/SIDA
+C. Sífilis
+D. Virus del papiloma humano
+E. Chancroide
+Rpta: A
+
+238. Mujer de 28 años, con G3 P3003, consulta por flujo vaginal con mal olor después de tener relaciones sexuales. ¿Cuáles son los criterios diagnósticos de vaginosis bacteriana?
+A. Test de aminas + y Ph > 4.5
+B. Cultivo de la secreción vaginal
+C. Ph > de 4.5 y secreción blanquecina grumosa
+D. Secreción gris homogénea y Ph > de 4.5
+E. Test de aminas + y aumento de leucocitos en el estudio de lamina
+Rpta: A
+
+239. Mujer de 25 años, que acude por dolor intenso hipogástrico y fiebre de 4 días. Al Examen clínico: T: 38º C, dolor a la descompensación de hemiabdomen, dolor uterino y a la movilización cervical, no masas anexiales. ¿Cuál es el grado de enfermedad pélvica inflamatoria?
+A. IV
+B. III b
+C. I
+D. III a
+E. II
+Rpta: E
+
+240. Mujer de 32 años, G3 P2012, acude a consulta refiriendo dolor a nivel de hipogastrio de 3 semanas de evolución; al examen se encuentra cérvix doloroso a la lateralización, y anexos dolorosos, no evidenciándose flujo vaginal. De acuerdo con el cuadro clínico, el tratamiento indicado es:
+A. Ciprofloxacino + Metronidazol
+B. Ceftriaxona + Ciprofloxacino
+C. Levofloxacino + Doxiciclina
+D. Ceftriaxona + Metronidazol
+E. Ceftriaxona + Doxiciclina
+Rpta: E
+
+241. ¿Por debajo de qué edad, en años, se considera menopausia precoz?
+A. 40
+B. 45
+C. 42
+D. 35
+E. 38
+Rpta: A
+
+242. R.N. presenta protrusión de tejido en forma de racimo de uvas a través de la vagina. ¿Cuál es el diagnóstico más probable?
+A. Sarcoma Botrioides
+B. Rectocele
+C. Condilomatosis genital
+D. Prolapso uterino
+E. Prolapso vaginal
+Rpta: A
+
+
+# año: 2016
+
+243. Paciente de 26 años, con amenorrea primaria, desarrollo mamario normal, con escaso vello púbico y axilar. Tiene informe de cariotipo XY. ¿Cuál es el diagnóstico?
+A. Insensibilidad a los andrógenos
+B. Septum vaginal transverso completo
+C. Aplasia cervical
+D. Síndrome de Turner
+E. Síndrome de Mayer Rokitansky
+Rpta: A
+
+244. Gestante de 12 semanas por FUR, usuaria de DIU hace 6 meses. Examen preferencial: se visualiza guía de DIU por el cérvix. ¿Cuál es la conducta a seguir?
+A. Retiro de DIU
+B. Antibioticoterapia
+C. AMEU
+D. Uso de misoprostol
+E. Legrado uterino
+Rpta: A
+
+245. En una adolescente con dismenorrea primaria. ¿Cuál es el tratamiento de primera línea?
+A. Anticolinérgicos
+B. Anticonceptivos orales
+C. Antiinflamatoria no esteroideos
+D. Inhibidores selectivos de recaptación de serotonina
+E. Antagonista de las gonadotropinas
+Rpta: C
+
+246. Mujer de 30 años acude a emergencia por presentar sangrado vaginal abundante hace 3 días, tomó anticonceptivo oral de emergencia hace 6 días. RC: 3/28. FUR: hace 15 días. Al examen: útero de 7x4x3 cm. Resto del examen normal. ¿Cuál es el examen a solicitar para definir la probable causa del sangrado?
+A. Histerosalpingografía
+B. Ecografía abdominal
+C. Dosaje de progesterona
+D. Histerosalpingografía
+E. Ecografía transvaginal
+Rpta: E
+
+247. En una gestante con diagnóstico de miomatosis uterina. ¿Cuál es el tipo más frecuente de degeneración que presentan los miomas?
+A. Roja
+B. Cálcica
+C. Grasa
+D. Sarcomatosa
+E. Quística
+Rpta: A
+
+248. Mujer de 30 años acude por hipermenorrea de un año de evolución, además de cansancio fácil, refiere que es usuaria de anticonceptivos orales combinados. ¿Cuál es el diagnóstico?
+A. Miomatosis uterina
+B. Síndrome de ovario poliquístico
+C. Hipertiroidismo
+D. Endometriosis pélvica
+E. Hiperplasia endometrial
+Rpta: A
+
+249. En pacientes con síndrome de ovario poliquístico, que no ovulan, existe un alto riesgo de:
+A. Resistencia a la insulina
+B. Diabetes tipo I
+C. Obesidad
+D. Dislipidemia
+E. Hipertrigliceridemia
+Rpta: A
+
+250. En el sistema de clasificación POPQ (prolapso de órganos pélvicos). ¿Cuál es la estructura que se toma como punto cero?
+A. Vejiga
+B. Cérvix
+C. Himen
+D. Uretra
+E. Fondo de saco
+Rpta: C
+
+251. ¿Cuál de las siguientes alternativas constituye un factor de riesgo para cáncer de cérvix?
+A. Alto nivel socioeconómico
+B. Baja paridad
+C. Promiscuidad sexual
+D. Compañero sexual único
+E. Inicio tardío de relaciones sexuales
+Rpta: C
+
+252. Mujer de 29 años, con 10 semanas de embarazo por FUR, G:2 P: 0010. Citología de cuello uterino: células glandulares atípicas de significado incierto. ¿Cuál es la conducta a seguir?
+A. Determinar ADN-VPH
+B. Control citológico posparto
+C. Colposcopía
+D. Biopsia de cérvix
+E. Conización
+Rpta: C
+
+253. En un estudio de colposcopía. ¿Cuál es un hallazgo anormal?
+A. Epitelio cilíndrico
+B. Epitelio escamoso original
+C. Epitelio no captador de yodo
+D. Zona de transformación tipo I
+E. Zona de transformación tipo II
+Rpta: C
+
+254. ¿En cuál de las siguientes alternativas se debe solicitar colposcopía?
+A. Metaplasia escamosa
+B. Cervicitis aguda
+C. Lesión intraepitelial de alto grado
+D. Inflamación vaginal severa
+E. Presencia de células endometriales
+Rpta: C
+
+255. Mujer de 38 años acude por presentar leucorrea y sangrado post coital hace 6 meses. FUR: hace 8 días. Primera relación sexual: 16 años. N.º de parejas sexuales: 4. Método anticonceptivo: ritmo. PAP: LIE de alto riesgo. Biopsia por colposcopía: Ca in Situ. ¿Cuál es la conducta a seguir?
+A. Histerectomía radical
+B. Histerectomía total
+C. Conización con asa Leep
+D. Conización fría del cérvix
+E. Histerectomía ampliada a vagina
+Rpta: D
+
+256. De todas las neoplasias ováricas benignas en mujeres jóvenes. ¿Cuál es la tumoración quística más común?
+A. Teratoma inmaduro
+B. Cistoadenoma
+C. Tumor de Brenner
+D. Teratoma maduro
+E. Estruma ovárica
+Rpta: D
+
+257. Paciente de 23 años, G2 P1102, acude al consultorio manifestando presentar secreción vaginal abundante verdosa e irritación vulvar desde hace 7 años. Examen: cérvix uterino en fresa. El diagnóstico es ……. y el mejor manejo terapéutico es con ………………
+A. Tricomoniasis / metronidazol
+B. Vaginosis bacteriana / metronidazol
+C. Candidiasis / fluconazol
+D. Vulvovaginitis / clindamicina
+E. Vaginitis atrófica / estrógenos
+Rpta: A
+
+258. ¿Cuál de las siguientes alternativas es un criterio para establecer el diagnóstico de vaginosis bacteriana?
+A. Disminución de leucocitos en secreción vaginal
+B. Identificación de células guía
+C. Secreción blanquecina adherente a la pared vaginal
+D. pH vaginal < 3.5
+E. Test de aminas negativo
+Rpta: B
+
+259. De los siguientes hallazgos. ¿Qué criterios mayores son considerados para el diagnóstico de enfermedad inflamatoria pélvica?
+A. Líquido libre en fondo de saco por ecografía y dolor pélvico.
+B. Fiebre (T > 38ºC) y dolor pélvico
+C. Dolor pélvico y dolor a la palpación anexial
+D. PCR aumentada y dolor anexial a la movilización del cérvix
+E. Sensibilidad hipogástrica y hemograma con leucocitosis
+Rpta: C
+
+260. Mujer de 42 años, casada sin hijos, acude por presentar irregularidad en su ciclo menstrual hace 5 meses, sofocos, sudoración nocturna y cambios de carácter. FUR: hace 2 meses, no usa métodos anticonceptivos. Subunidad beta: negativo. ¿Cuál es el diagnóstico probable?
+A. Perimenopausia
+B. Hipotiroidismo
+C. Menopausia
+D. Post menopausia
+E. Hipertiroidismo
+Rpta: A
+
+
+# año: 2017
+
+261. Mujer de 43 años, antecedente de un parto normal, tiene nueva pareja. PA 140/90mmHg, Régimen catamenial: 4- 7/ 28 -32 días. Sangrado abundante durante los primeros días, con anemia moderada, fumadora ocasional e IMC 30 e hipercolesterolemia. PAP y Eco transvaginal normal. ¿Cuál de las siguientes alternativas es la más adecuada para evitar embarazo?
+A. DIU más levonorgestrel
+B. T de Cobre
+C. Anticonceptivos orales combinados
+D. Preservativo
+E. Anticonceptivos de depósito
+Rpta: A
+
+262. ¿Cuál es la complicación más frecuente del uso de un dispositivo intrauterino?
+A. Dolor pélvico
+B. Hipomenorrea
+C. Sequedad vaginal
+D. Dismenorrea
+E. Disquexia
+Rpta: A
+
+263. ¿Cuál es el efecto secundario que presentan los anticonceptivos orales?
+A. Disminuir el riesgo de cáncer de ovario
+B. Disminuir el riesgo de cáncer de mama
+C. Disminuir el riesgo de cáncer de cérvix
+D. Aumentar el riesgo de embarazo ectópico
+E. Aumentar el riesgo de cáncer de endometrio
+Rpta: A
+
+264. Mujer de 25 años, con dos hijos de parto normal, sexualmente activa. Presenta dolor pélvico crónico. FUR hace dos semanas. PAP negativo, Ecografía transvaginal: útero normal y engrosamiento de ambas trompas. De las siguientes alternativas ¿Cuál es el método anticonceptivo más seguro?
+A. Anticonceptivos orales combinados
+B. Dispositivo con levonorgestrel
+C. Bloqueo de trompas bilateral
+D. Métodos naturales
+E. Métodos de barrera
+Rpta: A
+
+265. En relación con la anticoncepción durante el periodo de lactancia materna. ¿Cuál de las siguientes alternativas es la correcta?
+A. Es efectiva si la lactancia materna es exclusiva
+B. Se puede usar anticonceptivos orales combinados
+C. Los progestágenos disminuyen la cantidad de leche materna
+D. La lactancia materna es efectiva hasta el año
+E. Los dispositivos intrauterinos disminuyen la leche materna
+Rpta: A
+
+266. ¿Cuál es el tratamiento inicial de la dismenorrea en las adolescentes?
+A. Anticonceptivos orales
+B. Esteroides sistémicos
+C. Antiinflamatorios no esteroideos
+D. Oxitócicos
+E. Antieméticos
+Rpta: C
+
+267. ¿Cuál es la sintomatología más frecuente en la endometriosis?
+A. Mastodinia
+B. Disuria
+C. Estreñimiento crónico
+D. Dolor anexial
+E. Dismenorrea
+Rpta: E
+
+268. Mujer de 65 años presenta distopía genital y pérdida de orina a la maniobra de Valsalva. Examen: punto Bp en+3, según la clasificación de órganos pélvicos. ¿Qué tipo de distopía genital presenta?
+A. Enterocele
+B. Cistocele
+C. Histerocele
+D. Uretrocele
+E. Rectocele
+Rpta: E
+
+269. Mujer de 38 años, gran multípara. Consulta por sensación de bulto en vagina. Examen: evidencia de prolapso de las paredes anterior y posterior de la vagina, estando la porción más distal del prolapso a menos de 1 cm distal al plano del himen. Según la clasificación de órganos pélvicos POP-Q. ¿En qué estadio se encuentra el prolapso?
+A. I
+B. 0
+C. IV
+D. III
+E. II
+Rpta: E
+
+270. ¿Cuál es el tipo de PVH que se encuentra en los condilomas vaginales?
+A. 18
+B. 16
+C. 6
+D. 8
+E. 33
+Rpta: C
+
+271. ¿Qué serotipos de Papiloma Virus se relacionan con mayor frecuencia al cáncer de cérvix?
+A. 53 y 55
+B. 6 y 11
+C. 16 y 18
+D. 66 y 68
+E. 18 y 52
+Rpta: C
+
+272. Si una adolescente de 15 años con Hb de 14 mg/dl, presenta dolor abdominal en hipogastrio y se palpa una masa en anexo derecho de 5x5 cm de consistencia blanda. ¿Cuál es la sospecha diagnóstica?
+A. Apendicitis aguda
+B. Embarazo ectópico
+C. Enfermedad inflamatoria pélvica
+D. Quiste de ovario
+E. Mioma uterino
+Rpta: D
+
+273. 35. En cáncer de endometrio según FIGO. ¿En qué estadio se encuentra la enfermedad si el tumor está limitado sólo al endometrio?
+A. I
+B. III
+C. II
+D. IV
+E. V
+Rpta: A
+
+274. Mujer de 56 años, sin hijos, obesa, hipertensa y diabética. Presenta sangrado vaginal post menopáusico que se evidencia en el examen clínico. PAP negativo. ¿Cuál es el diagnóstico más probable?
+A. Cáncer de endometrio
+B. Cáncer de cérvix
+C. Hemorragia uterina disfuncional
+D. Atrofia vaginal
+E. Cáncer de vulva
+Rpta: A
+
+275. ¿Cuál de los siguientes agentes patógenos produce la endocervitis mucopurulenta?
+A. Virus del Herpes simple
+B. Neisseria gonorrhoeae
+C. Papiloma virus humano
+D. Gardnerella vaginalis
+E. Haemophilus influenzae
+Rpta: B
+
+276. 72. Mujer de 25 años, sexualmente activa con esposo asintomático genitourinario; presenta secreción vaginal verdosa purulenta con ligero mal olor. Examen: cérvix color rojo “fresa”. ¿Cuál es el diagnóstico más probable?
+A. Vulvovaginitis moniliásica
+B. Condilomas vaginales
+C. Herpes genital
+D. Tricomoniasis
+E. Vaginosis bacteriana
+Rpta: D
+
+277. Ama de casa de 30 años, esterilizada hace dos años, presenta flujo vaginal: homogéneo y fino, pH: 6, prueba del hidróxido de potasio: olor a pescado y presencia de “células clave”. ¿Cuál es el diagnóstico más probable?
+A. Infección por PVH
+B. Vaginosis bacteriana
+C. Candidiasis vaginal
+D. Lúes
+E. Tricomoniasis
+Rpta: B
+
+278. Mujer de 30 años, casada, consulta por flujo genital mucopurulento, dolor en hipogastrio y fosas iliacas, no tiene retraso menstrual. Examen: pulso 98 X´, flujo vaginal mucopurulento, dolor intenso a la palpación del útero y movilización del cérvix uterino, no se palpan tumoraciones y los fondos de saco son normales. ¿Cuál es el diagnóstico más probable?
+A. Vaginosis bacteriana
+B. Tricomoniasis vaginal
+C. Vaginitis herpética
+D. Candidiasis
+E. Enfermedad inflamatoria pélvica
+Rpta: E
+
+279. ¿Cuál es el criterio más importante para el diagnóstico de absceso pélvico?
+A. Leucocitosis con desviación izquierda
+B. Antecedente de enfermedad pélvica aguda
+C. Cuadro febril
+D. Dolor a la palpación del fondo de saco
+E. Tumoración anexial dolorosa palpable
+Rpta: E
+
+280. ¿Cuál de las siguientes alternativas se asocia con mayor frecuencia al síndrome de ovario poliquístico en pacientes obesas?
+A. Hipocolesterolemia
+B. Diabetes tipo I
+C. Hipoglicemia
+D. Infertilidad
+E. Hipermenorrea
+Rpta: D
+
+281. Mujer de 30 años, con un hijo vivo de 5 años, usuaria de DIU por 3 años que se retira por presentar cuadros de EPI a repetición, presencia de flujo vaginal y no presenta dismenorrea. No logra embarazarse desde hace dos años. ¿Cuál es la probable causa de la infertilidad?
+A. Anovulación crónica
+B. Cervicitis crónica
+C. Endometriosis
+D. Obstrucción tubárica
+E. Adenomiosis
+Rpta: D
+
+282. Mujer de 30 años, casada, sin hijos, con régimen catamenial regular y antecedente de EPI crónica consulta sobre su fecundidad. El esposo tiene espermatograma normal. Si se confirma obstrucción tubárica. ¿Cuál es la recomendación a la pareja para un tratamiento más efectivo?
+A. Tratamiento por EPI
+B. Microcirugía tubárica
+C. Realizar más estudios
+D. Fertilización in vitro
+E. Uso de progestágenos
+Rpta: D
+
+
+# año: 2018
+
+283. ¿Cuál es el tipo de amenorrea en una mujer con diagnóstico de anorexia nerviosa?
+A. Hipotalámica
+B. Iatrogénica
+C. Ambiental
+D. Idiopática
+E. Autoinmunitaria
+Rpta: A
+
+284. ¿Cuál de los siguientes métodos anticonceptivos está contraindicado durante la lactancia materna?
+A. Anticonceptivos orales combinados
+B. Dispositivo intrauterino
+C. Píldoras de solo progestágenos
+D. Progestágenos inyectables
+E. Método de barrera
+Rpta: A
+
+285. ¿Cuál de los siguientes tratamientos se debe iniciar en una paciente que acude a post agresión sexual?
+A. Levonorgestrel 1.5 mg vía oral
+B. Aciclovir 800 mg vía oral
+C. Fluconazol 150 mg vía oral
+D. Doxiciclina 2g vía oral
+E. Cefazolina 2 g endovenoso
+Rpta: A
+
+286. ¿Cuál es la terapia inicial en adolescente con dismenorrea?
+A. Anticonceptivos
+B. Anticolinérgicos
+C. Corticoides
+D. AINES
+E. Antihistamínicos
+Rpta: D
+
+287. Adolescente de 13 años, presenta sangrado vaginal abundante hace 2 días, menarquia hace 1 mes. Antecedentes: epistaxis durante el último año. Ecografía pélvica: normal. ¿Cuál es la causa más probable?
+A. Pubertad precoz
+B. Coagulopatía
+C. Sarcoma botrioides
+D. Abuso sexual
+E. Anovulación
+Rpta: B
+
+288. Adolescente de 13 años, presenta sangrado vaginal abundante hace 2 días, menarquia hace 1 mes. Antecedente: epíxtasis durante el último año. Ecografía pélvica: normal. ¿Cuál es la causa más probable?
+A. Coagulopatía
+B. Pubertad precoz
+C. Abuso sexual
+D. Anovulación
+E. Sarcoma botrioide
+Rpta: A
+
+289. Paciente de 59 años, acude por presentar desde hace 8 semanas sangrado vaginal escaso, color marrón oscuro. FUR hace 9 años, sin antecedentes patológicos, ni de ingesta de fármacos. Examen ginecológico normal. ¿Cuál es la causa más frecuente?
+A. Carúncula uretral
+B. Hiperplasia endometrial
+C. Pólipo cervical
+D. Cáncer endometrial
+E. Atrofia endometrial
+Rpta: E
+
+290. ¿Cuál es el mioma uterino que clínicamente produce abundante sangrado vaginal acompañado de coágulos?
+A. Submucoso
+B. Intramural
+C. Endometrial
+D. Subseroso
+E. Mixto
+Rpta: A
+
+291. Paciente de 37 años, con antecedente de meno metrorragia hace 1 año. Examen pélvico: útero aumentado de tamaño, irregular, firme e indoloro. ¿Cuál es el diagnóstico más probable?
+A. Miomas uterinos
+B. Cáncer cervical invasor
+C. Hiperplasia endometrial
+D. Pólipo endometrial
+E. Endometritis
+Rpta: A
+
+292. ¿Cuál es la causa más probable de amenorrea en una mujer obesa, con hirsutismo y una ecografía pélvica normal?
+A. Síndrome de ovarios poliquísticos
+B. Síndrome de Asherman
+C. Hermafroditismo verdadero
+D. Insuficiencia ovárica primaria
+E. Hiperprolactinemia
+Rpta: A
+
+293. Mujer de 21 años, con dolor abdominal tipo cólico en fosa iliaca izquierda (FII), tacto vaginal: En FII tumoración de 6 x 5 cm, consistencia blanda, superficie lisa y dolorosa a la movilización. Ecografía: tumoración de 6 x 6 cm, de fondo hipoecogénico y múltiples ecos lineales pequeños, semejante a vidrio esmerilado. ¿Cuál es el diagnóstico más probable?
+A. Cistoadenoma
+B. Disgerminoma
+C. Quiste seroso
+D. Teratoma
+E. Endometrioma
+Rpta: E
+
+294. Paciente de 36 años, acude por sangrado vaginal postcoital recurrente y flujo vaginal mal oliente que no cede a tratamiento; en el Papanicolau se encuentra lesión intraepitelial escamosa de alto grado. ¿Cuál es el siguiente paso en el proceso diagnóstico?
+A. Histerectomía
+B. Tomografía
+C. Colposcopía
+D. Laparoscopía
+E. Conización
+Rpta: C
+
+295. ¿Cuál de los siguientes indicadores pronósticos, es el más importante para cáncer de mama primario?
+A. El grado de diferenciación histológica
+B. El estado de los conductillos galactóforos
+C. El tamaño del tumor primario
+D. El estado de los ganglios linfáticos axilares
+E. Presencia de receptores hormonales
+Rpta: D
+
+296. ¿Cuál de las siguientes alternativas corresponden a tumor maligno de ovario?
+A. Cistoadenoma
+B. Tumor de Brenner
+C. Endometrioma
+D. Teratoma inmaduro
+E. Teratoma maduro
+Rpta: D
+
+297. Mujer de 23 años, acude por presentar lesiones genitales hace 10 días. Examen: adenopatía inguinal bilateral y dolorosa, genitales: lesiones ulcerativas profundas, con márgenes irregulares y bordes excavados. ¿Cuál es el diagnóstico más probable?
+A. Herpes genital
+B. Granuloma inguinal
+C. Sífilis
+D. Chancroide
+E. Donovanosis
+Rpta: D
+
+298. Paciente de 28 años, acude por dos años de intento reproductivo sin éxito. Antecedentes de múltiples parejas sexuales. Examen: sin alteraciones. Histerosalpingografía: obstrucción de trompas. ¿Cuál es la causa más probable de infertilidad?
+A. Hiperplasia endometrial
+B. Factor adherencial
+C. Malformaciones uterinas
+D. Miomatosis uterina
+E. Enfermedad pélvica inflamatoria
+Rpta: E
+
+299. Paciente de 17 años, con flujo vaginal amarillento, mal olor, asociado a prurito vulvar y vaginal. Especuloscopía: cuello en fresa. ¿Cuál es el tratamiento más adecuado?
+A. Azitromicina
+B. Metronidazol
+C. Fluconazol
+D. Terconazol
+E. Cefixima
+Rpta: B
+
+300. Mujer de 28 años, sexualmente activa, acude por dolor abdominal tipo cólico en zona de hipogastrio desde 7 días. Examen: flujo vaginal, verdoso y de mal olor, tacto vaginal: dolor a la movilización del cérvix. ¿Cuál es el diagnóstico?
+A. Vaginosis bacteriana
+B. Endometriosis
+C. Candidiasis vaginal
+D. Vaginitis atrófica
+E. Enfermedad inflamatoria pélvica
+Rpta: E
+
+
+# año: 2019
+
+301. Mujer de 16 años consulta por amenorrea primaria. Examen: pobre desarrollo de caracteres sexuales secundarios. La evaluación ecográfica muestra presencia de útero. ¿Cuál es el examen auxiliar que debe solicitarse a continuación para establecer el diagnóstico?
+A. Cariotipo
+B. TAC pélvico
+C. TSH
+D. Prolactina
+E. FSH
+Rpta: E
+
+302. ¿Cuál de los siguientes anticonceptivos está considerado en el grupo de los más eficaces según la OMS? (menos de 2 embarazos por 100 mujeres por año)
+A. T de cobre
+B. Píldoras anticonceptivas
+C. Progestágeno inyectable
+D. Preservativo
+E. Anillo vaginal
+Rpta: A
+
+303. Adolescente de 15 años acude por presentar dolor pélvico con la menstruación, náuseas, diarrea, cefalea, menarquia, hace un año. En la evaluación se constata que no tiene enfermedad pélvica subyacente. ¿Cuál es el diagnóstico?
+A. Dismenorrea secundaria
+B. Dismenorrea primaria
+C. Endometriosis
+D. Mittelschmerz
+E. Adenomiosis
+Rpta: B
+
+304. ¿Cuál es la causa más frecuente de sangrado post coital en mujeres jóvenes?
+A. Cáncer de cérvix
+B. Ectropión
+C. Cervicitis
+D. Mioma pediculado
+E. Pólipo endocervical
+Rpta: B
+
+305. ¿Cuál es la coagulopatía que se encuentra con mayor frecuencia en pacientes con hemorragia uterina anormal y anatomía normal del aparato reproductor?
+A. PTI
+B. Hemofilia A
+C. Von Willebrand
+D. Hemofilia B
+E. HELLP
+Rpta: C
+
+306. Mujer de 55 años, última menstruación hace 5 años, presenta dispareunia, secreción vaginal inespecífica y sangrado post coital, niega otras molestias. Examen ginecológico: mucosa vaginal pálida, atrófica, con zonas friables y sangrantes, útero pequeño, no se observa sangrado por orificio cervical. Ecografía TV: útero de 5cm con endometrio de 2mm. ¿Cuál será la conducta terapéutica?
+A. Estrógenos parenterales
+B. Estrógenos orales
+C. Hidratantes vaginales
+D. Estrógenos tópicos
+E. Fitoestrógeno
+Rpta: D
+
+307. Mujer de 22 años, G0P0, FUR hace 3 meses, régimen catamenial irregular; acude por hirsutismo, acné y alopecia. Examen: índice de masa corporal: 34, acantosis nigricans, evaluación ginecológica normal. β HCG negativa. Ecografía transvaginal: volumen de ambos ovarios > 10 cc. ¿Cuál es el diagnóstico más probable?
+A. Síndrome de ovarios poliquísticos
+B. Síndrome de Cushing
+C. Hiperplasia adrenal congénita
+D. Hipogonadismo hipogonadotrófico
+E. Tumor ovárico secretor de andrógenos
+Rpta: A
+
+308. El carcinoma que se extiende fuera del cuello uterino, pero no a la pared pélvica, afecta la vagina, pero no hasta el tercio inferior, sin compromiso parametrial evidente. ¿A qué estadio de Cáncer de cuello uterino corresponde?
+A. Ib
+B. IIIb
+C. Iib
+D. IIIa
+E. IIa
+Rpta: E
+
+309. Tienen mayor riesgo de desarrollo Cáncer de mama, aquellas pacientes con antecedentes de haber padecido Cáncer de:
+A. Cérvix
+B. Pulmón
+C. Hígado
+D. Colon
+E. Cerebro
+Rpta: D
+
+310. Mujer de 13 años, es llevada a consulta por sus padres por ausencia de menarquia, asintomática. Examen: masa levemente dolorosa a la palpación profunda en región inferior de abdomen, no signos peritoneales. Ecografía pélvica: tumor anexial complejo sólido, multilobulado, de 11 cm de diámetro y presencia de escaso líquido libre en cavidad. Gonadotrofina coriónica humana (+). ¿Cuál es el diagnóstico más probable?
+A. Teratoma quístico maduro
+B. Embarazo ectópico roto
+C. Disgerminoma
+D. Torsión anexial
+E. Quiste ovárico funcional
+Rpta: C
+
+311. Mujer de 21 años, G0, con FUR normal hace dos semanas, presenta bruscamente dolor pélvico que se incrementa en horas, acompañado de náuseas y vómitos. Examen: PA: 120/70mmHg, FC: 72X', T°: 36.8°C. Abdomen doloroso a predominio del cuadrante inferior derecho con reacción peritoneal localizada. Examen ginecológico: útero normal, anexo derecho, engrosado, difícil de evaluar, no evidencia de sangrado vaginal. ¿Cuál es el diagnóstico más probable?
+A. Quiste anexial a pedículo torcido
+B. Mioma pediculado
+C. Apendicitis aguda
+D. Embarazo ectópico roto
+E. Absceso tubo-ovárico
+Rpta: A
+
+312. Adolescente de 16 años, presenta prurito vaginal intenso, disuria, leucorrea amarillo-verdosa maloliente y espumosa. Examen vaginal: cérvix en fresa. ¿Cuál es el diagnóstico?
+A. Candidiasis
+B. Tricomoniasis
+C. Gonorrea
+D. Vaginosis
+E. Gardnerella
+Rpta: B
+
+313. ¿En cuál de las siguientes infecciones vaginales son útiles para su diagnóstico los criterios de Amsel?
+A. Vaginosis bacteriana
+B. Vaginitis atrófica
+C. Gonorrea
+D. Tricomoniasis
+E. Candidiasis
+Rpta: A
+
+314. ¿Cuál es el tratamiento de elección para la gonorrea no complicada?
+A. Cefotaxima 500 mg IM dosis única
+B. Azitromicina 1g VO dosis única
+C. Espectinomicina 2g IM dosis única
+D. Doxiciclina 100 mg VO 2 veces por día por 7 días
+E. Ceftriaxona 250 mg IM dosis única
+Rpta: E
+
+315. En adolescente con infección de transmisión sexual por Chlamydia trachomatis. ¿Cuál es el tratamiento recomendado?
+A. Dicloxacilina 500mg c/6h / 7 días VO
+B. Cefalexina 500mg c/6h / 7 días VO
+C. Amoxicilina 500mg c/6h / 7 días VO
+D. Penicilina clemizol 1 millón U/ 3 días IM
+E. Azitromicina 1g/dosis única VO
+Rpta: E
+
+316. Mujer de 22 años, hace 1 mes se sometió a un aborto provocado con legrado uterino, manifiesta dolor abdomino- pélvico desde hace 2 días que se ha tomado muy intenso. Examen: PA: 100/60mmHg, FC: 100X', T°: 38.4C°, abdomen doloroso a la palpación superficial y profunda con signos de reacción peritoneal, especuloscopia: secreción cervical mucopurulenta, no sangrado; tacto vaginal: útero de 8cm, dolor a la lateralización cervical, anexo derecho engrosado por presencia de tumor muy doloroso y anexo izquierdo libre con discreto dolor. Laboratorio: leucocitosis y VSG elevado. ¿Cuál es el diagnóstico más probable?
+A. Perforación uterina
+B. Embarazo ectópico roto
+C. Torsión anexial
+D. Absceso tubo- ovárico
+E. Apendicitis aguda
+Rpta: D
+
+
+# año: 2020
+
+317. ¿Qué hormona es imprescindible para que pueda llevarse a cabo el crecimiento folicular final y la ovulación durante el ciclo ovárico?
+A. Estrona
+B. Progesterona
+C. Luteinizante
+D. Folistatina
+E. Activina
+Rpta: C
+
+318. Paciente de 30 años; G0P0, sin alteraciones menstruales. Antecedentes: fumadora desde hace 10 años con 20 cigarrillos diarios, diabética tipo I desde los 9 años de edad, actualmente compensada. Solicita método de planificación familar. ¿Cuál es el método anticonceptico más apropiado?
+A. Píldora combinada
+B. DIU con levonorgestrel
+C. Píldora solo progestágenos
+D. DIU con cobre
+E. Progestágeno inyectable
+Rpta: D
+
+319. ¿Cuál es la causa más común de sangrado post menopáusico ?
+A. Atrofia endometrial
+B. Pólipos endometriales
+C. Vaginitis atrófica
+D. Tratamiento con estrógenos
+E. Cáncer de cérvix
+Rpta: A
+
+320. Mujer post menopáusica, acude a consulta por presentar sangrado vaginal en regular cantidad de 2 días de evolución. ¿Cuál es la conducta a seguir para un diagnóstico oportuno?
+A. Solo taponamiento vaginal
+B. Biopsia de endometrio con aspiración
+C. Ecografía pélvica
+D. Toma de PAP
+E. Biopsia de cérvix por sacabocado
+Rpta: E
+
+321. Mujer de 34 años , con sangrado menstrual abundante desde hace 6 meses, que se ha incrementado progresivamente. Examen :PA: 120/60 mmHg, FC :80 X ´, palidez de piel y mucosas . Laboratorio :Hb:8g/dl. Ecografía TV: miomatosis uterina . ¿Qué tipo de mioma espera encontar?
+A. Submucoso
+B. Seroso
+C. Intramural
+D. Subseroso
+E. Intersticial
+Rpta: A
+
+322. Gestante de 24 años, en el segundo trimestre del embarazo, con lesiones verrucosas en racimo, diseminadas en genitales externos y periné. ¿Qué subtipos del virus de papiloma humano está asociado a sus lesiones?
+A. 35 y 45
+B. 31 y 33
+C. 51 y 52
+D. 16 y 18
+E. 6 y 11
+Rpta: E
+
+323. ¿Cuál es el factor de riesgo más importante para el cáncer de cérvix?
+A. Tabaquismo
+B. Inmunodepresión crónica
+C. Infección crónica por PVH oncogénico
+D. Inicio precoz de las relaciones sexuales
+E. Condición socioeconómica baja
+Rpta: C
+
+324. Mujer de 54 años acude a consulta por presentar sangrado vaginal post coital. Al examen se encuentra tumoración cervical que afecta el tercio inferior de vagina sin compromiso parametrial. ¿A qué estadío clínico de la clasificación FIGO para cáncer de cuello corresponde?
+A. IIb
+B. IVa
+C. IVb
+D. IIIa
+E. IIIb
+Rpta: D
+
+325. Para una mujer de 38 años con PAP NIC III que acude al especialista para su manejo. ¿Cuál es la conducta a seguir?
+A. Ablación láser
+B. Electrocauterización
+C. Cono frío
+D. Histerectomía radical
+E. Crioterapia
+Rpta: C
+
+326. Mujer de 36 años sin hijos, casada recientemente, se le detecta un cáncer de cérvix de estadio clínico FIGO Ia. ¿Qué procedimiento se le recomienda?
+A. Radioterapia
+B. Histerectomía abdominal
+C. Legrado endocervical
+D. Histerectomía Radical
+E. Conización cervical
+Rpta: E
+
+327. ¿Qué tipo de carcinoma de endometrio es el más frecuente?
+A. De células claras
+B. Seroso
+C. Adenocarcinoma
+D. Mucinoso
+E. Escamoso
+Rpta: C
+
+328. Mujer obesa de 70 años hipertensa crónica y con diabetes, acude a emergencia por presentar sangrado vaginal en moderada cantidad. ¿Cuál es el dianóstico más probable?
+A. Cáncer de cérvix
+B. Tumor maligno anexial
+C. Sarcoma de útero
+D. Vaginitis atrófica
+E. Cáncer de endometrio
+Rpta: E
+
+329. ¿Cuál es el factor asociado más frecuente de la infertilidad en el Perú?
+A. Ovárico
+B. Cervical
+C. Uterino
+D. Tubárico
+E. Masculino
+Rpta: D
+
+330. Mujer de 50 años, con bochornos frecuentes, sequedad vaginal y dispareunia. Histerectomizada por patología benigna hace 5 años, sin otros antecedentes de importancia. G3P3003. ¿Cuál es el esquema de terapia hormonal apropiado?
+A. Estrogénico continuo
+B. Combinado secuencial
+C. Combinado cíclico
+D. Combinado continuo
+E. Progestágeno continuo
+Rpta: A
+

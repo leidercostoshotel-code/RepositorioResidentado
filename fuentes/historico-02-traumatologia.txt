@@ -1,0 +1,1022 @@
+// Banco histórico Traumatología — solo preguntas con etiqueta
+// de examen oficial RM; origen: compilados QxMedic 2022 (Drive del usuario).
+// Clave extraída de la burbuja marcada del PDF (tools de esta rama).
+
+@ Cirugía / Traumatología
+
+# año: 2000
+
+1. Indicar los músculos que forman el canal del pulso:
+A. Palmar mayor y palmar menor
+B. Supinador largo y palmar menor
+C. Supinador largo y palmar mayor
+D. Abductor largo extensor largo del pulgar
+E. Supinador largo y primer radial externo https://www.proprofs.com/quiz-school/user.php?login=christiam 6/49
+Rpta: C
+
+2. La arteria dorsal del pie, es rama de la arteria…
+A. Pedia
+B. Arco dorsal del tarso
+C. Tibial anterior
+D. Peronea anterior
+E. Tibioperonea anterior
+Rpta: C
+
+3. La pseudoartrosis flotantes se produce cuando hay…
+A. Fractura segmentaria
+B. Hipertrofia de extremos óseos fracturados
+C. Infección
+D. Consolidación viciosa
+E. Atrofia ósea
+Rpta: C
+
+4. En fractura de acetábulo en adultos, el tratamiento inicial debe ser:
+A. Bota de yeso anti rotatoria
+B. Tracción esquelética supracondílea o de la tuberosidad tibial
+C. Tracción cutánea
+D. Yeso pelvi pedio
+E. Tracción esquelética supra maleolar
+Rpta: B
+
+5. ¿Cuál de las siguientes patologías es radiosensible?.
+A. Fibrosarcoma
+B. Tumor de Edwing
+C. Osteosarcoma
+D. Condroma a células reticulares
+E. Mieloma
+Rpta: B
+
+
+# año: 2001
+
+6. En los pacientes con luxación posterior traumática de cadera se observa…
+A. Flexión, rotación interna y abducción
+B. Extensión, rotación interna y abducción
+C. Flexión, rotación interna y aducción
+D. Flexión, rotación externa y abducción
+E. Extensión, rotación externa y abducción
+Rpta: C
+
+
+# año: 2002
+
+7. El canal del pulso está limitado por los tendones de los músculos… Y su contenido es la arteria…
+A. Palmar mayor, palmar menor / Radial
+B. Primer radial externo, supinador largo / Radial
+C. Supinador largo, palmar mayor / Radial
+D. Supinador corto, palmar mayor / cubital
+E. Flexor común de los dedos, palmar menor / cubital
+Rpta: C
+
+8. Las fracturas que se producen por microtraumatismos, ya sea por intensidad o por repetición que alteran las propiedades fisicoquímicas del hueso, se denominan…
+A. Por fatiga
+B. Patologías
+C. Seniles
+D. Osteoporótica
+E. Poliomielíticas
+Rpta: A
+
+9. Las luxaciones de hombro o escápulo humerales en el 95% de los casos son…
+A. Verticales
+B. Posteriores
+C. Subglenoidea
+D. Altas
+E. Anteriores
+Rpta: E
+
+10. Existen tres formas principales de osteomielitis crónica: Esclerosante de Garre, osteoperiostitis de Ollier y…
+A. Osteítica de Paget
+B. Absceso óseo de Brodie
+C. Periostitica de Charcot
+D. Lítica de Hutchinson
+E. Endóstica de Laugier
+Rpta: B
+
+
+# año: 2003
+
+11. La pseudoartrosis es una complicación en el tratamiento de las fracturas, clínicamente hay movilidad anormal y…
+A. Escasos dolor
+B. Úlcera
+C. Mucho dolor
+D. Edema
+E. Fístula https://www.proprofs.com/quiz-school/user.php?login=christiam 15/49
+Rpta: A
+
+12. ¿Cuál de las siguientes afirmaciones acerca de osteomilelitis aguda es correcta?
+A. Es comúnmente causada por Streptococcus pyogenes
+B. El signo más temprano es falla para movilizar el miembro afectado.
+C. Usualmente afecta varios huesos.
+D. Los cambios óseos son visibles radiológicamente dentro de 48 horas de comenzado los síntomas.
+E. Requiere terapia antibiótica usualmente por 10 a 14 días.
+Rpta: B
+
+
+# año: 2004
+
+13. Las principales complicaciones del tratamiento de las facturas son: infección, pseudoartrosis, retardo de consolidación, consolidación viciosa, rigidez articular, artrosis secundaria y…
+A. Atrofia ósea de Sudeck
+B. Síndrome compartimental
+C. Embolia grasa
+D. Síndrome de aplastamiento
+E. Daño tendinoso muscular
+Rpta: A
+
+14. Clásicamente, cuando se afecta una extremidad del aparato locomotor siempre están presentes dolor, deformidad y…
+A. Disfunción
+B. Inflamación
+C. Edema
+D. Hematoma
+E. Alteración del eje
+Rpta: A
+
+
+# año: 2006
+
+15. En el hombro se consideran cinco articulaciones de las cuales, tres tienen las características propias de una articulación y dos denominadas funcionales. Estas articulaciones son: (1) acromio-clavicular, (2) esterno-clavicular, (3) gleno-humeral, (4) bursa subacromio-deltoidea y (5)...
+A. Corredor bicipital largo
+B. Corredor bicipital corto
+C. Espacio escápulo-torácico
+D. Corredor supraespinoso
+E. Manguito de los rotadores
+Rpta: C
+
+16. Existen fracturas que se producen por microtraumatismos repetidos ya sea por intensidad (sobrecarga) o repetición (sobreutilización), lo que condiciona alteraciones en las propiedades físico-químicas del hueso normal. Éstas se conocen como fractura…
+A. Por fatiga
+B. Espontánea
+C. Rsuraria
+D. Osteoporótica
+E. Patológica
+Rpta: A
+
+17. Se denomina "codo de tenista" a la enfermedad que se presenta preferentemente entre la tercera y cuarta década de la vida, con dolor e hipersensibilidad en el origen de los músculos que se insertan en:
+A. Epicóndilo
+B. Apófisis coronoides
+C. Cabeza radial
+D. Epitróclea
+E. Olécranon https://www.proprofs.com/quiz-school/user.php?login=christiam 24/49
+Rpta: A
+
+18. El diagnóstico de fractura de Colles se realiza encontrando los signos de dorso de tenedor, de Laugier y además…
+A. Dolor agudo a la palpación en estiloides radial
+B. Dolor agudo a la palpación en estiloides cubital
+C. El signo de la bayoneta
+D. Falta de movilidad lateral
+E. Falla de la movilidad flexo extensiva
+Rpta: C
+
+19. En la osteomielitis, durante la segunda semana de enfermedad, el examen imagenológico con sensibilidad superior al 95% es…
+A. Ecografía
+B. Gammagrafía ósea con Tecnecio 99
+C. Radiografía
+D. Resonancia magnética
+E. Tomografía axial con emisión de positrones
+Rpta: B
+
+20. Clásicamente, se dice que el pie se apoya en tres puntos: debajo de la tuberosidad del calcáneo, cabeza del quinto metatarsiano y…
+A. Cabeza de la primera falange
+B. Base del primer metatarsiano
+C. Base del segundo metatarsiano
+D. Cabeza del primer metatarsiano
+E. Sesamoideo del primer metatarsiano
+Rpta: D
+
+21. En el denominado "pie plano" existe un triple desplazamiento: el hundimiento del arco longitudinal interno, el ensanchamiento del pie debido a aplanamiento de los metatarsianos y valgo por que el calcáneo se coloca en…
+A. Eversión
+B. Pronación
+C. Inversión
+D. Supinación
+E. Varo https://www.proprofs.com/quiz-school/user.php?login=christiam 45/49
+Rpta: B
+
+22. En los niños, el procedimiento quirúrgico en Ortopedia mediante el cual se realiza la detención temporal o definitiva del crecimiento a nivel de la fisis (Cartílago de crecimiento) se denomina:
+A. Artrocentesis
+B. Epifisiodesis
+C. Artrodesis
+D. Epifisiólisis
+E. Osteodesis
+Rpta: B
+
+23. Los cánceres que producen con mayor frecuencia metástasis ósea provienen de los tumores malignos de próstata, mama y…
+A. Hígado
+B. Tiroides
+C. Intestino
+D. Páncreas
+E. Riñones
+Rpta: B
+
+
+# año: 2007
+
+24. La posición funcional del codo con relación a la flexión es de:
+A. 45°
+B. 60°
+C. 70°
+D. 80°
+E. 90°
+Rpta: E
+
+25. En general, el tratamiento de la luxación traumática aguda basa en:
+A. Reducción, inmovilización y tracción
+B. Reducción, inmovilización y rehabilitación
+C. Reducción, inmovilización y vendaje
+D. Tracción, inmovilización y rehabilitación
+E. Tracción, inmovilización y vendaje https://www.proprofs.com/quiz-school/user.php?login=christiam 18/49
+Rpta: B
+
+26. Un niño a término que nace de parto traumático no mueve el brazo derecho y no tiene reflejo de Moro. El diagnóstico más probable es:
+A. Fractura de clavícula
+B. Hemorragia subgaleal
+C. Necrosis adiposa cutánea
+D. Parálisis de nervio frénico
+E. Traumatismo del esternocleidomastoideo
+Rpta: A
+
+27. En la fractura de fémur. ¿Cuál NO es considerada como una complicación o secuela?.
+A. Luxación de cadera
+B. Fractura infectada
+C. Lesión vasculonerviosa
+D. Pseudoartrosis
+E. Rigidez de rodilla
+Rpta: A
+
+28. En un lactante de 3 meses de edad con subluxación de cadera. ¿Cuál es el tratamiento de elección?
+A. Colocación de un yeso pélvico
+B. Colocación de un arnés ortopédico
+C. Doble pañal
+D. Reducción cerrada
+E. Reducción quirúrgica https://www.proprofs.com/quiz-school/user.php?login=christiam 46/49
+Rpta: B
+
+
+# año: 2009
+
+29. ¿Cuáles son las 3 urgencias que debe manejar todo traumatólogo?.
+A. Síndrome compartimental, fractura abierta y luxo fractura de cadera
+B. Síndrome compartimental, fractura doble y luxo fractura de radio
+C. Síndrome compartimental, fractura cerrada y luxo fractura de cubito
+D. Síndrome adherencial, fractura con minuta y luxo fractura de cadera
+E. Síndrome compartimental, fractura cerrada y luxo fractura de cadera
+Rpta: A
+
+30. El Signo más frecuente de la Pseudoartrosis es…
+A. Movilidad anormal
+B. Necrosis
+C. Fiebre
+D. Dolor
+E. No causa sintomatología https://www.proprofs.com/quiz-school/user.php?login=christiam 14/49
+Rpta: A
+
+31. Características de pseudoartrosis en una fractura.
+A. Movimiento anormal y Escaso dolor
+B. Movimiento anormal y úlcera
+C. Movimiento anormal y mucho dolor
+D. Movimiento anormal y edema
+E. Mucho dolor y fistula
+Rpta: A
+
+32. Tratamiento luxación de hombro:
+A. Osteosíntesis y vendaje
+B. Osteosíntesis
+C. Corcé de yeso
+D. Sólo reducir
+E. Reducir y vendaje
+Rpta: E
+
+33. La fractura diafisiaria del húmero se asocia con mayor frecuencia a lesión del nervio:
+A. Musculocutáneo
+B. Cubital
+C. Mediano
+D. Circunflejo
+E. Radial
+Rpta: E
+
+34. Tratamiento fractura de antebrazo doble no desplazada en niños:
+A. Férula e inmovilización
+B. Escayola de yeso
+C. Yeso Antebraquiopalmar
+D. Yeso braquiopalmar
+E. Osteosíntesis
+Rpta: C
+
+35. En el síndrome del túnel del carpo. ¿Qué nervio está comprometido?
+A. Nervio circunflejo
+B. Nervio cubital
+C. Nervio radial
+D. Nervio mediano
+E. Nervio braquial cutáneo interno
+Rpta: D
+
+36. La prueba utilizada en casos de síndrome del túnel carpiano con el objetivo de evaluar la integridad del nervio mediano se denomina:
+A. Prueba de McMurray
+B. Prueba de Lachman
+C. Prueba de Finkelstein
+D. Prueba de Phalen
+E. Prueba de Weber
+Rpta: D
+
+37. ¿Cuál es la posición clásica que adopta el paciente que presenta una luxación posterior de cadera?.
+A. Flexión, rotación externa y aducción de la extremidad
+B. Flexión, rotación externa y abducción de la extremidad.
+C. Posición de "Bañista o clavador sorprendido", con flexión, rotación interna y aducción de la extremidad.
+D. Flexión, rotación interna y abducción de la extremidad
+E. Extensión, rotación interna y aducción de la extremidad
+Rpta: C
+
+38. El tratamiento del síndrome compartimental es:
+A. Antibioterapia
+B. Expectante
+C. Analgesia
+D. Quirúrgico
+E. Antihistamínicos https://www.proprofs.com/quiz-school/user.php?login=christiam 43/49
+Rpta: D
+
+39. ¿Cuál es el hueso más frecuentemente implicado en la deformidad de Sprengel?
+A. Clavícula
+B. Omoplato
+C. Costilla
+D. Esternón
+E. Húmero https://www.proprofs.com/quiz-school/user.php?login=christiam 48/49
+Rpta: B
+
+
+# año: 2010
+
+40. Adolescente de 16 años sufre caída sobre el hombro. Al examen "signo de la tecla (+)". ¿Cuál es el ligamento comprometido?
+A. Acromioclavicular
+B. Esternoclavicular
+C. Esternocostal
+D. Coracohumeral
+E. Glenohumeral
+Rpta: A
+
+41. En que hueso del miembro superior son más frecuentes las fracturas:
+A. Escafoides
+B. Humero
+C. Escápula
+D. Acromion
+E. Radio
+Rpta: E
+
+42. Varón de 21 años que realizando deporte presenta inestabilidad de la rodilla. Al examen se encuentra signo de cajón positivo. ¿Cuál es el ligamento comprometido?
+A. Colateral lateral
+B. Colateral medial
+C. Oblicuo
+D. Cruzado anterior
+E. Rotuliano
+Rpta: D
+
+43. Tumor óseo benigno más frecuente:
+A. Osteosarcoma
+B. Osteocondroma
+C. Adenoma
+D. Sarcoma
+E. Condroma https://www.proprofs.com/quiz-school/user.php?login=christiam 47/49
+Rpta: B
+
+
+# año: 2011
+
+44. ¿Cuál de las siguientes alternativas se considera como manejo inicial de las fracturas abiertas o expuestas?
+A. Inmovilización con aparato de yeso
+B. Inmovilización con placas y tornillos
+C. Fijación con tutores externos
+D. Inmovilización endomedular
+E. Desbridamiento urgente
+Rpta: E
+
+45. RN de 4200 gr. por parto vaginal con dificultad en la expulsión. Apgar 8 al min. Presenta impotencia funcional del miembro superior derecho, tumoración dolorosa a la palpación encima del hombro. Reflejó moro unilateral. Resto del examen sin alteración. ¿Cuál es el diagnóstico más probable?
+A. Fractura de clavícula
+B. Parálisis braquial tipo Erb.
+C. Fractura de cabeza humeral
+D. Tumor óseo en miembro superior
+E. Parálisis braquial tipo Klumpke
+Rpta: A
+
+46. ¿Cuál es el nervio que se lesiona con más frecuencia en una fractura desplazada de la diáfisis del húmero?
+A. Mediano
+B. Radial
+C. Axilar
+D. Cubital
+E. Musculocutáneo
+Rpta: B
+
+47. Varón de 20 años acude a emergencia por dolor en pelvis. Al examen: miembro inferior derecho en flexión, rotación interna y aducción. ¿Cuál es el diagnóstico más probable?
+A. Luxación de cadera posterior
+B. Luxafractura posterior de cadera
+C. Luxación de cadera anterior
+D. Luxafractura anterior de cadera
+E. Fractura de cadera
+Rpta: A
+
+48. ¿Cuál de los síntomas y signos es el más fiable y hallazgo clave para el diagnóstico de síndrome compartimental agudo en su fase inicial?
+A. Parálisis y parestesias
+B. Frialdad distal
+C. Disminución de pulso medio
+D. Dolor desproporcionado
+E. Palidez del miembro afectado.
+Rpta: D
+
+
+# año: 2012
+
+49. ¿Qué es lo que toma en cuenta un cirujano para evaluar una fractura?
+A. Tipo de fractura
+B. Trazo de fractura
+C. Compromiso de partes blandas
+D. Tipo de hueso comprometido
+E. Integridad vasculonerviosa y tipo de fractura
+Rpta: E
+
+50. Se denomina lesiones de ligamentos de grado II cuando se produce…
+A. Estiramientos sin inestabilidad.
+B. Roturas parciales y puede provocar inestabilidad.
+C. Roturas completas y provocan inestabilidad.
+D. Roturas completas y síndrome compartimental
+E. Estiramientos y síndrome compartimental.
+Rpta: B
+
+51. ¿Cuál es la luxación de hombro más frecuente?.
+A. Lateral externo
+B. Superior
+C. Posterior
+D. Lateral interno
+E. Anterior https://www.proprofs.com/quiz-school/user.php?login=christiam 20/49
+Rpta: E
+
+52. Varón de 23 años. Mientras viajaba en un microbús en posición de pie, cogido del pasamano, el vehículo frena bruscamente, golpeándose el hombro derecho. Al examen: hombro doloroso con pérdida de prominencia deltoidea, apariencia de silueta cuadrada, ligera rotación externa y abducción. El diagnóstico es:
+A. Fractura de clavícula
+B. Luxación posterior del hombro
+C. Luxación acromio clavicular
+D. Fractura de escápula
+E. Luxación anterior del hombro
+Rpta: E
+
+53. Mujer de 50 años, que acude a emergencia por presentar caída sobre la mano hace 30 minutos. Al examen físico: Deformidad de la muñeca en dorso de tenedor muy dolorosa. ¿Qué tipo de aparato de yeso debe colocarse?
+A. Braquial
+B. Antebraquial
+C. Braquiomanual
+D. Braquidedal
+E. Antebraquiomanual
+Rpta: C
+
+54. ¿Qué dedos son los más comprometidos en la Enfermedad de Dupuytren?
+A. Anular y pulgar
+B. Anular y meñique
+C. Anular y medio
+D. Anular e índice
+E. Pulgar y medio
+Rpta: B
+
+55. Varón ebrio, de 50 años sufre accidente automovilístico presenta retención urinaria y uretrorragia. ¿Cuál es el diagnóstico probable?
+A. Luxación de cadera
+B. Fractura de pelvis
+C. Traumatismo renal
+D. Fractura de cadera
+E. Fractura de sacro https://www.proprofs.com/quiz-school/user.php?login=christiam 31/49
+Rpta: B
+
+
+# año: 2013
+
+56. Uno de los objetivos fundamentales del manejo de las fracturas, abiertas de II grado es prevenir la infección. Esto se logra mediante:
+A. Irrigación y vendaje
+B. Colocar Escayola de yeso
+C. Colocar Férula de yeso
+D. Colocar férula de yeso más vendaje
+E. Irrigación más estabilización de la fractura
+Rpta: E
+
+57. Recién nacido por parto eutócico de un día de edad, peso: 4 kg. Examen clínico: reflejo de Moro incompleto, espasticidad del músculo esternocleidomastoideo derecho con desaparición de la depresión supraclavicular. ¿Cuál es el diagnóstico?
+A. Fractura de clavícula
+B. Tortícolis congénita
+C. Parálisis frénica
+D. Fractura de húmero
+E. Parálisis de Klumpke https://www.proprofs.com/quiz-school/user.php?login=christiam 19/49
+Rpta: A
+
+58. ¿Cuál es la luxación más frecuente del hombro?.
+A. Ínfero posterior
+B. Superior
+C. Posterior
+D. Inferior
+E. Anterior
+Rpta: E
+
+59. La complicación más frecuente en la luxación traumática de cadera es:
+A. Necrosis aséptica capital
+B. Artrosis
+C. Compromiso ciático
+D. Parálisis del ciático poplíteo externo
+E. Miositis osificante
+Rpta: A
+
+60. Niño de 12 años, con fractura expuesta de tibia derecha hace 15 días, fue tratada con reducción e inmovilización. Actualmente presenta dolor, fiebre e impotencia funcional. ¿Cuál es el diagnóstico?
+A. Hemo artrosis
+B. Osteomielitis
+C. Síndrome compartimental
+D. Pseudoartrosis
+E. Consolidación viciosa https://www.proprofs.com/quiz-school/user.php?login=christiam 44/49
+Rpta: B
+
+61. ¿Cuál es la arteria afectada en la necrosis de cabeza femoral que ocasiona la enfermedad de Perthes?
+A. Arteria femoral
+B. Arteria circunfleja media
+C. Arteria humeral
+D. Arteria recta
+E. Arteria del ligamento redondo
+Rpta: B
+
+
+# año: 2014
+
+62. ¿En qué parte del hueso largo se presenta con frecuencia la fractura en niños?
+A. Epífisis proximal
+B. Epífisis distal
+C. Tercio medio de diáfisis
+D. Tercio distal de diáfisis
+E. Cartílago de crecimiento https://www.proprofs.com/quiz-school/user.php?login=christiam 13/49
+Rpta: E
+
+63. Varón de 21 años, que acude a Emergencia, por presentar dolor en hombro derecho. Al Examen físico: deformidad, bloqueo articular y signo de la charretera. ¿Cuál es el nervio probablemente lesionado?
+A. Mediano
+B. Radial
+C. Cubital
+D. Músculo cutáneo
+E. Axilar https://www.proprofs.com/quiz-school/user.php?login=christiam 21/49
+Rpta: E
+
+64. ¿Cuál es el nervio comprometido con mayor frecuencia en la fractura del tercio medio o distal del húmero?
+A. Musculocutáneo
+B. Cubital
+C. Mediano
+D. Circunflejo
+E. Radial https://www.proprofs.com/quiz-school/user.php?login=christiam 23/49
+Rpta: E
+
+65. Varón de 20 años sufre atropello, con deformación del brazo derecho por fractura de húmero y dificultad para extensión de la muñeca ¿Qué nervio se encuentra afectado?.
+A. Braquio cutáneo interno
+B. Cubital
+C. Mediano
+D. Músculo cutáneo
+E. Radial
+Rpta: E
+
+66. ¿Por cuántas semanas se recomienda la colocación del yeso, en una fractura de Colles desplazada?
+A. 5
+B. 4
+C. 6
+D. 8
+E. 9
+Rpta: C
+
+67. ¿Cuál es el nervio lesionado en un paciente con imposibilidad de extender la muñeca y los dedos?
+A. Cubital
+B. Radial
+C. Mediano
+D. Músculo cutáneo
+E. Axilar
+Rpta: B
+
+68. Mujer de 30 años lavandera, acude por dolor en muñecas que se incrementa con la actividad cotidiana. Examen: Maniobras de Phalen y Tinnel positivas. ¿Cuál es el diagnóstico más probable?
+A. Tendinitis nodular palmar
+B. Tenosinovitis de Quervain
+C. Ganglión en muñeca
+D. Síndrome del túnel carpiano
+E. Tendinitis cálcica
+Rpta: D
+
+69. Obrero de 36 años acude por parestesias del 2do al 4to dedo de mano derecha que se incrementa a la flexión de la muñeca ¿Cuál es el diagnóstico más probable?
+A. Fractura de cubito
+B. Síndrome del Túnel Cubital
+C. Fractura del radio
+D. Síndrome de Túnel del Carpo
+E. Necrosis del pisiforme
+Rpta: D
+
+70. ¿Cuál es el tratamiento más recomendable en las fracturas acetabulares no desplazadas?
+A. Fijación interna con tornillos
+B. Tracción con soporte progresivo del peso
+C. Colocación de prótesis acetabular
+D. Colocación de placa lateral
+E. Fijación externa y observación
+Rpta: B
+
+71. ¿Cuál es la luxación de cadera más frecuente en el adulto?
+A. Lateral
+B. Anterior
+C. Posterior
+D. Media
+E. Transversa https://www.proprofs.com/quiz-school/user.php?login=christiam 32/49
+Rpta: C
+
+72. ¿Cuál de las siguientes fracturas se asocia a mayor riesgo de morbi-mortalidad?
+A. Tibia
+B. Radio
+C. Cadera
+D. Hombro
+E. Húmero https://www.proprofs.com/quiz-school/user.php?login=christiam 36/49
+Rpta: C
+
+73. Varón de 30 años con fractura aislada simple cerrada estable de tibia. Señale el método de tratamiento a seguir:
+A. Fijación externa. Muslo pedio de yeso
+B. Placa y tornillos
+C. Enclavado intramedular
+D. Muslo pedio de yeso
+E. Tracción esquelética
+Rpta: D
+
+74. Varón de 30 años sufre traumatismo en región lateral de rodilla izquierda. Al examen: Imposibilidad para la dorsiflexión e inversión del pie izquierdo. Radiografía: fractura de cabeza de peroné. ¿Qué nervio es el lesionado?
+A. Tibial anterior
+B. Tibial posterior
+C. Safeno externo
+D. Ciático poplíteo externo
+E. Musculocutáneo
+Rpta: D
+
+75. ¿Cómo se confirma el diagnóstico de síndrome compartimental agudo?
+A. Ultrasonografía
+B. Pulsos periféricos disminuidos
+C. Resonancia magnética
+D. Medición de la presión tisular
+E. Mayor dolor que al inicio de la lesión
+Rpta: D
+
+76. Varón de 30 años, sufre accidente de tránsito con trauma moderado de miembro inferior derecho. Se le inmoviliza por sospecha de fractura, luego presenta dolor intenso y desproporcionado en la zona afectada. ¿Cuál es el diagnóstico probable?
+A. Fascitis necrotizante
+B. Disrupción vascular
+C. Hemartrosis
+D. Síndrome compartimental
+E. Tromboembolia https://www.proprofs.com/quiz-school/user.php?login=christiam 40/49
+Rpta: D
+
+77. ¿En qué consiste el tratamiento del síndrome de compartimento de las extremidades inferiores?
+A. Elevación de la extremidad
+B. Fijación externa
+C. Férula muslopedio
+D. Incisión de la aponeurosis
+E. Incisión amplia de la piel
+Rpta: D
+
+78. Lactante de 3 meses con displasia congénita de cadera. ¿Cuál es el signo más característico al examen físico?
+A. Rodillas simétricas
+B. Limitación a la abducción
+C. Hiperlordosis
+D. Pliegues simétricos
+E. Limitación a la aducción
+Rpta: B
+
+
+# año: 2015
+
+79. ¿Qué articulación es de tipo sinovial?
+A. Acromioclavicular
+B. Pubocoxígea
+C. Coxofemoral
+D. Intervertebral
+E. Esternoclavicular
+Rpta: C
+
+80. ¿Cuál es el músculo que permite la flexión plantar del pie y flexión de la rodilla?
+A. Semitendinoso
+B. Sóleo
+C. Gastrocnemio
+D. Semimembranoso
+E. Aductor mayor
+Rpta: C
+
+81. ¿A qué tipo de fractura se denomina "en rama verde"?
+A. Diafisiaria de radio
+B. Diafisiaria de húmero
+C. Epifisiaria de cúbito
+D. Epifisiaria de húmero
+E. Diafisiaria de cúbito
+Rpta: E
+
+82. ¿Cuál es el hueso fracturado que con mayor frecuencia presenta la seudoartrosis?
+A. Radio
+B. Fémur
+C. Húmero
+D. Cúbito
+E. Tibia
+Rpta: E
+
+83. La fractura distal de clavícula se asocia a rotura del ligamento:
+A. Coracoclavicular
+B. Glenohumeral inferior
+C. Esternoclavicular
+D. Acromioclavicular
+E. Glenohumeral superior
+Rpta: A
+
+84. Paciente con herida punzo cortante en cara interna tercio inferior de brazo derecho, con imposibilidad de extensión de muñeca. A qué nivel se produjo la lesión:
+A. Cubital
+B. Radial
+C. Mediano
+D. Circunflejo
+E. Axilar
+Rpta: B
+
+85. ¿Cuál de las siguientes estructuras se afecta en el síndrome del túnel del carpo?
+A. Arteria cubital
+B. Nervio cubital
+C. Nervio radial
+D. Nervio mediano
+E. Arteria radial https://www.proprofs.com/quiz-school/user.php?login=christiam 30/49
+Rpta: D
+
+86. ¿Cuál es el tratamiento de elección en las fracturas acetabulares no desplazadas?
+A. Colocación de prótesis acetabular
+B. Tracción con soporte progresivo del peso
+C. Fijación interna con tornillos
+D. Colocación de placa lateral
+E. Fijación externa y observación
+Rpta: B
+
+87. Mujer de 38 años ingresa a emergencia por accidente de tránsito. Examen: miembro inferior derecho en aducción, flexionado y en rotación interna. ¿Cuál el diagnóstico más probable?
+A. Fractura acetabular
+B. Fractura de la cabeza femoral
+C. Luxación posterior de la cadera
+D. Luxación anterior de la cadera
+E. Fractura de rama isquiopúbica https://www.proprofs.com/quiz-school/user.php?login=christiam 33/49
+Rpta: C
+
+88. Mujer que sufre traumatismo en rodilla con dolor a la flexión. Al Examen: aumento de volumen e incapacidad funcional para la flexión. Rx de rodilla: ausencia de fractura, edema de partes blandas. ¿Cuál de las siguientes alternativas solicita para su evolución?
+A. Artrocentesis
+B. Tomografía Espiral Multicore
+C. Eco Doppler
+D. Ecografía
+E. Artroscopia
+Rpta: D
+
+89. La fractura de calcáneo por caída de altura se asocia frecuentemente con la fractura de…
+A. Íleon
+B. rótula
+C. Fémur
+D. raquis
+E. Isquion
+Rpta: D
+
+90. Deportista ocasional de 40 años, mientras practicaba tenis presenta dolor súbito y chasquido en el talón, como si alguien le hubiera golpeado en dicha zona. En el examen físico se evidencia impotencia funcional, equimosis y maniobra de Thompson positiva. ¿Cuál es el diagnóstico más probable?.
+A. Desgarro de gemelos
+B. Ruptura de tendón de Aquiles
+C. Ruptura de plantar delgado
+D. Desgarro de soleo
+E. Desgarro de fascia plantar
+Rpta: B
+
+91. Mujer de 30 años, costurera, consulta por hormigueo del 1ero al 3er dedo de la mano derecha, sobre todo a la flexión de la muñeca. Prueba de Phalen positiva. No antecedentes patológicos de importancia. ¿Cuál es el diagnóstico más probable?
+A. Neuropatía radial
+B. Síndrome de túnel cubital
+C. Compresión del canal de Guyón
+D. Síndrome de Túnel del Carpo
+E. Neuropatía cubital
+Rpta: D
+
+92. Varón de 40 años, sufre caída del segundo piso, gran dolor en la pierna derecha. Al examen: aumento de volumen y deformación, pulso pedio disminuido. Rx: fractura conminuta de la tibia y peroné. ¿Cuál de las siguientes complicaciones se debe considerar?
+A. Embolia grasa
+B. Celulitis
+C. Gangrena gaseosa
+D. Síndrome compartimental
+E. Pseudoartritis
+Rpta: D
+
+
+# año: 2016
+
+93. ¿Cuál es el tratamiento de una fractura distal del radio que no compromete la articulación y que no está desplazada?
+A. Clavos percutáneos + fijación externa
+B. Clavos percutáneos
+C. Inmovilización con yeso.
+D. Reducción abierta
+E. Reducción cerrada https://www.proprofs.com/quiz-school/user.php?login=christiam 25/49
+Rpta: C
+
+94. ¿Cuál es el mecanismo de producción en las fracturas de Colles?.
+A. Codo en flexión
+B. Mano en dorsiextensión
+C. Mano en dorsiflexión
+D. Codo en extensión
+E. Antebrazo en pronación https://www.proprofs.com/quiz-school/user.php?login=christiam 26/49
+Rpta: C
+
+95. En el síndrome del túnel del carpo que nervio está implicado:
+A. Circunflejo
+B. Nervio Radial
+C. Nervio Cubital
+D. Nervio Mediano
+E. Musculocutáneo
+Rpta: D
+
+96. En las fracturas no desplazadas o impactadas sin interrupción crítica del riego sanguíneo a la cabeza femoral. ¿Cuál es el tratamiento más recomendable para este tipo de fracturas?
+A. Fijación interna con tornillos
+B. Tracción con soporte progresivo del peso
+C. Colocación de prótesis acetabular
+D. Colocación de placa lateral
+E. Fijación externa y observación
+Rpta: A
+
+
+# año: 2017
+
+97. Uno de los fundamentos para inmovilizar una fractura como tratamiento inicial es:
+A. Garantizar una rápida consolidación
+B. Conseguir una alineación satisfactoria
+C. Disminuir la infección de partes blandas
+D. Evitar la pseudoartrosis
+E. Evitar lesiones de partes blandas https://www.proprofs.com/quiz-school/user.php?login=christiam 17/49
+Rpta: E
+
+98. El signo de la "Tecla del Piano" se presenta en:
+A. Luxación acromio-clavicular
+B. Fractura de tercio externo de clavícula
+C. Fractura de acromion
+D. Luxación de hombro
+E. Luxación esterno-clavicular
+Rpta: A
+
+99. Mujer de 80 años llega a la consulta con dolor post traumático de hombro derecho y limitación de movimiento. Examen: brazo con hematoma en cara interna del 1/3 superior con cierta angulación. ¿Cuál es el diagnóstico?
+A. Luxación escápulo humeral
+B. Fractura de clavícula
+C. Luxación acromio clavicular
+D. Fractura de escápula
+E. Fractura del cuello del húmero
+Rpta: E
+
+100. Varón de 45 años, sufre accidente de tránsito con traumatismo de extremidad inferior. Al examen: aumento de volumen de la extremidad inferior. Pulso pedio disminuido, parestesia del primer y segundo dedo del pie. ¿Cuál es el diagnóstico más probable?
+A. Neurolisis del nervio peroneo profundo
+B. Hemartrosis de rodilla
+C. Sinovitis de rodilla
+D. Síndrome compartimental
+E. Neuropraxia del nervio tibial posterior
+Rpta: D
+
+101. Paciente con diagnóstico de síndrome compartimental, principalmente presentará:
+A. Parálisis
+B. Fiebre
+C. Parestesia
+D. Dolor
+E. Calambres https://www.proprofs.com/quiz-school/user.php?login=christiam 41/49
+Rpta: D
+
+102. ¿Cuál es el agente etiológico causal más frecuente de la osteomielitis vertebral?
+A. Streptococcus pyogenes
+B. Staphylococcus aureus
+C. Pseudomona aeruginosa
+D. Serratia
+E. Klebsiella
+Rpta: B
+
+
+# año: 2018
+
+103. Mujer de 55 años acude por dolor y limitación funcional en hombro derecho desde hace 2 semanas. Examen: arco doloroso (dolor entre los 60° y los 110° de abducción) de miembro superior derecho. Se sospecha de lesión del manguito rotador. ¿Qué músculo está afectado en este cuadro?
+A. Redondo mayor
+B. Pectoral
+C. Bíceps
+D. Dorsal mayor
+E. Supraespinoso
+Rpta: E
+
+104. Varón de 30 años, sufre accidente de tránsito. Examen: rodilla derecha tumefacta, con signos de flogosis y muy dolorosa a la palpación, movimiento lateral y medial de tibia. ¿Cuál es el probable diagnóstico?
+A. Ruptura de ligamentos lateral y medial
+B. Fractura de tibia y fémur
+C. Fractura de tibia y peroné
+D. Ruptura del cuádriceps
+E. Luxación de rótula
+Rpta: A
+
+105. Durante los ejercicios físicos bruscos, frecuentemente se produce la ruptura del tendón de Aquiles. ¿Cuál es la causa más probable de esta lesión?
+A. Poco calentamiento previo de músculos
+B. Ejercitar las mismas rutinas
+C. Cambios bruscos de dirección
+D. Contusión directa sobre el tendón
+E. Excesivos ejercicios anteriores https://www.proprofs.com/quiz-school/user.php?login=christiam 38/49
+Rpta: C
+
+106. En un politraumatizado con fracturas en miembros superiores. ¿Cuál es la causa más frecuente de síndrome compartimental?
+A. Fracturas óseas
+B. Alteración del drenaje linfático
+C. Contractura muscular
+D. Isquemia de los tejidos blandos
+E. Edema muscular
+Rpta: E
+
+107. Ante la duda diagnóstica de síndrome compartimental en miembro superior. ¿Cuál es el método más utilizado para la medición de la presión intra compartimental?
+A. Método de Stryker
+B. Eco Doppler seriado
+C. Espectroscopía
+D. Catéter con mecha o de hendidura
+E. Monitoreo de pulsos arteriales distales
+Rpta: A
+
+108. Varón, con fractura en tercio medio de tibia derecha sin desplazamiento. Presenta marcada inflamación y edema de la extremidad lesionada. ¿Cuál es el periodo ideal en horas para colocar el aparato de yeso?
+A. 24-72
+B. 19-23
+C. 72-96
+D. 1-Feb
+E. 6-Dec
+Rpta: A
+
+109. Varón de 28 años, luego de 8 horas de accidente de tránsito, presenta intenso dolor en pierna derecha con incapacidad funcional. Examen: PA: 120/80 mmHg. Pulso: 90X' T°: 37.5 °C, pierna derecha con aumento de volumen y edema (+++), ausencia de pulso pedio. Rx. miembros inferiores: fisura diafisaria en tibia derecha. Ecodoppler: disminución del flujo arterial distal en pierna derecha. ¿Cuál es el tratamiento inicial?
+A. Fasciotomía de pierna derecha
+B. Colocación de placa y tornillos
+C. Fijación externa
+D. Revascularización de la arteria
+E. Inmovilización del miembro inferior derecho https://www.proprofs.com/quiz-school/user.php?login=christiam 42/49
+Rpta: A
+
+110. La erosión cutánea por el aparato de yeso es una complicación que puede ser devastadora. ¿Por qué se ocasiona?
+A. Acojinamiento insuficiente sobre prominencia ósea
+B. Falta de cubierta con manga
+C. Colocación de la férula en muy corto tiempo
+D. Falta de cubierta con calcetín de tela
+E. Férula de gran espesor
+Rpta: A
+
+
+# año: 2019
+
+111. Varón de 20 años que luego de sufrir accidente nadando en piscina, presenta dolor en hombro derecho con incapacidad funcional. Examen: PA: 110/80 mmHg. FC: 110X', Sat. O₂ 99%, rotado internamente y muy dolorosoa la movilización, traumatológo diagnostica luxación anterior de hombro e indica su reducción. ¿Cuál es la posición del paciente y la maniobra más recomendada para la reducción?
+A. Decúbito dorsal y tracción en abducción
+B. Supina y tracción en aducción
+C. Prona y tracción en abducción
+D. Supina y tracción en abducción
+E. Prona y tracción en aducción https://www.proprofs.com/quiz-school/user.php?login=christiam 22/49
+Rpta: D
+
+112. ¿Cuál es el hueso del carpo que con mayor frecuencia se fractura?
+A. Ganchoso
+B. Escafoides
+C. Pisiforme
+D. Semilunar
+E. Trapecio
+Rpta: B
+
+113. Además del tendón del músculo extensor corto del pulgar. ¿Qué otro tendón muscular constituye la vaina tendinosa que se inflama y estenosa en la tenosinovitis de De Quervain?
+A. Abductor largo del pulgar
+B. Extensor radial largo del carpo
+C. Extensor cubital del carpo
+D. Extensor radial del carpo
+E. Extensor de los dedos https://www.proprofs.com/quiz-school/user.php?login=christiam 29/49
+Rpta: A
+
+114. ¿Cuál es el tratamiento más frecuente para la luxación de la rótula?
+A. Fijación externa
+B. Tratamiento quirúrgico
+C. Abrazadera en extensión
+D. Reducción manual
+E. Férula de yeso https://www.proprofs.com/quiz-school/user.php?login=christiam 37/49
+Rpta: D
+
+115. ¿Cuál es el tratamiento más frecuente en la rotura del tendón de Aquiles?
+A. Reconstrucción con placa y tornillo
+B. Fijación externa
+C. Reconstrucción abierta
+D. Fijación interna
+E. Aparato de yeso
+Rpta: E
+
+116. Mujer de 18 años que luego de 6 horas de sufrir accidente de tránsito presenta dolor intenso en pierna derecha con incapacidad funcional. Examen: PA 140/80mmHg, FC: 100X', T°: 37.7C°, Sat. O₂ 98%, pierna derecha aumentada de volumen con piel turgente, dolorosa a la palpación, pulso pedio y tibia posterior disminuidos de intensidad. Eco Doppler: Disminución del flujo sanguineo tibial anterior y posterior. ¿Cuál es la conducta terapéutica a seguir?
+A. Revascularización con vasodilatación
+B. Fasciotomía
+C. Bypass poplíteo- tibial
+D. Vendaje y reposo del miembro inferior
+E. Corticoterapia sistémica
+Rpta: B
+
+
+# año: 2020
+
+117. ¿Qué músculo forma parte del manguito rotador?
+A. Trapecio
+B. Redondo mayor
+C. Coracobraquial
+D. Supraespinoso
+E. Deltoides
+Rpta: D
+
+118. No es una rama terminal del plexo braquial:
+A. N. espinal
+B. N. axilar
+C. N. radial
+D. N. cubital
+E. N. mediano https://www.proprofs.com/quiz-school/user.php?login=christiam 4/49
+Rpta: A
+
+119. Mujer de 53 años, presenta una fractura cerrada del radio distal tipo Colles y ha sido tratada mediante reducción y colocación de yeso antebraquial. No es fumadora y no tiene antecedente osteoporosis. Se obtuvo una reducción correcta y se ha optado por un tratamiento conservador. ¿Qué tiempo (en semanas) de inmovilización es el recomendado?
+A. 8 a 10
+B. 14 a 16
+C. 1 a 2
+D. 4 a 6
+E. 10 a 12 https://www.proprofs.com/quiz-school/user.php?login=christiam 27/49
+Rpta: D
+
+120. Mujer de 21 años copiloto de auto que presenta colisión frontal; ingresa a Emergencia con funciones vitales estables en posición decúbito supino, miembro inferior derecho con acortamiento, cadera derecha en flexión y rotación interna con mucho dolor para la extensión. ¿Cuál es el diagnóstico más probable?
+A. Luxación posterior de cadera
+B. Fractura pélvica
+C. Luxación anterior de cadera
+D. Fractura de fémur
+E. Luxación de rodilla https://www.proprofs.com/quiz-school/user.php?login=christiam 34/49
+Rpta: A
+

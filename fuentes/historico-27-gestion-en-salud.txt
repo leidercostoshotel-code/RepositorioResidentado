@@ -1,0 +1,717 @@
+// Banco histórico Gestion en Salud — solo preguntas con etiqueta
+// de examen oficial RM; origen: compilados QxMedic 2022 (Drive del usuario).
+// Clave extraída de la burbuja marcada del PDF (tools de esta rama).
+
+@ Salud Pública / Gestión en Salud
+
+# año: 2000
+
+1. Para que un establecimiento de salud sea considerado como un servicio de calidad, debe proporcionar atenciones que impliquen:
+A. Alto beneficio y poco riesgo
+B. Bajo costo
+C. Alta complejidad tecnológica
+D. Alto costo
+E. Rápida recuperación
+Rpta: A
+
+2. El enunciado "un sector salud con equidad, eficiencia y calidad" corresponde a…
+A. Una visión estratégica
+B. Una meta
+C. Un programa
+D. Un principio
+E. Una ley
+Rpta: A
+
+3. Usted como médico constata que la comunidad organizada trabaja estrechamente con el centro de salud, de acuerdo a la técnica FODA, estamos frente a una:
+A. Fortaleza
+B. Oportunidad
+C. Potencial
+D. Ocasión
+E. Posibilidad
+Rpta: A
+
+4. Si oriento, evalúo, estimulo y doy asistencia con recursos y suministros a un trabajador de salud, estoy realizando función de…
+A. Supervisión
+B. Control
+C. Educación
+D. Programación
+E. Planificación
+Rpta: A
+
+5. La ley general de salud - Ley Nº 26842 - establece que la salud pública es responsabilidad…
+A. Primaria del Estado
+B. Primaria de las organizaciones de la sociedad civil
+C. Compartida por la sociedad y el Estado
+D. Compartida por el individuo y la sociedad
+E. Compartida por el individuo, sociedad y Estado.
+Rpta: A
+
+
+# año: 2001
+
+6. De las siguientes etapas: I. Formulación del Plan (objetivos). II. Situación diagnóstica. III. Programación. IV. Alternativas de solución. ¿Cuál es la secuencia adecuada en el proceso de planificación en salud?
+A. II-IV-I-III
+B. I-II-III-IV
+C. IV-II-I-III
+D. III-II-IV-I
+E. I-II-IV-III
+Rpta: A
+
+7. La matriz de programación se construye considerando una secuencia de las fases siguientes: 1. Cronograma. 2. Costos. 3. Actividades y tareas. 4. Responsable. 5. Indicador. 6. Meta y asignación de recursos. Precise el orden adecuado:
+A. 3-5-6-2-1-4
+B. 1-2-3-4-5-6
+C. 6-3-2-1-5-4
+D. 2-3-6-5-4-1
+E. 3-6-2-5-1-4
+Rpta: E
+
+8. La acreditación de un establecimiento de salud tiene como finalidad:
+A. Calificar la calidad de su funcionamiento.
+B. Establecer las tarifas que tiene derecho a cobrar.
+C. Otorgar la licencia para su funcionamiento.
+D. Clasificar según nivel de atención
+E. Clasificar según complejidad.
+Rpta: A
+
+9. La categorización permite:
+A. Clasificar según complejidad
+B. Establecer normas
+C. Divulgar resultados
+D. Enfocar el impacto de las acciones
+E. Calificar la calidad de su funcionamiento
+Rpta: A
+
+10. El mercadeo es un proceso gerencial cuyo desarrollo se basa en…
+A. Plaza, promoción, producto, precio.
+B. Plaza, supervisión, venta, servicios.
+C. Promoción, programación, auditoría, precio.
+D. Plaza, auditoría, compra, evaluación de impacto.
+E. Producto, venta, oferta, promoción
+Rpta: A
+
+
+# año: 2002
+
+11. El primer momento en la formulación del plan estratégico de un establecimiento de salud es…
+A. El enunciado de la misión y la visión.
+B. La definición de las políticas de salud.
+C. El análisis de la situación de salud.
+D. La selección de estrategias.
+E. La elaboración de la matriz de programación.
+Rpta: A
+
+12. La productividad, es decir, relación entre insumos y productos, es una medida de la…. de un administrador o empleado en cuanto al aprovechamiento de los recursos de la organización para producir bienes y servicios.
+A. Eficacia
+B. Institucionalidad
+C. Gestión
+D. Eficiencia
+E. Organización
+Rpta: D
+
+13. El concepto "sistema de significación compartida por los miembros de una organización que determina en gran medida la forma en que actúan sus empleados", corresponde a…
+A. Cultura organizacional
+B. Riesgo compartido
+C. Gerencia de administración
+D. Trabajo en equipo
+E. Misión
+Rpta: A
+
+14. Según la jerarquía de las necesidades de Maslow… Señale las que se encuentran en la cima y en la base de la pirámide respectivamente…
+A. Autorrealización / Fisiológicas
+B. Incentivo / Reconocimiento
+C. Fisiológicas / Autorrealización
+D. Reconocimiento / Económicas
+E. Estabilidad / Alimentación
+Rpta: A
+
+
+# año: 2003
+
+15. En relación a la metodología de trabajo en comunidad, señale la secuencia correcta:
+A. Diagnóstico, planificación, elaboración de necesidades, ejecución y evaluación.
+B. Diagnóstico, elaboración de necesidades, planificación, ejecución y evaluación.
+C. Elaboración de necesidades, diagnóstico, planificación, ejecución y evaluación.
+D. Planificación, elaboración de necesidades, diagnóstico, ejecución y evaluación.
+E. Elaboración de necesidades, planificación, diagnóstico, ejecución y evaluación.
+Rpta: B
+
+16. En la elaboración de un plan operativo para establecimiento de salud:
+A. Se parte prioritariamente de las necesidades del proveedor.
+B. Se identifica los principales problemas de salud poblacional.
+C. Se usa la matriz del marco lógico.
+D. Se proyecta para tres años.
+E. La misión determina lo que queremos lograr en el futuro.
+Rpta: B
+
+17. El estilo de supervisión democrática está orientado hacia……. y el estilo de supervisión autoritaria está dirigido hacia…
+A. El trabajador / la tarea
+B. La comunidad / la meta
+C. A productividad / el trabajador
+D. La institución / la productividad
+E. La decisión / la acción
+Rpta: A
+
+
+# año: 2004
+
+18. Un exitoso convenio vigente entre un establecimiento de salud pública y una entidad privada debe ser considerado:
+A. Oportunidad
+B. Fortaleza
+C. Debilidad
+D. Amenaza
+E. Desafío
+Rpta: A
+
+19. El Ministerio de Salud desea adquirir equipos médicos por un monto de 15 millones de soles con libre concurrencia de postores. Para esto se debe realizar…
+A. Licitación pública
+B. Adjudicación directa
+C. Concurso público
+D. Concurso de precios
+E. Concurso público con publicación
+Rpta: A
+
+
+# año: 2005
+
+20. De acuerdo con el análisis FODA de un Centro Asistencial de MINSA, la característica poblacional "Alta tasa de analfabetismo materno" corresponde a…
+A. Amenaza
+B. Oportunidad
+C. Fortaleza
+D. Riesgo
+E. Debilidad
+Rpta: A
+
+21. En el planeamiento estratégico en Salud, los problemas epidemiológicos son componentes del análisis:
+A. Entorno
+B. Intorno
+C. Proceso
+D. Contexto administrativo
+E. Contexto estratégico
+Rpta: A
+
+22. La habilitación de hospitales es un proceso que se caracteriza por ser…
+A. Único, obligatorio y reservado
+B. Periódico, voluntario y reservado
+C. Periódico, obligatorio y reservado
+D. Único, voluntario y difundido
+E. Periódico, voluntario y difundido
+Rpta: A
+
+
+# año: 2006
+
+23. De acuerdo a las técnicas de planificación del sector público, el enunciado: "El centro de salud tiene que proteger la dignidad personal, promoviendo la salud, previniendo las enfermedades y garantizando la atención integral de salud de toda la población residente en su ámbito de influencia", corresponde a una definición de la:
+A. Imagen - objetivo
+B. Imagen - horizonte
+C. Misión
+D. Meta - estrategia
+E. Visión
+Rpta: C
+
+24. El médico jefe de un centro de salud al efectuar el análisis de situación para formular su plan operativo anual se informa que la asignación presupuestal a su establecimiento para el próximo año va a ser incrementada de manera significativa. De acuerdo a la técnica FODA, deberá considerar este dato como:
+A. Fortaleza
+B. Desafío
+C. Oportunidad
+D. Posibilidad
+E. Riesgo
+Rpta: C
+
+25. En el Perú actual, el cuidado de la salud está en los primeros lugares de la agenda política del Acuerdo Nacional, al mismo tiempo el Ministerio de Salud sólo ha podido desarrollar precariamente su rol rector y conductor sensorial. La combinación de estos dos factores en una matriz FODA permite identificar la siguiente escenario:
+A. Desafío
+B. Limitación
+C. Potencialidad
+D. Restricción
+E. Riesgo
+Rpta: A
+
+26. Según la norma técnica de la historia clínica de los establecimientos de salud del sector público y privado, el informe de Alta contiene el resumen de la historia clínica de………. y deberá realizarse cuando se produzca un……
+A. Hospitalización / egreso fallecido hospitalario
+B. Consulta ambulatoria / egreso vivo hospitalario
+C. Emergencia / egreso vivo o fallecido hospitalario
+D. Hospitalización / egreso vivo hospitalario
+E. Observación/ egreso vivo hospitalario
+Rpta: D
+
+27. Según la norma técnica de categorías de establecimientos del Sector Salud, aprobada en julio del 2004, un establecimiento de salud que brinda atención ambulatoria con internamiento de corta estancia, principalmente materno-perinatal, corresponde a la categoría de:
+A. I-4
+B. I-2
+C. I-3
+D. II-1
+E. II-2
+Rpta: A
+
+
+# año: 2007
+
+28. En la planificación estratégica de un establecimiento de salud, la visión se define como:
+A. La estrategia a adoptar para resolver sus problemas.
+B. El objetivo que tiene previsto alcanzar en un plazo determinado.
+C. El papel que le toca cumplir dentro de la sociedad.
+D. La imagen que aspira como entidad de salud ante la sociedad.
+E. La política a seguir para alcanzar el objetivo
+Rpta: D
+
+29. ¿Cuál debe ser el primer paso que debe efectuarse para hacer una capacitación institucional efectiva?
+A. Evaluar los resultados de programas previos.
+B. Conocer las políticas del programa de salud.
+C. Entrevistar al personal y sus jefes.
+D. Diagnosticar las necesidades de capacitación.
+E. Identificar los errores en la ejecución del programa.
+Rpta: D
+
+30. En la elaboración del plan estratégico, los objetivos institucionales se determinan en el momento:
+A. Normativo
+B. Diagnóstico
+C. Enunciativo
+D. Estratégico
+E. Táctico operacional
+Rpta: A
+
+31. El presupuesto de un establecimiento de salud se elabora en función de:
+A. Las actividades a realizar.
+B. La disponibilidad de fondos.
+C. La liquidez de caja del establecimiento.
+D. Los plazos para los cuales se define.
+E. Una decisión política.
+Rpta: A
+
+32. De acuerdo con las normas sectoriales, el establecimiento de Salud que cuenta con servicio de Emergencia, sala de operaciones, las cuatro especialidades básicas y mediana capacidad resolutiva, es categorizado como:
+A. II - 1
+B. I – 3
+C. I - 4
+D. II - 2
+E. III - 1
+Rpta: A
+
+
+# año: 2009
+
+33. Con relación a los conceptos de Gerencia moderna, indique lo falso:
+A. Es atender más cantidad de pacientes
+B. Es buscar el bienestar del usuario interno
+C. Es buscar el bienestar del usuario externo
+D. Es buscar calidad y calidez de atención
+E. Es buscar la integralidad de la atención.
+Rpta: A
+
+34. El análisis FODA forma parte de:
+A. Diagnóstico situacional
+B. Evaluación de resultados
+C. Evaluación de rendimiento
+D. Evaluación de metas
+E. Evaluación de objetivos
+Rpta: A
+
+35. Tipo de análisis que contempla las fortalezas y debilidades:
+A. Análisis interno
+B. Análisis externo
+C. Análisis contextual
+D. Análisis situacional
+E. Análisis funcional
+Rpta: A
+
+36. En los diagramas de flujo, se utiliza principalmente…
+A. Gráficos
+B. Textos
+C. Barras
+D. Símbolos
+E. Colores
+Rpta: D
+
+37. El establecimiento del Sector Salud de Categoría 1-2 corresponde a:
+A. Puesto de salud con médico
+B. Puesto de salud sin médico
+C. Centro de salud con hospitalización
+D. Centro de salud con atención de 24 horas y emergencias
+E. Centro de salud con médicos especialistas
+Rpta: A
+
+
+# año: 2010
+
+38. Un Centro de Salud con una población de 10,000 habitantes en el año 2010. En consulta médica externa programa 4.000 atenciones para 2.000 habitantes con una concentración de 2 y un rendimiento de 4. ¿Cuántas horas médico necesitará?
+A. 2000
+B. 1000
+C. 3000
+D. 4000
+E. 5000
+Rpta: A
+
+39. El indicador de estructura se expresa mediante:
+A. Población total / Médicos
+B. Médicos / Personal de Salud
+C. Personal de salud / Población total
+D. Médicos / Población total
+E. Médicos / Mujeres en edad fértil
+Rpta: D
+
+40. En una población de 24.000 gestantes, sólo fueron atendidas el 25% con 3 consultas médicas, utilizando un total de 6.000 horas-médico. La densidad del instrumento:
+A. 6
+B. 2
+C. 1
+D. 3
+E. 5
+Rpta: D
+
+41. En un programa de atención integral de salud, el número de pacientes diabéticos que siguen la dieta prescrita es un indicador de…
+A. Cumplimiento
+B. Adherencia
+C. Compromiso
+D. Comprensión
+E. Deterioro
+Rpta: A
+
+42. Para conocer la eficacia de una nueva vacuna contra la influenza, el diseño de investigación más adecuado es:
+A. Ensayo clínico controlado
+B. Ensayo clínico no controlado
+C. Estudio de casos y controles
+D. Estudio de Cohortes
+E. Estudio observacional de campo
+Rpta: A
+
+
+# año: 2011
+
+43. Respecto a la administración en salud, no corresponde:
+A. Varios propietarios buscan beneficios propios.
+B. Solución de problemas.
+C. Manejo adecuado de administración.
+D. Priorizar demandas.
+E. Asignación adecuada de recursos
+Rpta: A
+
+44. La agrupación de personas con la finalidad de lograr objetivos comunes, mediante la asignación de deberes y responsabilidades se denomina:
+A. Organización
+B. Dirección
+C. Objetivos
+D. Gestión
+E. Control
+Rpta: A
+
+45. Es la relación que existe entre los resultados con respecto a los recursos.
+A. Efectividad
+B. Eficiencia
+C. Eficacia
+D. Costo - Beneficio
+E. Aceptación
+Rpta: B
+
+46. ¿Cuál es la cobertura en niños menores de cinco años de acuerdo a la siguiente información?
+A. 80
+B. 40
+C. 50
+D. 15
+E. 30
+Rpta: A
+
+47. ¿Cómo se mide la calidad de los programas de salud?
+A. Costo
+B. Satisfacción de los usuarios
+C. Eficiencia
+D. Satisfacción del administrador
+E. Accesibilidad de la población
+Rpta: B
+
+48. La atención primaria de salud es responsabilidad de:
+A. La sanidad de las Fuerzas Armadas
+B. Las organizaciones de la Comunidad
+C. El Ministerio de Salud
+D. ESSALUD
+E. Los puestos de salud
+Rpta: C
+
+
+# año: 2012
+
+49. ¿Cuál es la secuencia lógica en el proceso administrativo?
+A. Planificación, organización, dirección y control.
+B. Planificación, programación, organización y control.
+C. Organización, planificación, supervisión y control.
+D. Planificación, dirección, monitoreo y control.
+E. Programación, organización, dirección y control.
+Rpta: A
+
+50. ¿Cuál es el indicador que se obtiene de la relación entre las atenciones recibidas y los atendidos en el año?
+A. Concentración
+B. Rendimiento
+C. Producción
+D. Programación
+E. Cobertura
+Rpta: A
+
+51. ¿Qué tipo de indicador se obtiene el relacionar el número de consultas médicas alcanzadas en el año, con el número de horas médico disponible?
+A. Producción
+B. Rendimiento
+C. Concentración
+D. Cobertura
+E. Extensión de uso
+Rpta: B
+
+
+# año: 2013
+
+52. La "Ausencia de una cultura de prevención de accidentes de tránsito en la población peruana", según el análisis FODA de la Estrategia Sanitaria Nacional, es una:
+A. Debilidad
+B. Amenaza
+C. Fortaleza
+D. Oportunidad
+E. Estrategia
+Rpta: B
+
+53. El director de una Red de Salud encuentra que sus establecimientos tienen una oferta limitada para la demanda de salud de su jurisdicción; para lo cual plantea objetivos de mediano y largo plazo. ¿En qué tipo de plan debe enmarcarlos?
+A. Estratégico
+B. De desarrollo
+C. Operativo
+D. Maestro
+E. De mejora
+Rpta: A
+
+54. ¿Cuáles son los momentos de la planificación estratégica?
+A. Ver, diseñar, hacer.
+B. Hacer, diseñar planificar.
+C. Diseñar, hacer, monitorear.
+D. Diseñar, ver, monitorear.
+E. Planear, ver, hacer.
+Rpta: A
+
+55. El Plan Operativo Institucional es un documento de gestión, que permite:
+A. Alcance de metas.
+B. Logro de objetivos.
+C. Asignación de recursos.
+D. Gestión por resultados.
+E. Proyectar resultados.
+Rpta: C
+
+
+# año: 2014
+
+56. El grado en que una intervención origina un resultado beneficioso en condiciones experimentales corresponde a:
+A. Costo - efectividad
+B. Costo - beneficio
+C. Efectividad
+D. Eficiencia
+E. Eficacia
+Rpta: E
+
+57. ¿Cuál es la actividad básica del proceso de la administración de recursos humanos que compara el desempeño laboral de la persona con los parámetros o los objetivos establecidos para el puesto de dicha persona?
+A. Verificación de referencias
+B. Supervisión y monitoreo
+C. Planificación de recursos humanos
+D. Incremento de la efectividad
+E. Evaluación del desempeño
+Rpta: E
+
+58. Un Centro de Salud para el año 2013 dispuso de 5000 horas-médico, utilizó 4000 y realizó 20,000 consultas médicas. ¿Cuál es la productividad?
+A. 6
+B. 2
+C. 5
+D. 3
+E. 4
+Rpta: E
+
+59. En el análisis de la situación de salud, un indicador de oferta es:
+A. Número de médicos por 1000 habitantes
+B. Nivel de satisfacción del usuario
+C. Priorización de las causas de morbilidad
+D. Porcentaje poblacional de acceso al agua y desagüe
+E. Razón de mortalidad materna
+Rpta: A
+
+60. En el Análisis Situacional de Salud (ASIS) de un Centro de Salud Tipo I - 4, con población asignada de 80,000 habitantes, se identifica que solo atiende en el turno mañana. ¿Qué tipo de barrera de accesibilidad existe?
+A. Administrativa
+B. Geográfica
+C. Económica
+D. Cultural
+E. Disponibilidad
+Rpta: A
+
+
+# año: 2015
+
+61. El conjunto organizado e integrado de actividades/tareas de atención a la salud de la mujer es un:
+A. Programa de Salud
+B. Protocolo de atención
+C. Proceso de salud
+D. Flujograma de atención
+E. Protocolo de salud
+Rpta: A
+
+62. La planificación estratégica, así como la prospectiva orientan las decisiones y no consisten en adivinar el futuro, sirven para:
+A. Reducir la incertidumbre.
+B. Saber lo que va a pasar.
+C. Conocer lo que pasa.
+D. Decidir el presente.
+E. Programar el presente.
+Rpta: A
+
+63. Uno de los criterios de priorización de problemas de la demanda es:
+A. El interés de la población.
+B. El cálculo de los recursos humanos.
+C. El análisis de la viabilidad de los objetivos.
+D. La estimación del tiempo para actividades intramurales.
+E. El equipamiento del Establecimiento de salud.
+Rpta: A
+
+64. El Director del Establecimiento de Salud para lograr los objetivos institucionales cada año, puede adecuar los siguientes criterios de programación:
+A. Rendimiento, cobertura, eficacia.
+B. Efectividad, cobertura, resultados
+C. Eficiencia, eficacia, efectividad
+D. Rendimiento, resultado, eficiencia
+E. Cobertura, concentración, rendimiento
+Rpta: E
+
+65. ¿Cómo se denomina el proceso que se realiza para garantizar que los comportamientos y las decisiones se ajusten a las normas, políticas, procedimientos y metas de la organización, así como a los requisitos legales?
+A. Control
+B. Monitoreo
+C. Supervisión
+D. Planificación
+E. Evaluación
+Rpta: A
+
+66. La fase de control se ejerce por medio de la supervisión, que es un control _______ y por medio de la medición, que es un control _____.
+A. Flexible-rígido
+B. Administrativo-matemático
+C. Preciso-temporal
+D. Evaluativo-numérico
+E. Cualitativo-cuantitativo
+Rpta: E
+
+67. En el Perú. ¿Cuál es la categoría de los establecimientos de salud que brindan atención especializada en un campo clínico o grupo etario, y están en la capacidad de prestar servicios de atención ambulatoria, de hospitalización y de emergencia en la especialidad que desarrollen, según corresponda?
+A. III-2
+B. I-4
+C. III
+D. II-2
+E. II-I
+Rpta: A
+
+68. ¿Cuál de las siguientes alternativas corresponde al documento emitido por la Comisión Nacional Sectorial o la Comisión Regional Sectorial, que da fe que el establecimiento de salud cumple con el nivel predeterminado para brindar una atención en salud de calidad y haber aprobado la evaluación externa?
+A. Informe de autoevaluación interna
+B. Informe técnico de la autoevaluación
+C. Constancia de acreditación
+D. Informe de autoevaluación externa
+E. Documento de categorización
+Rpta: C
+
+69. El financiamiento del Seguro Integral de Salud está dirigido a:
+A. Los problemas epidemiológicos
+B. La oferta
+C. La demanda
+D. Las estrategias sanitarias
+E. Enfermedades prevalentes
+Rpta: C
+
+
+# año: 2016
+
+70. En un centro de salud se utiliza un mapa epidemiológico consignando el tipo de aprovisionamiento de agua en los hogares. Mensualmente se ubica en el mapa los casos de EDA, observándose la relación de los hogares con suministro de agua inadecuado, lo cual facilita la planificación local para el control del EDA. Esta información está disponible en :
+A. La sala situacional
+B. Las estadísticas de gestión sanitaria
+C. El avance de metas sanitarias
+D. El monitoreo situacional
+E. El monitoreo epidemiológico integral
+Rpta: A
+
+71. En un establecimiento I-4, la evaluación de indicadores del último quinquenio muestra cambio de las primeras causas de morbilidad y de las prioridades sanitarias de la demanda, sin incremento de la población total. ¿Qué decisión estratégica debe tomar e implementar el equipo de gestión?
+A. Mejorar las técnicas de diagnóstico de laboratorio.
+B. Solicitar cambio del establecimiento a nivel II.
+C. Implementar servicio de hospitalización.
+D. Realizar mercadeo social para incremento de partos.
+E. Replantear la misión del establecimiento.
+Rpta: E
+
+72. El médico jefe de un establecimiento de salud realiza un taller con su equipo de gestión. En base al ASIS identifican y priorizan problemas. Programan tareas y recursos que garanticen la ejecución de actividades para el logro de objetivos y metas del siguiente año fiscal. ¿Qué tipo de planificación han desarrollado?
+A. Operativa
+B. De recursos
+C. Estratégica
+D. Táctica
+E. Contingencial
+Rpta: A
+
+
+# año: 2017
+
+73. Al proceso que consiste en realizar una valorización razonada de una serie de factores sociales, económicos, demográficos, políticos, sanitarios, etc.; con el fin de tomar decisiones sobre la cantidad, calidad y tipo de recursos de salud, con la finalidad de cubrir sus demandas y problemas de salud, en un momento o periodo determinado; ¿cómo se le denomina?
+A. Planificación en salud.
+B. Análisis situacional. ASIS.
+C. Planificación estratégica.
+D. Organización de sistemas de salud.
+E. Salud Pública.
+Rpta: A
+
+74. ¿Cuál es el primer paso del proceso de planificación en la medición del estado de salud global de la comunidad?
+A. La medición o evaluación de la carga de enfermedad.
+B. La determinación de las causas de enfermedad.
+C. La medición de la efectividad de las intervenciones.
+D. La implementación de las acciones.
+E. La monitorización o supervisión de las actividades.
+Rpta: A
+
+75. El establecimiento del Ministerio de Salud “Buena vida”, tiene una población jurisdiccional de 30 mil habitantes y de referencia 50 mil, tiene el equipo de salud completo además de las cuatro especialidades médicas básicas, laboratorio, rayos X y ecografía; si es necesario los pacientes pueden permanecer hasta 12 horas. ¿Según la Norma Técnica a qué categoría corresponde?
+A. I - 3
+B. I - 2
+C. I - 4
+D. II - 1
+E. II - 2
+Rpta: A
+
+76. ¿Cuál de las siguientes alternativas corresponde al documento emitido por la Comisión Nacional Sectorial o la Comisión Regional Sectorial, que da fe de que el establecimiento de salud cumple con el nivel predeterminado para brindar una atención en salud de calidad y haber aprobado la evaluación externa?
+A. Constancia de acreditación
+B. Informe técnico de la autoevaluación
+C. Criterios de evaluación
+D. Informe de evaluación externa
+E. Documento de categorización
+Rpta: A
+
+77. ¿Cuál es el enfoque más recomendado, para lograr una gestión participativa exitosa en los establecimientos de salud del primer nivel?
+A. De subsistemas
+B. De sistema cerrado
+C. De sistema abierto
+D. Por objetivos
+E. De contingencias
+Rpta: C
+
+
+# año: 2018
+
+78. Dentro del sistema de control interno. ¿Cuál es el componente que se refiere a un proceso permanente, a fin de que la entidad pueda prepararse para enfrentar eventos que afecten adversamente los objetivos de la institución
+A. Evaluación de riesgos
+B. Actividades de control
+C. Supervisión
+D. Información y comunicación
+Rpta: A
+
+79. ¿Con qué nombre se conoce el espacio físico donde se expone la información actualizada para la toma de decisiones del Comité Operativo de Emergencia?
+A. Área de Gestión
+B. Base de Información en Desastre
+C. Sala de Situación de Salud
+D. Comando de Información
+E. Espacio Operativo
+Rpta: C
+
+
+# año: 2020
+
+80. ¿A qué corresponde un evento de gran magnitud no deseado, en el que los trabajadores no sufren lesiones o enfermedades?
+A. Accidente de gran magnitud
+B. Riesgo
+C. Incidente peligroso
+D. Incidente
+E. Accidente
+Rpta: C
+
+81. ¿Qué se entiende por eficiencia en un programa de salud?
+A. Logro de los objetivos de programa
+B. Costo del programa
+C. Logro sostenible de resultados
+D. Grado de satisfacción del usuario
+E. Logro de los objetivos a menor costo
+Rpta: E
+
+82. En los servicio de salud del Perú, el modelo más común para medir la satisfacción de los usuarios es el SERVQUAL. Este modelo cuenta con cinco dimensiones las cuales comprenden ciertos atributos. Los atributos de ofrecer una atención individualizada, con preocupación por comunicarse y comprender las necesidades del paciente. ¿A qué dimensión corresponde?
+A. Empatía
+B. Capacidad de respuesta
+C. Seguridad
+D. Fiabilidad
+E. Elementos tangibles
+Rpta: A
+

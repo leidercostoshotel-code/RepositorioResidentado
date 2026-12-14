@@ -1,0 +1,38 @@
+// Banco histórico Med Legal y Bioética — solo preguntas con etiqueta
+// de examen oficial RM; origen: compilados QxMedic 2022 (Drive del usuario).
+// Clave extraída de la burbuja marcada del PDF (tools de esta rama).
+
+@ Salud Pública / Ética
+
+# año: 2012
+
+1. Varón de 70 años con cuadro clínico de aneurisma que requiere intervención quirúrgica de urgencia. ¿Cuál de las siguientes alternativas es prioritaria para realizar el procedimiento quirúrgico?
+A. Monitoreo de funciones vitales
+B. Consentimiento informado
+C. Administrar opiáceos.
+D. Solicitar tomografía computarizada.
+E. Realizar riesgo quirúrgico
+Rpta: B
+
+
+# año: 2015
+
+2. El médico del centro de salud decide hacer una visita domiciliaria a su paciente ingresando a su hogar. Este es un momento de especial relevancia en la relación médico-paciente, que favorece:
+A. La solidaridad con el enfermo.
+B. El examen físico.
+C. La acción comunitaria
+D. El manejo clínico
+E. La rehabilitación
+Rpta: A
+
+
+# año: 2020
+
+3. En la bioética neonatal, la capacidad para discernir qué elección moral o curso de acción es más beneficioso para el bien del individuo (sabiduría práctica). ¿A qué término corresponde?
+A. Fronesis
+B. Integridad
+C. Templanza
+D. Fortaleza
+E. Solidaridad
+Rpta: A
+
