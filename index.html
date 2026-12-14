@@ -1004,12 +1004,24 @@ details.howto a{color:var(--gold-soft)}
       <button class="start" id="lecGen">Generar preguntas de mi lectura &rarr;</button>
       <div class="aistat" id="lecStat" style="display:none"><span class="dot2"></span><span id="lecStatTxt"></span></div>
 
-      <div class="nbsep"><span>o arma tu biblioteca de lecturas guiadas</span></div>
+      <div class="nbsep"><span>o estudia con lecturas guiadas</span></div>
       <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:14px">
-        Pega arriba un capítulo entero (por ejemplo de tu <b>Villamemo</b>) y guárdalo: la app lo
-        parte en <b>lecturas cortas</b>. Al estudiar, te presenta una lectura al azar, la lees con
+        Elige un módulo y toca <b>Estudiar</b>: la app te presenta una lectura al azar, la lees con
         calma y recién entonces la IA te hace <b>preguntas solo sobre esa lectura — distintas en
-        cada repaso</b>. Tu biblioteca vive únicamente en este navegador.
+        cada repaso</b>.
+      </div>
+      <div id="vmBox" style="display:none">
+        <div class="field">
+          <label class="flabel" for="vmModulo">Módulo (Villamemo incluido en la app)</label>
+          <select id="vmModulo"></select>
+        </div>
+        <button class="start" id="vmEstudiar" style="margin-top:4px">&#128214; Estudiar una lectura de este módulo &rarr;</button>
+        <div class="fhint" id="vmInfo" style="margin-top:8px"></div>
+      </div>
+      <div class="nbsep"><span>o pega tu propio material</span></div>
+      <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:14px">
+        También puedes pegar arriba un capítulo tuyo y guardarlo: se parte en lecturas y queda
+        solo en este navegador.
       </div>
       <div class="bkinfo" id="bibInfo">&mdash;</div>
       <div class="aiacts">
@@ -2797,19 +2809,15 @@ document.getElementById('bibVaciar').onclick=()=>{
 };
 
 let BIB_ACTUAL=null;
-document.getElementById('bibEstudiar').onclick=()=>{
-  if(!BIB.ls.length)return lecStat('err','Tu biblioteca está vacía: pega arriba un capítulo y guárdalo primero.');
-  if(!aiReady())return lecStat('err','Conecta primero el Tutor con IA (sección 12): las preguntas de cada lectura las redacta la IA.');
-  /* al azar entre las menos estudiadas, para rotar toda la biblioteca */
-  const minV=Math.min(...BIB.ls.map(l=>l.v||0));
-  const cand=BIB.ls.filter(l=>(l.v||0)===minV);
-  BIB_ACTUAL=cand[Math.floor(Math.random()*cand.length)];
-  const i=BIB.ls.indexOf(BIB_ACTUAL);
-  document.getElementById('bibTitulo').textContent=BIB_ACTUAL.t;
-  document.getElementById('bibMeta').innerHTML='Lectura <b>'+(i+1)+'</b> / '+BIB.ls.length;
-  document.getElementById('bibVeces').textContent=BIB_ACTUAL.v?('Estudiada '+BIB_ACTUAL.v+(BIB_ACTUAL.v===1?' vez':' veces')):'Nueva';
-  const cuerpo=document.getElementById('bibCuerpo');
-  cuerpo.innerHTML=BIB_ACTUAL.x.split('\n').map(p=>{
+/* Pinta la pantalla de lectura para cualquier lectura (de la biblioteca
+   personal o de un modulo Villamemo incluido en la app). */
+function bibMuestra(lec,fuente,pos,total){
+  BIB_ACTUAL=lec;
+  document.getElementById('bibTitulo').textContent=lec.t;
+  document.getElementById('bibFuente').textContent=fuente;
+  document.getElementById('bibMeta').innerHTML='Lectura <b>'+pos+'</b> / '+total;
+  document.getElementById('bibVeces').textContent=lec.v?('Estudiada '+lec.v+(lec.v===1?' vez':' veces')):'Nueva';
+  document.getElementById('bibCuerpo').innerHTML=lec.x.split('\n').map(p=>{
     p=p.trim();if(!p)return '';
     if(p.startsWith('## '))return '<p class="lect-t">'+esc(p.slice(3))+'</p>';
     return '<p>'+esc(p)+'</p>';
@@ -2818,6 +2826,79 @@ document.getElementById('bibEstudiar').onclick=()=>{
   const b=document.getElementById('bibListo');b.disabled=false;
   b.innerHTML='✅ Ya la leí — hazme preguntas →';
   show('lectura');window.scrollTo(0,0);
+}
+document.getElementById('bibEstudiar').onclick=()=>{
+  if(!BIB.ls.length)return lecStat('err','Tu biblioteca está vacía: pega arriba un capítulo y guárdalo primero.');
+  if(!aiReady())return lecStat('err','Conecta primero el Tutor con IA (sección 12): las preguntas de cada lectura las redacta la IA.');
+  /* al azar entre las menos estudiadas, para rotar toda la biblioteca */
+  const minV=Math.min(...BIB.ls.map(l=>l.v||0));
+  const cand=BIB.ls.filter(l=>(l.v||0)===minV);
+  const lec=cand[Math.floor(Math.random()*cand.length)];
+  bibMuestra(lec,'Tu biblioteca',BIB.ls.indexOf(lec)+1,BIB.ls.length);
+};
+
+/* ---- Modulos Villamemo incluidos en la app ---- */
+const VMLS='rm_vm_v1';
+let VM={prog:{}};
+try{Object.assign(VM,JSON.parse(localStorage.getItem(VMLS))||{});}catch(e){}
+if(!VM.prog||typeof VM.prog!=='object')VM.prog={};
+function vmGuarda(){try{localStorage.setItem(VMLS,JSON.stringify(VM));}catch(e){}}
+let VM_INDICE=null;const VM_CACHE={};
+async function vmCarga(){
+  try{
+    const r=await fetch('lecturas/indice.json');
+    if(!r.ok)return;
+    VM_INDICE=await r.json();
+    if(!Array.isArray(VM_INDICE)||!VM_INDICE.length)return;
+    const s=document.getElementById('vmModulo');s.innerHTML='';
+    for(const m of VM_INDICE){
+      const o=document.createElement('option');
+      o.value=m.id;o.textContent=m.nombre+' · '+m.n+' lecturas';
+      s.appendChild(o);
+    }
+    s.onchange=vmPinta;
+    document.getElementById('vmBox').style.display='';
+    vmPinta();
+  }catch(e){/* sin red y sin cache: el bloque queda oculto y la app sigue */}
+}
+function vmPinta(){
+  const id=document.getElementById('vmModulo').value;
+  const m=(VM_INDICE||[]).find(x=>x.id===id);if(!m)return;
+  const prog=VM.prog[id]||{v:{}};
+  const vistas=Object.values(prog.v||{}).filter(n=>n>0).length;
+  document.getElementById('vmInfo').textContent=
+    vistas?('Llevas '+vistas+' de '+m.n+' lecturas estudiadas en este módulo.')
+          :('Módulo nuevo: '+m.n+' lecturas te esperan.');
+}
+document.getElementById('vmEstudiar').onclick=async()=>{
+  if(!aiReady())return lecStat('err','Conecta primero el Tutor con IA (sección 12): las preguntas de cada lectura las redacta la IA.');
+  const id=document.getElementById('vmModulo').value;
+  const m=(VM_INDICE||[]).find(x=>x.id===id);if(!m)return;
+  const btn=document.getElementById('vmEstudiar');
+  btn.disabled=true;
+  try{
+    let ls=VM_CACHE[id];
+    if(!ls){
+      const r=await fetch('lecturas/'+id+'.json');
+      if(!r.ok)throw new Error('No se pudo cargar el módulo. Revisa tu conexión.');
+      ls=VM_CACHE[id]=await r.json();
+    }
+    const prog=VM.prog[id]||(VM.prog[id]={v:{},prev:{}});
+    const minV=Math.min(...ls.map((_,i)=>prog.v[i]||0));
+    const cands=ls.map((_,i)=>i).filter(i=>(prog.v[i]||0)===minV);
+    const i=cands[Math.floor(Math.random()*cands.length)];
+    const lec={t:ls[i].t,x:ls[i].x,v:prog.v[i]||0,prev:(prog.prev&&prog.prev[i])||[],
+      guardar(){
+        prog.v[i]=this.v;
+        (prog.prev||(prog.prev={}))[i]=this.prev;
+        vmGuarda();vmPinta();
+      }};
+    bibMuestra(lec,m.nombre,i+1,ls.length);
+  }catch(e){
+    lecStat('err',(e&&e.message)||'No se pudo cargar el módulo.');
+  }finally{
+    btn.disabled=false;
+  }
 };
 function bibStat(cls,txt){
   const el=document.getElementById('bibStat');
@@ -2852,7 +2933,8 @@ document.getElementById('bibListo').onclick=async()=>{
     if(!items)throw new Error('El modelo no devolvió preguntas válidas. Vuelve a intentarlo.');
     lec.v=(lec.v||0)+1;
     lec.prev=(lec.prev||[]).concat(items.map(q=>q.q.slice(0,140))).slice(-15);
-    bibGuarda();bibPinta();
+    if(lec.guardar)lec.guardar();          /* lectura de un modulo incluido */
+    else{bibGuarda();bibPinta();}          /* lectura de la biblioteca personal */
     startQuiz(lecPool(items),true,{lectura:true});
     window.scrollTo(0,0);
   }catch(e){
@@ -3464,7 +3546,7 @@ function arrancaApp(){
   document.getElementById('totalCount').textContent=nf(TOTAL)+' preguntas verificadas';
   podarDias();renderAreaChips();renderSpSelect();pintaAnios();pintaOficiales();
   renderAreaGrid();renderLifetime();aiPaintCfg();setKind(cfg.kind);resumePinta();
-  planInicia();pwaInicia();bibPinta();
+  planInicia();pwaInicia();bibPinta();vmCarga();
   show('home');
 }
 
