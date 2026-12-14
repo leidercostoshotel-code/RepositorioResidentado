@@ -334,6 +334,8 @@ textarea{width:100%;background:var(--panel2);border:1px solid var(--line2);color
 textarea:focus{outline:none;border-color:var(--gold-deep)}
 textarea::placeholder{color:var(--ink-mut)}
 
+#vozBtn.on{border-color:var(--gold);color:var(--gold-soft)}
+
 /* ---- Lectura guiada ---- */
 .leccuerpo{font-size:16.5px;line-height:1.8;color:#eef3fa;margin-bottom:26px}
 .leccuerpo p{margin:0 0 14px}
@@ -1217,6 +1219,7 @@ details.howto a{color:var(--gold-soft)}
       <button class="xbtn fbtog" id="fbToggle" title="Cambiar cuando ves la retroalimentación">
         <span class="fbi">&#128161;</span><span class="fbl">Al instante</span>
       </button>
+      <button class="xbtn" id="vozBtn" title="Leer en voz alta">&#128263;</button>
       <span class="spacer"></span>
       <div class="livekpi">
         <span class="lk combo" id="lkCombo" title="Combo" style="display:none">&#128293; <b id="lkComboN">0</b></span>
@@ -1318,6 +1321,7 @@ details.howto a{color:var(--gold-soft)}
     <button class="xbtn" id="bibSalir">&larr; Salir</button>
     <span class="qpos" id="bibMeta">Lectura</span>
     <span class="spacer"></span>
+    <button class="xbtn" id="bibOir" title="Escuchar esta lectura">&#128266; Escuchar</button>
     <span class="qpos" id="bibVeces"></span>
   </div></div>
   <div class="wrap"><div class="qcard">
@@ -2312,6 +2316,7 @@ function renderQ(){
   /* Guardar aqui cubre todo: responder, saltar, marcar y cambiar de modo
      pasan por renderQ, asi que no hay camino que se quede sin persistir. */
   sesionGuarda();
+  if(a===null)vozPregunta();   /* el altavoz lee la pregunta nueva, nunca las ya respondidas */
 }
 function escapeHtml(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 
@@ -2347,6 +2352,7 @@ function answer(lt){
   STATS.bestStreak=Math.max(STATS.bestStreak,S.maxStreak);saveStats();
   checkBadges();
 
+  vozVeredicto(q,lt,correct);
   if(correct&&S.streak>0&&S.streak%5===0)burst(26);
   else if(correct&&S.mode==='practice')burst(10);
 
@@ -2501,7 +2507,7 @@ document.getElementById('startBtn').onclick=()=>{
   window.scrollTo(0,0);
 };
 
-function show(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('on'));document.getElementById(id).classList.add('on');}
+function show(id){vozCalla();document.querySelectorAll('.screen').forEach(s=>s.classList.remove('on'));document.getElementById(id).classList.add('on');}
 
 /* ===================== APP INSTALABLE Y RECORDATORIOS =====================
    La pagina se registra como PWA: service worker para abrir sin conexion,
@@ -2729,6 +2735,92 @@ document.getElementById('lecGen').onclick=async()=>{
   }finally{
     btn.disabled=false;btn.innerHTML='Generar preguntas de mi lectura →';
   }
+};
+
+/* ===================== LECTURA EN VOZ ALTA =====================
+   Usa la sintesis de voz del propio navegador (sin internet ni costo).
+   Con el altavoz encendido: lee cada pregunta con sus alternativas y, al
+   responder, confirma o corrige y lee la explicacion; las explicaciones
+   del tutor IA tambien se leen al llegar. Los textos largos se trocean
+   por oraciones porque Chrome corta los parrafos muy largos. */
+const VOZLS='rm_voz_v1';
+let VOZ={on:false,vel:1};
+try{Object.assign(VOZ,JSON.parse(localStorage.getItem(VOZLS))||{});}catch(e){}
+function vozGuarda(){try{localStorage.setItem(VOZLS,JSON.stringify(VOZ));}catch(e){}}
+function vozSoporta(){return 'speechSynthesis' in window&&'SpeechSynthesisUtterance' in window;}
+let vozElegida;
+function vozVoz(){
+  if(vozElegida!==undefined)return vozElegida;
+  const pref=['es-PE','es-MX','es-US','es-419','es-CO','es-ES','es'];
+  const vs=speechSynthesis.getVoices().filter(v=>/^es/i.test(v.lang));
+  vs.sort((a,b)=>{
+    const ia=pref.findIndex(p=>a.lang.replace('_','-').startsWith(p));
+    const ib=pref.findIndex(p=>b.lang.replace('_','-').startsWith(p));
+    return (ia<0?99:ia)-(ib<0?99:ib);
+  });
+  vozElegida=vs[0]||null;
+  return vozElegida;
+}
+if(vozSoporta())speechSynthesis.onvoiceschanged=()=>{vozElegida=undefined;};
+function vozCalla(){if(vozSoporta())try{speechSynthesis.cancel();}catch(e){}}
+function voz(texto,fuerza){
+  if((!VOZ.on&&!fuerza)||!vozSoporta()||!texto)return;
+  vozCalla();
+  const plano=String(texto).replace(/<[^>]+>/g,' ').replace(/\*\*/g,'').replace(/^[-*#]+\s*/gm,'').replace(/\s+/g,' ').trim();
+  if(!plano)return;
+  const oraciones=plano.match(/[^.;:!?]+[.;:!?]*\s*/g)||[plano];
+  const trozos=[];let cur='';
+  for(const o of oraciones){
+    if((cur+o).length>200){if(cur)trozos.push(cur);cur=o;}
+    else cur+=o;
+  }
+  if(cur)trozos.push(cur);
+  for(const t of trozos){
+    const u=new SpeechSynthesisUtterance(t.trim());
+    const v=vozVoz();
+    if(v)u.voice=v;
+    u.lang=(v&&v.lang)||'es-ES';
+    u.rate=VOZ.vel||1;
+    speechSynthesis.speak(u);
+  }
+}
+function vozPregunta(){
+  if(!VOZ.on||!S)return;
+  const q=S.qs[S.i];
+  voz('Pregunta '+(S.i+1)+'. '+q.q+' . '+q.o.map(o=>'Opción '+o[0]+'. '+o[1]).join('. '));
+}
+/* Veredicto hablado al responder: confirma la clave y lee la explicacion
+   local (la del texto de lectura si existe, o el dato de repaso del banco). */
+function vozVeredicto(q,marcada,correcto){
+  if(!VOZ.on||!S||S.mode!=='practice')return;
+  const corrOpt=q.o.find(o=>o[0]===q.c);
+  let habla=correcto
+    ?'¡Correcto! La respuesta es la '+q.c+'. '+(corrOpt?corrOpt[1]:'')+'. '
+    :'Incorrecto. Marcaste la '+marcada+'. La respuesta correcta es la '+q.c+'. '+(corrOpt?corrOpt[1]:'')+'. ';
+  if(q.e)habla+=q.e;
+  else{
+    const ps=pistasFor(q);
+    if(ps.length)habla+=ps[0];
+  }
+  voz(habla);
+}
+function vozPintaBtn(){
+  const b=document.getElementById('vozBtn');if(!b)return;
+  b.innerHTML=VOZ.on?'\u{1F50A}':'\u{1F507}';
+  b.classList.toggle('on',VOZ.on);
+  b.title=VOZ.on?'Lectura en voz alta: activada (toca para apagar)':'Activar lectura en voz alta';
+}
+document.getElementById('vozBtn').onclick=()=>{
+  if(!vozSoporta())return toast('\u{1F507}','Este navegador no soporta lectura en voz alta');
+  VOZ.on=!VOZ.on;vozGuarda();vozPintaBtn();
+  if(VOZ.on){
+    if(S&&S.ans[S.i]===null)vozPregunta();
+    else voz('Lectura en voz alta activada.');
+  }else vozCalla();
+};
+document.getElementById('bibOir').onclick=()=>{
+  if(!vozSoporta())return toast('\u{1F507}','Este navegador no soporta lectura en voz alta');
+  if(BIB_ACTUAL)voz(BIB_ACTUAL.t+'. '+BIB_ACTUAL.x.replace(/^## /gm,''),true);
 };
 
 /* ===================== LECTURAS GUIADAS =====================
@@ -3461,6 +3553,10 @@ async function runAi(q,marcada,btn,out,clave){
     const txt=await aiExplain(q,marcada);
     if(clave!=null&&S)(S.aiCache||(S.aiCache={}))[clave]=txt;
     paintAi(out,txt);
+    /* Solo se lee en voz alta la explicacion recien llegada, nunca la
+       cacheada al navegar de vuelta, y solo si sigue siendo la pregunta
+       en pantalla. */
+    if(VOZ.on&&S&&clave===S.i)voz(txt);
     if(btn){btn.innerHTML='✅ Explicado';}
   }catch(err){
     const code=err.code||'otro';
@@ -3546,7 +3642,7 @@ function arrancaApp(){
   document.getElementById('totalCount').textContent=nf(TOTAL)+' preguntas verificadas';
   podarDias();renderAreaChips();renderSpSelect();pintaAnios();pintaOficiales();
   renderAreaGrid();renderLifetime();aiPaintCfg();setKind(cfg.kind);resumePinta();
-  planInicia();pwaInicia();bibPinta();vmCarga();
+  planInicia();pwaInicia();bibPinta();vmCarga();vozPintaBtn();
   show('home');
 }
 
