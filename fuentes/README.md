@@ -15,11 +15,11 @@ Una alternativa se corrigio a mano: la C de la pregunta 61 decia "PDR m y
 cultivo" y la "m" suelta es una errata del documento de origen.
 
 Aqui van los examenes en texto plano antes de entrar al banco. El importador
-los lee, los valida y los agrega a `index.html`.
+los lee, los valida y los agrega a `js/banco.js`.
 
 ```bash
 python3 tools/importar-examen.py            # revisa y reporta, no toca nada
-python3 tools/importar-examen.py --aplicar  # escribe en index.html
+python3 tools/importar-examen.py --aplicar  # escribe en js/banco.js
 python3 tools/limpiar-ocr.py --aplicar      # arregla erratas tipicas del escaneo
 ```
 

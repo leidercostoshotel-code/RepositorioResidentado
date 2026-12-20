@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Saca el banco de preguntas de index.html. Es el paso que enciende la
+Saca el banco de preguntas de js/banco.js. Es el paso que enciende la
 proteccion: mientras el banco siga dentro del archivo, cualquiera que lo
 guarde lo usa sin licencia, y la puerta le abre igual para no dejar sin app a
 nadie durante la mudanza.
@@ -18,7 +18,7 @@ NO lo ejecutes hasta haber hecho, en este orden:
 Si lo haces antes, la app queda sin preguntas para todo el mundo, incluido tu.
 El script lo verifica hasta donde puede y avisa.
 
-Para volver atras: git checkout index.html. El banco sigue en el historial.
+Para volver atras: git checkout js/banco.js. El banco sigue en el historial.
 """
 
 import argparse
@@ -29,7 +29,7 @@ import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
-INDEX = RAIZ / "index.html"
+INDEX = RAIZ / "js" / "banco.js"   # el banco vive aqui desde que js/banco.js se dividio
 
 PAT = re.compile(r"^let BANK = (\{.*\});$", re.M)
 
@@ -43,9 +43,9 @@ def main():
     m = PAT.search(html)
     if not m:
         if re.search(r"^let BANK = null;$", html, re.M):
-            print("El banco ya está fuera de index.html. No hay nada que hacer.")
+            print("El banco ya está fuera de js/banco.js. No hay nada que hacer.")
             return 0
-        sys.exit("No se encontró el banco dentro de index.html.")
+        sys.exit("No se encontró el banco dentro de js/banco.js.")
 
     bank = json.loads(m.group(1))
     total = sum(len(l) for a in bank.values() for l in a.values())
@@ -54,7 +54,7 @@ def main():
     despues = len(nuevo.encode())
 
     print(f"Preguntas que salen : {total}")
-    print(f"index.html          : {antes/1024:.0f} KB → {despues/1024:.0f} KB")
+    print(f"js/banco.js          : {antes/1024:.0f} KB → {despues/1024:.0f} KB")
     print()
     print("A partir de aquí la app no tiene preguntas propias: las pide a la")
     print("nube y solo las recibe quien tenga licencia activa en su aparato.")
@@ -74,7 +74,9 @@ def main():
         return 1
 
     io.open(INDEX, "w", encoding="utf-8").write(nuevo)
-    print(f"\nHecho. index.html quedó en {despues/1024:.0f} KB, sin preguntas dentro.")
+
+    import subprocess; subprocess.run([sys.executable, str(RAIZ / "tools" / "version.py")], check=False)
+    print(f"\nHecho. js/banco.js quedó en {despues/1024:.0f} KB, sin preguntas dentro.")
     print("Recuerda que el historial de git sí las conserva: para que dejen de")
     print("ser públicas, el repositorio tiene que pasar a privado.")
     return 0

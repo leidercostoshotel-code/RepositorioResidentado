@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 Sube el banco de preguntas a Firestore, para que deje de viajar dentro de
-index.html y solo baje a quien tiene licencia.
+js/banco.js y solo baje a quien tiene licencia.
 
     pip install firebase-admin
     python3 tools/subir-banco.py            # muestra que subiria
@@ -46,7 +46,7 @@ import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
-INDEX = RAIZ / "index.html"
+INDEX = RAIZ / "js" / "banco.js"   # el banco vive aqui desde que js/banco.js se dividio
 
 # 900 KB por parte: el limite de Firestore es 1 MiB y conviene dejar aire para
 # la sobrecarga del propio documento.
@@ -57,10 +57,10 @@ def leer_banco():
     html = io.open(INDEX, encoding="utf-8").read()
     # "let" y no "const" desde que el banco puede llegar de la nube y
     # reemplazarse en tiempo de ejecucion. Se aceptan los dos para que un
-    # index.html de antes de ese cambio siga funcionando.
+    # js/banco.js de antes de ese cambio siga funcionando.
     m = re.search(r"((?:const|let) BANK = )(\{.*\})(;)", html)
     if not m:
-        sys.exit("No se encontro el banco dentro de index.html")
+        sys.exit("No se encontro el banco dentro de js/banco.js")
     return json.loads(m.group(2))
 
 

@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
 """
-Importa un examen nuevo al banco de preguntas incrustado en index.html.
+Importa un examen nuevo al banco de preguntas incrustado en js/banco.js.
 
 Lee los archivos de texto que haya en fuentes/ (o los que se le indiquen),
-los convierte a la forma que usa el banco y los agrega a index.html.
+los convierte a la forma que usa el banco y los agrega a js/banco.js.
 
 Uso:
     python3 tools/importar-examen.py                    # revisa fuentes/ y reporta
-    python3 tools/importar-examen.py --aplicar          # escribe en index.html
+    python3 tools/importar-examen.py --aplicar          # escribe en js/banco.js
     python3 tools/importar-examen.py fuentes/2025-A.txt # solo ese archivo
 
 Por defecto NO escribe nada: muestra cuantas preguntas encontro, cuales estan
 mal formadas y cuales ya existen en el banco.  Solo con --aplicar toca
-index.html, y solo si no hay ningun error.
+js/banco.js, y solo si no hay ningun error.
 
 El formato que acepta esta explicado en fuentes/README.md.
 """
@@ -26,7 +26,7 @@ import unicodedata
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
-INDEX = RAIZ / "index.html"
+INDEX = RAIZ / "js" / "banco.js"   # el banco vive aqui desde que js/banco.js se dividio
 FUENTES = RAIZ / "fuentes"
 
 LETRAS = "ABCDE"
@@ -301,7 +301,7 @@ def validar(preguntas, bank, nueva_esp):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("archivos", nargs="*", help="archivos a importar (por defecto, todo fuentes/)")
-    ap.add_argument("--aplicar", action="store_true", help="escribe los cambios en index.html")
+    ap.add_argument("--aplicar", action="store_true", help="escribe los cambios en js/banco.js")
     ap.add_argument("--nueva-especialidad", action="store_true",
                     help="permite crear especialidades que aun no existen")
     args = ap.parse_args()
@@ -325,10 +325,10 @@ def main():
     html = io.open(INDEX, encoding="utf-8").read()
     # "let" y no "const" desde que el banco puede llegar de la nube y
     # reemplazarse en tiempo de ejecucion. Se aceptan los dos para que un
-    # index.html de antes de ese cambio siga funcionando.
+    # js/banco.js de antes de ese cambio siga funcionando.
     m = re.search(r"((?:const|let) BANK = )(\{.*\})(;)", html)
     if not m:
-        sys.exit("No se encontro el banco dentro de index.html")
+        sys.exit("No se encontro el banco dentro de js/banco.js")
     bank = json.loads(m.group(2))
 
     antes = sum(len(l) for a in bank.values() for l in a.values())
@@ -390,7 +390,8 @@ def main():
     despues = sum(len(l) for a in bank.values() for l in a.values())
     nuevo = json.dumps(bank, ensure_ascii=False, separators=(",", ":"))
     io.open(INDEX, "w", encoding="utf-8").write(html[: m.start(2)] + nuevo + html[m.end(2):])
-    print(f"\nindex.html actualizado: {antes} -> {despues} preguntas.")
+    import subprocess; subprocess.run([sys.executable, str(RAIZ / "tools" / "version.py")], check=False)
+    print(f"\njs/banco.js actualizado: {antes} -> {despues} preguntas.")
     print("Ahora corre  python3 tools/limpiar-ocr.py  por si el texto trae erratas de escaneo.")
     return 0
 

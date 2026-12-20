@@ -8,7 +8,7 @@
    página lo copia ahí cada vez que cambia. */
 'use strict';
 
-const CACHE = 'residentado-v3';
+const CACHE = 'residentado-v4';
 const CASCARON = [
   './',
   './index.html',
@@ -21,9 +21,25 @@ const CASCARON = [
   './assets/apple-touch-icon.png'
 ];
 
+/* index.html carga css/ y js/ con ?v=<huella> (tools/version.py). Esos archivos no
+   cambian nunca bajo la misma URL: se guardan una vez y se borran las versiones viejas. */
+const RECURSO = /(?:css|js)\/[\w.-]+\.(?:css|js)\?v=\w+/g;
+function precarga(html) {
+  const actuales = (html.match(RECURSO) || []).map(r => new URL(r, self.registration.scope).href);
+  return caches.open(CACHE).then(c =>
+    Promise.all(actuales.map(u => c.match(u).then(hit => hit || c.add(u))))
+      .then(() => c.keys())
+      .then(ks => Promise.all(ks
+        .filter(k => /\/(css|js)\/[^/]+\?v=/.test(k.url) && !actuales.includes(k.url))
+        .map(k => c.delete(k))))
+  ).catch(() => {});
+}
+
 self.addEventListener('install', e => {
   e.waitUntil(
-    caches.open(CACHE).then(c => c.addAll(CASCARON)).catch(() => {}).then(() => self.skipWaiting())
+    caches.open(CACHE).then(c => c.addAll(CASCARON)).catch(() => {})
+      .then(() => fetch('./index.html').then(r => r.text()).then(precarga).catch(() => {}))
+      .then(() => self.skipWaiting())
   );
 });
 
@@ -61,7 +77,9 @@ self.addEventListener('fetch', e => {
     e.respondWith(
       fetch(req).then(res => {
         const copia = res.clone();
+        const texto = res.clone();
         caches.open(CACHE).then(c => c.put('./index.html', copia)).catch(() => {});
+        texto.text().then(precarga);
         return res;
       }).catch(() =>
         caches.match('./index.html').then(r => r || caches.match('./'))
