@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Limpia errores de OCR en el banco de preguntas incrustado en index.html.
+Limpia errores de OCR en el banco de preguntas incrustado en js/banco.js.
 
 El compendio original venia escaneado, y el reconocimiento de texto introdujo
 dos familias de errores:
@@ -25,7 +25,7 @@ import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
-INDEX = RAIZ / "index.html"
+INDEX = RAIZ / "js" / "banco.js"   # el banco vive aqui desde que js/banco.js se dividio
 
 # --------------------------------------------------------------------------
 # 1. Corrupciones de la enie.  SOLO se listan formas que no existen en
@@ -130,16 +130,16 @@ def limpiar(texto, cuenta):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--aplicar", action="store_true", help="escribe los cambios en index.html")
+    ap.add_argument("--aplicar", action="store_true", help="escribe los cambios en js/banco.js")
     args = ap.parse_args()
 
     html = io.open(INDEX, encoding="utf-8").read()
     # "let" y no "const" desde que el banco puede llegar de la nube y
     # reemplazarse en tiempo de ejecucion. Se aceptan los dos para que un
-    # index.html de antes de ese cambio siga funcionando.
+    # js/banco.js de antes de ese cambio siga funcionando.
     m = re.search(r"((?:const|let) BANK = )(\{.*\})(;)", html)
     if not m:
-        sys.exit("No se encontro el banco dentro de index.html")
+        sys.exit("No se encontro el banco dentro de js/banco.js")
 
     bank = json.loads(m.group(2))
     cuenta = {"enie": 0, "marca": 0, "erratas": 0, "preguntas": 0, "detalle": {}}
@@ -171,7 +171,8 @@ def main():
 
     nuevo = json.dumps(bank, ensure_ascii=False, separators=(",", ":"))
     io.open(INDEX, "w", encoding="utf-8").write(html[: m.start(2)] + nuevo + html[m.end(2):])
-    print("\nindex.html actualizado.")
+    import subprocess; subprocess.run([sys.executable, str(RAIZ / "tools" / "version.py")], check=False)
+    print("\njs/banco.js actualizado.")
 
 
 if __name__ == "__main__":

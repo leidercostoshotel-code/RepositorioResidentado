@@ -21,7 +21,7 @@ Todos los comandos de esta guía se corren **desde la raíz del repositorio**. E
 
 # 1. Cuenta en la nube
 
-La configuración web ya está escrita en `index.html`:
+La configuración web ya está escrita en `js/app.js`:
 
 ```js
 const FB_CFG={ apiKey:"AIza…", authDomain:"examen-residentado.firebaseapp.com", … };
@@ -237,7 +237,7 @@ En la página de inicio, sección **Tutor con IA** → modo **Servidor propio** 
 
 Debería aparecer "Conexión correcta".
 
-Si quieres que quede fija para todos los usuarios (sin que cada uno la pegue), busca esta línea en `index.html` y pon tu URL como valor por defecto:
+Si quieres que quede fija para todos los usuarios (sin que cada uno la pegue), busca esta línea en `js/app.js` y pon tu URL como valor por defecto (luego corre `python3 tools/version.py`):
 
 ```js
 let AI={mode:'proxy',url:'',key:'',model:'claude-haiku-4-5'};
