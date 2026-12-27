@@ -67,24 +67,10 @@ document.body.insertAdjacentHTML('afterbegin',`
       </div>
     </div>
 
-    <div class="kstrip" id="lifeStrip">
-      <div class="kcell"><div class="kl">Preguntas resueltas</div><div class="kv mono" id="lfSeen">0</div><div class="ks">en total, histórico</div></div>
-      <div class="kcell"><div class="kl">Precisión global</div><div class="kv g mono" id="lfAcc">&mdash;</div><div class="ks" id="lfAccSub">aún sin datos</div></div>
-      <div class="kcell"><div class="kl">Especialidad fuerte</div><div class="kv" id="lfBest" style="font-size:17px;line-height:1.2">&mdash;</div><div class="ks" id="lfBestSub">resuelve para ver</div></div>
-      <div class="kcell"><div class="kl">Mejor racha</div><div class="kv g mono" id="lfStreak">0</div><div class="ks">respuestas seguidas</div></div>
-    </div>
 
-    <div class="lvlbar">
-      <div class="lvlmedal" id="lvMedal">&#127891;</div>
-      <div class="lvlinfo">
-        <div class="lvlname"><span id="lvName">Estudiante</span><i id="lvTag">Nivel 1</i></div>
-        <div class="lvltrack"><i id="lvFill"></i></div>
-        <div class="lvlsub" id="lvSub">0 XP &middot; siguiente nivel en 150</div>
-      </div>
-    </div>
-
-    <div class="gdiv"><span>&#128218; ESTUDIO DIARIO</span></div>
-    <div class="shead"><span class="en">01</span><h2 class="serif">Tu día</h2><span class="rule"></span></div>
+    <div class="tab" id="tab-hoy">
+    <div id="agHoy"></div>
+    <div class="shead"><span class="en">&#10022;</span><h2 class="serif">Meta de preguntas y racha</h2><span class="rule"></span></div>
     <div class="dayrow">
       <div class="ring" id="metaRing">
         <svg viewBox="0 0 74 74" aria-hidden="true">
@@ -106,27 +92,34 @@ document.body.insertAdjacentHTML('afterbegin',`
         <div class="fl">días seguidos</div>
       </div>
     </div>
-    <div class="subpanel">
-      <div class="heat" id="heatGrid"></div>
-      <div class="heatleg">
-        <span id="heatNote">Últimas 13 semanas</span><span style="flex:1"></span>
-        <span>menos</span><i class="heatd"></i><i class="heatd l1"></i><i class="heatd l2"></i><i class="heatd l3"></i><i class="heatd l4"></i><span>más</span>
+    </div>
+
+    <div class="tab" id="tab-semana" hidden>
+    <div id="agSemana"></div>
+    <div class="shead"><span class="en">&#10022;</span><h2 class="serif">Ajusta tu plan</h2><span class="rule"></span></div>
+    <div class="panel"><div class="cfg">
+      <div class="row2">
+        <div class="field">
+          <label class="flabel" for="planFecha">Fecha del examen</label>
+          <input type="date" id="planFecha">
+          <div class="fhint" id="planFechaNota"></div>
+        </div>
+        <div class="field">
+          <label class="flabel" for="planHoras">Horas de estudio al día</label>
+          <select id="planHoras">
+            <option value="2">2 horas &middot; 1 tema al día</option>
+            <option value="4">4 horas &middot; 2 temas al día</option>
+            <option value="6">6 horas &middot; 3 temas al día</option>
+          </select>
+        </div>
       </div>
+      <button class="start" id="planGen">Rehacer el plan con mis KPIs &rarr;</button>
+      <div class="fhint">Rehace los días que faltan y da más días a lo que peor te sale. Lo que ya hiciste no se toca.</div>
+    </div></div>
     </div>
 
-    <div class="shead"><span class="en">02</span><h2 class="serif">Estado de tu memoria</h2><span class="rule"></span></div>
-    <div class="memgrid">
-      <div class="memcell due"><div class="ml">Por repasar hoy</div><div class="mv mono" id="mDue">0</div><div class="ms">tocan ahora</div></div>
-      <div class="memcell lrn"><div class="ml">Aprendiendo</div><div class="mv mono" id="mLrn">0</div><div class="ms">aún no se afianzan</div></div>
-      <div class="memcell dom"><div class="ml">Dominadas</div><div class="mv mono" id="mDom">0</div><div class="ms">intervalo &gt;= 21 días</div></div>
-      <div class="memcell new"><div class="ml">Sin ver</div><div class="mv mono" id="mNew">0</div><div class="ms">del banco completo</div></div>
-    </div>
-    <div class="subpanel">
-      <div class="membar" id="memBar"><i></i></div>
-      <div class="memnote" id="mNote">Empieza una sesión inteligente para que el sistema aprenda que te cuesta.</div>
-    </div>
-
-    <div class="shead"><span class="en">03</span><h2 class="serif">Configura tu simulacro</h2><span class="rule"></span></div>
+    <div class="tab" id="tab-practicar" hidden>
+    <div class="shead"><span class="en">&#10022;</span><h2 class="serif">Configura tu simulacro</h2><span class="rule"></span></div>
     <div class="panel"><div class="cfg">
       <div class="field">
         <label class="flabel">Tipo de sesión</label>
@@ -212,13 +205,13 @@ document.body.insertAdjacentHTML('afterbegin',`
       <div class="availnote">Disponibles con esta selección: <b id="availNum">&mdash;</b></div>
     </div></div>
 
-    <div class="shead"><span class="en">04</span><h2 class="serif">Estudia tus lecturas con IA</h2><span class="rule"></span></div>
+    <div class="shead"><span class="en">&#10022;</span><h2 class="serif">Estudia tus lecturas con IA</h2><span class="rule"></span></div>
     <div class="panel"><div class="aicfg">
       <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
         Pega el texto que estés estudiando (una guía, un capítulo, tus apuntes de clase) y la IA
         lo convierte en <b>preguntas tipo residentado</b> que resuelves aquí mismo, con su
         explicación fundamentada en tu propio texto. Cuentan para tu meta diaria y tu XP, pero
-        no tocan tus estadísticas del banco oficial. Usa la conexión del <b>Tutor con IA</b> (sección 12).
+        no tocan tus estadísticas del banco oficial. Usa la conexión del <b>Tutor con IA</b> (pestaña Más).
       </div>
       <div class="field">
         <label class="flabel" for="lecTexto">Tu lectura</label>
@@ -279,148 +272,73 @@ document.body.insertAdjacentHTML('afterbegin',`
       </div>
     </div></div>
 
-    <div class="gdiv"><span>&#128506;&#65039; PLANIFICACIÓN Y RECURSOS</span></div>
-    <div class="shead"><span class="en">05</span><h2 class="serif">Plan de estudios</h2><span class="rule"></span></div>
-    <div class="panel"><div class="cfg">
-      <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
-        Dime cuándo rindes y armo tu plan semanal hasta el examen: combina el peso real de cada
-        área en el banco, tus especialidades más flojas y la repetición espaciada. Se actualiza
-        cada vez que lo vuelvas a generar.
-      </div>
-      <div class="row2">
-        <div class="field">
-          <label class="flabel" for="planFecha">Fecha del examen</label>
-          <input type="date" id="planFecha">
-        </div>
-        <div class="field">
-          <label class="flabel" for="planHoras">Horas de estudio al día</label>
-          <select id="planHoras">
-            <option value="2">2 horas</option>
-            <option value="4" selected>4 horas</option>
-            <option value="6">6 horas</option>
-            <option value="8">8 horas o más</option>
-          </select>
-        </div>
-      </div>
-      <button class="start" id="planGen">Armar mi plan de estudios &rarr;</button>
-      <div id="planOut"></div>
-    </div></div>
-
-    <div class="shead"><span class="en">06</span><h2 class="serif">Áreas del banco</h2><span class="rule"></span></div>
+    <div class="shead"><span class="en">&#10022;</span><h2 class="serif">Áreas del banco</h2><span class="rule"></span></div>
     <div class="agrid" id="areaGrid"></div>
 
-    <div class="shead"><span class="en">07</span><h2 class="serif">Fuentes confiables</h2><span class="rule"></span></div>
-    <div class="panel"><div class="cfg">
-      <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
-        Bibliografía de referencia y portales oficiales para estudiar cada área: los textos que
-        usan las facultades y las guías de los organismos sanitarios. Los enlaces van a los
-        portales oficiales; verifica siempre la edición o norma vigente.
-      </div>
-      <div id="fuentesBox"></div>
-    </div></div>
+    </div>
 
-    <div class="gdiv"><span>&#127942; TU PROGRESO</span></div>
-    <div class="shead"><span class="en">08</span><h2 class="serif">Logros</h2><span class="rule"></span>
+    <div class="tab" id="tab-kpis" hidden>
+    <div id="agKpis"></div>
+    <div class="shead"><span class="en">&#10022;</span><h2 class="serif">Estado de tu memoria</h2><span class="rule"></span></div>
+    <div class="memgrid">
+      <div class="memcell due"><div class="ml">Por repasar hoy</div><div class="mv mono" id="mDue">0</div><div class="ms">tocan ahora</div></div>
+      <div class="memcell lrn"><div class="ml">Aprendiendo</div><div class="mv mono" id="mLrn">0</div><div class="ms">aún no se afianzan</div></div>
+      <div class="memcell dom"><div class="ml">Dominadas</div><div class="mv mono" id="mDom">0</div><div class="ms">intervalo &gt;= 21 días</div></div>
+      <div class="memcell new"><div class="ml">Sin ver</div><div class="mv mono" id="mNew">0</div><div class="ms">del banco completo</div></div>
+    </div>
+    <div class="subpanel">
+      <div class="membar" id="memBar"><i></i></div>
+      <div class="memnote" id="mNote">Empieza una sesión inteligente para que el sistema aprenda que te cuesta.</div>
+    </div>
+
+    <div class="shead"><span class="en">&#10022;</span><h2 class="serif">Constancia</h2><span class="rule"></span></div>
+    <div class="subpanel">
+      <div class="heat" id="heatGrid"></div>
+      <div class="heatleg">
+        <span id="heatNote">Últimas 13 semanas</span><span style="flex:1"></span>
+        <span>menos</span><i class="heatd"></i><i class="heatd l1"></i><i class="heatd l2"></i><i class="heatd l3"></i><i class="heatd l4"></i><span>más</span>
+      </div>
+    </div>
+
+    <div class="shead"><span class="en">&#10022;</span><h2 class="serif">Histórico y nivel</h2><span class="rule"></span></div>
+    <div class="kstrip" id="lifeStrip">
+      <div class="kcell"><div class="kl">Preguntas resueltas</div><div class="kv mono" id="lfSeen">0</div><div class="ks">en total, histórico</div></div>
+      <div class="kcell"><div class="kl">Precisión global</div><div class="kv g mono" id="lfAcc">&mdash;</div><div class="ks" id="lfAccSub">aún sin datos</div></div>
+      <div class="kcell"><div class="kl">Especialidad fuerte</div><div class="kv" id="lfBest" style="font-size:17px;line-height:1.2">&mdash;</div><div class="ks" id="lfBestSub">resuelve para ver</div></div>
+      <div class="kcell"><div class="kl">Mejor racha</div><div class="kv g mono" id="lfStreak">0</div><div class="ks">respuestas seguidas</div></div>
+    </div>
+
+    <div class="lvlbar">
+      <div class="lvlmedal" id="lvMedal">&#127891;</div>
+      <div class="lvlinfo">
+        <div class="lvlname"><span id="lvName">Estudiante</span><i id="lvTag">Nivel 1</i></div>
+        <div class="lvltrack"><i id="lvFill"></i></div>
+        <div class="lvlsub" id="lvSub">0 XP &middot; siguiente nivel en 150</div>
+      </div>
+    </div>
+
+    <div class="shead"><span class="en">&#10022;</span><h2 class="serif">Logros</h2><span class="rule"></span>
       <span class="mono" style="font-size:12px;color:var(--gold-soft)" id="badgeCount">0/12</span>
     </div>
     <div class="badges" id="badgeGrid"></div>
 
-    <div class="gdiv"><span>&#9881;&#65039; APP, CUENTA Y HERRAMIENTAS</span></div>
-    <div class="shead"><span class="en">09</span><h2 class="serif">Lleva la app en tu celular</h2><span class="rule"></span></div>
+    </div>
+
+    <div class="tab" id="tab-mas" hidden>
+    <div class="shead"><span class="en">&#10022;</span><h2 class="serif">Mis videos de clase</h2><span class="rule"></span></div>
     <div class="panel"><div class="aicfg">
-      <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
-        Instálala como una app de verdad: abre a pantalla completa, funciona <b>sin conexión</b> y
-        te manda un <b>recordatorio diario</b> para que no se te corte la racha.
+      <div class="agtxt">Aquí se guardan los enlaces de tus clases. Quedan solo en este equipo y, si entras con tu cuenta, en tu copia privada: no se publican en la página.</div>
+      <div class="bkinfo" id="vidInfo">&mdash;</div>
+      <div class="field">
+        <label class="flabel" for="vidPega">Pega el enlace de tu paquete de videos</label>
+        <input type="text" id="vidPega" autocomplete="off" spellcheck="false" placeholder="https://...#videos=...">
       </div>
-      <div class="bkinfo" id="pwaInfo">&mdash;</div>
       <div class="aiacts">
-        <button class="go" id="pwaInstalar" style="display:none">&#128241; Instalar la app</button>
-        <button class="go" id="notiActiva">&#128276; Activar recordatorio diario</button>
-        <button id="notiPrueba" style="display:none">Probar notificación</button>
+        <button class="go" id="vidCarga">&#127916; Cargar mis videos</button>
+        <button class="peligro" id="vidQuita">Quitar videos</button>
       </div>
-      <div class="field" id="notiHoraBox" style="display:none;margin-top:14px;margin-bottom:0">
-        <label class="flabel" for="notiHora">Hora del recordatorio</label>
-        <select id="notiHora">
-          <option value="7">7:00 a. m.</option>
-          <option value="12">12:00 m.</option>
-          <option value="17">5:00 p. m.</option>
-          <option value="19" selected>7:00 p. m.</option>
-          <option value="20">8:00 p. m.</option>
-          <option value="21">9:00 p. m.</option>
-        </select>
-      </div>
-      <div class="aistat" id="pwaStat" style="display:none"><span class="dot2"></span><span id="pwaStatTxt"></span></div>
     </div></div>
-
-    <div class="shead"><span class="en">10</span><h2 class="serif">Respaldo de tu progreso</h2><span class="rule"></span></div>
-    <div class="panel"><div class="aicfg">
-      <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
-        Tu avance vive en este navegador. Si cambias de equipo, borras datos o usas modo incógnito, se pierde.
-        Descarga un respaldo cada cierto tiempo y guardalo donde quieras.
-      </div>
-      <div class="bkinfo" id="bkInfo">&mdash;</div>
-      <div class="aiacts">
-        <button class="go" id="bkExport">&#11015; Descargar respaldo</button>
-        <button id="bkImport">&#11014; Restaurar desde archivo</button>
-        <button class="peligro" id="bkBorrar">&#128465;&#65039; Borrar historial</button>
-      </div>
-      <input type="file" id="bkFile" accept="application/json,.json" style="display:none">
-      <div class="aistat" id="bkStat" style="display:none"><span class="dot2"></span><span id="bkStatTxt"></span></div>
-    </div></div>
-
-    <div class="shead"><span class="en">11</span><h2 class="serif">Tu cuenta en la nube</h2><span class="rule"></span></div>
-    <div class="panel"><div class="aicfg">
-      <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
-        Opcional. Si entras con tu cuenta, tu progreso se guarda en Firebase y te sigue
-        entre el celular y la computadora. Sin cuenta la app funciona igual de completa,
-        solo que el avance vive unicamente en este navegador.
-      </div>
-      <div class="bkinfo" id="nbInfo">&mdash;</div>
-      <div id="nbFuera">
-        <div class="aiacts">
-          <button class="go" id="nbEntrar">Entrar con Google</button>
-        </div>
-        <div class="nbsep"><span>o con tu correo</span></div>
-        <!-- novalidate: la validacion nativa solo frena al boton de enviar, no al
-             de crear cuenta, y al frenarlo deja en pantalla el aviso anterior.
-             Se valida abajo, igual para los dos caminos. -->
-        <form id="nbForm" novalidate>
-          <div class="row2">
-            <div class="field">
-              <label class="flabel" for="nbMail">Correo</label>
-              <input type="email" id="nbMail" placeholder="tucorreo@ejemplo.com" autocomplete="email" spellcheck="false" autocapitalize="none">
-            </div>
-            <div class="field">
-              <label class="flabel" for="nbPass">Contrase&ntilde;a</label>
-              <input type="password" id="nbPass" placeholder="mínimo 6 caracteres" autocomplete="current-password">
-            </div>
-          </div>
-          <div class="aiacts">
-            <button type="submit" class="go" id="nbMailIn">Entrar</button>
-            <button type="button" id="nbMailNew">Crear cuenta</button>
-          </div>
-        </form>
-        <button type="button" class="nblink" id="nbReset">Olvide mi contrase&ntilde;a</button>
-      </div>
-      <div class="aiacts" id="nbDentro" style="display:none">
-        <button class="go" id="nbSync">&#8635; Sincronizar ahora</button>
-        <button id="nbSalir">Cerrar sesión</button>
-      </div>
-      <div class="aistat" id="nbStat"><span class="dot2"></span><span id="nbStatTxt">Sin cuenta &mdash; tu progreso vive solo en este navegador.</span></div>
-
-      <details class="howto">
-        <summary>Que se guarda y como se combina</summary>
-        <ol>
-          <li>Puedes entrar con <b>Google</b> o con <b>correo y contraseña</b>, lo que prefieras. Si abriste la página desde WhatsApp u otra app, usa el correo: Google no permite su ingreso en esos navegadores.</li>
-          <li>Se guarda solo tu <b>progreso</b>: memoria de repasos, días de actividad, XP y logros. Ni las preguntas ni ninguna clave de IA salen de tu navegador.</li>
-          <li>Al entrar en un equipo nuevo, lo que traes se <b>combina</b> con lo que ya había: en cada pregunta gana el repaso más reciente, así que no se pisa nada.</li>
-          <li>Las <b>reglas de Firestore</b> hacen que cada quien solo pueda leer y escribir su propio documento.</li>
-          <li>Sin conexión la app sigue entera; al volver la señal se sincroniza sola.</li>
-        </ol>
-      </details>
-    </div></div>
-
-    <div class="shead"><span class="en">12</span><h2 class="serif">Tutor con IA</h2><span class="rule"></span></div>
+    <div class="shead"><span class="en">&#10022;</span><h2 class="serif">Tutor con IA</h2><span class="rule"></span></div>
     <div class="panel"><div class="aicfg">
       <div class="field">
         <label class="flabel">Modo de conexión</label>
@@ -486,14 +404,123 @@ document.body.insertAdjacentHTML('afterbegin',`
         </ol>
       </details>
     </div></div>
+    <div class="shead"><span class="en">&#10022;</span><h2 class="serif">Tu cuenta en la nube</h2><span class="rule"></span></div>
+    <div class="panel"><div class="aicfg">
+      <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
+        Opcional. Si entras con tu cuenta, tu progreso se guarda en Firebase y te sigue
+        entre el celular y la computadora. Sin cuenta la app funciona igual de completa,
+        solo que el avance vive unicamente en este navegador.
+      </div>
+      <div class="bkinfo" id="nbInfo">&mdash;</div>
+      <div id="nbFuera">
+        <div class="aiacts">
+          <button class="go" id="nbEntrar">Entrar con Google</button>
+        </div>
+        <div class="nbsep"><span>o con tu correo</span></div>
+        <!-- novalidate: la validacion nativa solo frena al boton de enviar, no al
+             de crear cuenta, y al frenarlo deja en pantalla el aviso anterior.
+             Se valida abajo, igual para los dos caminos. -->
+        <form id="nbForm" novalidate>
+          <div class="row2">
+            <div class="field">
+              <label class="flabel" for="nbMail">Correo</label>
+              <input type="email" id="nbMail" placeholder="tucorreo@ejemplo.com" autocomplete="email" spellcheck="false" autocapitalize="none">
+            </div>
+            <div class="field">
+              <label class="flabel" for="nbPass">Contrase&ntilde;a</label>
+              <input type="password" id="nbPass" placeholder="mínimo 6 caracteres" autocomplete="current-password">
+            </div>
+          </div>
+          <div class="aiacts">
+            <button type="submit" class="go" id="nbMailIn">Entrar</button>
+            <button type="button" id="nbMailNew">Crear cuenta</button>
+          </div>
+        </form>
+        <button type="button" class="nblink" id="nbReset">Olvide mi contrase&ntilde;a</button>
+      </div>
+      <div class="aiacts" id="nbDentro" style="display:none">
+        <button class="go" id="nbSync">&#8635; Sincronizar ahora</button>
+        <button id="nbSalir">Cerrar sesión</button>
+      </div>
+      <div class="aistat" id="nbStat"><span class="dot2"></span><span id="nbStatTxt">Sin cuenta &mdash; tu progreso vive solo en este navegador.</span></div>
+
+      <details class="howto">
+        <summary>Que se guarda y como se combina</summary>
+        <ol>
+          <li>Puedes entrar con <b>Google</b> o con <b>correo y contraseña</b>, lo que prefieras. Si abriste la página desde WhatsApp u otra app, usa el correo: Google no permite su ingreso en esos navegadores.</li>
+          <li>Se guarda solo tu <b>progreso</b>: memoria de repasos, días de actividad, XP y logros. Ni las preguntas ni ninguna clave de IA salen de tu navegador.</li>
+          <li>Al entrar en un equipo nuevo, lo que traes se <b>combina</b> con lo que ya había: en cada pregunta gana el repaso más reciente, así que no se pisa nada.</li>
+          <li>Las <b>reglas de Firestore</b> hacen que cada quien solo pueda leer y escribir su propio documento.</li>
+          <li>Sin conexión la app sigue entera; al volver la señal se sincroniza sola.</li>
+        </ol>
+      </details>
+    </div></div>
+
+    <div class="shead"><span class="en">&#10022;</span><h2 class="serif">Lleva la app en tu celular</h2><span class="rule"></span></div>
+    <div class="panel"><div class="aicfg">
+      <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
+        Instálala como una app de verdad: abre a pantalla completa, funciona <b>sin conexión</b> y
+        te manda un <b>recordatorio diario</b> para que no se te corte la racha.
+      </div>
+      <div class="bkinfo" id="pwaInfo">&mdash;</div>
+      <div class="aiacts">
+        <button class="go" id="pwaInstalar" style="display:none">&#128241; Instalar la app</button>
+        <button class="go" id="notiActiva">&#128276; Activar recordatorio diario</button>
+        <button id="notiPrueba" style="display:none">Probar notificación</button>
+      </div>
+      <div class="field" id="notiHoraBox" style="display:none;margin-top:14px;margin-bottom:0">
+        <label class="flabel" for="notiHora">Hora del recordatorio</label>
+        <select id="notiHora">
+          <option value="7">7:00 a. m.</option>
+          <option value="12">12:00 m.</option>
+          <option value="17">5:00 p. m.</option>
+          <option value="19" selected>7:00 p. m.</option>
+          <option value="20">8:00 p. m.</option>
+          <option value="21">9:00 p. m.</option>
+        </select>
+      </div>
+      <div class="aistat" id="pwaStat" style="display:none"><span class="dot2"></span><span id="pwaStatTxt"></span></div>
+    </div></div>
+
+    <div class="shead"><span class="en">&#10022;</span><h2 class="serif">Respaldo de tu progreso</h2><span class="rule"></span></div>
+    <div class="panel"><div class="aicfg">
+      <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
+        Tu avance vive en este navegador. Si cambias de equipo, borras datos o usas modo incógnito, se pierde.
+        Descarga un respaldo cada cierto tiempo y guardalo donde quieras.
+      </div>
+      <div class="bkinfo" id="bkInfo">&mdash;</div>
+      <div class="aiacts">
+        <button class="go" id="bkExport">&#11015; Descargar respaldo</button>
+        <button id="bkImport">&#11014; Restaurar desde archivo</button>
+        <button class="peligro" id="bkBorrar">&#128465;&#65039; Borrar historial</button>
+      </div>
+      <input type="file" id="bkFile" accept="application/json,.json" style="display:none">
+      <div class="aistat" id="bkStat" style="display:none"><span class="dot2"></span><span id="bkStatTxt"></span></div>
+    </div></div>
+
+    <div class="shead"><span class="en">&#10022;</span><h2 class="serif">Fuentes confiables</h2><span class="rule"></span></div>
+    <div class="panel"><div class="cfg">
+      <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
+        Bibliografía de referencia y portales oficiales para estudiar cada área: los textos que
+        usan las facultades y las guías de los organismos sanitarios. Los enlaces van a los
+        portales oficiales; verifica siempre la edición o norma vigente.
+      </div>
+      <div id="fuentesBox"></div>
+    </div></div>
+
+    </div>
   </div>
 
   <div class="foot"><div class="wrap">
-    Sesión inteligente: el sistema elige que preguntarte según lo que fallaste y cuando lo fallaste.<br>
-    Retroalimentación al instante: explicación apenas marcas. Al final: como el examen real.<br>
-    Puedes cambiarla en cualquier momento con el botón de la barra superior.<br>
     Preguntas de exámenes CONAREME &middot; las claves provienen del compendio original.
   </div></div>
+  <nav class="tabbar" id="tabbar" aria-label="Secciones">
+    <button data-tab="hoy"><i>&#128197;</i>Hoy</button>
+    <button data-tab="semana"><i>&#128256;</i>Semana</button>
+    <button data-tab="practicar"><i>&#128221;</i>Practicar</button>
+    <button data-tab="kpis"><i>&#128202;</i>KPIs</button>
+    <button data-tab="mas"><i>&#9881;&#65039;</i>Más</button>
+  </nav>
 </section>
 
 <section id="quiz" class="screen">
@@ -623,6 +650,7 @@ document.body.insertAdjacentHTML('afterbegin',`
       <button class="nbtn" id="bibPrev">&larr; Anterior</button>
       <button class="nbtn" id="bibNext">Siguiente &rarr;</button>
     </div>
+    <button class="start" id="bibPlan" hidden></button>
     <button class="start" id="bibListo">&#9989; Ya la leí &mdash; hazme preguntas &rarr;</button>
     <div class="aistat" id="bibStat" style="display:none"><span class="dot2"></span><span id="bibStatTxt"></span></div>
   </div></div>
@@ -631,4 +659,8 @@ document.body.insertAdjacentHTML('afterbegin',`
 <div id="netBar"></div>
 <div id="burst"></div>
 <div id="toast"><span class="ti" id="toastIco">&#127942;</span><div><div class="tl">Logro desbloqueado</div><div class="tt" id="toastTxt">&mdash;</div></div></div>
+<div class="vmod" id="vidModal" hidden role="dialog" aria-modal="true" aria-labelledby="vidTit"><div class="vcaja">
+  <div class="vcab"><b id="vidTit"></b><button class="xbtn" id="vidCierra">&#10005; Cerrar</button></div>
+  <div id="vidCuerpo"></div>
+</div></div>
 `);

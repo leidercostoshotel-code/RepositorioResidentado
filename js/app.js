@@ -198,7 +198,7 @@ function checkBadges(){
   for(const b of BADGES){
     if(!STATS.badges.includes(b.id)&&b.f(STATS)){STATS.badges.push(b.id);nuevos.push(b);}
   }
-  if(nuevos.length){saveStats();nuevos.forEach((b,i)=>setTimeout(()=>toast(b.i,b.t),i*2600));}
+  if(nuevos.length){saveStats();nuevos.forEach((b,i)=>setTimeout(()=>toast(b.i,b.t,"Logro desbloqueado"),i*2600));}
   return nuevos;
 }
 function renderBadges(){
@@ -213,8 +213,9 @@ function renderBadges(){
   document.getElementById('badgeCount').textContent=STATS.badges.length+'/'+BADGES.length;
 }
 let toastT=null;
-function toast(ico,txt){
+function toast(ico,txt,rot){
   const el=document.getElementById('toast');
+  el.querySelector('.tl').textContent=rot||'Aviso';
   document.getElementById('toastIco').textContent=ico;
   document.getElementById('toastTxt').textContent=txt;
   el.classList.add('on');
@@ -427,7 +428,7 @@ function renderAreaGrid(){
       '<div class="am">'+ACOUNT[a]+' preguntas &middot; '+nsp+' especialidades</div>'+
       '<div class="abar"><i style="width:'+st.pct+'%"></i></div>'+
       '<div class="aacc"><span>'+(st.seen? st.seen+' resueltas':'Sin intentos')+'</span><b>'+(st.seen? st.pct+'%':'&mdash;')+'</b></div>';
-    card.onclick=()=>{cfg.area=a;cfg.sp='all';renderAreaChips();renderSpSelect();updateAvail();document.getElementById('spSelect').scrollIntoView({behavior:'smooth',block:'center'});};
+    card.onclick=()=>{setKind('free');cfg.area=a;cfg.sp='all';renderAreaChips();renderSpSelect();updateAvail();document.getElementById('spSelect').scrollIntoView({behavior:'smooth',block:'center'});};
     g.appendChild(card);
   }
 }
@@ -444,6 +445,7 @@ function renderLifetime(){
   document.getElementById('lfBestSub').textContent=best?Math.round(best.p*100)+'% en '+best.seen+' preguntas':'resuelve >=5 para ver';
   renderLevel();renderBadges();renderMemoria();renderDia();renderHeat();updateAvail();
   if(document.getElementById('bkInfo'))bkResumen();
+  agPinta();
 }
 
 /* Anillo de meta diaria, racha y selector de meta. */
@@ -792,7 +794,7 @@ function sesionGuarda(){
       ids:S.qs.map(q=>q.id),i:S.i,ans:S.ans,flag:S.flag,
       ok:S.ok,bad:S.bad,streak:S.streak,maxStreak:S.maxStreak,errStreak:S.errStreak,
       xp:S.xp,elapsed:S.elapsed,mode:S.mode,prev:S.prev,smart:S.smart,meta:S.meta||{},
-      limite:S.limite||0,oficial:S.oficial||0}));
+      limite:S.limite||0,oficial:S.oficial||0,plan:S.plan||null}));
   }catch(e){}
 }
 function sesionBorra(){try{localStorage.removeItem(SESLS);}catch(e){}}
@@ -833,7 +835,7 @@ function sesionRetoma(d){
      ok:d.ok||0,bad:d.bad||0,streak:d.streak||0,maxStreak:d.maxStreak||0,errStreak:d.errStreak||0,
      xp:d.xp||0,elapsed:d.elapsed||0,mode:d.mode==='exam'?'exam':'practice',
      prev:d.prev||{},smart:!!d.smart,meta:d.meta||{},
-     limite:d.limite||0,oficial:d.oficial||0,
+     limite:d.limite||0,oficial:d.oficial||0,plan:d.plan||null,
      t0:Date.now()-(d.elapsed||0)*1000};   /* el cronometro sigue donde iba */
   arrancaPantalla();
   return true;
@@ -1091,6 +1093,7 @@ function finish(porTiempo){
   if(n>=10&&ok===n){STATS.perfect=(STATS.perfect||0)+1;burst(50);}
   const bonus=Math.round(ok/Math.max(1,n)*25);
   STATS.xp+=bonus;S.bonus=bonus;
+  agFin(ok,n);
   saveStats();checkBadges();
   renderResults();show('results');window.scrollTo(0,0);
   vozResultados(n,ok,Math.round(ok/n*100),document.getElementById('rVerd').textContent);
@@ -1407,7 +1410,7 @@ document.getElementById('lecGen').onclick=async()=>{
   const n=+document.getElementById('lecN').value||5;
   const estilo=document.getElementById('lecDif').value;
   if(txt.length<300)return lecStat('err','El texto es muy corto ('+txt.length+' caracteres). Pega al menos unas 10 líneas para que las preguntas valgan la pena.');
-  if(!aiReady())return lecStat('err','Primero conecta el Tutor con IA (sección 12): esta función usa esa misma configuración.');
+  if(!aiReady())return lecStat('err','Primero conecta el Tutor con IA (pestaña Más): esta función usa esa misma configuración.');
   const btn=document.getElementById('lecGen');
   btn.disabled=true;btn.textContent='Leyendo tu texto...';
   lecStat('','La IA está leyendo tu texto y redactando '+n+' preguntas. Suele tardar menos de un minuto...');
@@ -1655,18 +1658,19 @@ function bibMuestra(lec,fuente,pos,total){
   const st=document.getElementById('bibStat');st.style.display='none';
   const b=document.getElementById('bibListo');b.disabled=false;
   b.innerHTML='✅ Ya la leí — hazme preguntas →';
+  agLectura(lec);
   show('lectura');window.scrollTo(0,0);
   /* con el altavoz activado, la lectura se narra sola al abrirse */
   if(VOZ.on)voz(lec.t+'. '+mdPlano(lec.x));
 }
 document.getElementById('bibEstudiar').onclick=()=>{
   if(!BIB.ls.length)return lecStat('err','Tu biblioteca está vacía: pega arriba un capítulo y guárdalo primero.');
-  if(!aiReady())return lecStat('err','Conecta primero el Tutor con IA (sección 12): las preguntas de cada lectura las redacta la IA.');
+  if(!aiReady())return lecStat('err','Conecta primero el Tutor con IA (pestaña Más): las preguntas de cada lectura las redacta la IA.');
   /* al azar entre las menos estudiadas, para rotar toda la biblioteca */
   const minV=Math.min(...BIB.ls.map(l=>l.v||0));
   const cand=BIB.ls.filter(l=>(l.v||0)===minV);
   const lec=cand[Math.floor(Math.random()*cand.length)];
-  bibMuestra(lec,'Tu biblioteca',BIB.ls.indexOf(lec)+1,BIB.ls.length);
+  AGLEC=null;bibMuestra(lec,'Tu biblioteca',BIB.ls.indexOf(lec)+1,BIB.ls.length);
 };
 
 /* ---- Modulos Villamemo incluidos en la app ---- */
@@ -1682,6 +1686,7 @@ async function vmCarga(){
     if(!r.ok)return;
     VM_INDICE=await r.json();
     if(!Array.isArray(VM_INDICE)||!VM_INDICE.length)return;
+    agPinta();
     const s=document.getElementById('vmModulo');s.innerHTML='';
     for(const m of VM_INDICE){
       const o=document.createElement('option');
@@ -1738,7 +1743,7 @@ async function vmAbre(id,i){
 async function vmBoton(btn,elegir){
   const id=document.getElementById('vmModulo').value;
   const m=(VM_INDICE||[]).find(x=>x.id===id);if(!m)return;
-  btn.disabled=true;
+  AGLEC=null;btn.disabled=true;
   try{const ls=await vmLecturas(id);await vmAbre(id,elegir(ls,vmProg(m)));}
   catch(e){lecStat('err',(e&&e.message)||'No se pudo cargar el módulo.');}
   finally{btn.disabled=false;}
@@ -1761,10 +1766,10 @@ function bibStat(cls,txt){
   el.style.display='';el.className='aistat'+(cls?' '+cls:'');
   document.getElementById('bibStatTxt').textContent=txt;
 }
-document.getElementById('bibSalir').onclick=()=>{show('home');};
+document.getElementById('bibSalir').onclick=()=>{AGLEC=null;show('home');};
 document.getElementById('bibListo').onclick=async()=>{
   const lec=BIB_ACTUAL;if(!lec)return;
-  if(!aiReady())return bibStat('err','Las preguntas las redacta el Tutor con IA: conéctalo en la sección 12. Mientras tanto puedes seguir leyendo.');
+  if(!aiReady())return bibStat('err','Las preguntas las redacta el Tutor con IA: conéctalo en la pestaña Más. Mientras tanto puedes seguir leyendo.');
   const btn=document.getElementById('bibListo');
   btn.disabled=true;btn.textContent='Escribiendo tus preguntas...';
   const n=3+Math.floor(Math.random()*3);          /* 3 a 5, al azar */
@@ -1810,7 +1815,7 @@ async function simCarga(){
     const r=await fetch('simulacros/indice.json');
     if(!r.ok)return;
     SIMS=await r.json();
-    if(Array.isArray(SIMS)&&SIMS.length)pintaOficiales();
+    if(Array.isArray(SIMS)&&SIMS.length){pintaOficiales();agPinta();}
   }catch(e){/* sin red y sin cache: el grupo simplemente no aparece */}
 }
 async function simPool(id,meta){
@@ -1826,168 +1831,6 @@ async function simPool(id,meta){
       o:p.o.map((t,j)=>[LET[j],t]),c:p.c,e:p.e||'',
       area:'Simulacro de academia',sp:meta.nombre}));
   }catch(e){return null;}
-}
-
-/* ===================== PLAN DE ESTUDIOS =====================
-   Un plan semanal hasta la fecha del examen. No inventa contenido: ordena
-   las areas por su peso real en el banco y por la precision del estudiante,
-   y reparte fases de cimientos, integracion y recta final. Se guarda la
-   fecha y las horas para regenerarlo al volver. */
-const PLANLS='rm_plan_v1';
-let PLAN={fecha:'',horas:4};
-try{Object.assign(PLAN,JSON.parse(localStorage.getItem(PLANLS))||{});}catch(e){}
-function planGuarda(){try{localStorage.setItem(PLANLS,JSON.stringify(PLAN));}catch(e){}}
-
-function planOrden(){
-  return AREAS.map(a=>{
-    const st=aggAreaStats(a);
-    const peso=(ACOUNT[a]||0)/(TOTAL||1);
-    /* Sin datos suficientes se asume 60%: ni regala el area ni la condena. */
-    const acc=st.seen>=10?st.pct:60;
-    return{a,peso,acc,score:peso*(1.65-acc/100)};
-  }).sort((x,y)=>y.score-x.score);
-}
-function planDebiles(a){
-  const sps=Object.keys(BANK[a]||{});
-  const con=sps.map(sp=>{const s=STATS.bySp[sp];
-    return{sp,seen:s?s.seen:0,acc:s&&s.seen?s.ok/s.seen:null,n:BANK[a][sp].length};});
-  const flojas=con.filter(x=>x.seen>=3&&x.acc!==null).sort((x,y)=>x.acc-y.acc).slice(0,3);
-  if(flojas.length)return flojas.map(x=>x.sp);
-  return con.sort((x,y)=>y.n-x.n).slice(0,3).map(x=>x.sp);
-}
-function planRango(ini,fin){
-  const f=d=>d.toLocaleDateString('es-PE',{day:'numeric',month:'short'});
-  return f(ini)+' – '+f(fin);
-}
-function planArma(avisa){
-  const fv=document.getElementById('planFecha').value;
-  const horas=+document.getElementById('planHoras').value||4;
-  const out=document.getElementById('planOut');
-  if(!fv){if(avisa)out.innerHTML='<div class="plnota">Elige primero la fecha de tu examen.</div>';return;}
-  const[a,m,d]=fv.split('-').map(Number);
-  const examen=new Date(a,m-1,d);
-  const hoy=new Date();hoy.setHours(0,0,0,0);
-  const dias=Math.round((examen-hoy)/DIA);
-  if(dias<1){out.innerHTML='<div class="plnota">Esa fecha ya pasó o es hoy. Elige una fecha futura.</div>';return;}
-  PLAN.fecha=fv;PLAN.horas=horas;planGuarda();
-
-  const semanas=Math.max(1,Math.ceil(dias/7));
-  const porDia=Math.min(150,Math.max(metaDiaria(),horas*15));
-  /* Reparto de fases: cimientos (estudio por area), integracion (simulacros
-     mixtos) y recta final (repaso y descanso). Con poco tiempo se comprime. */
-  const recta=semanas>=2?1:0;
-  const integ=semanas>=6?Math.max(1,Math.round((semanas-recta)*0.3)):(semanas>=3?1:0);
-  const cim=semanas-integ-recta;
-  const orden=planOrden();
-
-  /* Las semanas de cimientos se reparten proporcionales a la necesidad de
-     cada area, con el metodo del mayor resto para que sumen exacto. */
-  let reparto=[];
-  if(cim>0){
-    const tot=orden.reduce((s,x)=>s+x.score,0)||1;
-    const crudos=orden.map(x=>({a:x.a,v:cim*x.score/tot}));
-    reparto=crudos.map(x=>({a:x.a,n:Math.floor(x.v),r:x.v%1}));
-    let falta=cim-reparto.reduce((s,x)=>s+x.n,0);
-    reparto.sort((x,y)=>y.r-x.r);
-    if(reparto.length)for(let i=0;falta>0;i=(i+1)%reparto.length){if(reparto[i].n<cim){reparto[i].n++;falta--;}}
-    reparto=reparto.filter(x=>x.n>0);
-    /* Devuelve el orden por prioridad: lo mas debil primero. */
-    reparto.sort((x,y)=>orden.findIndex(o=>o.a===x.a)-orden.findIndex(o=>o.a===y.a));
-  }
-  const colaAreas=[];
-  for(const r of reparto)for(let i=0;i<r.n;i++)colaAreas.push(r.a);
-
-  let html='<div class="plcab">'+
-    '<span class="pld">\u{1F4C5} '+dias+(dias===1?' día':' días')+' para el examen</span>'+
-    '<span class="pld">\u{1F4DA} '+semanas+(semanas===1?' semana':' semanas')+' de plan</span>'+
-    '<span class="pld">\u{270D} ~'+porDia+' preguntas/día</span></div>';
-
-  let si=0;
-  const semanaCard=(titulo,fechas,cuerpo,botones)=>
-    '<div class="plsem"><h4>'+titulo+'</h4><div class="plf">'+fechas+'</div>'+cuerpo+
-    (botones?'<div class="plbtns">'+botones+'</div>':'')+'</div>';
-  const fechasDe=i=>{
-    const ini=new Date(hoy.getTime()+i*7*DIA);
-    let fin=new Date(ini.getTime()+6*DIA);
-    if(fin>examen)fin=examen;
-    return planRango(ini,fin);
-  };
-
-  if(cim>0){
-    html+='<div class="plfase">Fase 1 · Cimientos por área<span class="rule"></span></div>';
-    for(let i=0;i<cim;i++,si++){
-      const area=colaAreas[i]||orden[i%orden.length].a;
-      const deb=planDebiles(area);
-      const st=aggAreaStats(area);
-      html+=semanaCard('Semana '+(si+1)+' · '+esc(area),fechasDe(si),
-        '<ul>'+
-        '<li>Diario: una sesión <b>Inteligente</b> (primero tus repasos vencidos) hasta llegar a ~<b>'+porDia+'</b> preguntas.</li>'+
-        '<li>3 días: <b>práctica libre de '+esc(area)+'</b>, con foco en '+deb.map(esc).join(', ')+'.</li>'+
-        '<li>1 día: <b>casos clínicos</b> del área, para armar el razonamiento diagnóstico.</li>'+
-        '<li>Fin de semana: revisa tus falladas y estudia la teoría con las <b>fuentes confiables</b> del área (sección 07).</li>'+
-        (st.seen?'<li>Vas <b>'+st.pct+'%</b> de precisión en '+esc(area)+' ('+nf(st.seen)+' respondidas): el plan le dio '+(reparto.find(r=>r.a===area)||{n:1}).n+' semana(s) por eso.</li>':'')+
-        '</ul>',
-        '<button data-plan-practica="'+esc(area)+'">Practicar '+esc(area)+' →</button>'+
-        '<button data-plan-casos="'+esc(area)+'">Casos clínicos →</button>');
-    }
-  }
-  if(integ>0){
-    html+='<div class="plfase">Fase 2 · Integración y simulacros<span class="rule"></span></div>';
-    for(let i=0;i<integ;i++,si++){
-      html+=semanaCard('Semana '+(si+1)+' · Simulacros mixtos',fechasDe(si),
-        '<ul>'+
-        '<li>Diario: sesión <b>Inteligente</b> corta para no dejar vencer repasos.</li>'+
-        '<li>3 días: simulacros mixtos de <b>50–100 preguntas</b> de todas las áreas.</li>'+
-        '<li>1 día: un <b>examen completo oficial</b> cronometrado, en horario parecido al real.</li>'+
-        '<li>Después de cada simulacro, repite tus <b>falladas</b> y anota el porqué de cada error.</li>'+
-        '</ul>',
-        '<button data-plan-kind="smart">Sesión inteligente →</button>'+
-        '<button data-plan-kind="oficial">Examen completo →</button>');
-    }
-  }
-  if(recta>0){
-    html+='<div class="plfase">Fase 3 · Recta final<span class="rule"></span></div>';
-    html+=semanaCard('Semana '+(si+1)+' · Repaso y descanso',fechasDe(si),
-      '<ul>'+
-      '<li>Solo <b>repasos vencidos</b> (sesiones Inteligentes cortas): nada de temas nuevos.</li>'+
-      '<li>Al inicio de la semana, un último <b>examen completo</b> de ensayo; ninguno en los 2 días finales.</li>'+
-      '<li>Últimos 2 días: repaso ligero de apuntes, tus falladas más repetidas y <b>dormir 7–8 horas</b>.</li>'+
-      '<li>La víspera: prepara documentos y ruta al local, cena ligero y acuéstate temprano.</li>'+
-      '</ul>',
-      '<button data-plan-kind="smart">Repasos vencidos →</button>');
-  }
-  html+='<div class="plnota">El plan usa el método con más respaldo en la evidencia: <b>práctica activa con preguntas</b> '+
-    '(testing effect) y <b>repetición espaciada</b>, por encima de releer o subrayar. Regenera el plan cada semana: '+
-    'se reacomoda solo con tu precisión más reciente.</div>';
-  out.innerHTML=html;
-  if(avisa)toast('\u{1F4C5}','Plan de estudios listo');
-}
-document.getElementById('planGen').onclick=()=>planArma(true);
-/* Los botones del plan preconfiguran el simulador y llevan a la seccion. */
-document.getElementById('planOut').addEventListener('click',e=>{
-  const b=e.target.closest('button');if(!b)return;
-  const irCfg=()=>document.getElementById('kindSeg').closest('.panel')
-    .previousElementSibling.scrollIntoView({behavior:'smooth'});
-  if(b.dataset.planPractica){
-    setKind('free');cfg.area=b.dataset.planPractica;cfg.sp='all';
-    renderAreaChips();renderSpSelect();updateAvail();irCfg();
-  }else if(b.dataset.planCasos){
-    setKind('casos');cfg.area=b.dataset.planCasos;cfg.sp='all';
-    renderAreaChips();renderSpSelect();updateAvail();irCfg();
-  }else if(b.dataset.planKind){
-    setKind(b.dataset.planKind);irCfg();
-  }
-});
-function planInicia(){
-  const f=document.getElementById('planFecha');
-  const hoy=new Date();hoy.setHours(0,0,0,0);
-  f.min=isoMas(isoLocal(),1);
-  if(PLAN.fecha)f.value=PLAN.fecha;
-  if(PLAN.horas)document.getElementById('planHoras').value=String(PLAN.horas);
-  f.onchange=()=>planArma(false);
-  document.getElementById('planHoras').onchange=()=>{if(f.value)planArma(false);};
-  if(PLAN.fecha&&PLAN.fecha>isoLocal())planArma(false);
-  fuentesPinta();
 }
 
 /* ===================== FUENTES CONFIABLES =====================
@@ -2435,7 +2278,7 @@ function arrancaApp(){
   document.getElementById('totalCount').textContent=nf(TOTAL)+' preguntas verificadas';
   podarDias();renderAreaChips();renderSpSelect();pintaAnios();pintaOficiales();
   renderAreaGrid();renderLifetime();aiPaintCfg();setKind(cfg.kind);resumePinta();
-  planInicia();pwaInicia();bibPinta();vmCarga();simCarga();vozPintaBtn();
+  agInicia();fuentesPinta();pwaInicia();bibPinta();vmCarga();simCarga();vozPintaBtn();
   show('home');
 }
 
@@ -2596,6 +2439,7 @@ function fusionar(a,b){
   else if(ua>ub){r.ultimoCompleto=ua;r.rachaDias=a.rachaDias||0;}
   else{r.ultimoCompleto=ua||null;r.rachaDias=Math.max(a.rachaDias||0,b.rachaDias||0);}
   r.rachaMax=Math.max(r.rachaMax,r.rachaDias);
+  agFusiona(r,a,b);
   r.meta=METAS.includes(a.meta)?a.meta:(METAS.includes(b.meta)?b.meta:20);
   return r;
 }
@@ -2742,7 +2586,8 @@ document.getElementById('bkBorrar').onclick=async()=>{
   if(!confirm('Última confirmación: tu historial se borra por completo. ¿Continuar?'))
     return bkStat('','Borrado cancelado. Tu progreso sigue intacto.');
 
-  STATS=blankStats();
+  const vids=STATS.vids;       /* los enlaces de clase no son historial */
+  STATS=blankStats();if(vids)STATS.vids=vids;
   saveStats();
   sesionBorra();                /* el simulacro a medias tambien es historial */
   renderLifetime();renderAreaGrid();resumePinta();bkResumen();
