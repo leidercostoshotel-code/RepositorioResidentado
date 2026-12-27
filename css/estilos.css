@@ -823,6 +823,12 @@ details.howto a{color:var(--gold-soft)}
 .vpart{margin-bottom:12px}
 .vlink{flex:1;min-width:130px;text-align:center;padding:12px;border-radius:10px;border:1px solid var(--line2);font-size:13.5px;font-weight:600;color:var(--gold-soft);text-decoration:none}
 .vadd{display:flex;gap:8px;margin-top:12px}.vadd input{flex:1;min-width:0;padding:11px 13px;border-radius:9px;border:1px solid var(--line2);background:var(--panel2);color:var(--ink);font:inherit;font-size:16px;color-scheme:dark}
+.vfila{display:flex;width:100%;align-items:center;gap:12px;padding:12px 14px;min-height:48px;text-align:left;font-size:15px;font-weight:600;line-height:1.35;border-top:1px solid var(--line)}.vfila:first-child{border-top:0}.vfila span{flex:none;color:var(--gold-soft)}
+#vlBox{max-height:420px;overflow:auto}
+.fijs{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--ink-dim);margin-top:8px}
+.fijc{min-height:210px;display:flex;flex-direction:column;justify-content:center;gap:18px;padding:22px 4px}
+.fijq{font-size:20px;font-weight:600;line-height:1.4}.fijr{font-size:18px;line-height:1.5;color:var(--gold-soft);border-top:1px solid var(--line2);padding-top:18px}
+.fijb{display:grid;grid-template-columns:1fr 1fr;gap:10px}.fijb button{width:100%;margin:0;min-height:52px}
 #bibPlan{margin:0 0 10px}#bibPlan:not([hidden])~#bibListo{background:none;color:var(--gold-soft);border:1px solid var(--gold-deep);box-shadow:none;margin-top:0}
 #toast{bottom:calc(86px + env(safe-area-inset-bottom))}
 @media(max-width:820px){.kpis{grid-template-columns:repeat(2,1fr)}}

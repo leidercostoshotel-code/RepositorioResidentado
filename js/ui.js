@@ -205,6 +205,19 @@ document.body.insertAdjacentHTML('afterbegin',`
       <div class="availnote">Disponibles con esta selección: <b id="availNum">&mdash;</b></div>
     </div></div>
 
+    <div class="shead"><span class="en">&#10022;</span><h2 class="serif">Las Fijas</h2><span class="rule"></span></div>
+    <div class="panel"><div class="aicfg">
+      <div class="agtxt">Preguntas cortas de último repaso. Piensa la respuesta, tócala para verla y marca si la sabías: las que fallas vuelven primero.</div>
+      <div class="field"><label class="flabel" for="fijSel">Tema</label><select id="fijSel"></select><div class="fhint" id="fijInfo"></div></div>
+      <button class="start" id="fijIr">&#9889; Repasar 20 tarjetas &rarr;</button>
+    </div></div>
+
+    <div class="shead"><span class="en">&#10022;</span><h2 class="serif">Videos de clase</h2><span class="rule"></span></div>
+    <div class="panel"><div class="aicfg">
+      <div class="field"><label class="flabel" for="vlSel">Tema</label><select id="vlSel" hidden></select></div>
+      <div id="vlBox"></div>
+    </div></div>
+
     <div class="shead"><span class="en">&#10022;</span><h2 class="serif">Estudia tus lecturas con IA</h2><span class="rule"></span></div>
     <div class="panel"><div class="aicfg">
       <div style="font-size:13px;color:var(--ink-dim);line-height:1.55;margin-bottom:16px">
@@ -325,17 +338,17 @@ document.body.insertAdjacentHTML('afterbegin',`
     </div>
 
     <div class="tab" id="tab-mas" hidden>
-    <div class="shead"><span class="en">&#10022;</span><h2 class="serif">Mis videos de repaso final</h2><span class="rule"></span></div>
+    <div class="shead"><span class="en">&#10022;</span><h2 class="serif">Mis clases y Las Fijas</h2><span class="rule"></span></div>
     <div class="panel"><div class="aicfg">
-      <div class="agtxt">Aquí se guardan los enlaces de tus clases. Quedan solo en este equipo y, si entras con tu cuenta, en tu copia privada: no se publican en la página.</div>
+      <div class="agtxt">Tu clave abre los videos de clase y Las Fijas. Los enlaces quedan solo en este equipo y, si entras con tu cuenta, en tu copia privada: no se publican en la página.</div>
       <div class="bkinfo" id="vidInfo">&mdash;</div>
       <div class="field">
         <label class="flabel" for="vidPega">Tu clave o enlace de clases</label>
         <input type="text" id="vidPega" autocomplete="off" spellcheck="false" autocapitalize="none" placeholder="Escribe la clave o pega el enlace">
       </div>
       <div class="aiacts">
-        <button class="go" id="vidCarga">&#127916; Cargar mis videos</button>
-        <button class="peligro" id="vidQuita">Quitar videos</button>
+        <button class="go" id="vidCarga">&#127916; Cargar mis clases</button>
+        <button class="peligro" id="vidQuita">Quitar</button>
       </div>
     </div></div>
     <div class="shead"><span class="en">&#10022;</span><h2 class="serif">Tutor con IA</h2><span class="rule"></span></div>
@@ -662,5 +675,9 @@ document.body.insertAdjacentHTML('afterbegin',`
 <div class="vmod" id="vidModal" hidden role="dialog" aria-modal="true" aria-labelledby="vidTit"><div class="vcaja">
   <div class="vcab"><b id="vidTit"></b><button class="xbtn" id="vidCierra">&#10005; Cerrar</button></div>
   <div id="vidCuerpo"></div>
+</div></div>
+<div class="vmod" id="fijModal" hidden role="dialog" aria-modal="true" aria-labelledby="fijTit"><div class="vcaja">
+  <div class="vcab"><b id="fijTit"></b><button class="xbtn" id="fijCierra">&#10005; Cerrar</button></div>
+  <div id="fijCuerpo"></div>
 </div></div>
 `);
