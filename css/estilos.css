@@ -845,3 +845,5 @@ body::after{background:linear-gradient(180deg,rgba(7,16,29,.86),rgba(8,18,32,.8)
 .resume{background-image:none;margin-top:22px;margin-bottom:0}
 .foot{color:#b6c5d8}
 .resume .rts{color:#c3d0e0}
+.vrep{min-height:38px;font-size:12.5px;padding:7px 12px}.kdom .vrep{grid-column:1/-1;justify-self:start}
+.bdrow{flex-wrap:wrap}.bdrow .vrep{margin-left:auto}

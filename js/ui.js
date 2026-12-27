@@ -325,7 +325,7 @@ document.body.insertAdjacentHTML('afterbegin',`
     </div>
 
     <div class="tab" id="tab-mas" hidden>
-    <div class="shead"><span class="en">&#10022;</span><h2 class="serif">Mis videos de clase</h2><span class="rule"></span></div>
+    <div class="shead"><span class="en">&#10022;</span><h2 class="serif">Mis videos de repaso final</h2><span class="rule"></span></div>
     <div class="panel"><div class="aicfg">
       <div class="agtxt">Aquí se guardan los enlaces de tus clases. Quedan solo en este equipo y, si entras con tu cuenta, en tu copia privada: no se publican en la página.</div>
       <div class="bkinfo" id="vidInfo">&mdash;</div>

@@ -25,6 +25,8 @@ const AG_MOD={'Neonatología':'neonatologia','Dermatología':'dermatologia','Hem
   'Cirugía de Tórax y Cardiovascular':'cirugia-torax-cv','Epidemiología':'epidemiologia',
   'Estadística':'estadistica','Gestión en Salud':'gestion-en-salud','Infectología':'infectologia',
   'Salud Comunitaria':'salud-comunitaria','Gastroenterología':'gastroenterologia','Inmunología':'inmunologia'};
+/* Videos de cierre por area: tocan los domingos, uno por semana. */
+const AG_CONC=['Medicina Interna','Cirugía','Ginecología y Obstetricia','Pediatría','Salud Pública'].map(a=>'100 Conceptos · '+a);
 let AGLEC=null;                 /* resumen del plan que se esta leyendo */
 let agSem=0;                    /* semana que se mira, contada desde la actual */
 let agAbierto='';               /* dia desplegado en la vista semanal */
@@ -188,13 +190,15 @@ function agPasos(iso){
   if(agDow(iso)===0){
     const s=agSimDe(iso);
     if(s)pon('sim',{ico:'\u{1F4DD}',t:s.nom,sub:s.sub,acc:'sim',btn:'Rendir'});
+    const c=AG_CONC[Math.max(0,agDomingos().indexOf(iso))%AG_CONC.length];
+    if(((STATS.vids||{})[c]||[]).length)pon('v:'+c,{vsp:c,ico:'\u{1F3AC}',t:c,sub:'Video de cierre: lo que más se repite del área',acc:'video',btn:'Ver'});
     pon('kpi',{ico:'\u{1F4CA}',t:'Revisa tus KPIs',sub:'Mira qué subió, qué bajó y qué reforzar',acc:'kpi',btn:'Ver'});
     return out;
   }
   for(const sp of p.dias[iso]||[]){
-    const vs=((STATS.vids||{})[sp]||[]).length,j=agVuelta(iso,sp).j;
-    pon('v:'+sp,{sp,ico:'\u{1F3AC}',t:'Video',acc:'video',btn:'Ver',
-      sub:!vs?'Busca la clase o agrega tu enlace':j<vs?(vs>1?'Clase, parte '+(j+1)+' de '+vs:'Clase completa'):'Repaso: solo la parte que te falte'});
+    const vs=(STATS.vids||{})[sp]||[],v=vs[agVuelta(iso,sp).j%vs.length];
+    pon('v:'+sp,{sp,ico:'\u{1F3AC}',t:'Video de repaso final',acc:'video',btn:'Ver',
+      sub:v?vidNom(v):'Busca la clase o agrega tu enlace'});
     pon('r:'+sp,{sp,ico:'\u{1F4D6}',t:'Resumen',acc:'resumen',btn:'Leer',
       sub:agTramo(iso,sp)?'':'12 claves de exámenes reales'});
   }
@@ -319,9 +323,10 @@ function vidRef(url){
   m=/^https:\/\/(?:www\.|m\.)?(?:youtube\.com\/(?:watch\?(?:.*&)?v=|live\/|shorts\/)|youtu\.be\/)([\w-]{11})/.exec(url);
   return m?'y:'+m[1]:'';
 }
-const vidOk=r=>typeof r==='string'&&/^(d:[\w-]{20,60}|y:[\w-]{11})$/.test(r);
-const vidVer=r=>r[0]==='d'?'https://drive.google.com/file/d/'+r.slice(2)+'/view':'https://www.youtube.com/watch?v='+r.slice(2);
-const vidMarco=r=>r[0]==='d'?'https://drive.google.com/file/d/'+r.slice(2)+'/preview':'https://www.youtube-nocookie.com/embed/'+r.slice(2);
+const vidOk=r=>typeof r==='string'&&/^(d:[\w-]{20,60}|y:[\w-]{11})(\|[^|<>"]{1,60})?$/.test(r);
+const vidId=r=>r.slice(2).split('|')[0],vidNom=r=>r.split('|')[1]||'Mi video';
+const vidVer=r=>r[0]==='d'?'https://drive.google.com/file/d/'+vidId(r)+'/view':'https://www.youtube.com/watch?v='+vidId(r);
+const vidMarco=r=>r[0]==='d'?'https://drive.google.com/file/d/'+vidId(r)+'/preview':'https://www.youtube-nocookie.com/embed/'+vidId(r);
 function vidImporta(txt){
   const m=/(?:#videos=)?([\w-]{40,})\s*$/.exec(String(txt||'').trim());
   let d=null;
@@ -331,29 +336,39 @@ function vidImporta(txt){
   }catch(e){}
   if(!d||typeof d!=='object')return 0;
   const vs=STATS.vids||(STATS.vids={});let n=0;
-  for(const a of AREAS)for(const sp in BANK[a]){
+  /* Un paquete nuevo reemplaza al anterior (_q son sus videos viejos), pero
+     conserva los enlaces que agrego el estudiante. */
+  const viejos=new Set(Array.isArray(d._q)?d._q:[]),vistos=new Set();
+  for(const sp in vs){vs[sp]=vs[sp].filter(r=>!viejos.has(vidId(r))&&!r.includes('|'));if(!vs[sp].length)delete vs[sp];}
+  for(const sp of AREAS.flatMap(a=>Object.keys(BANK[a])).concat(AG_CONC)){
     const l=Array.isArray(d[sp])?d[sp].map(r=>/^[dy]:/.test(r)?r:'d:'+r).filter(vidOk).slice(0,12):[];
-    if(l.length){vs[sp]=[...new Set(l.concat(vs[sp]||[]))];n+=l.length;}
+    if(!l.length)continue;
+    const ids=new Set(l.map(vidId));
+    vs[sp]=l.concat((vs[sp]||[]).filter(r=>!ids.has(vidId(r))));l.forEach(r=>vistos.add(vidId(r)));
   }
-  if(n)saveStats();
+  n=vistos.size;
+  if(n){STATS.vidv=+d._v||1;saveStats();}
   return n;
 }
 function vidPintaInfo(){
   const v=STATS.vids||{},sps=Object.keys(v).filter(k=>v[k].length);
   document.getElementById('vidInfo').innerHTML=sps.length
-    ?'<b>'+sps.reduce((s,k)=>s+v[k].length,0)+'</b> videos de <b>'+sps.length+'</b> especialidades listos en tu plan.'
+    ?'<b>'+new Set(sps.flatMap(k=>v[k]).map(vidId)).size+'</b> videos de repaso final para <b>'+sps.filter(k=>!AG_CONC.includes(k)).length+'</b> especialidades.'
     :'Aún no hay videos en este equipo. Mientras tanto, cada tema te abre su búsqueda en YouTube.';
   document.getElementById('vidQuita').style.display=sps.length?'':'none';
 }
 /* La lista de clases viaja con la app cifrada (assets/clases.json, AES-GCM). Sin
    la clave no se puede leer; la clave llega en un enlace #clave=... o a mano. */
+const VID_VER=2,CLALS='rm_clases_k';      /* subir VID_VER al cambiar assets/clases.json */
 async function vidAbre(clave){
-  const r=await fetch('assets/clases.json?v=1');
+  const r=await fetch('assets/clases.json?v='+VID_VER);
   if(!r.ok)throw new Error('red');
   const p=await r.json(),de=x=>Uint8Array.from(atob(x),c=>c.charCodeAt(0)),cs=crypto.subtle;
   const base=await cs.importKey('raw',new TextEncoder().encode(clave.trim().toLowerCase()),'PBKDF2',false,['deriveKey']);
   const k=await cs.deriveKey({name:'PBKDF2',salt:de(p.s),iterations:p.n,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
-  return vidImporta(new TextDecoder().decode(await cs.decrypt({name:'AES-GCM',iv:de(p.iv)},k,de(p.d))));
+  const n=vidImporta(new TextDecoder().decode(await cs.decrypt({name:'AES-GCM',iv:de(p.iv)},k,de(p.d))));
+  if(n)try{localStorage.setItem(CLALS,clave.trim());}catch(e){}   /* para recibir solo las listas nuevas */
+  return n;
 }
 /* Acepta el enlace con clave, la clave sola o el enlace largo #videos=. */
 async function vidCargaTxt(txt){
@@ -362,7 +377,7 @@ async function vidCargaTxt(txt){
   let n=0,falla='Esa clave no es correcta. Cópiala completa.';
   if(m){try{n=await vidAbre(m[1]);}catch(e){if(e&&(e.message==='red'||e instanceof TypeError))falla='Sin conexión: toca el enlace otra vez cuando tengas señal';}}
   else n=vidImporta(txt);
-  toast(n?'\u{1F3AC}':'\u{26A0}\u{FE0F}',n?n+' videos de clase listos en tu plan':falla,'Videos');
+  toast(n?'\u{1F3AC}':'\u{26A0}\u{FE0F}',n?n+' videos de repaso final listos en tu plan':falla,'Videos');
   agPinta();return n;
 }
 function vidDeHash(){
@@ -377,11 +392,11 @@ async function agVideo(iso,sp,parte){
   let tema='';
   const t=agTramo(iso,sp);
   if(t)try{tema=(await vmLecturas(t.id))[t.ini].t.replace(/\s*\(\d+\/\d+\)/,'');}catch(e){}
-  const yt='https://www.youtube.com/results?search_query='+encodeURIComponent((tema?tema+' ':'')+sp+' residentado médico');
+  const yt='https://www.youtube.com/results?search_query='+encodeURIComponent((tema?tema+' ':'')+sp.replace(' · ',' ')+' repaso residentado médico');
   document.getElementById('vidTit').textContent=sp;
   const c=document.getElementById('vidCuerpo');
   c.innerHTML=
-    (l.length>1?'<div class="chips vpart">'+l.map((_,x)=>'<button class="chip'+(x===i?' sel':'')+'" data-p="'+x+'">Parte '+(x+1)+'</button>').join('')+'</div>':'')+
+    (l.length>1?'<div class="chips vpart">'+l.map((_,x)=>'<button class="chip'+(x===i?' sel':'')+'" data-p="'+x+'">'+esc(vidNom(l[x]))+'</button>').join('')+'</div>':'')+
     (r?'<div class="vmarco"><iframe src="'+vidMarco(r)+'" allow="fullscreen; encrypted-media" allowfullscreen title="Video de '+esc(sp)+'"></iframe></div>'
       :'<div class="agtxt">Aún no tienes un video guardado de este tema. Búscalo en YouTube o pega tu enlace de Drive o YouTube.</div>')+
     '<div class="aiacts">'+(r?'<a class="vlink" href="'+vidVer(r)+'" target="_blank" rel="noopener">Abrir aparte</a>':'')+
@@ -392,12 +407,12 @@ async function agVideo(iso,sp,parte){
     '<button class="start" id="vidVisto">&#9989; Ya lo vi</button>';
   document.getElementById('vidModal').hidden=false;
   c.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>agVideo(iso,sp,+b.dataset.p));
-  document.getElementById('vidVisto').onclick=()=>{vidCierra();agMarca(iso,'v:'+sp,1);agPinta();};
+  document.getElementById('vidVisto').onclick=()=>{vidCierra();if(iso){agMarca(iso,'v:'+sp,1);agPinta();}};
   document.getElementById('vidUnoOk').onclick=()=>{
     const ref=vidRef(document.getElementById('vidUno').value.trim());
     if(!ref)return document.getElementById('vidUnoMsg').textContent='Ese enlace no es de Drive ni de YouTube. Cópialo completo, con https://';
     const vs=STATS.vids||(STATS.vids={});
-    vs[sp]=(vs[sp]||[]).filter(x=>x!==ref).concat(ref);saveStats();agPinta();vidPintaInfo();
+    vs[sp]=(vs[sp]||[]).filter(x=>vidId(x)!==vidId(ref)).concat(ref);saveStats();agPinta();vidPintaInfo();
     agVideo(iso,sp,vs[sp].length-1);
   };
 }
@@ -413,7 +428,7 @@ function irTab(t){
 }
 function agFila(iso,s){
   const nota=Array.isArray(s.hecho)?' · '+s.hecho[0]+'/'+s.hecho[1]+' ('+Math.round(s.hecho[0]/s.hecho[1]*100)+'%)':'';
-  const d=' data-iso="'+iso+'"'+(s.sp?' data-sp="'+esc(s.sp)+'"':'');
+  const d=' data-iso="'+iso+'"'+(s.sp||s.vsp?' data-sp="'+esc(s.sp||s.vsp)+'"':'');
   return'<div class="paso'+(s.hecho?' ok':'')+'">'+
     '<button class="pchk" data-ag="chk" data-k="'+esc(s.k)+'"'+d+' aria-pressed="'+(s.hecho?'true':'false')+'" aria-label="Marcar '+esc(s.t+(s.sp?' de '+s.sp:''))+'">'+(s.hecho?'\u2713':'')+'</button>'+
     '<span class="pico">'+s.ico+'</span><span class="ptx"><b>'+esc(s.t)+'</b>'+
@@ -460,7 +475,7 @@ function agPintaHoy(){
     '<div class="hoyt serif">'+esc(temas)+'</div></div>'+
     '<div class="hoyx"><b>'+dias+'</b><span>'+(dias===1?'día':'días')+' para el examen</span></div>'+
     '<div class="hoyb"><i style="width:'+(a.n?a.h/a.n*100:0)+'%"></i></div><div class="hoys">'+a.h+' de '+a.n+' pasos hechos · Fase '+AG_FASES[agFase(hoy)].n+'</div>'+
-    (sig?'<button class="start" data-ag="'+sig.acc+'" data-iso="'+hoy+'"'+(sig.sp?' data-sp="'+esc(sig.sp)+'"':'')+'>'+sig.ico+' '+(a.h?'Sigue: ':'Empieza: ')+esc(sig.t+(sig.sp?' de '+sig.sp:''))+' &rarr;</button>'
+    (sig?'<button class="start" data-ag="'+sig.acc+'" data-iso="'+hoy+'"'+(sig.sp||sig.vsp?' data-sp="'+esc(sig.sp||sig.vsp)+'"':'')+'>'+sig.ico+' '+(a.h?'Sigue: ':'Empieza: ')+esc(sig.t+(sig.sp?' de '+sig.sp:''))+' &rarr;</button>'
         :'<div class="hoyok">\u{1F389} Terminaste lo de hoy. Mañana: '+esc((p.dias[isoMas(hoy,1)]||[]).join(' + ')||(agDow(isoMas(hoy,1))===0?'simulacro':'descanso'))+'.</div>')+
     '</div>'+
     (atr.length?'<button class="atraso" data-ag="atraso" data-iso="'+atr[0]+'">\u{23F3} '+(atr.length===1?'Te quedó 1 día pendiente':'Te quedaron '+atr.length+' días pendientes')+'. Ponte al día &rarr;</button>':'')+
@@ -539,7 +554,8 @@ function agPintaKpis(){
     '<div class="geje">'+ds.map((x,i)=>'<span>'+(i%2?'':agTxt(x.f,{day:'numeric'}))+'</span>').join('')+'</div><div class="gtip" aria-live="polite">Toca una barra para ver el detalle</div>'+
     '<details class="howto"><summary>Ver como tabla</summary><div class="leccuerpo"><div class="ltab"><table><thead><tr><th>Día</th><th>Preguntas</th><th>Acierto</th></tr></thead><tbody>'+
     ds.map(x=>'<tr><td>'+agTxt(x.f)+'</td><td>'+x.n+'</td><td>'+(x.n?Math.round(x.ok/x.n*100)+'%':'—')+'</td></tr>').join('')+'</tbody></table></div></div></details></figure>';
-  const fila=x=>'<div class="kdom"><span class="domn">'+esc(x.sp)+'</span><span class="domb"><i style="width:'+x.p+'%"></i></span><span class="domv">'+x.p+'%</span><button class="pbtn" data-ag="practica" data-sp="'+esc(x.sp)+'">Practicar</button></div>';
+  const fila=x=>'<div class="kdom"><span class="domn">'+esc(x.sp)+'</span><span class="domb"><i style="width:'+x.p+'%"></i></span><span class="domv">'+x.p+'%</span><button class="pbtn" data-ag="practica" data-sp="'+esc(x.sp)+'">Practicar</button>'+
+    (x.p<70&&((STATS.vids||{})[x.sp]||[]).length?'<button class="pbtn vrep" data-ag="video" data-iso="" data-sp="'+esc(x.sp)+'">\u{1F3AC} Ver repaso final</button>':'')+'</div>';
   const flojos=d.sps.filter(x=>x.p<70).slice(0,6),fuertes=d.sps.filter(x=>x.p>=70).slice(-3).reverse();
   h+='<figure class="graf"><figcaption><b>Refuerza primero</b><span>acierto por tema, desde 5 respuestas</span></figcaption>'+
     (flojos.length?flojos.map(fila).join(''):'<div class="agtxt">'+(d.sps.length?'Ningún tema por debajo de 70%.':'Haz el examen de hoy y aquí verás tus temas más flojos.')+'</div>')+
@@ -574,9 +590,9 @@ function agFusiona(r,a,b){
     }
     r.plan=p;
   }
-  const v={};
-  for(const o of [a.vids,b.vids])for(const sp in o||{})v[sp]=[...new Set([].concat(v[sp]||[],o[sp]))].filter(vidOk);
-  if(Object.keys(v).length)r.vids=v;
+  const v={},va=a.vidv||0,vb=b.vidv||0;    /* la lista mas nueva manda; iguales se unen */
+  for(const o of [va>=vb?a.vids:null,vb>=va?b.vids:null])for(const sp in o||{})v[sp]=[...new Set([].concat(v[sp]||[],o[sp]))].filter(vidOk);
+  if(Object.keys(v).length){r.vids=v;r.vidv=Math.max(va,vb);}
 }
 
 /* ---- arranque ---- */
@@ -613,13 +629,16 @@ function agInicia(){
   g('vidModal').onclick=e=>{if(e.target===e.currentTarget)vidCierra();};
   addEventListener('keydown',e=>{if(e.key==='Escape'&&!g('vidModal').hidden)vidCierra();});
   g('vidCarga').onclick=async()=>{if(await vidCargaTxt(g('vidPega').value))g('vidPega').value='';};
-  g('vidQuita').onclick=()=>{if(confirm('¿Quitar los enlaces de video de este equipo?')){STATS.vids={};saveStats();agPinta();}};
+  g('vidQuita').onclick=()=>{if(confirm('¿Quitar los enlaces de video de este equipo?')){STATS.vids={};try{localStorage.removeItem(CLALS);}catch(e){}saveStats();agPinta();}};
   addEventListener('hashchange',vidDeHash);
   /* si la app queda abierta de un dia para otro, al volver muestra el dia nuevo */
   let visto=isoLocal();
   addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&isoLocal()!==visto){visto=isoLocal();agSem=0;agPinta();}});
   agAbierto=isoLocal();
   agPinta();irTab('hoy');vidDeHash();
+  /* si ya abrio las clases en este equipo, recibe sola la lista nueva */
+  let k='';try{k=localStorage.getItem(CLALS)||'';}catch(e){}
+  if(k&&(STATS.vidv||0)<VID_VER)vidAbre(k).then(()=>agPinta()).catch(()=>{});
   /* deja a mano los resumenes de los proximos 7 dias, para leerlos sin red */
   setTimeout(()=>{
     const p=STATS.plan;if(!p)return;const ids=new Set();
