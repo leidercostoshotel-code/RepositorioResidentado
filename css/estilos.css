@@ -837,3 +837,11 @@ details.howto a{color:var(--gold-soft)}
 #toast:not(.on){visibility:hidden}
 body:has(#home.on) #netBar{bottom:calc(65px + env(safe-area-inset-bottom))}
 @media(max-width:640px){.tagline>span:first-child,.tagline>span:nth-child(2){display:none}.tagline{margin-top:8px}}
+
+/* La foto de fondo es clara (sala de hospital): velo mas oscuro y tarjetas
+   opacas, para que ningun texto dependa de lo que haya detras. */
+body::after{background:linear-gradient(180deg,rgba(7,16,29,.86),rgba(8,18,32,.8) 45%,rgba(7,16,29,.88))}
+.resume,.dayrow,.subpanel,.memcell,.kcell,.lvlbar{background-color:#12253c}
+.resume{background-image:none;margin-top:22px;margin-bottom:0}
+.foot{color:#b6c5d8}
+.resume .rts{color:#c3d0e0}
