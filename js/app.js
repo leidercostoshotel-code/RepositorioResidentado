@@ -1123,6 +1123,11 @@ function renderResults(){
     const col=p>=70?'var(--ok)':p>=45?'var(--gold)':'var(--bad)';
     const el=document.createElement('div');el.className='bdrow';
     el.innerHTML='<span class="bn">'+sp+'</span><span class="bt"><i style="width:'+p+'%;background:'+col+'"></i></span><span class="bv">'+b.ok+'/'+b.n+' &middot; '+p+'%</span>';
+    /* lo fallado se afianza ahi mismo, con el video de repaso de ese tema */
+    if(p<70&&((STATS.vids||{})[sp]||[]).length){
+      const v=document.createElement('button');v.className='pbtn vrep';v.textContent='\u{1F3AC} Ver repaso final';
+      v.onclick=()=>agVideo('',sp);el.appendChild(v);
+    }
     bd.appendChild(el);
   });
   renderReview(reviewWrongOnly);
@@ -2586,8 +2591,8 @@ document.getElementById('bkBorrar').onclick=async()=>{
   if(!confirm('Última confirmación: tu historial se borra por completo. ¿Continuar?'))
     return bkStat('','Borrado cancelado. Tu progreso sigue intacto.');
 
-  const vids=STATS.vids;       /* los enlaces de clase no son historial */
-  STATS=blankStats();if(vids)STATS.vids=vids;
+  const vids=STATS.vids,vidv=STATS.vidv||0;       /* los enlaces de clase no son historial */
+  STATS=blankStats();if(vids){STATS.vids=vids;STATS.vidv=vidv;}
   saveStats();
   sesionBorra();                /* el simulacro a medias tambien es historial */
   renderLifetime();renderAreaGrid();resumePinta();bkResumen();
