@@ -345,12 +345,31 @@ function vidPintaInfo(){
     :'Aún no hay videos en este equipo. Mientras tanto, cada tema te abre su búsqueda en YouTube.';
   document.getElementById('vidQuita').style.display=sps.length?'':'none';
 }
+/* La lista de clases viaja con la app cifrada (assets/clases.json, AES-GCM). Sin
+   la clave no se puede leer; la clave llega en un enlace #clave=... o a mano. */
+async function vidAbre(clave){
+  const r=await fetch('assets/clases.json?v=1');
+  if(!r.ok)throw new Error('red');
+  const p=await r.json(),de=x=>Uint8Array.from(atob(x),c=>c.charCodeAt(0)),cs=crypto.subtle;
+  const base=await cs.importKey('raw',new TextEncoder().encode(clave.trim().toLowerCase()),'PBKDF2',false,['deriveKey']);
+  const k=await cs.deriveKey({name:'PBKDF2',salt:de(p.s),iterations:p.n,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
+  return vidImporta(new TextDecoder().decode(await cs.decrypt({name:'AES-GCM',iv:de(p.iv)},k,de(p.d))));
+}
+/* Acepta el enlace con clave, la clave sola o el enlace largo #videos=. */
+async function vidCargaTxt(txt){
+  txt=String(txt||'').trim();
+  const m=/^(?:.*#clave=)?([a-z0-9]{10,24})$/i.exec(txt);
+  let n=0,falla='Esa clave no es correcta. Cópiala completa.';
+  if(m){try{n=await vidAbre(m[1]);}catch(e){if(e&&(e.message==='red'||e instanceof TypeError))falla='Sin conexión: toca el enlace otra vez cuando tengas señal';}}
+  else n=vidImporta(txt);
+  toast(n?'\u{1F3AC}':'\u{26A0}\u{FE0F}',n?n+' videos de clase listos en tu plan':falla,'Videos');
+  agPinta();return n;
+}
 function vidDeHash(){
-  if(location.hash.indexOf('#videos=')!==0)return;
-  const n=vidImporta(location.hash);
+  const h=location.hash;
+  if(!/^#(clave|videos)=/.test(h))return;
   history.replaceState(null,'',location.pathname+location.search);
-  toast(n?'\u{1F3AC}':'\u{26A0}\u{FE0F}',n?n+' videos de clase cargados':'Ese enlace de videos está incompleto','Videos');
-  agPinta();
+  vidCargaTxt(h);
 }
 async function agVideo(iso,sp,parte){
   const l=(STATS.vids||{})[sp]||[],{j}=agVuelta(iso,sp);
@@ -593,11 +612,7 @@ function agInicia(){
   g('vidCierra').onclick=vidCierra;
   g('vidModal').onclick=e=>{if(e.target===e.currentTarget)vidCierra();};
   addEventListener('keydown',e=>{if(e.key==='Escape'&&!g('vidModal').hidden)vidCierra();});
-  g('vidCarga').onclick=()=>{
-    const n=vidImporta(g('vidPega').value);
-    toast(n?'\u{1F3AC}':'\u{26A0}\u{FE0F}',n?n+' videos de clase cargados':'Ese enlace no trae videos. Cópialo completo.','Videos');
-    if(n)g('vidPega').value='';agPinta();
-  };
+  g('vidCarga').onclick=async()=>{if(await vidCargaTxt(g('vidPega').value))g('vidPega').value='';};
   g('vidQuita').onclick=()=>{if(confirm('¿Quitar los enlaces de video de este equipo?')){STATS.vids={};saveStats();agPinta();}};
   addEventListener('hashchange',vidDeHash);
   /* si la app queda abierta de un dia para otro, al volver muestra el dia nuevo */
