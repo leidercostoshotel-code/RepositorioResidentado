@@ -25,8 +25,8 @@ const AG_MOD={'Neonatología':'neonatologia','Dermatología':'dermatologia','Hem
   'Cirugía de Tórax y Cardiovascular':'cirugia-torax-cv','Epidemiología':'epidemiologia',
   'Estadística':'estadistica','Gestión en Salud':'gestion-en-salud','Infectología':'infectologia',
   'Salud Comunitaria':'salud-comunitaria','Gastroenterología':'gastroenterologia','Inmunología':'inmunologia'};
-/* Videos de cierre por area: tocan los domingos, uno por semana. */
-const AG_CONC=['Medicina Interna','Cirugía','Ginecología y Obstetricia','Pediatría','Salud Pública'].map(a=>'100 Conceptos · '+a);
+/* Grupos de videos que no son de una especialidad: salen solo en la videoteca. */
+const VID_EXTRA=['Tutorías','Jornada Residente 0'];
 let AGLEC=null;                 /* resumen del plan que se esta leyendo */
 let agSem=0;                    /* semana que se mira, contada desde la actual */
 let agAbierto='';               /* dia desplegado en la vista semanal */
@@ -190,17 +190,17 @@ function agPasos(iso){
   if(agDow(iso)===0){
     const s=agSimDe(iso);
     if(s)pon('sim',{ico:'\u{1F4DD}',t:s.nom,sub:s.sub,acc:'sim',btn:'Rendir'});
-    const c=AG_CONC[Math.max(0,agDomingos().indexOf(iso))%AG_CONC.length];
-    if(((STATS.vids||{})[c]||[]).length)pon('v:'+c,{vsp:c,ico:'\u{1F3AC}',t:c,sub:'Video de cierre: lo que más se repite del área',acc:'video',btn:'Ver'});
+    if(fijToca(iso))pon('fx',{ico:'\u{26A1}',t:'Las Fijas: repaso mixto',sub:FIJ_N+' tarjetas de todos los temas, primero las que no sabías',acc:'fijas',btn:'Repasar'});
     pon('kpi',{ico:'\u{1F4CA}',t:'Revisa tus KPIs',sub:'Mira qué subió, qué bajó y qué reforzar',acc:'kpi',btn:'Ver'});
     return out;
   }
   for(const sp of p.dias[iso]||[]){
     const vs=(STATS.vids||{})[sp]||[],v=vs[agVuelta(iso,sp).j%vs.length];
-    pon('v:'+sp,{sp,ico:'\u{1F3AC}',t:'Video de repaso final',acc:'video',btn:'Ver',
+    pon('v:'+sp,{sp,ico:'\u{1F3AC}',t:'Video de clase',acc:'video',btn:'Ver',
       sub:v?vidNom(v):'Busca la clase o agrega tu enlace'});
     pon('r:'+sp,{sp,ico:'\u{1F4D6}',t:'Resumen',acc:'resumen',btn:'Leer',
       sub:agTramo(iso,sp)?'':'12 claves de exámenes reales'});
+    if(fijToca(iso)&&FIJ_SP[sp])pon('f:'+sp,{sp,ico:'\u{26A1}',t:'Las Fijas',sub:Math.min(FIJ_N,FIJ_SP[sp])+' tarjetas rápidas · '+fijTxt(sp),acc:'fijas',btn:'Repasar'});
   }
   if((p.dias[iso]||[]).length){
     const n=agPregN(iso);
@@ -340,8 +340,8 @@ function vidImporta(txt){
      conserva los enlaces que agrego el estudiante. */
   const viejos=new Set(Array.isArray(d._q)?d._q:[]),vistos=new Set();
   for(const sp in vs){vs[sp]=vs[sp].filter(r=>!viejos.has(vidId(r))&&!r.includes('|'));if(!vs[sp].length)delete vs[sp];}
-  for(const sp of AREAS.flatMap(a=>Object.keys(BANK[a])).concat(AG_CONC)){
-    const l=Array.isArray(d[sp])?d[sp].map(r=>/^[dy]:/.test(r)?r:'d:'+r).filter(vidOk).slice(0,12):[];
+  for(const sp of AREAS.flatMap(a=>Object.keys(BANK[a])).concat(VID_EXTRA)){
+    const l=Array.isArray(d[sp])?d[sp].map(r=>/^[dy]:/.test(r)?r:'d:'+r).filter(vidOk).slice(0,120):[];
     if(!l.length)continue;
     const ids=new Set(l.map(vidId));
     vs[sp]=l.concat((vs[sp]||[]).filter(r=>!ids.has(vidId(r))));l.forEach(r=>vistos.add(vidId(r)));
@@ -353,20 +353,23 @@ function vidImporta(txt){
 function vidPintaInfo(){
   const v=STATS.vids||{},sps=Object.keys(v).filter(k=>v[k].length);
   document.getElementById('vidInfo').innerHTML=sps.length
-    ?'<b>'+new Set(sps.flatMap(k=>v[k]).map(vidId)).size+'</b> videos de repaso final para <b>'+sps.filter(k=>!AG_CONC.includes(k)).length+'</b> especialidades.'
+    ?'<b>'+new Set(sps.flatMap(k=>v[k]).map(vidId)).size+'</b> videos: <b>'+sps.filter(k=>!VID_EXTRA.includes(k)).length+'</b> especialidades, tutorías y jornadas. Los ves en Practicar.'
     :'Aún no hay videos en este equipo. Mientras tanto, cada tema te abre su búsqueda en YouTube.';
   document.getElementById('vidQuita').style.display=sps.length?'':'none';
 }
 /* La lista de clases viaja con la app cifrada (assets/clases.json, AES-GCM). Sin
    la clave no se puede leer; la clave llega en un enlace #clave=... o a mano. */
-const VID_VER=2,CLALS='rm_clases_k';      /* subir VID_VER al cambiar assets/clases.json */
-async function vidAbre(clave){
-  const r=await fetch('assets/clases.json?v='+VID_VER);
+const VID_VER=3,CLALS='rm_clases_k';      /* subir VID_VER al cambiar assets/clases.json */
+async function claDescifra(ruta,clave){
+  const r=await fetch(ruta);
   if(!r.ok)throw new Error('red');
   const p=await r.json(),de=x=>Uint8Array.from(atob(x),c=>c.charCodeAt(0)),cs=crypto.subtle;
   const base=await cs.importKey('raw',new TextEncoder().encode(clave.trim().toLowerCase()),'PBKDF2',false,['deriveKey']);
   const k=await cs.deriveKey({name:'PBKDF2',salt:de(p.s),iterations:p.n,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
-  const n=vidImporta(new TextDecoder().decode(await cs.decrypt({name:'AES-GCM',iv:de(p.iv)},k,de(p.d))));
+  return cs.decrypt({name:'AES-GCM',iv:de(p.iv)},k,de(p.d));
+}
+async function vidAbre(clave){
+  const n=vidImporta(new TextDecoder().decode(await claDescifra('assets/clases.json?v='+VID_VER,clave)));
   if(n)try{localStorage.setItem(CLALS,clave.trim());}catch(e){}   /* para recibir solo las listas nuevas */
   return n;
 }
@@ -377,7 +380,8 @@ async function vidCargaTxt(txt){
   let n=0,falla='Esa clave no es correcta. Cópiala completa.';
   if(m){try{n=await vidAbre(m[1]);}catch(e){if(e&&(e.message==='red'||e instanceof TypeError))falla='Sin conexión: toca el enlace otra vez cuando tengas señal';}}
   else n=vidImporta(txt);
-  toast(n?'\u{1F3AC}':'\u{26A0}\u{FE0F}',n?n+' videos de repaso final listos en tu plan':falla,'Videos');
+  const f=n&&m?await fijCarga().then(()=>1,()=>0):0;
+  toast(n?'\u{1F3AC}':'\u{26A0}\u{FE0F}',n?n+' videos'+(f?' y Las Fijas':'')+' listos en tu plan':falla,'Clases');
   agPinta();return n;
 }
 function vidDeHash(){
@@ -392,7 +396,7 @@ async function agVideo(iso,sp,parte){
   let tema='';
   const t=agTramo(iso,sp);
   if(t)try{tema=(await vmLecturas(t.id))[t.ini].t.replace(/\s*\(\d+\/\d+\)/,'');}catch(e){}
-  const yt='https://www.youtube.com/results?search_query='+encodeURIComponent((tema?tema+' ':'')+sp.replace(' · ',' ')+' repaso residentado médico');
+  const yt='https://www.youtube.com/results?search_query='+encodeURIComponent((tema?tema+' ':'')+sp.replace(' · ',' ')+' residentado médico');
   document.getElementById('vidTit').textContent=sp;
   const c=document.getElementById('vidCuerpo');
   c.innerHTML=
@@ -428,7 +432,7 @@ function irTab(t){
 }
 function agFila(iso,s){
   const nota=Array.isArray(s.hecho)?' · '+s.hecho[0]+'/'+s.hecho[1]+' ('+Math.round(s.hecho[0]/s.hecho[1]*100)+'%)':'';
-  const d=' data-iso="'+iso+'"'+(s.sp||s.vsp?' data-sp="'+esc(s.sp||s.vsp)+'"':'');
+  const d=' data-iso="'+iso+'"'+(s.sp?' data-sp="'+esc(s.sp)+'"':'');
   return'<div class="paso'+(s.hecho?' ok':'')+'">'+
     '<button class="pchk" data-ag="chk" data-k="'+esc(s.k)+'"'+d+' aria-pressed="'+(s.hecho?'true':'false')+'" aria-label="Marcar '+esc(s.t+(s.sp?' de '+s.sp:''))+'">'+(s.hecho?'\u2713':'')+'</button>'+
     '<span class="pico">'+s.ico+'</span><span class="ptx"><b>'+esc(s.t)+'</b>'+
@@ -475,7 +479,7 @@ function agPintaHoy(){
     '<div class="hoyt serif">'+esc(temas)+'</div></div>'+
     '<div class="hoyx"><b>'+dias+'</b><span>'+(dias===1?'día':'días')+' para el examen</span></div>'+
     '<div class="hoyb"><i style="width:'+(a.n?a.h/a.n*100:0)+'%"></i></div><div class="hoys">'+a.h+' de '+a.n+' pasos hechos · Fase '+AG_FASES[agFase(hoy)].n+'</div>'+
-    (sig?'<button class="start" data-ag="'+sig.acc+'" data-iso="'+hoy+'"'+(sig.sp||sig.vsp?' data-sp="'+esc(sig.sp||sig.vsp)+'"':'')+'>'+sig.ico+' '+(a.h?'Sigue: ':'Empieza: ')+esc(sig.t+(sig.sp?' de '+sig.sp:''))+' &rarr;</button>'
+    (sig?'<button class="start" data-ag="'+sig.acc+'" data-iso="'+hoy+'"'+(sig.sp?' data-sp="'+esc(sig.sp)+'"':'')+'>'+sig.ico+' '+(a.h?'Sigue: ':'Empieza: ')+esc(sig.t+(sig.sp?' de '+sig.sp:''))+' &rarr;</button>'
         :'<div class="hoyok">\u{1F389} Terminaste lo de hoy. Mañana: '+esc((p.dias[isoMas(hoy,1)]||[]).join(' + ')||(agDow(isoMas(hoy,1))===0?'simulacro':'descanso'))+'.</div>')+
     '</div>'+
     (atr.length?'<button class="atraso" data-ag="atraso" data-iso="'+atr[0]+'">\u{23F3} '+(atr.length===1?'Te quedó 1 día pendiente':'Te quedaron '+atr.length+' días pendientes')+'. Ponte al día &rarr;</button>':'')+
@@ -555,7 +559,7 @@ function agPintaKpis(){
     '<details class="howto"><summary>Ver como tabla</summary><div class="leccuerpo"><div class="ltab"><table><thead><tr><th>Día</th><th>Preguntas</th><th>Acierto</th></tr></thead><tbody>'+
     ds.map(x=>'<tr><td>'+agTxt(x.f)+'</td><td>'+x.n+'</td><td>'+(x.n?Math.round(x.ok/x.n*100)+'%':'—')+'</td></tr>').join('')+'</tbody></table></div></div></details></figure>';
   const fila=x=>'<div class="kdom"><span class="domn">'+esc(x.sp)+'</span><span class="domb"><i style="width:'+x.p+'%"></i></span><span class="domv">'+x.p+'%</span><button class="pbtn" data-ag="practica" data-sp="'+esc(x.sp)+'">Practicar</button>'+
-    (x.p<70&&((STATS.vids||{})[x.sp]||[]).length?'<button class="pbtn vrep" data-ag="video" data-iso="" data-sp="'+esc(x.sp)+'">\u{1F3AC} Ver repaso final</button>':'')+'</div>';
+    (x.p<70&&((STATS.vids||{})[x.sp]||[]).length?'<button class="pbtn vrep" data-ag="video" data-iso="" data-sp="'+esc(x.sp)+'">\u{1F3AC} Ver clase</button>':'')+'</div>';
   const flojos=d.sps.filter(x=>x.p<70).slice(0,6),fuertes=d.sps.filter(x=>x.p>=70).slice(-3).reverse();
   h+='<figure class="graf"><figcaption><b>Refuerza primero</b><span>acierto por tema, desde 5 respuestas</span></figcaption>'+
     (flojos.length?flojos.map(fila).join(''):'<div class="agtxt">'+(d.sps.length?'Ningún tema por debajo de 70%.':'Haz el examen de hoy y aquí verás tus temas más flojos.')+'</div>')+
@@ -563,15 +567,105 @@ function agPintaKpis(){
   if(d.notas.length)h+='<figure class="graf"><figcaption><b>Simulacros y exámenes completos</b><span>del más reciente al más antiguo</span></figcaption>'+
     d.notas.slice(-8).reverse().map(x=>{const v=Math.round(x.ok/x.n*100);
       return'<div class="kdom nt"><span class="domn">'+esc(x.nom)+'<small>'+agTxt(x.f)+' · '+x.ok+'/'+x.n+'</small></span><span class="domb"><i style="width:'+v+'%"></i></span><span class="domv">'+v+'%</span></div>';}).join('')+'</figure>';
+  if(STATS.fijd){const x=fijCuenta();
+    h+='<figure class="graf"><figcaption><b>Las Fijas</b><span>tarjetas que ya sabías la última vez</span></figcaption><div class="kdom"><span class="domn">'+nf(x.ok)+' de '+nf(x.n)+'</span><span class="domb"><i style="width:'+x.p+'%"></i></span><span class="domv">'+x.p+'%</span><button class="pbtn" data-ag="fijas" data-iso="" data-sp="">Repasar</button></div></figure>';}
   document.getElementById('agKpis').innerHTML=h;
 }
 function agPinta(){
   if(!document.getElementById('agHoy')||!agPlan())return;
-  agPintaHoy();agPintaSemana();agPintaKpis();agSubtemas();vidPintaInfo();
+  agPintaHoy();agPintaSemana();agPintaKpis();agSubtemas();vidPintaInfo();vidLista();fijPinta();
   const p=STATS.plan;
   document.getElementById('planFecha').value=p.fecha;
   document.getElementById('planHoras').value=String(p.horas>=6?6:p.horas>=4?4:2);
   document.getElementById('planFechaNota').textContent=p.prov?'Fecha provisional: cámbiala cuando CONAREME publique la oficial.':'';
+}
+
+/* ---- videoteca: todos los videos, por tema ---- */
+function vidLista(){
+  const v=STATS.vids||{},sel=document.getElementById('vlSel'),el=document.getElementById('vlBox');
+  const sps=AREAS.flatMap(a=>Object.keys(BANK[a])).concat(VID_EXTRA).filter(k=>(v[k]||[]).length);
+  if(!sps.length){sel.hidden=true;el.innerHTML='<div class="agtxt">Tus videos aparecen aquí cuando abres tu enlace de clases o escribes tu clave en la pestaña Más.</div>';return;}
+  const act=sps.includes(sel.value)?sel.value:sps[0];
+  sel.hidden=false;
+  sel.innerHTML=sps.map(k=>'<option value="'+esc(k)+'"'+(k===act?' selected':'')+'>'+esc(k)+' ('+v[k].length+')</option>').join('');
+  el.innerHTML=v[act].map((r,i)=>'<button class="vfila" data-ag="vlista" data-sp="'+esc(act)+'" data-i="'+i+'"><span>\u{25B6}</span>'+esc(vidNom(r))+'</button>').join('');
+}
+
+/* ---- Las Fijas: tarjetas de pregunta corta y respuesta ----
+   El contenido viaja cifrado (assets/fijas.json) con la misma clave de los videos.
+   STATS.fij guarda un digito por tarjeta: 0 sin ver, 1 no la sabia, 2 la supo una
+   vez, 3 la supo dos o mas. El orden de las tarjetas no debe cambiar. */
+const FIJ_VER=1,FIJ_N=20;
+const FIJ_SP=/*FIJ_SP*/{'Anestesiología':63,'Cardiología':295,'Cirugía General':444,'Cirugía Pediátrica':82,'Cirugía de Tórax y Cardiovascular':107,'Dermatología':55,'Endocrinología':148,'Gastroenterología':267,'Ginecología':331,'Hematología':250,'Infectología':537,'Nefrología':172,'Neonatología':434,'Neumología':261,'Neurocirugía':135,'Neurología':230,'Oftalmología':100,'Otorrinolaringología':217,'Pediatría':677,'Psiquiatría':106,'Reumatología':111,'Traumatología':262,'Urología':126};
+let FIJ=null,FJ=null,fijSel='';
+const fijToca=iso=>!!STATS.fijd&&iso>=STATS.fijd;
+const fijDe=sp=>((STATS.fij||{})[sp]||'').padEnd(FIJ_SP[sp]||0,'0');
+function fijCuenta(sp){
+  let ok=0,n=0;
+  for(const k of sp?[sp]:Object.keys(FIJ_SP)){n+=FIJ_SP[k];for(const c of fijDe(k))if(c>'1')ok++;}
+  return{ok,n,p:n?Math.round(ok/n*100):0};
+}
+function fijTxt(sp){const x=fijCuenta(sp);return'sabes '+nf(x.ok)+' de '+nf(x.n);}
+async function fijCarga(){
+  if(FIJ)return FIJ;
+  let k='';try{k=localStorage.getItem(CLALS)||'';}catch(e){}
+  if(!k)throw new Error('clave');
+  const z=await claDescifra('assets/fijas.json?v='+FIJ_VER,k);
+  FIJ=JSON.parse(await new Response(new Blob([z]).stream().pipeThrough(new DecompressionStream('gzip'))).text());
+  if(!STATS.fijd){STATS.fijd=isoLocal();saveStats();agPinta();}
+  return FIJ;
+}
+function fijElige(sp){                    /* no sabidas y nuevas primero; luego las menos firmes */
+  const out=[];
+  for(const k of sp?[sp]:Object.keys(FIJ_SP)){const s=fijDe(k);
+    for(let i=0;i<FIJ_SP[k];i++)out.push({sp:k,i,v:{1:0,0:1,2:2,3:3}[s[i]]+(sp?i/1e4:Math.random()*.9)});}
+  return out.sort((a,b)=>a.v-b.v).slice(0,FIJ_N);
+}
+async function fijAbre(iso,sp){
+  try{await fijCarga();}
+  catch(e){
+    if(e&&e.message==='clave'){irTab('mas');return toast('\u{1F511}','Escribe tu clave de clases o abre tu enlace para ver Las Fijas','Las Fijas');}
+    return toast('\u{26A0}\u{FE0F}','No se pudieron abrir Las Fijas. Revisa tu conexión.','Las Fijas');
+  }
+  const l=fijElige(sp);
+  FJ={iso,sp,cola:l,n:l.length,hechas:0,ok:0,ve:false};
+  document.getElementById('fijModal').hidden=false;fijCarta();
+}
+function fijCarta(){
+  const el=document.getElementById('fijCuerpo'),c=FJ.cola[0];
+  document.getElementById('fijTit').textContent='Las Fijas'+(FJ.sp?' · '+FJ.sp:' · Mixto');
+  if(!c){
+    if(FJ.iso)agMarca(FJ.iso,FJ.sp?'f:'+FJ.sp:'fx',1);
+    el.innerHTML='<div class="fijc"><div class="fijq serif">Sabías '+FJ.ok+' de '+FJ.n+' a la primera</div><div class="agtxt">'+
+      (FJ.ok<FJ.n?'Las que fallaste vuelven primero en tu próximo repaso.':'Todas a la primera. Sigue así.')+'</div></div>'+
+      '<div class="fijb"><button class="nbtn" id="fijFin">Terminar</button><button class="start" id="fijMas">Otras '+FIJ_N+' tarjetas</button></div>';
+    document.getElementById('fijFin').onclick=fijCierra;
+    document.getElementById('fijMas').onclick=()=>fijAbre(FJ.iso,FJ.sp);
+    agPinta();return;
+  }
+  const[q,r]=FIJ[c.sp][c.i];
+  el.innerHTML='<div class="hoyb"><i style="width:'+FJ.hechas/FJ.n*100+'%"></i></div><div class="fijs"><span>'+esc(c.sp)+'</span><span>'+(c.rep?'Otra vez':'Quedan '+(FJ.n-FJ.hechas))+'</span></div>'+
+    '<div class="fijc"><div class="fijq">'+esc(q)+'</div>'+(FJ.ve?'<div class="fijr">'+esc(r).replace(/\n/g,'<br>')+'</div>':'')+'</div>'+
+    (FJ.ve?'<div class="fijb"><button class="nbtn" id="fijNo">No la sabía</button><button class="start" id="fijSi">La sabía</button></div>'
+      :'<button class="start" id="fijVer">Ver respuesta</button>');
+  if(!FJ.ve){document.getElementById('fijVer').onclick=()=>{FJ.ve=true;fijCarta();};voz(q);return;}
+  voz(r);
+  document.getElementById('fijNo').onclick=()=>fijNota(0);
+  document.getElementById('fijSi').onclick=()=>fijNota(1);
+}
+function fijNota(si){
+  const c=FJ.cola.shift(),m=STATS.fij||(STATS.fij={}),s=fijDe(c.sp);
+  /* la que fallo hoy se repite al final y queda como no sabida hasta otro dia */
+  if(!c.rep){m[c.sp]=s.slice(0,c.i)+(si?(s[c.i]>='2'?'3':'2'):'1')+s.slice(c.i+1);saveStats();if(si)FJ.ok++;}
+  if(si)FJ.hechas++;else{c.rep=1;FJ.cola.push(c);}
+  FJ.ve=false;fijCarta();
+}
+function fijCierra(){vozCalla();document.getElementById('fijModal').hidden=true;FJ=null;agPinta();}
+function fijPinta(){
+  const sel=document.getElementById('fijSel');
+  sel.innerHTML='<option value="">Todos los temas mezclados</option>'+Object.keys(FIJ_SP).sort((a,b)=>a.localeCompare(b,'es')).map(k=>'<option value="'+esc(k)+'"'+(k===fijSel?' selected':'')+'>'+esc(k)+' ('+FIJ_SP[k]+')</option>').join('');
+  const x=fijCuenta(fijSel);
+  document.getElementById('fijInfo').innerHTML=STATS.fijd?'Ya sabes <b>'+nf(x.ok)+'</b> de <b>'+nf(x.n)+'</b> tarjetas ('+x.p+'%).':'Se abren con tu enlace de clases o tu clave (pestaña Más).';
 }
 
 /* Fusion con la copia de la nube: gana el plan con mas avance (uno recien
@@ -593,6 +687,13 @@ function agFusiona(r,a,b){
   const v={},va=a.vidv||0,vb=b.vidv||0;    /* la lista mas nueva manda; iguales se unen */
   for(const o of [va>=vb?a.vids:null,vb>=va?b.vids:null])for(const sp in o||{})v[sp]=[...new Set([].concat(v[sp]||[],o[sp]))].filter(vidOk);
   if(Object.keys(v).length){r.vids=v;r.vidv=Math.max(va,vb);}
+  const f={},fa=a.fij||{},fb=b.fij||{};    /* tarjetas: vale el mejor resultado de cada una */
+  for(const sp of new Set([...Object.keys(fa),...Object.keys(fb)])){
+    const m=fa[sp]||'',n=fb[sp]||'';let s='';
+    for(let i=0;i<Math.max(m.length,n.length);i++)s+=(m[i]||'0')>(n[i]||'0')?m[i]:n[i]||'0';
+    f[sp]=s;
+  }
+  r.fij=f;const fd=[a.fijd,b.fijd].filter(Boolean).sort()[0];if(fd)r.fijd=fd;
 }
 
 /* ---- arranque ---- */
@@ -606,6 +707,8 @@ function agInicia(){
     const{ag,iso,sp}=b.dataset;
     if(ag==='chk'){agMarca(iso,b.dataset.k,b.getAttribute('aria-pressed')==='true'?0:1);agPinta();}
     else if(ag==='video')agVideo(iso,sp);
+    else if(ag==='vlista')agVideo('',sp,+b.dataset.i);
+    else if(ag==='fijas')fijAbre(iso,sp||'');
     else if(ag==='resumen')agResumen(iso,sp);
     else if(ag==='examen')agArranca(agPool(iso),undefined,{f:iso,k:'ex'},agFase(iso)===2?'exam':'practice');
     else if(ag==='ligero')agArranca(adaptivePool(20),undefined,{f:iso,k:'rp'},'practice');
@@ -627,9 +730,13 @@ function agInicia(){
   };
   g('vidCierra').onclick=vidCierra;
   g('vidModal').onclick=e=>{if(e.target===e.currentTarget)vidCierra();};
-  addEventListener('keydown',e=>{if(e.key==='Escape'&&!g('vidModal').hidden)vidCierra();});
+  addEventListener('keydown',e=>{if(e.key==='Escape'){if(!g('vidModal').hidden)vidCierra();if(!g('fijModal').hidden)fijCierra();}});
+  g('fijCierra').onclick=fijCierra;
+  g('vlSel').onchange=vidLista;
+  g('fijSel').onchange=()=>{fijSel=g('fijSel').value;fijPinta();};
+  g('fijIr').onclick=()=>fijAbre('',g('fijSel').value);
   g('vidCarga').onclick=async()=>{if(await vidCargaTxt(g('vidPega').value))g('vidPega').value='';};
-  g('vidQuita').onclick=()=>{if(confirm('¿Quitar los enlaces de video de este equipo?')){STATS.vids={};try{localStorage.removeItem(CLALS);}catch(e){}saveStats();agPinta();}};
+  g('vidQuita').onclick=()=>{if(confirm('¿Quitar los videos y Las Fijas de este equipo? Tu avance se conserva.')){STATS.vids={};delete STATS.fijd;FIJ=null;try{localStorage.removeItem(CLALS);}catch(e){}saveStats();agPinta();}};
   addEventListener('hashchange',vidDeHash);
   /* si la app queda abierta de un dia para otro, al volver muestra el dia nuevo */
   let visto=isoLocal();
@@ -639,6 +746,7 @@ function agInicia(){
   /* si ya abrio las clases en este equipo, recibe sola la lista nueva */
   let k='';try{k=localStorage.getItem(CLALS)||'';}catch(e){}
   if(k&&(STATS.vidv||0)<VID_VER)vidAbre(k).then(()=>agPinta()).catch(()=>{});
+  if(k)setTimeout(()=>fijCarga().catch(()=>{}),1500);   /* quedan a mano sin conexion */
   /* deja a mano los resumenes de los proximos 7 dias, para leerlos sin red */
   setTimeout(()=>{
     const p=STATS.plan;if(!p)return;const ids=new Set();
