@@ -330,8 +330,8 @@ document.body.insertAdjacentHTML('afterbegin',`
       <div class="agtxt">Aquí se guardan los enlaces de tus clases. Quedan solo en este equipo y, si entras con tu cuenta, en tu copia privada: no se publican en la página.</div>
       <div class="bkinfo" id="vidInfo">&mdash;</div>
       <div class="field">
-        <label class="flabel" for="vidPega">Pega el enlace de tu paquete de videos</label>
-        <input type="text" id="vidPega" autocomplete="off" spellcheck="false" placeholder="https://...#videos=...">
+        <label class="flabel" for="vidPega">Tu clave o enlace de clases</label>
+        <input type="text" id="vidPega" autocomplete="off" spellcheck="false" autocapitalize="none" placeholder="Escribe la clave o pega el enlace">
       </div>
       <div class="aiacts">
         <button class="go" id="vidCarga">&#127916; Cargar mis videos</button>
