@@ -5,7 +5,7 @@ habla (boca, gestos y caras siguen la voz), subtítulos palabra por palabra, efe
 `salida-portada.jpg`. Con un tercer argumento (`1`) solo hace una vista por escena y el audio `salida.wav`.
 La primera vez `prepara.sh` descarga la voz (Kokoro, licencia Apache 2.0, unos 350 MB).
 
-- `temas.json`: tema de cada día. `ejemplo.json`: guion completo de muestra.
+- `temas.json`: tema de cada día. Todos son de salud ocupacional: pensados para trabajadores, con ejemplos de su jornada. `ejemplo.json`: guion completo de muestra.
 - Escenas: `quiz` (`opciones`, `correcta` desde 0; `voz` pregunta y `voz2` responde), `gancho`, `no` (lista de errores),
   `numero` (`numero`, `unidad`), `si`, `alerta` (lista + `pie`), `cierre`.
 - Cada escena: `titulo`, `voz` (lo que dice; manda la duración) y, si hace falta, `texto`, `lista`, `vuelan` (hasta 4 emojis),
