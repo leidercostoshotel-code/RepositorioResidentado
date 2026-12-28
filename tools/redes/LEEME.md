@@ -1,10 +1,18 @@
 # Videos para redes
 
-`node tools/redes/video.js guion.json salida.mp4` crea un video vertical 1080x1920 con texto animado y
-música original, y su portada `salida-portada.jpg`. Con un tercer argumento (`1`) solo saca una vista por escena.
+`node tools/redes/video.js guion.json salida.mp4` crea un video vertical 1080x1920 con una doctora animada que
+habla (boca, gestos y caras siguen la voz), subtítulos palabra por palabra, efectos y música original. También saca
+`salida-portada.jpg`. Con un tercer argumento (`1`) solo hace una vista por escena y el audio `salida.wav`.
+La primera vez `prepara.sh` descarga la voz (Piper es_MX "claude", licencia Apache 2.0).
 
 - `temas.json`: tema de cada día. `ejemplo.json`: guion completo de muestra.
-- Escenas: `gancho`, `si` (con `paso` numerado o `lista`), `no` (lista de errores), `alerta` (lista + `pie`), `cierre`.
-  Cada una lleva `seg`, `titulo` y, si hace falta, `texto`, `icono`; `*negrita*` resalta.
-- Si algo no cabe en pantalla el programa avisa con `NO CABE` y termina con error: acorta el texto.
+- Escenas: `quiz` (`opciones`, `correcta` desde 0; `voz` pregunta y `voz2` responde), `gancho`, `no` (lista de errores),
+  `numero` (`numero`, `unidad`), `si`, `alerta` (lista + `pie`), `cierre`.
+- Cada escena: `titulo`, `voz` (lo que dice; manda la duración) y, si hace falta, `texto`, `lista`, `vuelan` (hasta 4 emojis),
+  `cara` (feliz, sorpresa, seria, preocupa), `pose` (senala, alto, duda, feliz, ambos, reposo), `zoom` (1 a 1.15).
+- La voz debe sonar a conversación: oraciones cortas, preguntas, exclamaciones, tuteo peruano. Los números y siglas van
+  `{106|ciento seis}`: se ve lo primero y se dice lo segundo.
+- Para que enganche: pregunta, mito o error común en el primer segundo, una idea por escena, 25 a 40 segundos en total y un
+  cierre que invite a etiquetar, comentar o guardar.
+- Si algo no cabe en pantalla avisa con `NO CABE`: acorta el texto.
 - Los datos médicos o legales se comprueban antes con fuentes oficiales y se citan en `fuentes_cortas`.

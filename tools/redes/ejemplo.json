@@ -1,6 +1,7 @@
 {
- "etiqueta": "Primeros auxilios",
+ "etiqueta": "¿Mito o verdad?",
  "musica": 0,
+ "velocidad": 1.16,
  "firma": {
   "nombre": "Nombre y apellido",
   "titulo": [
@@ -11,64 +12,86 @@
  "fuentes_cortas": "Minsa, INSN San Borja, EsSalud y NHS.",
  "escenas": [
   {
-   "tipo": "gancho",
-   "seg": 4,
-   "icono": "🧨",
-   "titulo": "¿Te quemaste con un pirotécnico?",
-   "texto": "Esto es lo primero que debes hacer."
-  },
-  {
-   "tipo": "si",
-   "seg": 5,
-   "paso": 1,
-   "icono": "💍",
-   "titulo": "Aléjate del fuego",
-   "texto": "Quita anillos, reloj y ropa cercana. Si algo está *pegado a la piel*, no lo jales."
-  },
-  {
-   "tipo": "si",
-   "seg": 5.5,
-   "paso": 2,
-   "icono": "💧",
-   "titulo": "Agua corriente, 20 minutos",
-   "texto": "Fresca, *no helada*. Empieza cuanto antes: sirve hasta 3 horas después."
+   "tipo": "quiz",
+   "titulo": "¿Pasta dental en una quemadura?",
+   "opciones": [
+    "Sí, alivia al toque",
+    "Solo un poquito",
+    "¡Jamás!"
+   ],
+   "correcta": 2,
+   "voz": "¡Espera! ¿Le vas a poner pasta dental a esa quemadura?",
+   "voz2": "¡No, no, no! ¡Jamás!",
+   "vuelan": [
+    "🪥",
+    "🧨"
+   ],
+   "zoom": 1.0
   },
   {
    "tipo": "no",
-   "seg": 6,
-   "titulo": "No le pongas esto",
+   "titulo": "Tampoco esto",
    "lista": [
     "Hielo",
-    "Pasta dental",
     "Mantequilla o aceite",
-    "Y no revientes las ampollas"
-   ]
+    "Reventar las ampollas"
+   ],
+   "voz": "Tampoco hielo, ni mantequilla. ¡Y no revientes las ampollas! Eso empeora la quemadura.",
+   "vuelan": [
+    "🧊",
+    "🧈"
+   ],
+   "zoom": 1.0
+  },
+  {
+   "tipo": "numero",
+   "numero": 20,
+   "unidad": "minutos",
+   "titulo": "Agua del caño",
+   "texto": "Fresca, *no helada*, y cuanto antes.",
+   "voz": "¿Qué haces, entonces? ¡Agua del caño! Fresca, durante {20|veinte} minutos. Sí, ¡{20|veinte}!",
+   "vuelan": [
+    "💧",
+    "🚿"
+   ],
+   "zoom": 1.12
   },
   {
    "tipo": "si",
-   "seg": 4.5,
-   "paso": 3,
-   "icono": "🩹",
-   "titulo": "Cúbrela sin apretar",
-   "texto": "Con una gasa limpia y seca. Luego ve a un centro de salud."
+   "titulo": "Fuera anillos y reloj",
+   "texto": "¿Algo se *pegó a la piel*? No lo jales.",
+   "voz": "Quítate los anillos y el reloj. Pero si algo se pegó a la piel, ¡no lo jales!",
+   "vuelan": [
+    "💍",
+    "⌚"
+   ],
+   "zoom": 1.0,
+   "pose": "duda"
   },
   {
    "tipo": "alerta",
-   "seg": 7.5,
-   "titulo": "Ve a emergencia si…",
+   "titulo": "Corre a emergencia si…",
    "lista": [
-    "Es más grande que la mano del herido",
-    "Está en cara, ojos, manos, pies o genitales",
-    "La piel se ve blanca o negra",
+    "Es en cara, ojos, manos o genitales",
+    "Es más grande que su mano",
     "Es un bebé o un niño"
    ],
-   "pie": "SAMU 106 · Bomberos 116"
+   "pie": "SAMU 106 · Bomberos 116",
+   "voz": "¿Es en la cara, en las manos, o es un niño? ¡Corre a emergencia! Llama al {106|ciento seis}.",
+   "vuelan": [
+    "🚑"
+   ],
+   "zoom": 1.0
   },
   {
    "tipo": "cierre",
-   "seg": 6,
-   "titulo": "Este Año Nuevo, pirotécnicos lejos de los niños",
-   "texto": "Guarda este video y compártelo con tu familia."
+   "titulo": "Etiqueta al que corre por la pasta dental",
+   "voz": "Ahora etiqueta a esa persona que siempre corre por la pasta dental. ¡Tú sabes quién es!",
+   "vuelan": [
+    "😂",
+    "👀"
+   ],
+   "zoom": 1.12
   }
  ]
 }
