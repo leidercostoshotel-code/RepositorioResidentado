@@ -7,28 +7,34 @@ const G = JSON.parse(fs.readFileSync(entrada, 'utf8')), tmp = fs.mkdtempSync(pat
 const corre = (c, a, o = {}) => { const r = spawnSync(c, a, { encoding: 'utf8', maxBuffer: 1e8, ...o }); if (r.status) { console.error(r.stderr); process.exit(1); } return r.stdout; };
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\*(.+?)\*/g, '<b>$1</b>');
 
-/* ---- voz: cada oración se graba aparte, para saber cuándo empieza y termina ---- */
+/* ---- voz: cada bloque se dice de corrido; voz.py devuelve cuándo empieza y termina cada palabra ---- */
 const DV = corre('bash', [path.join(__dirname, 'prepara.sh')]).trim().split('\n').pop();
-const frases = [];
-const parte = (t, e, q) => (t || '').split(/(?<=[.!?…])\s+/).filter(Boolean).forEach(x => frases.push({ e, q,
-  dice: x.replace(/\{([^|}]*)\|([^}]*)\}/g, '$2'), ve: x.replace(/\{([^|}]*)\|([^}]*)\}/g, (_, a) => a.replace(/ /g, '\u00a0')) }));
+const frases = [], RX = /\{([^|}]*)\|([^}]*)\}/g, pal = x => x.split(/\s+/).filter(y => /[\p{L}\p{N}]/u.test(y));
+const parte = (t, e, q) => { if (!t) return;
+  /* {106|ciento seis}: se ve lo primero, se dice lo segundo */
+  const ve = pal(t.replace(RX, (_, a, b) => a.replace(/ /g, '\u00a0') + '\u0001' + pal(b).length + '\u0002')).map(x => { const m = /\u0001(\d+)\u0002/.exec(x); return { x: x.replace(/\u0001\d+\u0002/, ''), n: m ? +m[1] : 1 }; });
+  frases.push({ e, q, dice: t.replace(RX, '$2'), ve }); };
 G.escenas.forEach((e, i) => { parte(e.voz, i, 1); parte(e.voz2, i, 2); });
 corre(DV + '/venv/bin/python', [path.join(__dirname, 'voz.py'), DV, tmp, String(G.velocidad || 1.08)], { input: JSON.stringify(frases.map(f => f.dice)) });
+const TW = JSON.parse(fs.readFileSync(tmp + '/tiempos.json', 'utf8'));
 frases.forEach((f, i) => { const b = fs.readFileSync(`${tmp}/${i}.wav`), sr = b.readUInt32LE(24), n = (b.length - 44) >> 1; f.pcm = new Float32Array(n); f.sr = sr; f.dur = n / sr;
   for (let k = 0; k < n; k++) f.pcm[k] = b.readInt16LE(44 + k * 2) / 32768; });
 let t = 0;
 const E = G.escenas.map((e, i) => {
-  const ini = t; let c = t + (i ? .22 : .08), rev = 0;
-  for (const f of frases.filter(f => f.e === i && f.q === 1)) { f.ini = c; c += f.dur + .1; }
-  if (e.tipo === 'quiz') { rev = c + 1.5; c = rev + .12; for (const f of frases.filter(f => f.e === i && f.q === 2)) { f.ini = c; c += f.dur + .1; } }
+  const ini = t; let c = t + (i ? .1 : .05), rev = 0;
+  for (const f of frases.filter(f => f.e === i && f.q === 1)) { f.ini = c; c += f.dur + .06; }
+  if (e.tipo === 'quiz') { rev = c + 1.2; c = rev + .08; for (const f of frases.filter(f => f.e === i && f.q === 2)) { f.ini = c; c += f.dur + .06; } }
   t = Math.max(c + (i === G.escenas.length - 1 ? 1.1 : .12), ini + (e.min || 1.6)); return { ...e, ini, fin: t, rev };
 });
 const TOTAL = t, N = Math.round(TOTAL * FPS), voz = new Float32Array(Math.ceil(TOTAL * SR) + SR);
 for (const f of frases) { const a = Math.floor(f.ini * SR), k = f.sr / SR; for (let i = 0; i < f.dur * SR - 2; i++) { const x = i * k, j = Math.floor(x); voz[a + i] += f.pcm[j] + ((f.pcm[j + 1] || 0) - f.pcm[j]) * (x - j); } }
 const boca = [...Array(N)].map((_, i) => { let s = 0; const a = Math.floor(i / FPS * SR); for (let k = 0; k < SR / FPS; k++) s += voz[a + k] ** 2; return Math.min(1, Math.sqrt(s / (SR / FPS)) * 4.2); });
-const SUB = frases.flatMap(f => { const w = f.ve.split(/\s+/).filter(x => /[\p{L}\p{N}]/u.test(x)), L = w.map(x => x.length + 2.2 + (/[,.!?:;…]$/.test(x) ? 2 : 0)), S = L.reduce((a, b) => a + b, 0); let c = f.ini; const o = [];
-  w.forEach((x, i) => { const d = L[i] / S * f.dur; const g = o[o.length - 1]; const cab = g && g.w.length < 3 && g.w.map(y => y.x).join(' ').length + x.length < 17 && !/[,.!?:;…]$/.test(g.w[g.w.length - 1].x);
-    (cab ? g : (o.push({ w: [] }), o[o.length - 1])).w.push({ x, a: +c.toFixed(3) }); c += d; o[o.length - 1].b = +c.toFixed(3); }); return o; });
+const CORTE = /[,.!?:;…]$/, INICIOS = [];
+const SUB = frases.flatMap((f, i) => { let c = 0; const o = [];
+  f.ve.forEach((v, j) => { const w = TW[i].slice(c, c += v.n); if (!w.length) return; const a = f.ini + w[0][1], b = f.ini + w[w.length - 1][2], g = o[o.length - 1];
+    if (!j || /[.!?…]$/.test(f.ve[j - 1].x)) INICIOS.push(+a.toFixed(2));
+    const cab = g && g.w.length < 3 && g.w.map(y => y.x).join(' ').length + v.x.length < 17 && !CORTE.test(g.w[g.w.length - 1].x);
+    (cab ? g : (o.push({ w: [] }), o[o.length - 1])).w.push({ x: v.x, a: +a.toFixed(3) }); o[o.length - 1].b = +b.toFixed(3); }); return o; });
 
 /* ---- escenas ---- */
 const POSE = { gancho: 'duda', quiz: 'duda', no: 'alto', numero: 'senala', si: 'senala', alerta: 'senala', cierre: 'ambos' };
@@ -74,7 +80,7 @@ li i{flex:none;width:62px;height:62px;border-radius:50%;background:#0f766e;color
 .vuela{position:absolute;font:150px 'Noto Color Emoji';line-height:1.2}
 #sub{position:absolute;left:40px;right:40px;top:1030px;text-align:center;font-size:82px;line-height:1.1;font-weight:900;letter-spacing:-1px;color:#fff;-webkit-text-stroke:18px #0c2220;paint-order:stroke fill}#sub span{display:inline-block;margin:0 .13em}#sub .on{color:#ffd166}
 </style><body><div id="esc"><div id="fondo"></div><div id="rayos"></div>${SVG}<div id="barra">${E.map(() => '<i><u></u></i>').join('')}</div>${E.map(cuerpo).join('')}<div id="sub"></div></div>
-<script>const E=${JSON.stringify(E.map(e => ({ ini: e.ini, fin: e.fin, tipo: e.tipo, rev: e.rev, pose: e.pose || POSE[e.tipo], cara: e.cara || CARA[e.tipo], lado: e.lado || 0, zoom: e.zoom || 1, cara2: e.cara2, pose2: e.pose2 })))},SUB=${JSON.stringify(SUB)},BOCA=${JSON.stringify(boca.map(x => +x.toFixed(2)))},FR=${JSON.stringify(frases.map(f => +f.ini.toFixed(2)))};
+<script>const E=${JSON.stringify(E.map(e => ({ ini: e.ini, fin: e.fin, tipo: e.tipo, rev: e.rev, pose: e.pose || POSE[e.tipo], cara: e.cara || CARA[e.tipo], lado: e.lado || 0, zoom: e.zoom || 1, cara2: e.cara2, pose2: e.pose2 })))},SUB=${JSON.stringify(SUB)},BOCA=${JSON.stringify(boca.map(x => +x.toFixed(2)))},FR=${JSON.stringify(INICIOS)};
 const C={gancho:['#c8371b','#dc5232','#fff'],quiz:['#b8321a','#cf4a2d','#fff'],no:['#fbd9cd','#f7c7b6','#12312e'],numero:['#ffd166','#ffc63f','#12312e'],si:['#8fd9cb','#7bcdbd','#12312e'],alerta:['#ffc94d','#ffba21','#12312e'],cierre:['#0b4f4a','#0f625c','#fff']};
 /* brazos: [ángulo del brazo, ángulo del antebrazo, mano] a cada lado; 0 = abajo, 180 = arriba */
 const P={reposo:[8,-12,'',8,-12,''],senala:[10,-20,'',34,168,'dedo'],alto:[10,-24,'',38,164,'palma'],duda:[14,140,'palma',14,140,'palma'],feliz:[10,-20,'',46,158,'palma'],ambos:[44,160,'palma',44,160,'palma']};
@@ -92,7 +98,7 @@ function pinta(t){
   $('esc').style.transform='scale('+(1+.022*gol+.03*Math.exp(-u*9))+')';
   U.forEach((x,i)=>x.style.width=(i<k?100:i>k?0:(t-e.ini)/(e.fin-e.ini)*100)+'%');
   S.forEach((s,i)=>{s.style.display=i===k?'':'none';if(i!==k)return;
-    if(e.rev){s.querySelectorAll('.op').forEach(o=>{o.classList.toggle('bien',!!rv&&o.classList.contains('ok'));o.style.filter=rv&&!o.classList.contains('ok')?'opacity(.45)':'';});const q=e.rev-1.5;s.querySelector('.cuenta u').style.width=(t<q?100:li((e.rev-t)/1.5)*100)+'%';}
+    if(e.rev){s.querySelectorAll('.op').forEach(o=>{o.classList.toggle('bien',!!rv&&o.classList.contains('ok'));o.style.filter=rv&&!o.classList.contains('ok')?'opacity(.45)':'';});const q=e.rev-1.2;s.querySelector('.cuenta u').style.width=(t<q?100:li((e.rev-t)/1.2)*100)+'%';}
     const b=s.querySelector('[data-n]');if(b)b.textContent=Math.round(b.dataset.n*sale(u/1));
     [...s.querySelectorAll('.a')].forEach((x,j)=>{const p=k===0?1:bota((u-j*.11)/.34),z=x.classList.contains('bien')?1+.06*Math.exp(-(t-e.rev)*5)*Math.cos((t-e.rev)*22)+.03:1;x.style.opacity=li(p*1.7);x.style.transform='translateY('+(1-p)*120+'px) scale('+(.8+.2*p)*z+')';});});
   V.forEach(v=>{const on=+v.dataset.e===k,j=+v.dataset.j;v.style.display=on?'':'none';if(!on)return;const p=bota((u-.15-j*.18)/.45),x=[110,820,60,860][j%4],y=[1240,1200,1560,1500][j%4];
@@ -126,7 +132,7 @@ function audio(ruta) {
     for (let h = 0; h < 2; h++) { const m = hz(r + 24 + riff[(k * 2 + h) % 8] - 12); pon(t + h * q / 2, .3, x => .07 * Math.exp(-x * 11) * Math.min(1, x * 300) * (Math.sin(tau * m * x) + .35 * Math.sin(2 * tau * m * x))); } }
   let env = 0; for (let i = 0; i < n; i++) { env = Math.max(Math.abs(voz[i]), env * .99993); b[i] *= mz(.8, .3, Math.min(1, env * 2.5)); }        /* la música baja cuando habla */
   for (const e of E) { if (e.ini) pon(e.ini - .1, .22, x => .1 * Math.sin(Math.PI * x / .22) * (Math.random() * 2 - 1));
-    if (e.rev) { for (const d of [1.5, 1, .5]) pon(e.rev - d, .08, x => .16 * Math.exp(-x * 40) * Math.sin(tau * 1100 * x)); for (const [d, m] of [[0, 84], [.09, 91]]) pon(e.rev + d, .5, x => .14 * Math.exp(-x * 7) * Math.sin(tau * hz(m) * x)); } }
+    if (e.rev) { for (const d of [1.2, .8, .4]) pon(e.rev - d, .08, x => .16 * Math.exp(-x * 40) * Math.sin(tau * 1100 * x)); for (const [d, m] of [[0, 84], [.09, 91]]) pon(e.rev + d, .5, x => .14 * Math.exp(-x * 7) * Math.sin(tau * hz(m) * x)); } }
   const o = Buffer.alloc(44 + n * 2); o.write('RIFF', 0); o.writeUInt32LE(36 + n * 2, 4); o.write('WAVEfmt ', 8); o.writeUInt32LE(16, 16); o.writeUInt16LE(1, 20); o.writeUInt16LE(1, 22); o.writeUInt32LE(SR, 24); o.writeUInt32LE(SR * 2, 28); o.writeUInt16LE(2, 32); o.writeUInt16LE(16, 34); o.write('data', 36); o.writeUInt32LE(n * 2, 40);
   for (let i = 0; i < n; i++) o.writeInt16LE(Math.round(Math.tanh(b[i] * Math.min(1, (n - i) / SR / .8) + voz[i] * .85) * 32000), 44 + i * 2);
   fs.writeFileSync(ruta, o);

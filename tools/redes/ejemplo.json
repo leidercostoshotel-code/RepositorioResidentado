@@ -1,7 +1,7 @@
 {
  "etiqueta": "¿Mito o verdad?",
  "musica": 0,
- "velocidad": 1.16,
+ "velocidad": 1.1,
  "firma": {
   "nombre": "Nombre y apellido",
   "titulo": [
@@ -20,8 +20,8 @@
     "¡Jamás!"
    ],
    "correcta": 2,
-   "voz": "¡Espera! ¿Le vas a poner pasta dental a esa quemadura?",
-   "voz2": "¡No, no, no! ¡Jamás!",
+   "voz": "¡Espérate un ratito! ¿Le vas a poner pasta dental a esa quemadura?",
+   "voz2": "¡No, no, no! ¡Jamás, pues!",
    "vuelan": [
     "🪥",
     "🧨"
@@ -36,7 +36,7 @@
     "Mantequilla o aceite",
     "Reventar las ampollas"
    ],
-   "voz": "Tampoco hielo, ni mantequilla. ¡Y no revientes las ampollas! Eso empeora la quemadura.",
+   "voz": "Tampoco hielo ni mantequilla, y no revientes las ampollas, porque eso la empeora.",
    "vuelan": [
     "🧊",
     "🧈"
@@ -48,8 +48,8 @@
    "numero": 20,
    "unidad": "minutos",
    "titulo": "Agua del caño",
-   "texto": "Fresca, *no helada*, y cuanto antes.",
-   "voz": "¿Qué haces, entonces? ¡Agua del caño! Fresca, durante {20|veinte} minutos. Sí, ¡{20|veinte}!",
+   "texto": "Fresca, *no helada*, y al toque.",
+   "voz": "¿Y entonces qué haces? ¡Agua del caño nomás! Fresquita, durante {20|veinte} minutos.",
    "vuelan": [
     "💧",
     "🚿"
@@ -60,7 +60,7 @@
    "tipo": "si",
    "titulo": "Fuera anillos y reloj",
    "texto": "¿Algo se *pegó a la piel*? No lo jales.",
-   "voz": "Quítate los anillos y el reloj. Pero si algo se pegó a la piel, ¡no lo jales!",
+   "voz": "Quítate los anillos y el reloj al toque. Pero si algo se pegó a la piel, ¡no lo jales!",
    "vuelan": [
     "💍",
     "⌚"
@@ -70,14 +70,14 @@
   },
   {
    "tipo": "alerta",
-   "titulo": "Corre a emergencia si…",
+   "titulo": "Vuela a emergencia si…",
    "lista": [
     "Es en cara, ojos, manos o genitales",
     "Es más grande que su mano",
     "Es un bebé o un niño"
    ],
    "pie": "SAMU 106 · Bomberos 116",
-   "voz": "¿Es en la cara, en las manos, o es un niño? ¡Corre a emergencia! Llama al {106|ciento seis}.",
+   "voz": "¿Es en la cara, en las manos, o es un niño? ¡Vuela a emergencia y llama al {106|ciento seis}!",
    "vuelan": [
     "🚑"
    ],
@@ -86,7 +86,7 @@
   {
    "tipo": "cierre",
    "titulo": "Etiqueta al que corre por la pasta dental",
-   "voz": "Ahora etiqueta a esa persona que siempre corre por la pasta dental. ¡Tú sabes quién es!",
+   "voz": "Ahora etiqueta a tu tía, a tu primo, al que siempre corre por la pasta dental. ¡Ya tú sabes quién es!",
    "vuelan": [
     "😂",
     "👀"
