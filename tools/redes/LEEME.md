@@ -17,3 +17,4 @@ La primera vez `prepara.sh` descarga la voz (Kokoro, licencia Apache 2.0, unos 3
   cierre que invite a etiquetar, comentar o guardar.
 - Si algo no cabe en pantalla avisa con `NO CABE`: acorta el texto.
 - Los datos médicos o legales se comprueban antes con fuentes oficiales y se citan en `fuentes_cortas`.
+- El texto para publicar se entrega siempre en un bloque de código, completo y con sus hashtags, para copiarlo con un toque.
