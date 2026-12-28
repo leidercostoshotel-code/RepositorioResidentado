@@ -1,0 +1,74 @@
+{
+ "etiqueta": "Primeros auxilios",
+ "musica": 0,
+ "firma": {
+  "nombre": "Nombre y apellido",
+  "titulo": [
+   "Profesión",
+   "Especialidad o maestría"
+  ]
+ },
+ "fuentes_cortas": "Minsa, INSN San Borja, EsSalud y NHS.",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "seg": 4,
+   "icono": "🧨",
+   "titulo": "¿Te quemaste con un pirotécnico?",
+   "texto": "Esto es lo primero que debes hacer."
+  },
+  {
+   "tipo": "si",
+   "seg": 5,
+   "paso": 1,
+   "icono": "💍",
+   "titulo": "Aléjate del fuego",
+   "texto": "Quita anillos, reloj y ropa cercana. Si algo está *pegado a la piel*, no lo jales."
+  },
+  {
+   "tipo": "si",
+   "seg": 5.5,
+   "paso": 2,
+   "icono": "💧",
+   "titulo": "Agua corriente, 20 minutos",
+   "texto": "Fresca, *no helada*. Empieza cuanto antes: sirve hasta 3 horas después."
+  },
+  {
+   "tipo": "no",
+   "seg": 6,
+   "titulo": "No le pongas esto",
+   "lista": [
+    "Hielo",
+    "Pasta dental",
+    "Mantequilla o aceite",
+    "Y no revientes las ampollas"
+   ]
+  },
+  {
+   "tipo": "si",
+   "seg": 4.5,
+   "paso": 3,
+   "icono": "🩹",
+   "titulo": "Cúbrela sin apretar",
+   "texto": "Con una gasa limpia y seca. Luego ve a un centro de salud."
+  },
+  {
+   "tipo": "alerta",
+   "seg": 7.5,
+   "titulo": "Ve a emergencia si…",
+   "lista": [
+    "Es más grande que la mano del herido",
+    "Está en cara, ojos, manos, pies o genitales",
+    "La piel se ve blanca o negra",
+    "Es un bebé o un niño"
+   ],
+   "pie": "SAMU 106 · Bomberos 116"
+  },
+  {
+   "tipo": "cierre",
+   "seg": 6,
+   "titulo": "Este Año Nuevo, pirotécnicos lejos de los niños",
+   "texto": "Guarda este video y compártelo con tu familia."
+  }
+ ]
+}
