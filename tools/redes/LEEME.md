@@ -3,14 +3,15 @@
 `node tools/redes/video.js guion.json salida.mp4` crea un video vertical 1080x1920 con una doctora animada que
 habla (boca, gestos y caras siguen la voz), subtítulos palabra por palabra, efectos y música original. También saca
 `salida-portada.jpg`. Con un tercer argumento (`1`) solo hace una vista por escena y el audio `salida.wav`.
-La primera vez `prepara.sh` descarga la voz (Piper es_MX "claude", licencia Apache 2.0).
+La primera vez `prepara.sh` descarga la voz (Kokoro, licencia Apache 2.0, unos 350 MB).
 
 - `temas.json`: tema de cada día. `ejemplo.json`: guion completo de muestra.
 - Escenas: `quiz` (`opciones`, `correcta` desde 0; `voz` pregunta y `voz2` responde), `gancho`, `no` (lista de errores),
   `numero` (`numero`, `unidad`), `si`, `alerta` (lista + `pie`), `cierre`.
 - Cada escena: `titulo`, `voz` (lo que dice; manda la duración) y, si hace falta, `texto`, `lista`, `vuelan` (hasta 4 emojis),
   `cara` (feliz, sorpresa, seria, preocupa), `pose` (senala, alto, duda, feliz, ambos, reposo), `zoom` (1 a 1.15).
-- La voz debe sonar a conversación: oraciones cortas, preguntas, exclamaciones, tuteo peruano. Los números y siglas van
+- La voz debe sonar a conversación y salir de corrido: una o dos oraciones por escena, pocas comas (cada una es una pausa),
+  preguntas, exclamaciones y expresiones peruanas que use una doctora (al toque, nomás, pues, un ratito), sin jerga pesada. Los números y siglas van
   `{106|ciento seis}`: se ve lo primero y se dice lo segundo.
 - Para que enganche: pregunta, mito o error común en el primer segundo, una idea por escena, 25 a 40 segundos en total y un
   cierre que invite a etiquetar, comentar o guardar.
