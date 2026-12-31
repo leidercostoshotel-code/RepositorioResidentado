@@ -5,6 +5,11 @@ habla (boca, gestos y caras siguen la voz), subtítulos palabra por palabra, efe
 `salida-portada.jpg`. Con un tercer argumento (`1`) solo hace una vista por escena y el audio `salida.wav`.
 La primera vez `prepara.sh` descarga la voz (Kokoro, licencia Apache 2.0, unos 350 MB).
 
+Voz: Sulafat, de Google (Chirp 3 HD, español latino). `locutora` del guion la cambia: otra voz de mujer de Google (`Aoede`, `Kore`,
+`Leda`…) o `kokoro`, la anterior; la que habla en pantalla es una doctora, así que no va una voz de hombre. La clave no está en el
+repositorio: la agrega el entorno a los pedidos a `texttospeech.googleapis.com`. Si Google no responde, todo el video sale con
+Kokoro y `voz.py` escribe `AVISO`. Kokoro se usa siempre para saber cuándo suena cada palabra (subtítulos y boca).
+
 - `temas.json`: tema de cada día. Todos son de salud ocupacional: pensados para trabajadores, con ejemplos de su jornada. `ejemplo.json`: guion completo de muestra.
 - Escenas: `quiz` (`opciones`, `correcta` desde 0; `voz` pregunta y `voz2` responde), `gancho`, `no` (lista de errores),
   `numero` (`numero`, `unidad`), `si`, `alerta` (lista + `pie`), `cierre`.

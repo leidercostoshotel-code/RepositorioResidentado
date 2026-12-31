@@ -4,7 +4,7 @@ const fs = require('fs'), os = require('os'), path = require('path'), { spawnSyn
 const { chromium } = require('playwright');
 const FPS = 30, W = 1080, H = 1920, SR = 44100, [,, entrada, salida, vistas] = process.argv;
 const G = JSON.parse(fs.readFileSync(entrada, 'utf8')), tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'redes-'));
-const corre = (c, a, o = {}) => { const r = spawnSync(c, a, { encoding: 'utf8', maxBuffer: 1e8, ...o }); if (r.status) { console.error(r.stderr); process.exit(1); } return r.stdout; };
+const corre = (c, a, o = {}) => { const r = spawnSync(c, a, { encoding: 'utf8', maxBuffer: 1e8, ...o }); if (r.status) { console.error(r.stderr || ''); process.exit(1); } return r.stdout; };
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\*(.+?)\*/g, '<b>$1</b>');
 
 /* ---- voz: cada bloque se dice de corrido; voz.py devuelve cuándo empieza y termina cada palabra ---- */
@@ -15,7 +15,7 @@ const parte = (t, e, q) => { if (!t) return;
   const ve = pal(t.replace(RX, (_, a, b) => a.replace(/ /g, '\u00a0') + '\u0001' + pal(b).length + '\u0002')).map(x => { const m = /\u0001(\d+)\u0002/.exec(x); return { x: x.replace(/\u0001\d+\u0002/, ''), n: m ? +m[1] : 1 }; });
   frases.push({ e, q, dice: t.replace(RX, '$2'), ve }); };
 G.escenas.forEach((e, i) => { parte(e.voz, i, 1); parte(e.voz2, i, 2); });
-corre(DV + '/venv/bin/python', [path.join(__dirname, 'voz.py'), DV, tmp, String(G.velocidad || 1.08)], { input: JSON.stringify(frases.map(f => f.dice)) });
+corre(DV + '/venv/bin/python', [path.join(__dirname, 'voz.py'), DV, tmp, String(G.velocidad || 1.08), G.locutora || 'Sulafat'], { input: JSON.stringify(frases.map(f => f.dice)), stdio: ['pipe', 'pipe', 'inherit'] });
 const TW = JSON.parse(fs.readFileSync(tmp + '/tiempos.json', 'utf8'));
 frases.forEach((f, i) => { const b = fs.readFileSync(`${tmp}/${i}.wav`), sr = b.readUInt32LE(24), n = (b.length - 44) >> 1; f.pcm = new Float32Array(n); f.sr = sr; f.dur = n / sr;
   for (let k = 0; k < n; k++) f.pcm[k] = b.readInt16LE(44 + k * 2) / 32768; });
