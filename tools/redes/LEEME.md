@@ -1,5 +1,31 @@
 # Videos para redes
 
+**El estilo que se usa siempre es la historia dibujada** (`historia.js`), pedida por la usuaria con un video de muestra. `video.js`, la
+presentadora con listas, queda solo de respaldo.
+
+## Historia dibujada
+
+`node tools/redes/historia.js guion.js salida.mp4` crea el video y `salida-portada.jpg`. Con un tercer argumento (`1`) saca solo
+`salida-hoja.jpg`, con todos los planos, y `salida.wav`: mírala siempre antes de generar. `ejemplo-historia.js` es un guion completo.
+
+- **Ritmo:** de 16 a 24 planos de 1 a 4 segundos, 45 a 60 segundos en total. Cada plano dibuja justo lo que se dice en ese momento.
+- **Cómo se cuenta:** gancho con algo que le pasa a la gente, una comparación de la vida diaria (un nervio en una combi llena), las
+  partes del cuerpo y los objetos como personajes con cara y opinión, un giro ("la compu sola no es la culpable"), qué hacer, cuándo ir
+  al médico y un cierre que remata el chiste. Nada de listas ni de presentadora: la doctora sale a lo más en un plano.
+- **Guion:** `bloques` (cada uno se dice de corrido) con `planos`: `dice`, `dibujo(u, d, w)` y, si hace falta, `nota` (aclaración
+  chica y honesta: "esquema simplificado"), `sonidos` (`pop`, `ding`, `caida`, `golpe`, `zumbido`, con su segundo) y `firma: 1` en el
+  último. `u` son los segundos del plano, `d` su duración y `w[i]` cuándo suena su palabra i. El dibujo corre en el navegador: usa
+  solo `L` y sus parámetros.
+- **Texto:** `*palabra*` va en negrita; `{106|ciento seis}` muestra lo primero y dice lo segundo.
+- **`dibujos.js` (`L`):** `fondo` (cuarto, oficina, taller, teatro, consultorio, playa, tunel, calle), `persona` (pelo, ropa, casco,
+  chaleco, mandil, delantal, brazos por ángulos), `mano`, `cara`, `vivo` (cualquier silueta con cara, brazos y piernas), `nervio`,
+  `tendon`, `reloj`, `laptop`, `taza`, `almohada`, `globo`, `ficha` (dato con su fuente) y formas sueltas con volumen (`forma`, `caja`,
+  `elipse`, `tubo`). Cada tema pide objetos y escenarios nuevos: dibújalos en el guion y, si sirven para otros, agrégalos aquí.
+- Subtítulos arriba; lo importante entre y=480 y y=1550, porque abajo tapan los botones de la red. Personajes propios: no copiar los de
+  otros videos. Cuida que ninguna silueta se preste a doble sentido.
+
+## Presentadora (respaldo)
+
 `node tools/redes/video.js guion.json salida.mp4` crea un video vertical 1080x1920 con una doctora animada que
 habla (boca, gestos y caras siguen la voz), subtítulos palabra por palabra, efectos y música original. También saca
 `salida-portada.jpg`. Con un tercer argumento (`1`) solo hace una vista por escena y el audio `salida.wav`.
