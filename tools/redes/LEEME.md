@@ -17,9 +17,9 @@ presentadora con listas, queda solo de respaldo.
   último. `u` son los segundos del plano, `d` su duración y `w[i]` cuándo suena su palabra i. El dibujo corre en el navegador: usa
   solo `L` y sus parámetros.
 - **Texto:** `*palabra*` va en negrita; `{106|ciento seis}` muestra lo primero y dice lo segundo.
-- **`dibujos.js` (`L`):** `fondo` (cuarto, oficina, taller, teatro, consultorio, playa, tunel, calle), `persona` (pelo, ropa, casco,
+- **`dibujos.js` (`L`):** `fondo` (cuarto, oficina, taller, teatro, consultorio, playa, tunel, calle), `persona` (pelo, ropa, casco, gorra,
   chaleco, mandil, delantal, brazos por ángulos), `mano`, `cara`, `vivo` (cualquier silueta con cara, brazos y piernas), `nervio`,
-  `tendon`, `reloj`, `laptop`, `taza`, `almohada`, `globo`, `ficha` (dato con su fuente) y formas sueltas con volumen (`forma`, `caja`,
+  `tendon`, `reloj`, `laptop`, `taza`, `almohada`, `corazon`, `celular`, `puma`, `lechuza`, `recibo`, `sirena`, `globo`, `ficha` (dato con su fuente) y formas sueltas con volumen (`forma`, `caja`,
   `elipse`, `tubo`). Cada tema pide objetos y escenarios nuevos: dibújalos en el guion y, si sirven para otros, agrégalos aquí.
 - Subtítulos arriba; lo importante entre y=480 y y=1550, porque abajo tapan los botones de la red. Personajes propios: no copiar los de
   otros videos. Cuida que ninguna silueta se preste a doble sentido.
